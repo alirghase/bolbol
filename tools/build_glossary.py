@@ -1,8 +1,10 @@
 """Build glossary.json: Persian word form -> short English gloss.
 
-Salvaged from the retired farsi-sentence-vault repo (same author): its knowledge
-base (topic words, 105 conjugated verbs, pronoun tables) and the word-by-word
-breakdowns of its 1,830 sentences. Keys are normalised the same way the app
+Salvaged from the farsi-sentence-vault repo (same author, deleted in December
+2026): its knowledge base (topic words, 105 conjugated verbs, pronoun tables) and
+the word-by-word breakdowns of its 1,830 sentences. That repo is gone, so
+glossary.json in this repo is now the copy to keep; this script only documents
+how it was made. Keys are normalised the same way the app
 does it (Persian ی/ک, no diacritics, no ZWNJ, no spaces).
 
 Usage: python3 tools/build_glossary.py /path/to/farsi-sentence-vault
