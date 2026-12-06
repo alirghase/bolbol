@@ -70,7 +70,7 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch}
 .tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .ib{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);font-size:15px}
 .ib svg{width:18px;height:18px}
-.ib.q2{border:0;background:none;color:var(--mut);padding:0 6px}
+.ib.q2{border:0;background:none;color:var(--mut);padding:0 6px;text-decoration:none}
 .show{margin-top:14px;width:100%;min-height:56px;border:0;border-radius:16px;background:var(--tq);color:light-dark(#fff,#062022);font-size:18px;font-weight:700}
 .grades{margin-top:14px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 .grades button{min-height:62px;border-radius:14px;border:1px solid var(--line);background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2;font-weight:700;font-size:16px}
@@ -256,7 +256,12 @@ async function speak(text){
 }
 const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>';
 const FLAG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 21V4h11l-2 4 2 4H5"/></svg>';
-const toolsHtml=p=>`<div class="tools">${canSpeak()?`<button class="ib" data-say="${esc(p.id)}" aria-label="Play Persian">${SPK}Listen</button>`:''}${canWrite?`<button class="ib q2" data-rep="${esc(p.id)}">${FLAG}Report</button>`:''}</div>`;
+const toolsHtml=p=>`<div class="tools">${canSpeak()?`<button class="ib" data-say="${esc(p.id)}" aria-label="Play Persian">${SPK}Listen</button>`:''}${canWrite?`<button class="ib q2" data-rep="${esc(p.id)}">${FLAG}Report</button>`:`<a class="ib q2" href="${esc(issueUrl(p))}" target="_blank" rel="noopener">${FLAG}Report</a>`}</div>`;
+function issueUrl(p){
+  const title='Phrase report: '+p.id+' '+p.fa;
+  const body='**Phrase:** '+p.fa+'\n**English:** '+p.en+'\n**ID:** '+p.id+'\n\n**What’s wrong?** (unnatural, wrong meaning, typo, better way to say it…)\n\n';
+  return 'https://github.com/alirghase/persian-1000/issues/new?title='+encodeURIComponent(title)+'&body='+encodeURIComponent(body);
+}
 const extraHtml=p=>(p.formal?`<div class="formal">Written: <span class="fa">${esc(p.formal)}</span></div>`:'')+(p.note?`<div class="note">${esc(p.note)}</div>`:'');
 
 /* ---------- views ---------- */

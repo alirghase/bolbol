@@ -16,7 +16,7 @@ Free, no sign-up. On iPhone, open it in Safari, tap Share, then *Add to Home Scr
 - **60-second sprint:** quick-fire speaking practice on the phrases you've started, with a best score.
 - **Motivation:** a daily goal ring, a day streak, combos, and a tile wall where each phrase is a tile that fills in as you learn it.
 - **Phrases tab:** search and filter all phrases, with notes and the formal/written form where it differs.
-- **Report** any phrase that sounds wrong. The weekly job fixes or replaces it.
+- **Report** any phrase that sounds wrong: it opens a pre-filled GitHub issue (free GitHub account needed). Every Sunday the weekly job reviews open reports, fixes or replaces the phrase, and replies.
 
 The deck is ordered conversation-first: reactions, connectors, sentence starters, small talk, talking about yourself, opinions and plans come before shopping, health, idioms and so on.
 
