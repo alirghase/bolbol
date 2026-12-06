@@ -159,7 +159,7 @@ nav a.on{color:var(--tq);font-weight:700}
         <label for="sAuto" id="autoRow">Read Persian aloud on reveal<input type="checkbox" id="sAuto"></label>
         <label>Start over<button class="btn danger" id="reset">Reset progress</button></label>
       </div></div>
-      <p class="count">New phrases arrive every Sunday. Progress syncs to your Claude account.</p>
+      <p class="count" id="syncNote">100 new phrases arrive every Sunday. Your progress is saved in this browser.</p>
     </section>
   </div>
 </main>
@@ -183,7 +183,7 @@ const catName=c=>CATS[c]||(c?c[0].toUpperCase()+c.slice(1):'Other');
 const KEY='p1000-progress';
 let P=[],byId=new Map(),latest=null;
 let S={cards:{},settings:{newPerDay:20,dir:'en-fa',auto:true,goal:30},best:0,days:{},intro:{}};
-let db=null,uid=null,tts=null,faVoice=null;
+let db=null,uid=null,tts=null,faVoice=null,canWrite=false;
 let queue=[],cur=null,revealed=false,extraNew=0,practice=false,today=dayNum(),combo=0,sprint=null;
 
 const toastEl=$('#toast');let toastT;
@@ -233,8 +233,8 @@ async function flush(){
   if(saving){clearTimeout(saveT);saveT=setTimeout(flush,800);return}
   if(!dirty)return;dirty=false;saving=true;
   try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
-  try{if(db&&uid)await db.doc('data/users/'+uid+'/progress').set(S)}
-  catch(e){dirty=true;toast('Progress not synced yet. Retrying.');clearTimeout(saveT);saveT=setTimeout(flush,8000)}
+  try{if(db&&uid&&canWrite)await db.doc('data/users/'+uid+'/progress').set(S)}
+  catch(e){if(e&&(e.code==='invalid_argument'||e.code==='not_granted'||e.code==='revoked')){canWrite=false;syncNote()}else{dirty=true;clearTimeout(saveT);saveT=setTimeout(flush,8000)}}
   saving=false;
 }
 document.addEventListener('visibilitychange',()=>{
@@ -252,7 +252,7 @@ async function speak(text){
 }
 const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>';
 const FLAG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 21V4h11l-2 4 2 4H5"/></svg>';
-const toolsHtml=p=>`<div class="tools">${canSpeak()?`<button class="ib" data-say="${esc(p.id)}" aria-label="Play Persian">${SPK}Listen</button>`:''}<button class="ib q2" data-rep="${esc(p.id)}">${FLAG}Report</button></div>`;
+const toolsHtml=p=>`<div class="tools">${canSpeak()?`<button class="ib" data-say="${esc(p.id)}" aria-label="Play Persian">${SPK}Listen</button>`:''}${canWrite?`<button class="ib q2" data-rep="${esc(p.id)}">${FLAG}Report</button>`:''}</div>`;
 const extraHtml=p=>(p.formal?`<div class="formal">Written: <span class="fa">${esc(p.formal)}</span></div>`:'')+(p.note?`<div class="note">${esc(p.note)}</div>`:'');
 
 /* ---------- views ---------- */
@@ -438,12 +438,14 @@ function refresh(rebuildQueue){
   if(rebuildQueue||(!cur&&!practice&&!sprint))buildQueue();
   renderAll();
 }
+function syncNote(){const el=$('#syncNote');if(el)el.textContent='100 new phrases arrive every Sunday. '+(canWrite?'Your progress syncs to your Claude account.':db?'Your progress is saved in this browser.':'Your progress is saved in this browser. Sign in to claude.ai to get the weekly phrases.')}
 async function startDb(){
   if(!window.claude||!window.claude.use)return;
   claude.use('tts').then(t=>{tts=t;if(P.length){renderStudy();if(view==='stats')renderStats()}}).catch(()=>{});
   db=await claude.use('db').catch(()=>null);
-  if(!db)return;
-  try{const u=await claude.use('user');uid=u?await u.id():null}catch(e){uid=null}
+  if(!db){syncNote();return}
+  try{const u=await claude.use('user');uid=u?await u.id():null;const cw=u?await u.can('data.write'):false;canWrite=!!uid&&cw!==false}catch(e){uid=null;canWrite=false}
+  syncNote();
   if(uid){try{const r=await db.doc('data/users/'+uid+'/progress').get();if(r.exists){merge(r.data());if(P.length&&!graded)refresh(true)}}catch(e){}}
   db.collection('phrases').onSnapshot(snap=>{dbDocs=snap.docs.map(d=>d.data());refresh(false)},()=>{});
   db.collection('fixes').onSnapshot(snap=>{fixes={};for(const d of snap.docs){const x=d.data();if(x)fixes[d.id]=x}refresh(false)},()=>{});
