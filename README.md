@@ -17,6 +17,7 @@ It's free, with no sign-up. On iPhone, open it in Safari, tap Share, then *Add t
   - **Your vocabulary:** how many Persian words you've met and know across all your phrases.
   - **Themes:** a mosaic for each theme, where each square is a phrase coloured by how well you know it. A theme counts as *Mastered* once 80% of its phrases are known.
   - **Search** across every phrase in Persian or English.
+- **Word by word.** Each revealed answer breaks the phrase into its words, each with its English meaning. Tap a word to see every phrase that uses it.
 - **Word web.** Open *Connections* on any phrase to see the words it's built from and the other phrases that share each word. Tap a phrase to move the web to it. This is how the deck links together: a word you learn in one phrase shows up again in others.
 - **Next Sunday's 100.** The app sums up your themes (mastered, in progress, not started), the phrases you keep missing, and the words you know.
   - The claude.ai version sends this summary automatically.
@@ -41,6 +42,7 @@ The batch's `focus` line says what the week targets, and the app shows it in the
 | `index.html` | The whole app: vanilla JS, no build step |
 | `base.json` | The first 1,000 phrases (batch 0) |
 | `weeks/` | Weekly batches of 100 (`wNNN.json`), their list (`index.json`) and corrections (`fixes.json`) |
+| `glossary.json` | About 8,000 Persian word forms with short English meanings, used for the word-by-word view and the word web. Built by `tools/build_glossary.py` from the knowledge base of the retired Farsi Sentence Vault app (topic words, 105 conjugated verbs, pronoun tables, and the word breakdowns of its 1,830 sentences) |
 | `sw.js`, `manifest.webmanifest` | Offline cache and home-screen settings |
 | `phrases/`, `tools/build_base.py` | Source batches for the first 1,000, writing guidelines (`BRIEF.md`) and the build script |
 | `partner/` | A note on using a Claude voice chat as a speaking partner (outside the app) |

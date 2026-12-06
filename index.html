@@ -140,6 +140,11 @@ select{max-width:46vw}
 .leaf .fa mark{background:var(--saft);color:inherit;border-radius:4px;padding:0 2px}
 .leaf .e{display:block;color:var(--mut);font-size:14px;line-height:1.3}
 .leaf .dot{width:10px;height:10px}
+.wmap{display:flex;flex-wrap:wrap;gap:6px;direction:rtl}
+.wm{display:grid;justify-items:center;align-content:center;background:var(--soft);border:0;border-radius:12px;padding:4px 9px;min-height:46px;line-height:1.25}
+.wm .fa{font-size:17px;font-weight:700}
+.wm small{font-size:12px;color:var(--mut);font-weight:700;direction:ltr;max-width:120px;text-align:center}
+.hub .wm{background:rgb(255 255 255/.17);color:#fff}.hub .wm small{color:#fff;opacity:.9}
 .leaves .lnk{min-height:36px;font-size:14px}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 22px}
 .stats div{border-radius:18px;padding:10px 12px;background:var(--tqt)}
@@ -293,6 +298,20 @@ function wordsOf(fa){
   }
   return out;
 }
+/* glossary: word form -> English (salvaged from Farsi Sentence Vault's knowledge base) */
+let GL=null;
+const gkey=s=>clean(s).replace(/[\s\u200c.,،!?؟«»"…:؛()\-\/]+/g,'');
+function gloss(w){
+  if(!GL)return '';const k=gkey(w);if(GL[k])return GL[k];
+  for(const suf of ['شون','تون','مون','رو','و','م','ت','ش','ه','ی'])if(k.endsWith(suf)&&k.length-suf.length>=2&&GL[k.slice(0,-suf.length)])return GL[k.slice(0,-suf.length)];
+  return '';
+}
+function wmapHtml(p){
+  if(!GL)return '';
+  const ts=clean(p.fa).split(/[\s.,،!?؟«»"…:؛()\/]+/).filter(Boolean);
+  if(ts.length<2)return '';
+  return `<div class="wmap" aria-label="Word by word">${ts.map(t=>{const g=gloss(t);return `<button class="wm" data-word="${esc(t)}"><span class="fa" lang="fa">${esc(t)}</span><small>${esc(g||'·')}</small></button>`}).join('')}</div>`;
+}
 let W=new Map(),PW=new Map();
 function indexWords(){
   W=new Map();PW=new Map();
@@ -411,7 +430,7 @@ function renderStudy(anim){
   const gl=['Again','Hard','Good','Easy'].map((n,g)=>`<button class="g${g}" data-g="${g}">${n}<small>${practice?'&nbsp;':fmtGap(next(c,g)[1]-t)}</small></button>`).join('');
   el.innerHTML=`<div class="card${anim?' in':''}"><div class="meta"><span>${esc(catName(p.cat))}${practice?' · practice':''}${combo>=3?` · <span class="combo">Combo ${combo}</span>`:''}</span>${boxes}</div>
   <div class="front" id="front">${fe?`<div class="q">${esc(p.en)}</div>`:`<div class="q fa" lang="fa">${esc(p.fa)}</div>`}${revealed?'':`<div class="hint">${fe?'Say it out loud in Persian, then tap to check.':'Read it aloud. What does it mean? Tap to check.'}</div>`}</div>
-  ${revealed?`<div class="ans">${fe?`<div class="fa big" lang="fa">${esc(p.fa)}</div>`:`<div class="en">${esc(p.en)}</div>`}<div class="say">${canSpeak()?'Now say it again, copying the voice.':'Now say it again out loud.'}</div>${extraHtml(p)}${toolsHtml(p)}</div>`:''}</div>
+  ${revealed?`<div class="ans">${fe?`<div class="fa big" lang="fa">${esc(p.fa)}</div>`:`<div class="en">${esc(p.en)}</div>`}<div class="say">${canSpeak()?'Now say it again, copying the voice.':'Now say it again out loud.'}</div>${wmapHtml(p)}${extraHtml(p)}${toolsHtml(p)}</div>`:''}</div>
   <div class="act">${revealed?`<div class="grades">${gl}</div>`:'<button class="show" id="showBtn">Show answer</button>'}</div>`;
   if(revealed&&S.settings.auto&&canSpeak())speak(p.fa);
 }
@@ -461,10 +480,10 @@ function renderWeb(id){
   const rank=x=>{const t=tier(x);return t===0?0:5-t};
   const branches=ws.map(([s,w])=>{
     const ids=W.get(s).ids.filter(x=>x!==id),pick=ids.slice().sort((a,b)=>rank(b)-rank(a)).slice(0,4);
-    return `<div class="branch"><span class="word"><span class="fa" lang="fa">${esc(w)}</span><small>in ${ids.length+1} phrases</small></span><div class="leaves">${pick.map(x=>{const q=byId.get(x);const form=(PW.get(x)||new Map()).get(s)||w;return `<button class="leaf" data-web="${esc(x)}"><i class="dot d${tier(x)}"></i><span><span class="fa" lang="fa">${hl(q.fa,form)}</span><span class="e">${esc(q.en)}</span></span></button>`}).join('')}${ids.length>pick.length?`<button class="lnk" data-word="${esc(w)}">See all ${ids.length+1} with «${esc(w)}» →</button>`:''}</div></div>`;
+    return `<div class="branch"><span class="word"><span class="fa" lang="fa">${esc(w)}</span><small>${gloss(w)?esc(gloss(w))+' · ':''}in ${ids.length+1} phrases</small></span><div class="leaves">${pick.map(x=>{const q=byId.get(x);const form=(PW.get(x)||new Map()).get(s)||w;return `<button class="leaf" data-web="${esc(x)}"><i class="dot d${tier(x)}"></i><span><span class="fa" lang="fa">${hl(q.fa,form)}</span><span class="e">${esc(q.en)}</span></span></button>`}).join('')}${ids.length>pick.length?`<button class="lnk" data-word="${esc(w)}">See all ${ids.length+1} with «${esc(w)}» →</button>`:''}</div></div>`;
   }).join('');
   const c=S.cards[id];
-  el.innerHTML=`<div class="hub"><span class="fa" lang="fa">${esc(p.fa)}</span><span class="en">${esc(p.en)}</span><small style="opacity:.9">${esc(catName(p.cat))} · ${['Not started','Learning','Getting there','Known','Mastered'][tier(id)]}${c?' · next review '+esc(fmtDue(c[1])):''}</small>${toolsHtml(p,true)}</div>`+
+  el.innerHTML=`<div class="hub"><span class="fa" lang="fa">${esc(p.fa)}</span><span class="en">${esc(p.en)}</span>${wmapHtml(p)}<small style="opacity:.9">${esc(catName(p.cat))} · ${['Not started','Learning','Getting there','Known','Mastered'][tier(id)]}${c?' · next review '+esc(fmtDue(c[1])):''}</small>${toolsHtml(p,true)}</div>`+
     (branches?`<div class="branches">${branches}</div><p class="sub" style="margin-top:6px">Tap any phrase to move the web to it. Coloured dots show how well you know each one.</p>`:'<p class="msg">No shared words yet. New weekly phrases will connect to this one.</p>');
 }
 
@@ -588,6 +607,7 @@ async function boot(){
   refresh(true);
   sendFeedback();
   wkP.then(()=>{if(fileDocs.length)refresh(false)});
+  getJSON('glossary.json').then(g=>{if(g&&typeof g==='object'){GL=g;if(view==='web')renderWeb(webId)}});
 }
 boot();
 }
