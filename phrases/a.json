@@ -1,0 +1,1211 @@
+[
+ {
+  "fa": "جدی؟",
+  "en": "Really? / Seriously?",
+  "cat": "reactions",
+  "note": "The most common 'really?'; surprise or mild disbelief."
+ },
+ {
+  "fa": "ای بابا!",
+  "en": "Oh, come on! / Oh man!",
+  "cat": "reactions",
+  "note": "Mild frustration or disappointment."
+ },
+ {
+  "fa": "عجب!",
+  "en": "Wow! / How about that!",
+  "cat": "reactions",
+  "note": "Surprise; with a flat tone it can sound sarcastic."
+ },
+ {
+  "fa": "چه جالب!",
+  "en": "How interesting!",
+  "cat": "reactions"
+ },
+ {
+  "fa": "وای خدای من!",
+  "en": "Oh my God!",
+  "cat": "reactions"
+ },
+ {
+  "fa": "آخی!",
+  "en": "Aww!",
+  "cat": "reactions",
+  "note": "Sympathy, or when something is cute."
+ },
+ {
+  "fa": "چه بد!",
+  "en": "That's too bad!",
+  "cat": "reactions"
+ },
+ {
+  "fa": "چه خوب!",
+  "en": "How nice! / That's great!",
+  "cat": "reactions"
+ },
+ {
+  "fa": "خدا رو شکر.",
+  "en": "Thank God.",
+  "cat": "reactions",
+  "note": "Also the usual reply when asked how you are.",
+  "formal": "خدا را شکر."
+ },
+ {
+  "fa": "ایول!",
+  "en": "Awesome! / Nice one!",
+  "cat": "reactions",
+  "note": "Slangy, informal praise among friends."
+ },
+ {
+  "fa": "دمت گرم!",
+  "en": "Good on you! / Thanks a lot!",
+  "cat": "reactions",
+  "note": "Informal, warm thanks or praise; lit. 'may your breath be warm'."
+ },
+ {
+  "fa": "حیف شد.",
+  "en": "What a shame. / Too bad.",
+  "cat": "reactions"
+ },
+ {
+  "fa": "ای وای!",
+  "en": "Oh no!",
+  "cat": "reactions"
+ },
+ {
+  "fa": "نه بابا!",
+  "en": "No way! / Come on!",
+  "cat": "reactions",
+  "note": "Disbelief, or brushing something off."
+ },
+ {
+  "fa": "واقعاً؟",
+  "en": "Really?",
+  "cat": "reactions"
+ },
+ {
+  "fa": "باورم نمی‌شه!",
+  "en": "I can't believe it!",
+  "cat": "reactions",
+  "formal": "باورم نمی‌شود!"
+ },
+ {
+  "fa": "شوخی می‌کنی؟",
+  "en": "Are you kidding?",
+  "cat": "reactions",
+  "formal": "شوخی می‌کنید؟"
+ },
+ {
+  "fa": "دروغ می‌گی!",
+  "en": "No way! / You're kidding!",
+  "cat": "reactions",
+  "note": "Expresses disbelief, not a real accusation of lying.",
+  "formal": "دروغ می‌گویی!"
+ },
+ {
+  "fa": "نگو!",
+  "en": "You don't say! / No way!",
+  "cat": "reactions",
+  "note": "Surprise at news; lit. 'don't say'."
+ },
+ {
+  "fa": "چه باحال!",
+  "en": "How cool!",
+  "cat": "reactions",
+  "note": "Informal."
+ },
+ {
+  "fa": "خدا بد نده!",
+  "en": "Hope it's nothing serious!",
+  "cat": "reactions",
+  "note": "Said on hearing someone is ill or had an accident.",
+  "formal": "خدا بد ندهد!"
+ },
+ {
+  "fa": "آفرین بهت!",
+  "en": "Good for you! / Well done!",
+  "cat": "reactions"
+ },
+ {
+  "fa": "مبارکه!",
+  "en": "Congratulations!",
+  "cat": "reactions",
+  "note": "For good news, a new purchase, a wedding, etc.",
+  "formal": "مبارک است!"
+ },
+ {
+  "fa": "نوش جان!",
+  "en": "Enjoy! / Bon appétit!",
+  "cat": "reactions",
+  "note": "Said to someone eating, or when thanked for food."
+ },
+ {
+  "fa": "عیب نداره.",
+  "en": "It's OK. / No worries.",
+  "cat": "reactions",
+  "note": "Common reply to an apology.",
+  "formal": "عیبی ندارد."
+ },
+ {
+  "fa": "فدای سرت!",
+  "en": "Don't worry about it!",
+  "cat": "reactions",
+  "note": "Reply when someone apologises for a loss or breakage; lit. 'sacrifice for your head'."
+ },
+ {
+  "fa": "خاک بر سرم!",
+  "en": "Oh my God! / Oh no!",
+  "cat": "reactions",
+  "note": "Shock or embarrassment; lit. 'dirt on my head'. Often used by women."
+ },
+ {
+  "fa": "بیچاره!",
+  "en": "Poor thing!",
+  "cat": "reactions"
+ },
+ {
+  "fa": "ای جان!",
+  "en": "Aww! / Lovely!",
+  "cat": "reactions",
+  "note": "Affection or delight; also «ای جانم»."
+ },
+ {
+  "fa": "به به!",
+  "en": "Mmm! / Wonderful!",
+  "cat": "reactions",
+  "note": "On seeing good food or hearing good news."
+ },
+ {
+  "fa": "چه نازه!",
+  "en": "How cute!",
+  "cat": "reactions",
+  "formal": "چه ناز است!"
+ },
+ {
+  "fa": "ماشالا!",
+  "en": "Wow, God bless!",
+  "cat": "reactions",
+  "note": "Praise that also wards off the evil eye.",
+  "formal": "ماشاءالله!"
+ },
+ {
+  "fa": "قربونت برم!",
+  "en": "Aww, thank you, dear!",
+  "cat": "reactions",
+  "note": "Affectionate; lit. 'may I be sacrificed for you'.",
+  "formal": "قربانت بروم!"
+ },
+ {
+  "fa": "خوش به حالت!",
+  "en": "Lucky you!",
+  "cat": "reactions"
+ },
+ {
+  "fa": "بمیرم برات!",
+  "en": "Oh, you poor thing!",
+  "cat": "reactions",
+  "note": "Deep sympathy; lit. 'may I die for you'.",
+  "formal": "بمیرم برایت!"
+ },
+ {
+  "fa": "خدا نکنه!",
+  "en": "God forbid!",
+  "cat": "reactions",
+  "note": "Also a reply to self-deprecating remarks.",
+  "formal": "خدا نکند!"
+ },
+ {
+  "fa": "ایشالا.",
+  "en": "Hopefully. / God willing.",
+  "cat": "reactions",
+  "note": "Colloquial form of «ان‌شاءالله»; very frequent.",
+  "formal": "ان‌شاءالله."
+ },
+ {
+  "fa": "به سلامتی!",
+  "en": "Great news! / Cheers!",
+  "cat": "reactions",
+  "note": "On hearing good news; also a toast."
+ },
+ {
+  "fa": "خدا به خیر کنه!",
+  "en": "God help us! / Let's hope it goes OK.",
+  "cat": "reactions",
+  "note": "Worry about something coming up.",
+  "formal": "خدا به خیر کند!"
+ },
+ {
+  "fa": "اینم شانس ماست!",
+  "en": "Just our luck!",
+  "cat": "reactions",
+  "formal": "این هم شانس ماست!"
+ },
+ {
+  "fa": "ای خدا!",
+  "en": "Oh God!",
+  "cat": "reactions",
+  "note": "Exasperation or tiredness."
+ },
+ {
+  "fa": "اوه اوه!",
+  "en": "Uh-oh! / Whoa!",
+  "cat": "reactions",
+  "note": "Something looks like trouble, or is a lot."
+ },
+ {
+  "fa": "آخ جون!",
+  "en": "Yay!",
+  "cat": "reactions",
+  "note": "Childlike excitement; playful."
+ },
+ {
+  "fa": "ول کن بابا!",
+  "en": "Oh, give me a break! / Forget it!",
+  "cat": "reactions",
+  "note": "Dismissive; informal."
+ },
+ {
+  "fa": "حقته!",
+  "en": "Serves you right!",
+  "cat": "reactions",
+  "note": "Also «حقشه» about someone else.",
+  "formal": "حقت است!"
+ },
+ {
+  "fa": "تسلیت می‌گم.",
+  "en": "My condolences.",
+  "cat": "reactions",
+  "formal": "تسلیت می‌گویم."
+ },
+ {
+  "fa": "خدا رحمتش کنه.",
+  "en": "May he/she rest in peace.",
+  "cat": "reactions",
+  "note": "Said when mentioning someone who has died.",
+  "formal": "خدا رحمتش کند."
+ },
+ {
+  "fa": "چشمت روشن!",
+  "en": "Congratulations! / How lovely for you!",
+  "cat": "reactions",
+  "note": "When a loved one returns from a trip or a baby is born."
+ },
+ {
+  "fa": "چه زود!",
+  "en": "That was quick! / So soon?",
+  "cat": "reactions"
+ },
+ {
+  "fa": "ای کاش!",
+  "en": "If only!",
+  "cat": "reactions"
+ },
+ {
+  "fa": "خب",
+  "en": "So... / Well...",
+  "cat": "glue",
+  "note": "Starts sentences, buys time, or signals 'OK, go on'."
+ },
+ {
+  "fa": "یعنی چی؟",
+  "en": "What do you mean?",
+  "cat": "glue",
+  "note": "Also 'what does it mean?'",
+  "formal": "یعنی چه؟"
+ },
+ {
+  "fa": "راستش",
+  "en": "To be honest... / Actually...",
+  "cat": "glue",
+  "note": "Softens an honest or awkward answer.",
+  "formal": "راستش را بخواهید"
+ },
+ {
+  "fa": "یعنی...",
+  "en": "I mean...",
+  "cat": "glue",
+  "note": "Clarifying or rephrasing; also a hesitation filler."
+ },
+ {
+  "fa": "ببین",
+  "en": "Look... / See...",
+  "cat": "glue",
+  "note": "Gets attention before explaining something."
+ },
+ {
+  "fa": "راستی",
+  "en": "By the way...",
+  "cat": "glue",
+  "note": "Introduces a new topic you just remembered."
+ },
+ {
+  "fa": "خلاصه",
+  "en": "Anyway... / Long story short...",
+  "cat": "glue",
+  "note": "Wraps up a story or gets to the point."
+ },
+ {
+  "fa": "مثلاً",
+  "en": "For example... / Like...",
+  "cat": "glue",
+  "note": "Also a filler, like English 'like'."
+ },
+ {
+  "fa": "آخه",
+  "en": "But... / Because...",
+  "cat": "glue",
+  "note": "Gives a reason or objects: «آخه چرا؟» = 'But why?'"
+ },
+ {
+  "fa": "بگو دیگه!",
+  "en": "Come on, tell me!",
+  "cat": "glue",
+  "note": "«دیگه» at the end adds urgency or impatience.",
+  "formal": "بگو دیگر!"
+ },
+ {
+  "fa": "به هر حال",
+  "en": "Anyway / In any case",
+  "cat": "glue"
+ },
+ {
+  "fa": "تازه",
+  "en": "Plus... / What's more...",
+  "cat": "glue",
+  "note": "Adds an extra, often surprising, point."
+ },
+ {
+  "fa": "بعدش",
+  "en": "And then... / After that...",
+  "cat": "glue",
+  "formal": "بعد از آن"
+ },
+ {
+  "fa": "آهان، فهمیدم.",
+  "en": "Oh, I see. / Got it.",
+  "cat": "glue"
+ },
+ {
+  "fa": "چطور مگه؟",
+  "en": "Why do you ask?",
+  "cat": "glue",
+  "note": "Very common reply to an unexpected question.",
+  "formal": "چطور مگر؟"
+ },
+ {
+  "fa": "می‌دونی چیه؟",
+  "en": "You know what?",
+  "cat": "glue",
+  "formal": "می‌دانی چیست؟"
+ },
+ {
+  "fa": "منظورم اینه که...",
+  "en": "What I mean is...",
+  "cat": "glue",
+  "formal": "منظورم این است که..."
+ },
+ {
+  "fa": "کلاً",
+  "en": "Generally... / Basically...",
+  "cat": "glue",
+  "note": "Very common in Tehrani speech."
+ },
+ {
+  "fa": "انگار",
+  "en": "It seems like... / As if...",
+  "cat": "glue"
+ },
+ {
+  "fa": "حالا هر چی.",
+  "en": "Whatever. / Anyway.",
+  "cat": "glue",
+  "note": "Drops a point; can sound slightly dismissive."
+ },
+ {
+  "fa": "البته",
+  "en": "Of course... / Although...",
+  "cat": "glue",
+  "note": "Also softens a statement: 'well, mind you...'"
+ },
+ {
+  "fa": "ولی خب",
+  "en": "But, well...",
+  "cat": "glue",
+  "note": "Concedes a point before a counterpoint."
+ },
+ {
+  "fa": "اتفاقاً",
+  "en": "Actually... / As it happens...",
+  "cat": "glue",
+  "note": "Often introduces a point that agrees or contradicts unexpectedly."
+ },
+ {
+  "fa": "یه جورایی",
+  "en": "Sort of. / In a way.",
+  "cat": "glue",
+  "formal": "به نوعی"
+ },
+ {
+  "fa": "بگذریم.",
+  "en": "Anyway, let's move on.",
+  "cat": "glue",
+  "note": "Changes the subject, often away from something unpleasant."
+ },
+ {
+  "fa": "چی می‌گفتم؟",
+  "en": "What was I saying?",
+  "cat": "glue",
+  "formal": "چه می‌گفتم؟"
+ },
+ {
+  "fa": "کجا بودیم؟",
+  "en": "Where were we?",
+  "cat": "glue"
+ },
+ {
+  "fa": "بذار ببینم.",
+  "en": "Let me see. / Let me think.",
+  "cat": "glue",
+  "formal": "بگذار ببینم."
+ },
+ {
+  "fa": "چی بگم؟",
+  "en": "What can I say?",
+  "cat": "glue",
+  "note": "Also a shrug when you have no good answer.",
+  "formal": "چه بگویم؟"
+ },
+ {
+  "fa": "مگه چی شده؟",
+  "en": "Why, what happened?",
+  "cat": "glue",
+  "formal": "مگر چه شده است؟"
+ },
+ {
+  "fa": "واسه همین",
+  "en": "That's why... / So...",
+  "cat": "glue",
+  "formal": "برای همین"
+ },
+ {
+  "fa": "بعد یهو...",
+  "en": "And then suddenly...",
+  "cat": "glue",
+  "note": "Storytelling.",
+  "formal": "بعد ناگهان..."
+ },
+ {
+  "fa": "گفتم که...",
+  "en": "Like I said... / I told you...",
+  "cat": "glue",
+  "note": "Can sound slightly impatient."
+ },
+ {
+  "fa": "فرض کن...",
+  "en": "Say... / Suppose...",
+  "cat": "glue",
+  "formal": "فرض کنید..."
+ },
+ {
+  "fa": "همین‌طوری.",
+  "en": "No reason, just because.",
+  "cat": "glue",
+  "note": "Reply to 'why?' when there's no particular reason."
+ },
+ {
+  "fa": "که چی؟",
+  "en": "So what?",
+  "cat": "glue",
+  "note": "Can sound rude; tone matters.",
+  "formal": "که چه؟"
+ },
+ {
+  "fa": "پس چی!",
+  "en": "Of course! / What else?",
+  "cat": "glue",
+  "note": "Emphatic yes.",
+  "formal": "پس چه!"
+ },
+ {
+  "fa": "مثل اینکه",
+  "en": "Apparently... / It looks like...",
+  "cat": "glue"
+ },
+ {
+  "fa": "چه می‌دونم",
+  "en": "I dunno... / or whatever",
+  "cat": "glue",
+  "note": "Shrug, or vague end to a list.",
+  "formal": "چه می‌دانم"
+ },
+ {
+  "fa": "به قول معروف",
+  "en": "As they say...",
+  "cat": "glue"
+ },
+ {
+  "fa": "می‌فهمی چی می‌گم؟",
+  "en": "You know what I mean?",
+  "cat": "glue",
+  "formal": "می‌فهمی چه می‌گویم؟"
+ },
+ {
+  "fa": "ببخشید، چی گفتی؟",
+  "en": "Sorry, what did you say?",
+  "cat": "glue",
+  "formal": "ببخشید، چه گفتید؟"
+ },
+ {
+  "fa": "می‌شه یه بار دیگه بگی؟",
+  "en": "Can you say that again?",
+  "cat": "glue",
+  "formal": "ممکن است یک بار دیگر بگویید؟"
+ },
+ {
+  "fa": "یادم رفت چی می‌خواستم بگم.",
+  "en": "I forgot what I was going to say.",
+  "cat": "glue",
+  "formal": "یادم رفت چه می‌خواستم بگویم."
+ },
+ {
+  "fa": "چیز... اسمش چی بود؟",
+  "en": "Um... what was it called?",
+  "cat": "glue",
+  "note": "«چیز» is the go-to filler when a word escapes you.",
+  "formal": "چیز... اسمش چه بود؟"
+ },
+ {
+  "fa": "گوش کن",
+  "en": "Listen...",
+  "cat": "glue"
+ },
+ {
+  "fa": "در کل",
+  "en": "Overall... / On the whole...",
+  "cat": "glue"
+ },
+ {
+  "fa": "از یه طرف...",
+  "en": "On the one hand...",
+  "cat": "glue",
+  "note": "Often followed by «از یه طرف دیگه» (on the other hand).",
+  "formal": "از یک طرف..."
+ },
+ {
+  "fa": "نه اینکه بدم بیاد، ولی...",
+  "en": "It's not that I don't like it, but...",
+  "cat": "glue",
+  "formal": "نه اینکه بدم بیاید، ولی..."
+ },
+ {
+  "fa": "ولی بازم",
+  "en": "But still...",
+  "cat": "glue",
+  "formal": "ولی باز هم"
+ },
+ {
+  "fa": "چه خبر؟",
+  "en": "What's new? / What's up?",
+  "cat": "smalltalk"
+ },
+ {
+  "fa": "سلامتی.",
+  "en": "All good. / Nothing much.",
+  "cat": "smalltalk",
+  "note": "Standard reply to «چه خبر؟»; lit. 'health'."
+ },
+ {
+  "fa": "خبری نیست، تو چه خبر؟",
+  "en": "Not much, what about you?",
+  "cat": "smalltalk",
+  "formal": "خبری نیست، شما چه خبر؟"
+ },
+ {
+  "fa": "اوضاع چطوره؟",
+  "en": "How are things?",
+  "cat": "smalltalk",
+  "formal": "اوضاع چطور است؟"
+ },
+ {
+  "fa": "ای، می‌گذره.",
+  "en": "Eh, getting by.",
+  "cat": "smalltalk",
+  "note": "Lukewarm, honest answer to 'how are you?'",
+  "formal": "ای، می‌گذرد."
+ },
+ {
+  "fa": "بد نیستم.",
+  "en": "Not bad.",
+  "cat": "smalltalk"
+ },
+ {
+  "fa": "خیلی وقته ندیدمت.",
+  "en": "Long time no see.",
+  "cat": "smalltalk",
+  "formal": "مدت‌هاست شما را ندیده‌ام."
+ },
+ {
+  "fa": "کم پیدایی!",
+  "en": "You've been scarce!",
+  "cat": "smalltalk",
+  "note": "Friendly reproach for not being in touch.",
+  "formal": "کم پیدا هستی!"
+ },
+ {
+  "fa": "این مدت کجا بودی؟",
+  "en": "Where have you been all this time?",
+  "cat": "smalltalk"
+ },
+ {
+  "fa": "دلم برات تنگ شده بود.",
+  "en": "I missed you.",
+  "cat": "smalltalk",
+  "formal": "دلم برایت تنگ شده بود."
+ },
+ {
+  "fa": "چی کارا می‌کنی؟",
+  "en": "What are you up to these days?",
+  "cat": "smalltalk",
+  "formal": "چه کارها می‌کنی؟"
+ },
+ {
+  "fa": "هیچی، همون کارای همیشگی.",
+  "en": "Nothing, the usual.",
+  "cat": "smalltalk",
+  "formal": "هیچ، همان کارهای همیشگی."
+ },
+ {
+  "fa": "خانواده خوبن؟",
+  "en": "How's the family?",
+  "cat": "smalltalk",
+  "formal": "خانواده خوب هستند؟"
+ },
+ {
+  "fa": "سلام برسون.",
+  "en": "Say hi to them for me.",
+  "cat": "smalltalk",
+  "formal": "سلام برسانید."
+ },
+ {
+  "fa": "خسته نباشی!",
+  "en": "Hi, you must be tired! / Good work!",
+  "cat": "smalltalk",
+  "note": "Greeting to someone working or back from work.",
+  "formal": "خسته نباشید!"
+ },
+ {
+  "fa": "سلامت باشی.",
+  "en": "Thanks.",
+  "cat": "smalltalk",
+  "note": "Standard reply to «خسته نباشی».",
+  "formal": "سلامت باشید."
+ },
+ {
+  "fa": "کار و بار چطوره؟",
+  "en": "How's work going?",
+  "cat": "smalltalk",
+  "formal": "کار و بار چطور است؟"
+ },
+ {
+  "fa": "سرم خیلی شلوغه.",
+  "en": "I'm really busy.",
+  "cat": "smalltalk",
+  "formal": "سرم خیلی شلوغ است."
+ },
+ {
+  "fa": "خوش گذشت؟",
+  "en": "Did you have a good time?",
+  "cat": "smalltalk"
+ },
+ {
+  "fa": "جات خالی بود.",
+  "en": "We missed you there.",
+  "cat": "smalltalk",
+  "note": "Said after an outing or meal the listener missed.",
+  "formal": "جایت خالی بود."
+ },
+ {
+  "fa": "آخر هفته چی کار کردی؟",
+  "en": "What did you do at the weekend?",
+  "cat": "smalltalk",
+  "formal": "آخر هفته چه کار کردی؟"
+ },
+ {
+  "fa": "امشب برنامه‌ت چیه؟",
+  "en": "What are your plans tonight?",
+  "cat": "smalltalk",
+  "formal": "امشب برنامه‌ات چیست؟"
+ },
+ {
+  "fa": "چه عجب! یادی از ما کردی!",
+  "en": "Well, look who remembered us!",
+  "cat": "smalltalk",
+  "note": "Playful reproach when someone finally calls or visits."
+ },
+ {
+  "fa": "خیلی خوشحال شدم دیدمت.",
+  "en": "It was great to see you.",
+  "cat": "smalltalk",
+  "formal": "از دیدنتان خیلی خوشحال شدم."
+ },
+ {
+  "fa": "مزاحم نیستم؟",
+  "en": "Is this a bad time? / Am I bothering you?",
+  "cat": "smalltalk",
+  "note": "Polite opener on the phone or at the door."
+ },
+ {
+  "fa": "نه بابا، مراحمی.",
+  "en": "Not at all, you're always welcome.",
+  "cat": "smalltalk",
+  "note": "Taarof reply to «مزاحم شدم»; plays on «مزاحم».",
+  "formal": "خیر، مراحم هستید."
+ },
+ {
+  "fa": "مرسی، لطف داری.",
+  "en": "Thanks, that's kind of you.",
+  "cat": "smalltalk",
+  "note": "Reply to a compliment or favour.",
+  "formal": "متشکرم، لطف دارید."
+ },
+ {
+  "fa": "از علی چه خبر؟",
+  "en": "Any news from Ali?",
+  "cat": "smalltalk",
+  "note": "Swap in any name."
+ },
+ {
+  "fa": "بچه‌ها چطورن؟",
+  "en": "How are the kids? / How's the gang?",
+  "cat": "smalltalk",
+  "note": "«بچه‌ها» also means a group of friends.",
+  "formal": "بچه‌ها چطورند؟"
+ },
+ {
+  "fa": "سفر چطور بود؟",
+  "en": "How was the trip?",
+  "cat": "smalltalk"
+ },
+ {
+  "fa": "کی برگشتی؟",
+  "en": "When did you get back?",
+  "cat": "smalltalk"
+ },
+ {
+  "fa": "هنوز همون‌جا کار می‌کنی؟",
+  "en": "Are you still working at the same place?",
+  "cat": "smalltalk",
+  "formal": "هنوز همان‌جا کار می‌کنی؟"
+ },
+ {
+  "fa": "درسا چطوره؟",
+  "en": "How's school going?",
+  "cat": "smalltalk",
+  "note": "For students; «درسا» = «درس‌ها».",
+  "formal": "درس‌ها چطور است؟"
+ },
+ {
+  "fa": "هوا چقدر گرمه!",
+  "en": "It's so hot!",
+  "cat": "smalltalk",
+  "formal": "هوا چقدر گرم است!"
+ },
+ {
+  "fa": "ترافیک وحشتناک بود.",
+  "en": "The traffic was terrible.",
+  "cat": "smalltalk"
+ },
+ {
+  "fa": "چقدر عوض شدی!",
+  "en": "You've changed so much!",
+  "cat": "smalltalk"
+ },
+ {
+  "fa": "لاغر کردی!",
+  "en": "You've lost weight!",
+  "cat": "smalltalk",
+  "note": "A common compliment; not considered rude."
+ },
+ {
+  "fa": "ببخشید دیر کردم.",
+  "en": "Sorry I'm late.",
+  "cat": "smalltalk"
+ },
+ {
+  "fa": "بفرما تو.",
+  "en": "Please come in.",
+  "cat": "smalltalk",
+  "formal": "بفرمایید داخل."
+ },
+ {
+  "fa": "چای می‌خوری؟",
+  "en": "Would you like some tea?",
+  "cat": "smalltalk",
+  "formal": "چای میل دارید؟"
+ },
+ {
+  "fa": "زحمت نکش.",
+  "en": "Don't go to any trouble.",
+  "cat": "smalltalk",
+  "note": "Taarof when a host offers food or drink.",
+  "formal": "زحمت نکشید."
+ },
+ {
+  "fa": "زنگ زدم حالتو بپرسم.",
+  "en": "I just called to see how you're doing.",
+  "cat": "smalltalk",
+  "formal": "تماس گرفتم حالتان را بپرسم."
+ },
+ {
+  "fa": "دیگه باید برم.",
+  "en": "I've got to go now.",
+  "cat": "smalltalk",
+  "formal": "دیگر باید بروم."
+ },
+ {
+  "fa": "کجا؟ حالا بودی!",
+  "en": "Leaving already? Stay a bit!",
+  "cat": "smalltalk",
+  "note": "Taarof when a guest gets up to leave.",
+  "formal": "کجا؟ حالا می‌ماندی!"
+ },
+ {
+  "fa": "بیشتر بهم سر بزن.",
+  "en": "Come and see me more often.",
+  "cat": "smalltalk",
+  "formal": "بیشتر به من سر بزن."
+ },
+ {
+  "fa": "یه روز بیا خونه‌مون.",
+  "en": "Come over to our place sometime.",
+  "cat": "smalltalk",
+  "formal": "یک روز به خانه‌ی ما بیا."
+ },
+ {
+  "fa": "بی‌خبرمون نذار.",
+  "en": "Keep in touch. / Don't be a stranger.",
+  "cat": "smalltalk",
+  "note": "Lit. 'don't leave us without news'.",
+  "formal": "ما را بی‌خبر نگذار."
+ },
+ {
+  "fa": "بهت زنگ می‌زنم.",
+  "en": "I'll call you.",
+  "cat": "smalltalk",
+  "formal": "به تو زنگ می‌زنم."
+ },
+ {
+  "fa": "مراقب خودت باش.",
+  "en": "Take care.",
+  "cat": "smalltalk"
+ },
+ {
+  "fa": "عیدت مبارک!",
+  "en": "Happy Nowruz!",
+  "cat": "smalltalk",
+  "note": "Also for other holidays, e.g. Eid.",
+  "formal": "عیدتان مبارک!"
+ },
+ {
+  "fa": "به نظرم...",
+  "en": "I think... / In my opinion...",
+  "cat": "opinions",
+  "formal": "به نظر من..."
+ },
+ {
+  "fa": "به نظرت چطوره؟",
+  "en": "What do you think?",
+  "cat": "opinions",
+  "formal": "به نظر شما چطور است؟"
+ },
+ {
+  "fa": "دقیقاً!",
+  "en": "Exactly!",
+  "cat": "opinions"
+ },
+ {
+  "fa": "آره دیگه.",
+  "en": "Yeah, obviously. / Right.",
+  "cat": "opinions",
+  "note": "Agreement with a 'that goes without saying' tone."
+ },
+ {
+  "fa": "راست می‌گی.",
+  "en": "You're right. / True.",
+  "cat": "opinions",
+  "formal": "راست می‌گویی."
+ },
+ {
+  "fa": "موافقم.",
+  "en": "I agree.",
+  "cat": "opinions"
+ },
+ {
+  "fa": "درسته.",
+  "en": "That's right.",
+  "cat": "opinions",
+  "formal": "درست است."
+ },
+ {
+  "fa": "فکر کنم...",
+  "en": "I think... / I guess...",
+  "cat": "opinions",
+  "note": "Less certain than «به نظرم».",
+  "formal": "فکر می‌کنم..."
+ },
+ {
+  "fa": "فکر نکنم.",
+  "en": "I don't think so.",
+  "cat": "opinions",
+  "formal": "فکر نمی‌کنم."
+ },
+ {
+  "fa": "نه بابا، این‌طوری نیست.",
+  "en": "No way, it's not like that.",
+  "cat": "opinions",
+  "note": "Firm but casual disagreement.",
+  "formal": "خیر، این‌طور نیست."
+ },
+ {
+  "fa": "مطمئنی؟",
+  "en": "Are you sure?",
+  "cat": "opinions",
+  "formal": "مطمئن هستی؟"
+ },
+ {
+  "fa": "بستگی داره.",
+  "en": "It depends.",
+  "cat": "opinions",
+  "formal": "بستگی دارد."
+ },
+ {
+  "fa": "فرقی نمی‌کنه.",
+  "en": "It doesn't matter. / I don't mind.",
+  "cat": "opinions",
+  "formal": "فرقی نمی‌کند."
+ },
+ {
+  "fa": "حتماً!",
+  "en": "Definitely! / Of course!",
+  "cat": "opinions"
+ },
+ {
+  "fa": "معلومه!",
+  "en": "Obviously! / Of course!",
+  "cat": "opinions",
+  "formal": "معلوم است!"
+ },
+ {
+  "fa": "اصلاً!",
+  "en": "Not at all!",
+  "cat": "opinions",
+  "note": "As a one-word answer it's an emphatic no."
+ },
+ {
+  "fa": "صددرصد!",
+  "en": "A hundred percent! / Absolutely!",
+  "cat": "opinions"
+ },
+ {
+  "fa": "آره، ولی...",
+  "en": "Yeah, but...",
+  "cat": "opinions",
+  "formal": "بله، ولی..."
+ },
+ {
+  "fa": "منم همین‌طور.",
+  "en": "Me too. / Same here.",
+  "cat": "opinions",
+  "formal": "من هم همین‌طور."
+ },
+ {
+  "fa": "همینو بگو!",
+  "en": "Tell me about it! / Exactly!",
+  "cat": "opinions",
+  "note": "Strong agreement, often when sharing a complaint.",
+  "formal": "همین را بگو!"
+ },
+ {
+  "fa": "منم همینو می‌گم.",
+  "en": "That's what I'm saying!",
+  "cat": "opinions",
+  "formal": "من هم همین را می‌گویم."
+ },
+ {
+  "fa": "قبول دارم.",
+  "en": "I agree. / Fair enough.",
+  "cat": "opinions"
+ },
+ {
+  "fa": "قبول ندارم.",
+  "en": "I don't buy it. / I disagree.",
+  "cat": "opinions"
+ },
+ {
+  "fa": "حق داری.",
+  "en": "You have a point. / You're right to feel that way.",
+  "cat": "opinions"
+ },
+ {
+  "fa": "هر چی تو بگی.",
+  "en": "Whatever you say.",
+  "cat": "opinions",
+  "note": "Can be sincere or slightly sarcastic.",
+  "formal": "هر چه شما بگویید."
+ },
+ {
+  "fa": "خودت می‌دونی.",
+  "en": "It's up to you. / Your call.",
+  "cat": "opinions",
+  "note": "Can also mean 'suit yourself'.",
+  "formal": "خودت می‌دانی."
+ },
+ {
+  "fa": "فکر خوبیه!",
+  "en": "Good idea!",
+  "cat": "opinions",
+  "formal": "فکر خوبی است!"
+ },
+ {
+  "fa": "منطقیه.",
+  "en": "That makes sense.",
+  "cat": "opinions",
+  "formal": "منطقی است."
+ },
+ {
+  "fa": "شاید حق با تو باشه.",
+  "en": "Maybe you're right.",
+  "cat": "opinions",
+  "formal": "شاید حق با شما باشد."
+ },
+ {
+  "fa": "تو هم بد نمی‌گی.",
+  "en": "You've got a point too.",
+  "cat": "opinions",
+  "note": "Lit. 'you're not saying badly either'.",
+  "formal": "شما هم بد نمی‌گویید."
+ },
+ {
+  "fa": "اشتباه می‌کنی.",
+  "en": "You're wrong.",
+  "cat": "opinions",
+  "formal": "اشتباه می‌کنید."
+ },
+ {
+  "fa": "من مخالفم.",
+  "en": "I disagree.",
+  "cat": "opinions"
+ },
+ {
+  "fa": "عمراً!",
+  "en": "No way! / Not a chance!",
+  "cat": "opinions",
+  "note": "Slangy, emphatic refusal or disbelief."
+ },
+ {
+  "fa": "از کجا معلوم؟",
+  "en": "How do you know? / Who says?",
+  "cat": "opinions"
+ },
+ {
+  "fa": "فکر نمی‌کنی یه کم زیاده؟",
+  "en": "Don't you think it's a bit much?",
+  "cat": "opinions",
+  "note": "Soft way to disagree about price or amount.",
+  "formal": "فکر نمی‌کنی کمی زیاد است؟"
+ },
+ {
+  "fa": "اتفاقاً منم همین فکرو می‌کردم.",
+  "en": "Funny, I was thinking the same thing.",
+  "cat": "opinions",
+  "formal": "اتفاقاً من هم همین فکر را می‌کردم."
+ },
+ {
+  "fa": "حرف نداره!",
+  "en": "It's perfect! / It's unbeatable!",
+  "cat": "opinions",
+  "note": "Lit. 'it has no words (against it)'.",
+  "formal": "حرف ندارد!"
+ },
+ {
+  "fa": "افتضاحه!",
+  "en": "It's awful!",
+  "cat": "opinions",
+  "formal": "افتضاح است!"
+ },
+ {
+  "fa": "ای، بدک نیست.",
+  "en": "Eh, it's not bad.",
+  "cat": "opinions",
+  "note": "Lukewarm approval."
+ },
+ {
+  "fa": "معمولیه.",
+  "en": "It's so-so. / Nothing special.",
+  "cat": "opinions",
+  "formal": "معمولی است."
+ },
+ {
+  "fa": "ارزششو داره.",
+  "en": "It's worth it.",
+  "cat": "opinions",
+  "formal": "ارزشش را دارد."
+ },
+ {
+  "fa": "نمی‌ارزه.",
+  "en": "It's not worth it.",
+  "cat": "opinions",
+  "formal": "نمی‌ارزد."
+ },
+ {
+  "fa": "برام مهم نیست.",
+  "en": "I don't care.",
+  "cat": "opinions",
+  "note": "Can sound dismissive.",
+  "formal": "برایم مهم نیست."
+ },
+ {
+  "fa": "من مشکلی ندارم.",
+  "en": "I'm fine with it. / No problem with me.",
+  "cat": "opinions"
+ },
+ {
+  "fa": "نمی‌دونم والا.",
+  "en": "Honestly, I don't know.",
+  "cat": "opinions",
+  "note": "«والا» adds sincerity.",
+  "formal": "والله نمی‌دانم."
+ },
+ {
+  "fa": "من جای تو بودم، می‌رفتم.",
+  "en": "If I were you, I'd go.",
+  "cat": "opinions",
+  "note": "Swap the verb for other advice.",
+  "formal": "من اگر جای تو بودم، می‌رفتم."
+ },
+ {
+  "fa": "به این سادگیا نیست.",
+  "en": "It's not that simple.",
+  "cat": "opinions",
+  "formal": "به این سادگی‌ها نیست."
+ },
+ {
+  "fa": "این فرق می‌کنه.",
+  "en": "That's different.",
+  "cat": "opinions",
+  "formal": "این فرق می‌کند."
+ },
+ {
+  "fa": "الکی می‌گه.",
+  "en": "He's just saying that. / That's nonsense.",
+  "cat": "opinions",
+  "note": "«الکی» = fake, for no reason; used for he or she.",
+  "formal": "بی‌خود می‌گوید."
+ },
+ {
+  "fa": "چرت و پرت نگو!",
+  "en": "Don't talk nonsense!",
+  "cat": "opinions",
+  "note": "Rude-ish; only with close friends."
+ }
+]

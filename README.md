@@ -1,0 +1,49 @@
+# Persian 1000 · هزار جمله
+
+A small, mobile-first web app for getting conversational in **spoken Tehrani Persian**, fast. It starts with 1,000 everyday phrases and adds 100 more every Sunday.
+
+**Live app:** https://claude.ai/artifact/QL3GZNFNcmRZJgFM8C3sfb (a private claude.ai artifact; open it in Safari and use *Add to Home Screen*)
+
+| Daily study | 60-second sprint | Progress |
+|---|---|---|
+| ![Daily study](screens/2.png) | ![Sprint](screens/4.png) | ![Progress](screens/6.png) |
+
+## How it works
+
+- **Daily study:** shows the English. You say the phrase out loud in Persian, reveal it, hear it, repeat it, then grade yourself (*Again / Hard / Good / Easy*). Spaced repetition (Leitner boxes: 1, 3, 7, 16, 35, 90, 180 days) decides when you see each phrase again.
+- **60-second sprint:** quick-fire speaking practice on the phrases you've started, with a best score.
+- **Motivation:** a daily goal ring, a day streak, combos, and a tile wall where each phrase is a tile that fills in as you learn it.
+- **Phrases tab:** search and filter all phrases, with notes and the formal/written form where it differs.
+- **Report** any phrase that sounds wrong. The weekly job fixes or replaces it.
+
+The deck is ordered conversation-first: reactions, connectors, sentence starters, small talk, talking about yourself, opinions and plans come before shopping, health, idioms and so on.
+
+## Files
+
+| Path | What |
+|---|---|
+| `index.html` | The whole app: vanilla JS, no build step |
+| `base.json` | The first 1,000 phrases (batch 0), loaded by the page |
+| `phrases/*.json` | Source batches by topic (`a`–`f`), plus `BRIEF.md`, the writing guidelines |
+| `tools/build_base.py` | Rebuilds `base.json` from `phrases/`: de-duplicates and orders the deck |
+| `screens/` | Screenshots |
+
+## Data
+
+In the artifact's database:
+
+- `phrases/wNNN`: each Sunday's batch of 100 (`{batch, added, items}`)
+- `fixes/<id>`: corrections that override a phrase (or `{remove: true}`)
+- `flags/<id>`: phrases reported from the app
+- `data/users/<id>/progress`: each learner's private review state
+
+A scheduled Claude task runs every **Sunday at 07:43 UK time**. It adds the next themed batch (stories, follow-up questions, plans, opinions, feelings, taarof, food, work, phone, slang, travel, banter, rotating) and handles reports. There are no API costs.
+
+## Phrase format
+
+```json
+{"id": "0-0004", "fa": "یعنی چی؟", "en": "What do you mean?", "cat": "glue",
+ "note": "Also 'what does it mean?'", "formal": "یعنی چه؟"}
+```
+
+Colloquial Tehrani spelling, Persian ی/ک, and a ZWNJ after «می/نمی».

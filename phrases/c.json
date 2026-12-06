@@ -1,0 +1,1193 @@
+[
+ {
+  "fa": "چند می‌شه؟",
+  "en": "How much is it?",
+  "cat": "shopping",
+  "note": "The go-to price question in any shop.",
+  "formal": "چند می‌شود؟"
+ },
+ {
+  "fa": "قیمتش چنده؟",
+  "en": "How much does it cost?",
+  "cat": "shopping",
+  "formal": "قیمتش چند است؟"
+ },
+ {
+  "fa": "چقدر شد؟",
+  "en": "How much does it come to?",
+  "cat": "shopping",
+  "note": "Asking for the total at the till."
+ },
+ {
+  "fa": "کارتخوان دارین؟",
+  "en": "Do you take cards?",
+  "cat": "shopping",
+  "note": "Lit. 'do you have a card reader?' Cards are used almost everywhere.",
+  "formal": "کارتخوان دارید؟"
+ },
+ {
+  "fa": "با کارت حساب می‌کنم.",
+  "en": "I'll pay by card.",
+  "cat": "shopping"
+ },
+ {
+  "fa": "رمز رو بزنین.",
+  "en": "Enter your PIN, please.",
+  "cat": "shopping",
+  "note": "What the cashier says when you pay by card.",
+  "formal": "رمز را بزنید."
+ },
+ {
+  "fa": "یه کم تخفیف بدین.",
+  "en": "Give me a bit of a discount.",
+  "cat": "shopping",
+  "formal": "کمی تخفیف بدهید."
+ },
+ {
+  "fa": "آخرش چند می‌دین؟",
+  "en": "What's your best price?",
+  "cat": "shopping",
+  "note": "Standard bargaining line, lit. 'in the end how much will you give it for?'",
+  "formal": "آخرش چند می‌دهید؟"
+ },
+ {
+  "fa": "خیلی گرونه!",
+  "en": "That's way too expensive!",
+  "cat": "shopping",
+  "formal": "خیلی گران است!"
+ },
+ {
+  "fa": "فعلاً فقط دارم نگاه می‌کنم.",
+  "en": "I'm just looking for now.",
+  "cat": "shopping"
+ },
+ {
+  "fa": "اینو می‌خوام.",
+  "en": "I'll take this one.",
+  "cat": "shopping",
+  "formal": "این را می‌خواهم."
+ },
+ {
+  "fa": "از این دارین؟",
+  "en": "Do you have any of these?",
+  "cat": "shopping",
+  "note": "Point at an item or show a photo.",
+  "formal": "از این دارید؟"
+ },
+ {
+  "fa": "کیلویی چنده؟",
+  "en": "How much is it per kilo?",
+  "cat": "shopping",
+  "formal": "کیلویی چند است؟"
+ },
+ {
+  "fa": "دونه‌ای چنده؟",
+  "en": "How much are they each?",
+  "cat": "shopping",
+  "formal": "دانه‌ای چند است؟"
+ },
+ {
+  "fa": "کارت به کارت می‌کنم.",
+  "en": "I'll do a card-to-card transfer.",
+  "cat": "shopping",
+  "note": "Paying someone directly via a banking app; very common with small sellers."
+ },
+ {
+  "fa": "شماره کارتتون رو بدین.",
+  "en": "Give me your card number.",
+  "cat": "shopping",
+  "note": "Asked so you can pay by card-to-card transfer.",
+  "formal": "شماره کارتتان را بدهید."
+ },
+ {
+  "fa": "قابل نداره.",
+  "en": "It's nothing, no charge.",
+  "cat": "shopping",
+  "note": "Taarof: sellers say it but don't mean it. Insist on paying.",
+  "formal": "قابلی ندارد."
+ },
+ {
+  "fa": "تعارف نکنین، چقدر شد؟",
+  "en": "No, really, how much is it?",
+  "cat": "shopping",
+  "note": "The standard reply to «قابل نداره».",
+  "formal": "تعارف نکنید، چقدر شد؟"
+ },
+ {
+  "fa": "پول خرد ندارم.",
+  "en": "I don't have any change.",
+  "cat": "shopping"
+ },
+ {
+  "fa": "پول نقد همراهم نیست.",
+  "en": "I don't have any cash on me.",
+  "cat": "shopping"
+ },
+ {
+  "fa": "بقیه‌ش مال خودتون.",
+  "en": "Keep the change.",
+  "cat": "shopping",
+  "formal": "بقیه‌اش مال خودتان."
+ },
+ {
+  "fa": "صد تومنه.",
+  "en": "It's a hundred thousand tomans.",
+  "cat": "shopping",
+  "note": "Prices are said in tomans, usually dropping the 'thousand'.",
+  "formal": "صد هزار تومان است."
+ },
+ {
+  "fa": "امر دیگه؟",
+  "en": "Anything else?",
+  "cat": "shopping",
+  "note": "Polite shopkeeper's question, lit. 'any other command?'",
+  "formal": "امر دیگری؟"
+ },
+ {
+  "fa": "همین بسه، مرسی.",
+  "en": "That's all, thanks.",
+  "cat": "shopping",
+  "formal": "همین بس است، متشکرم."
+ },
+ {
+  "fa": "یه کیسه هم بدین لطفاً.",
+  "en": "Could I get a bag too, please?",
+  "cat": "shopping",
+  "formal": "یک کیسه هم بدهید لطفاً."
+ },
+ {
+  "fa": "سایز بزرگ‌ترش رو دارین؟",
+  "en": "Do you have it in a bigger size?",
+  "cat": "shopping",
+  "formal": "سایز بزرگ‌ترش را دارید؟"
+ },
+ {
+  "fa": "رنگ دیگه هم داره؟",
+  "en": "Does it come in other colours?",
+  "cat": "shopping",
+  "formal": "رنگ دیگری هم دارد؟"
+ },
+ {
+  "fa": "می‌تونم امتحانش کنم؟",
+  "en": "Can I try it on?",
+  "cat": "shopping",
+  "formal": "می‌توانم امتحانش کنم؟"
+ },
+ {
+  "fa": "اتاق پرو کجاست؟",
+  "en": "Where's the fitting room?",
+  "cat": "shopping"
+ },
+ {
+  "fa": "باشه، برش می‌دارم.",
+  "en": "OK, I'll take it.",
+  "cat": "shopping",
+  "formal": "باشد، برش می‌دارم."
+ },
+ {
+  "fa": "یه دور می‌زنم، برمی‌گردم.",
+  "en": "I'll look around and come back.",
+  "cat": "shopping",
+  "note": "Polite way to walk away; also a bargaining tactic.",
+  "formal": "یک دور می‌زنم، برمی‌گردم."
+ },
+ {
+  "fa": "جای دیگه ارزون‌تره.",
+  "en": "It's cheaper somewhere else.",
+  "cat": "shopping",
+  "formal": "جای دیگر ارزان‌تر است."
+ },
+ {
+  "fa": "بیشتر از این نمی‌دم.",
+  "en": "I won't pay more than this.",
+  "cat": "shopping",
+  "formal": "بیشتر از این نمی‌دهم."
+ },
+ {
+  "fa": "ضرر می‌کنم.",
+  "en": "I'd be making a loss.",
+  "cat": "shopping",
+  "note": "The seller's classic comeback when you bargain."
+ },
+ {
+  "fa": "نقد بدم تخفیف می‌دین؟",
+  "en": "Will you give me a discount if I pay cash?",
+  "cat": "shopping",
+  "formal": "نقد بدهم تخفیف می‌دهید؟"
+ },
+ {
+  "fa": "حراجه؟",
+  "en": "Is it on sale?",
+  "cat": "shopping",
+  "formal": "حراج است؟"
+ },
+ {
+  "fa": "چند خریدی؟",
+  "en": "How much did you pay for it?",
+  "cat": "shopping",
+  "note": "Very common question about friends' purchases."
+ },
+ {
+  "fa": "کلاه سرت گذاشتن.",
+  "en": "You got ripped off.",
+  "cat": "shopping",
+  "note": "Idiom, lit. 'they put a hat on your head'.",
+  "formal": "کلاه سرت گذاشته‌اند."
+ },
+ {
+  "fa": "ارزشش رو نداره.",
+  "en": "It's not worth it.",
+  "cat": "shopping",
+  "formal": "ارزشش را ندارد."
+ },
+ {
+  "fa": "مبارکت باشه.",
+  "en": "Enjoy it! / Congrats on your new...",
+  "cat": "shopping",
+  "note": "Said to someone who just bought something.",
+  "formal": "مبارکت باشد."
+ },
+ {
+  "fa": "جنسش خوبه؟",
+  "en": "Is it good quality?",
+  "cat": "shopping",
+  "note": "«جنس» = material or quality.",
+  "formal": "جنسش خوب است؟"
+ },
+ {
+  "fa": "اصله یا تقلبی؟",
+  "en": "Is it genuine or fake?",
+  "cat": "shopping",
+  "formal": "اصل است یا تقلبی؟"
+ },
+ {
+  "fa": "گارانتی داره؟",
+  "en": "Does it have a warranty?",
+  "cat": "shopping",
+  "formal": "گارانتی دارد؟"
+ },
+ {
+  "fa": "می‌شه پسش بدم؟",
+  "en": "Can I return it?",
+  "cat": "shopping",
+  "formal": "می‌شود پسش بدهم؟"
+ },
+ {
+  "fa": "می‌شه عوضش کنم؟",
+  "en": "Can I exchange it?",
+  "cat": "shopping",
+  "formal": "می‌شود عوضش کنم؟"
+ },
+ {
+  "fa": "تازه‌ست؟",
+  "en": "Is it fresh?",
+  "cat": "shopping",
+  "note": "For bread, fruit, fish, etc.",
+  "formal": "تازه است؟"
+ },
+ {
+  "fa": "تموم کردیم.",
+  "en": "We've sold out.",
+  "cat": "shopping",
+  "note": "Shopkeeper's way to say they've run out.",
+  "formal": "تمام کرده‌ایم."
+ },
+ {
+  "fa": "کارتم موجودی نداره.",
+  "en": "There's no money left on my card.",
+  "cat": "shopping",
+  "formal": "کارتم موجودی ندارد."
+ },
+ {
+  "fa": "پیک دارین؟",
+  "en": "Do you deliver?",
+  "cat": "shopping",
+  "note": "«پیک» = delivery courier.",
+  "formal": "پیک دارید؟"
+ },
+ {
+  "fa": "فاکتور می‌دین؟",
+  "en": "Can I get a receipt?",
+  "cat": "shopping",
+  "note": "«فاکتور» is the everyday word for a receipt/invoice.",
+  "formal": "فاکتور می‌دهید؟"
+ },
+ {
+  "fa": "همین‌جا نگه دارین.",
+  "en": "Stop right here, please.",
+  "cat": "transport",
+  "formal": "همین‌جا نگه دارید."
+ },
+ {
+  "fa": "ترافیکه.",
+  "en": "There's traffic.",
+  "cat": "transport",
+  "note": "The all-purpose Tehran excuse for being late.",
+  "formal": "ترافیک است."
+ },
+ {
+  "fa": "اسنپ گرفتم.",
+  "en": "I've booked a Snapp.",
+  "cat": "transport",
+  "note": "Snapp is Iran's main ride-hailing app."
+ },
+ {
+  "fa": "کجا می‌رین؟",
+  "en": "Where are you going?",
+  "cat": "transport",
+  "note": "What a taxi driver asks you.",
+  "formal": "کجا می‌روید؟"
+ },
+ {
+  "fa": "دربست تا ونک چند می‌گیرین؟",
+  "en": "How much for a private ride to Vanak?",
+  "cat": "transport",
+  "note": "«دربست» = private taxi, not shared.",
+  "formal": "دربست تا ونک چند می‌گیرید؟"
+ },
+ {
+  "fa": "کرایه چند می‌شه؟",
+  "en": "How much is the fare?",
+  "cat": "transport",
+  "formal": "کرایه چند می‌شود؟"
+ },
+ {
+  "fa": "من دم درم.",
+  "en": "I'm at the door.",
+  "cat": "transport",
+  "note": "Telling your driver or friend you're outside.",
+  "formal": "من دم در هستم."
+ },
+ {
+  "fa": "راننده داره میاد.",
+  "en": "The driver's on the way.",
+  "cat": "transport",
+  "formal": "راننده دارد می‌آید."
+ },
+ {
+  "fa": "اسنپ پیدا نمی‌شه.",
+  "en": "I can't find a Snapp.",
+  "cat": "transport",
+  "formal": "اسنپ پیدا نمی‌شود."
+ },
+ {
+  "fa": "لوکیشن بفرست.",
+  "en": "Send me the location.",
+  "cat": "transport",
+  "note": "Location pin on a messaging app."
+ },
+ {
+  "fa": "تو راهم.",
+  "en": "I'm on my way.",
+  "cat": "transport",
+  "formal": "در راهم."
+ },
+ {
+  "fa": "مستقیم برین.",
+  "en": "Go straight.",
+  "cat": "transport",
+  "formal": "مستقیم بروید."
+ },
+ {
+  "fa": "سر چهارراه بپیچین دست راست.",
+  "en": "Turn right at the intersection.",
+  "cat": "transport",
+  "formal": "سر چهارراه به راست بپیچید."
+ },
+ {
+  "fa": "همین خیابونو برین بالا.",
+  "en": "Go up this street.",
+  "cat": "transport",
+  "note": "In Tehran «بالا» means north and «پایین» south.",
+  "formal": "همین خیابان را بروید بالا."
+ },
+ {
+  "fa": "دور بزنین.",
+  "en": "Make a U-turn.",
+  "cat": "transport",
+  "formal": "دور بزنید."
+ },
+ {
+  "fa": "کوچه رو رد کردین.",
+  "en": "You've passed the street.",
+  "cat": "transport",
+  "note": "«کوچه» = side street/alley.",
+  "formal": "کوچه را رد کردید."
+ },
+ {
+  "fa": "میدون انقلاب از کدوم طرفه؟",
+  "en": "Which way is Enghelab Square?",
+  "cat": "transport",
+  "formal": "میدان انقلاب از کدام طرف است؟"
+ },
+ {
+  "fa": "ایستگاه مترو کجاست؟",
+  "en": "Where's the metro station?",
+  "cat": "transport"
+ },
+ {
+  "fa": "آدرس رو بلدین؟",
+  "en": "Do you know this address?",
+  "cat": "transport",
+  "note": "Asking a driver if they know the way.",
+  "formal": "آدرس را بلدید؟"
+ },
+ {
+  "fa": "مسیرو بلد نیستم.",
+  "en": "I don't know the way.",
+  "cat": "transport",
+  "formal": "مسیر را بلد نیستم."
+ },
+ {
+  "fa": "گم شدم.",
+  "en": "I'm lost.",
+  "cat": "transport"
+ },
+ {
+  "fa": "خیلی دوره؟",
+  "en": "Is it far?",
+  "cat": "transport",
+  "formal": "خیلی دور است؟"
+ },
+ {
+  "fa": "پیاده چقدر راهه؟",
+  "en": "How far is it on foot?",
+  "cat": "transport",
+  "formal": "پیاده چقدر راه است؟"
+ },
+ {
+  "fa": "نزدیکه، پیاده برو.",
+  "en": "It's close, just walk.",
+  "cat": "transport",
+  "formal": "نزدیک است، پیاده برو."
+ },
+ {
+  "fa": "منو می‌رسونی؟",
+  "en": "Can you give me a ride?",
+  "cat": "transport",
+  "formal": "مرا می‌رسانی؟"
+ },
+ {
+  "fa": "سر راهت منو پیاده کن.",
+  "en": "Drop me off on your way.",
+  "cat": "transport",
+  "formal": "سر راهت مرا پیاده کن."
+ },
+ {
+  "fa": "ببخشید، پیاده می‌شم.",
+  "en": "Excuse me, I'm getting off.",
+  "cat": "transport",
+  "note": "Said in shared taxis and buses.",
+  "formal": "ببخشید، پیاده می‌شوم."
+ },
+ {
+  "fa": "سوار شو.",
+  "en": "Get in.",
+  "cat": "transport"
+ },
+ {
+  "fa": "جلو بشینم یا عقب؟",
+  "en": "Should I sit in the front or the back?",
+  "cat": "transport",
+  "formal": "جلو بنشینم یا عقب؟"
+ },
+ {
+  "fa": "می‌شه کولر رو روشن کنین؟",
+  "en": "Could you turn on the AC?",
+  "cat": "transport",
+  "formal": "می‌شود کولر را روشن کنید؟"
+ },
+ {
+  "fa": "می‌شه شیشه رو بدین بالا؟",
+  "en": "Could you roll up the window?",
+  "cat": "transport",
+  "formal": "می‌شود شیشه را بالا بدهید؟"
+ },
+ {
+  "fa": "یواش‌تر برو!",
+  "en": "Slow down!",
+  "cat": "transport"
+ },
+ {
+  "fa": "همه‌جا قفله.",
+  "en": "The roads are gridlocked.",
+  "cat": "transport",
+  "note": "Lit. 'everywhere is locked'.",
+  "formal": "همه‌جا قفل است."
+ },
+ {
+  "fa": "از اتوبان برین، خلوت‌تره.",
+  "en": "Take the highway, it's less busy.",
+  "cat": "transport",
+  "formal": "از اتوبان بروید، خلوت‌تر است."
+ },
+ {
+  "fa": "تصادف شده.",
+  "en": "There's been an accident.",
+  "cat": "transport"
+ },
+ {
+  "fa": "طرح ترافیکه.",
+  "en": "It's inside the traffic restriction zone.",
+  "cat": "transport",
+  "note": "Central Tehran zone where driving needs a permit.",
+  "formal": "طرح ترافیک است."
+ },
+ {
+  "fa": "جای پارک نیست.",
+  "en": "There's nowhere to park.",
+  "cat": "transport"
+ },
+ {
+  "fa": "باید بنزین بزنم.",
+  "en": "I need to get petrol.",
+  "cat": "transport"
+ },
+ {
+  "fa": "ماشینم خراب شد.",
+  "en": "My car broke down.",
+  "cat": "transport"
+ },
+ {
+  "fa": "مترو خیلی شلوغه.",
+  "en": "The metro's packed.",
+  "cat": "transport",
+  "formal": "مترو خیلی شلوغ است."
+ },
+ {
+  "fa": "با مترو زودتر می‌رسی.",
+  "en": "You'll get there faster by metro.",
+  "cat": "transport",
+  "formal": "با مترو زودتر می‌رسی."
+ },
+ {
+  "fa": "باید کارت مترومو شارژ کنم.",
+  "en": "I need to top up my metro card.",
+  "cat": "transport",
+  "formal": "باید کارت مترویم را شارژ کنم."
+ },
+ {
+  "fa": "کجا باید خط عوض کنم؟",
+  "en": "Where do I change lines?",
+  "cat": "transport"
+ },
+ {
+  "fa": "این اتوبوس می‌ره تجریش؟",
+  "en": "Does this bus go to Tajrish?",
+  "cat": "transport",
+  "formal": "این اتوبوس به تجریش می‌رود؟"
+ },
+ {
+  "fa": "چند تا ایستگاه دیگه‌ست؟",
+  "en": "How many more stops?",
+  "cat": "transport",
+  "formal": "چند ایستگاه دیگر است؟"
+ },
+ {
+  "fa": "کی راه می‌افتیم؟",
+  "en": "When are we setting off?",
+  "cat": "transport"
+ },
+ {
+  "fa": "با ماشین می‌ری یا هواپیما؟",
+  "en": "Are you driving or flying?",
+  "cat": "transport",
+  "formal": "با ماشین می‌روی یا هواپیما؟"
+ },
+ {
+  "fa": "پرواز تأخیر داره.",
+  "en": "The flight's delayed.",
+  "cat": "transport",
+  "formal": "پرواز تأخیر دارد."
+ },
+ {
+  "fa": "سفر خوش بگذره!",
+  "en": "Have a good trip!",
+  "cat": "transport",
+  "formal": "سفر خوش بگذرد!"
+ },
+ {
+  "fa": "رسیدی خبر بده.",
+  "en": "Let me know when you get there.",
+  "cat": "transport",
+  "note": "Very common send-off to anyone travelling."
+ },
+ {
+  "fa": "دیرم شده.",
+  "en": "I'm running late.",
+  "cat": "time"
+ },
+ {
+  "fa": "یه ربع دیگه می‌رسم.",
+  "en": "I'll be there in fifteen minutes.",
+  "cat": "time",
+  "formal": "یک ربع دیگر می‌رسم."
+ },
+ {
+  "fa": "الان میام.",
+  "en": "I'm coming right now.",
+  "cat": "time",
+  "note": "Often optimistic; can mean 'soon-ish'.",
+  "formal": "الان می‌آیم."
+ },
+ {
+  "fa": "فردا وقت داری؟",
+  "en": "Are you free tomorrow?",
+  "cat": "time"
+ },
+ {
+  "fa": "سرم شلوغه.",
+  "en": "I'm busy.",
+  "cat": "time",
+  "note": "Lit. 'my head is crowded'.",
+  "formal": "سرم شلوغ است."
+ },
+ {
+  "fa": "وقت ندارم.",
+  "en": "I don't have time.",
+  "cat": "time"
+ },
+ {
+  "fa": "چند دقیقه دیگه.",
+  "en": "In a few minutes.",
+  "cat": "time",
+  "formal": "چند دقیقه دیگر."
+ },
+ {
+  "fa": "یه لحظه وایسا.",
+  "en": "Hang on a second.",
+  "cat": "time",
+  "formal": "یک لحظه بایست."
+ },
+ {
+  "fa": "عجله دارم.",
+  "en": "I'm in a hurry.",
+  "cat": "time"
+ },
+ {
+  "fa": "عجله نکن.",
+  "en": "Take your time.",
+  "cat": "time",
+  "note": "Lit. 'don't hurry'."
+ },
+ {
+  "fa": "کجایی پس؟",
+  "en": "Where are you, then?",
+  "cat": "time",
+  "note": "Impatient call to someone who's late."
+ },
+ {
+  "fa": "ببخشید دیر کردم.",
+  "en": "Sorry I'm late.",
+  "cat": "time"
+ },
+ {
+  "fa": "ساعت چند همدیگه رو ببینیم؟",
+  "en": "What time shall we meet?",
+  "cat": "time",
+  "formal": "ساعت چند همدیگر را ببینیم؟"
+ },
+ {
+  "fa": "ساعت پنج خوبه؟",
+  "en": "Is five o'clock OK?",
+  "cat": "time",
+  "formal": "ساعت پنج خوب است؟"
+ },
+ {
+  "fa": "هر وقت راحتی.",
+  "en": "Whenever suits you.",
+  "cat": "time",
+  "formal": "هر وقت راحت هستی."
+ },
+ {
+  "fa": "قرارمون سر جاشه؟",
+  "en": "Are we still on?",
+  "cat": "time",
+  "note": "Lit. 'is our appointment still in its place?'",
+  "formal": "قرارمان سر جایش است؟"
+ },
+ {
+  "fa": "می‌شه بندازیمش عقب؟",
+  "en": "Can we postpone it?",
+  "cat": "time",
+  "formal": "می‌شود آن را عقب بیندازیم؟"
+ },
+ {
+  "fa": "بذاریمش واسه هفته‌ی بعد.",
+  "en": "Let's push it to next week.",
+  "cat": "time",
+  "formal": "بگذاریمش برای هفته‌ی بعد."
+ },
+ {
+  "fa": "کنسل شد.",
+  "en": "It got cancelled.",
+  "cat": "time"
+ },
+ {
+  "fa": "پس‌فردا چطوره؟",
+  "en": "How about the day after tomorrow?",
+  "cat": "time",
+  "formal": "پس‌فردا چطور است؟"
+ },
+ {
+  "fa": "فردا صبح اول وقت.",
+  "en": "First thing tomorrow morning.",
+  "cat": "time"
+ },
+ {
+  "fa": "مهلتش تا کیه؟",
+  "en": "When's the deadline?",
+  "cat": "time",
+  "note": "Younger people often just say «ددلاین».",
+  "formal": "مهلتش تا کی است؟"
+ },
+ {
+  "fa": "تا آخر هفته تموم می‌شه.",
+  "en": "It'll be done by the end of the week.",
+  "cat": "time",
+  "formal": "تا آخر هفته تمام می‌شود."
+ },
+ {
+  "fa": "به موقع تموم نمی‌شه.",
+  "en": "It won't be done in time.",
+  "cat": "time",
+  "formal": "به موقع تمام نمی‌شود."
+ },
+ {
+  "fa": "تو این هفته نمی‌رسم.",
+  "en": "I won't get round to it this week.",
+  "cat": "time",
+  "note": "«نرسیدن» = not managing to find time for something.",
+  "formal": "در این هفته نمی‌رسم."
+ },
+ {
+  "fa": "وقت کم آوردم.",
+  "en": "I ran out of time.",
+  "cat": "time"
+ },
+ {
+  "fa": "چقدر طول می‌کشه؟",
+  "en": "How long does it take?",
+  "cat": "time",
+  "formal": "چقدر طول می‌کشد؟"
+ },
+ {
+  "fa": "یه ساعته منتظرتم.",
+  "en": "I've been waiting for you for an hour.",
+  "cat": "time",
+  "formal": "یک ساعت است منتظرت هستم."
+ },
+ {
+  "fa": "خیلی وقته ندیدمت.",
+  "en": "Long time no see.",
+  "cat": "time",
+  "formal": "خیلی وقت است ندیدمت."
+ },
+ {
+  "fa": "چند وقته این‌جایی؟",
+  "en": "How long have you been here?",
+  "cat": "time",
+  "formal": "چند وقت است این‌جا هستی؟"
+ },
+ {
+  "fa": "کی برمی‌گردی؟",
+  "en": "When are you coming back?",
+  "cat": "time"
+ },
+ {
+  "fa": "تا کی می‌مونی؟",
+  "en": "How long are you staying?",
+  "cat": "time",
+  "formal": "تا کی می‌مانی؟"
+ },
+ {
+  "fa": "سر وقت بیا.",
+  "en": "Be on time.",
+  "cat": "time"
+ },
+ {
+  "fa": "زود اومدی!",
+  "en": "You're early!",
+  "cat": "time",
+  "formal": "زود آمدی!"
+ },
+ {
+  "fa": "هنوز زوده.",
+  "en": "It's still early.",
+  "cat": "time",
+  "formal": "هنوز زود است."
+ },
+ {
+  "fa": "دیگه دیره.",
+  "en": "It's too late now.",
+  "cat": "time",
+  "formal": "دیگر دیر است."
+ },
+ {
+  "fa": "دیروقته.",
+  "en": "It's late (at night).",
+  "cat": "time",
+  "formal": "دیروقت است."
+ },
+ {
+  "fa": "یه کم دیرتر میام.",
+  "en": "I'll come a bit later.",
+  "cat": "time",
+  "formal": "کمی دیرتر می‌آیم."
+ },
+ {
+  "fa": "بعداً بهت زنگ می‌زنم.",
+  "en": "I'll call you later.",
+  "cat": "time"
+ },
+ {
+  "fa": "یه دقیقه وقت داری؟",
+  "en": "Got a minute?",
+  "cat": "time",
+  "formal": "یک دقیقه وقت داری؟"
+ },
+ {
+  "fa": "آخر هفته چی کاره‌ای؟",
+  "en": "What are you up to this weekend?",
+  "cat": "time",
+  "formal": "آخر هفته چه کاره‌ای؟"
+ },
+ {
+  "fa": "فردا تعطیله؟",
+  "en": "Is tomorrow a holiday?",
+  "cat": "time",
+  "formal": "فردا تعطیل است؟"
+ },
+ {
+  "fa": "تا ساعت چند بازه؟",
+  "en": "What time does it close?",
+  "cat": "time",
+  "formal": "تا ساعت چند باز است؟"
+ },
+ {
+  "fa": "ساعت نه و نیمه.",
+  "en": "It's half past nine.",
+  "cat": "time",
+  "formal": "ساعت نه و نیم است."
+ },
+ {
+  "fa": "وقت دکتر دارم.",
+  "en": "I have a doctor's appointment.",
+  "cat": "time"
+ },
+ {
+  "fa": "نوبت گرفتم.",
+  "en": "I've booked an appointment.",
+  "cat": "time",
+  "note": "For doctors, salons, offices, etc."
+ },
+ {
+  "fa": "خواب موندم.",
+  "en": "I overslept.",
+  "cat": "time",
+  "formal": "خواب ماندم."
+ },
+ {
+  "fa": "ساعت رو کوک کردم.",
+  "en": "I've set the alarm.",
+  "cat": "time",
+  "formal": "ساعت را کوک کردم."
+ },
+ {
+  "fa": "یادم رفت.",
+  "en": "I forgot.",
+  "cat": "time"
+ },
+ {
+  "fa": "یادت نره.",
+  "en": "Don't forget.",
+  "cat": "time",
+  "formal": "یادت نرود."
+ },
+ {
+  "fa": "حوصله ندارم.",
+  "en": "I'm not in the mood.",
+  "cat": "feelings",
+  "note": "Very common for declining plans or tasks."
+ },
+ {
+  "fa": "خیلی خسته‌ام.",
+  "en": "I'm really tired.",
+  "cat": "feelings"
+ },
+ {
+  "fa": "حالم خوب نیست.",
+  "en": "I'm not feeling well.",
+  "cat": "feelings",
+  "note": "Can mean physically sick or emotionally low."
+ },
+ {
+  "fa": "چی شده؟",
+  "en": "What's wrong? / What happened?",
+  "cat": "feelings",
+  "formal": "چه شده؟"
+ },
+ {
+  "fa": "دلم برات تنگ شده.",
+  "en": "I miss you.",
+  "cat": "feelings",
+  "formal": "دلم برایت تنگ شده است."
+ },
+ {
+  "fa": "حوصله‌م سر رفته.",
+  "en": "I'm bored.",
+  "cat": "feelings",
+  "formal": "حوصله‌ام سر رفته است."
+ },
+ {
+  "fa": "اعصابم خورده.",
+  "en": "I'm really irritated.",
+  "cat": "feelings",
+  "note": "Lit. 'my nerves are eaten'.",
+  "formal": "اعصابم خرد است."
+ },
+ {
+  "fa": "رو اعصابمه.",
+  "en": "It's getting on my nerves.",
+  "cat": "feelings",
+  "formal": "روی اعصابم است."
+ },
+ {
+  "fa": "گشنمه.",
+  "en": "I'm hungry.",
+  "cat": "feelings",
+  "formal": "گرسنه‌ام."
+ },
+ {
+  "fa": "خوابم میاد.",
+  "en": "I'm sleepy.",
+  "cat": "feelings",
+  "formal": "خوابم می‌آید."
+ },
+ {
+  "fa": "حال ندارم.",
+  "en": "I've got no energy.",
+  "cat": "feelings"
+ },
+ {
+  "fa": "دلم نمی‌خواد.",
+  "en": "I don't feel like it.",
+  "cat": "feelings",
+  "formal": "دلم نمی‌خواهد."
+ },
+ {
+  "fa": "استرس دارم.",
+  "en": "I'm stressed.",
+  "cat": "feelings"
+ },
+ {
+  "fa": "نگرانم.",
+  "en": "I'm worried.",
+  "cat": "feelings",
+  "formal": "نگران هستم."
+ },
+ {
+  "fa": "نگران نباش.",
+  "en": "Don't worry.",
+  "cat": "feelings"
+ },
+ {
+  "fa": "خیالت راحت.",
+  "en": "Don't worry, it's taken care of.",
+  "cat": "feelings",
+  "note": "Lit. 'your mind at ease'; reassurance."
+ },
+ {
+  "fa": "خیالم راحت شد.",
+  "en": "What a relief.",
+  "cat": "feelings",
+  "note": "Lit. 'my mind is at ease now'."
+ },
+ {
+  "fa": "چته؟",
+  "en": "What's up with you?",
+  "cat": "feelings",
+  "note": "Casual; can sound blunt."
+ },
+ {
+  "fa": "چرا پکری؟",
+  "en": "Why are you so down?",
+  "cat": "feelings"
+ },
+ {
+  "fa": "دلم گرفته.",
+  "en": "I feel down.",
+  "cat": "feelings",
+  "note": "Lit. 'my heart is clouded'; gloomy, melancholy."
+ },
+ {
+  "fa": "کلافه‌ام.",
+  "en": "I'm fed up.",
+  "cat": "feelings"
+ },
+ {
+  "fa": "از دستش ناراحتم.",
+  "en": "I'm upset with him/her.",
+  "cat": "feelings"
+ },
+ {
+  "fa": "ناراحت شدی؟",
+  "en": "Did that upset you?",
+  "cat": "feelings",
+  "note": "Checking if you've offended someone."
+ },
+ {
+  "fa": "ازم دلخوری؟",
+  "en": "Are you annoyed with me?",
+  "cat": "feelings",
+  "formal": "از من دلخوری؟"
+ },
+ {
+  "fa": "به دل نگیر.",
+  "en": "Don't take it to heart.",
+  "cat": "feelings"
+ },
+ {
+  "fa": "ولش کن.",
+  "en": "Forget it. / Let it go.",
+  "cat": "feelings"
+ },
+ {
+  "fa": "آروم باش.",
+  "en": "Calm down.",
+  "cat": "feelings",
+  "formal": "آرام باش."
+ },
+ {
+  "fa": "قاطی کردم.",
+  "en": "I lost it.",
+  "cat": "feelings",
+  "note": "Colloquial for suddenly getting very angry."
+ },
+ {
+  "fa": "دیگه بریدم.",
+  "en": "I've had it.",
+  "cat": "feelings",
+  "note": "Lit. 'I've cut off'; burnt out, can't go on.",
+  "formal": "دیگر بریده‌ام."
+ },
+ {
+  "fa": "دارم دیوونه می‌شم.",
+  "en": "I'm going crazy.",
+  "cat": "feelings",
+  "formal": "دارم دیوانه می‌شوم."
+ },
+ {
+  "fa": "خیلی خوشحال شدم.",
+  "en": "I'm so glad.",
+  "cat": "feelings",
+  "note": "E.g. on hearing good news or meeting someone."
+ },
+ {
+  "fa": "خوش گذشت.",
+  "en": "That was fun.",
+  "cat": "feelings",
+  "note": "Also asked: «خوش گذشت؟» = did you have fun?"
+ },
+ {
+  "fa": "کیف کردم.",
+  "en": "I really enjoyed it.",
+  "cat": "feelings"
+ },
+ {
+  "fa": "خوشم اومد.",
+  "en": "I liked it.",
+  "cat": "feelings",
+  "formal": "خوشم آمد."
+ },
+ {
+  "fa": "ازش خوشم نمیاد.",
+  "en": "I don't like him/her/it.",
+  "cat": "feelings",
+  "formal": "از او خوشم نمی‌آید."
+ },
+ {
+  "fa": "ذوق کردم.",
+  "en": "I was thrilled.",
+  "cat": "feelings"
+ },
+ {
+  "fa": "تو ذوقم خورد.",
+  "en": "It was a real letdown.",
+  "cat": "feelings",
+  "note": "Disappointment after being excited.",
+  "formal": "در ذوقم خورد."
+ },
+ {
+  "fa": "حالم گرفته شد.",
+  "en": "It ruined my mood.",
+  "cat": "feelings"
+ },
+ {
+  "fa": "حیف شد.",
+  "en": "What a shame.",
+  "cat": "feelings"
+ },
+ {
+  "fa": "باورم نمی‌شه!",
+  "en": "I can't believe it!",
+  "cat": "feelings",
+  "formal": "باورم نمی‌شود!"
+ },
+ {
+  "fa": "جا خوردم.",
+  "en": "I was taken aback.",
+  "cat": "feelings"
+ },
+ {
+  "fa": "ترسیدم.",
+  "en": "I got scared.",
+  "cat": "feelings"
+ },
+ {
+  "fa": "دلم شور می‌زنه.",
+  "en": "I have a bad feeling about it.",
+  "cat": "feelings",
+  "note": "Anxious worry, lit. 'my heart is churning'.",
+  "formal": "دلم شور می‌زند."
+ },
+ {
+  "fa": "خجالت کشیدم.",
+  "en": "I was embarrassed.",
+  "cat": "feelings"
+ },
+ {
+  "fa": "خیلی ضایع شد.",
+  "en": "That was so embarrassing.",
+  "cat": "feelings",
+  "note": "«ضایع» = cringe, humiliating."
+ },
+ {
+  "fa": "دلم سوخت.",
+  "en": "I felt sorry for them.",
+  "cat": "feelings",
+  "note": "Lit. 'my heart burned'."
+ },
+ {
+  "fa": "عذاب وجدان دارم.",
+  "en": "I feel guilty.",
+  "cat": "feelings"
+ },
+ {
+  "fa": "گریه‌م گرفت.",
+  "en": "It made me cry.",
+  "cat": "feelings",
+  "formal": "گریه‌ام گرفت."
+ },
+ {
+  "fa": "حالم به هم خورد.",
+  "en": "It made me sick.",
+  "cat": "feelings",
+  "note": "Disgust, physical or moral."
+ },
+ {
+  "fa": "سرما خوردم.",
+  "en": "I've caught a cold.",
+  "cat": "feelings"
+ }
+]

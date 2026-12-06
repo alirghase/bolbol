@@ -1,0 +1,1205 @@
+[
+ {
+  "fa": "با بابام حرف زدم",
+  "en": "I talked to my dad.",
+  "cat": "family"
+ },
+ {
+  "fa": "با هم دعوامون شد",
+  "en": "We had a fight.",
+  "cat": "family",
+  "formal": "با هم دعوا کردیم"
+ },
+ {
+  "fa": "مامانم زنگ زد",
+  "en": "My mom called.",
+  "cat": "family"
+ },
+ {
+  "fa": "خونواده‌ات خوبن؟",
+  "en": "How's your family?",
+  "cat": "family",
+  "note": "Polite small talk; very common.",
+  "formal": "خانواده‌ات خوب هستند؟"
+ },
+ {
+  "fa": "سلام برسون",
+  "en": "Say hi to them for me.",
+  "cat": "family",
+  "note": "Very common at the end of calls and visits.",
+  "formal": "سلام برسان"
+ },
+ {
+  "fa": "جاتون خالی بود",
+  "en": "We missed you there.",
+  "cat": "family",
+  "note": "Taarof: said about an event the person missed.",
+  "formal": "جایتان خالی بود"
+ },
+ {
+  "fa": "کم پیدایی!",
+  "en": "Long time no see!",
+  "cat": "family",
+  "note": "Lit. 'you're rarely found'; friendly reproach.",
+  "formal": "کم پیدا هستی"
+ },
+ {
+  "fa": "خیلی وقته ندیدمش",
+  "en": "I haven't seen him in ages.",
+  "cat": "family",
+  "note": "Pronoun is gender-neutral: him or her.",
+  "formal": "خیلی وقت است ندیده‌امش"
+ },
+ {
+  "fa": "دلم برات تنگ شده",
+  "en": "I miss you.",
+  "cat": "family",
+  "formal": "دلم برایت تنگ شده است"
+ },
+ {
+  "fa": "با بچه‌ها قرار داریم",
+  "en": "I've got plans with the guys.",
+  "cat": "family",
+  "note": "بچه~ها often means 'the gang/friends', not kids."
+ },
+ {
+  "fa": "با دوستام بیرونم",
+  "en": "I'm out with friends.",
+  "cat": "family",
+  "formal": "با دوستانم بیرون هستم"
+ },
+ {
+  "fa": "آخر هفته می‌ریم خونه‌ی مامان‌بزرگم‌اینا",
+  "en": "This weekend we're going to my grandma's.",
+  "cat": "family",
+  "note": "~اینا = 'and the family/folks'.",
+  "formal": "آخر هفته به خانه‌ی مادربزرگم می‌رویم"
+ },
+ {
+  "fa": "مهمون داریم",
+  "en": "We have guests over.",
+  "cat": "family",
+  "formal": "مهمان داریم"
+ },
+ {
+  "fa": "شب بیا خونه‌ی ما",
+  "en": "Come over to our place tonight.",
+  "cat": "family",
+  "formal": "شب به خانه‌ی ما بیا"
+ },
+ {
+  "fa": "با هم آشتی کردیم",
+  "en": "We made up.",
+  "cat": "family"
+ },
+ {
+  "fa": "قهر کرده",
+  "en": "She's not speaking to me.",
+  "cat": "family",
+  "note": "قهر = sulking, giving the silent treatment. Gender-neutral."
+ },
+ {
+  "fa": "ازش دلخورم",
+  "en": "I'm upset with him.",
+  "cat": "family",
+  "note": "Milder than angry: hurt feelings. Gender-neutral.",
+  "formal": "از او دلخورم"
+ },
+ {
+  "fa": "ازدواج کردی؟",
+  "en": "Are you married?",
+  "cat": "family"
+ },
+ {
+  "fa": "بچه داری؟",
+  "en": "Do you have kids?",
+  "cat": "family"
+ },
+ {
+  "fa": "مجردم",
+  "en": "I'm single.",
+  "cat": "family",
+  "formal": "مجرد هستم"
+ },
+ {
+  "fa": "خانمم سلام رسوند",
+  "en": "My wife says hi.",
+  "cat": "family",
+  "formal": "همسرم سلام رساند"
+ },
+ {
+  "fa": "با مامان‌بابام زندگی می‌کنم",
+  "en": "I live with my parents.",
+  "cat": "family",
+  "formal": "با پدر و مادرم زندگی می‌کنم"
+ },
+ {
+  "fa": "مامانم‌اینا نمی‌ذارن",
+  "en": "My parents won't let me.",
+  "cat": "family",
+  "formal": "پدر و مادرم اجازه نمی‌دهند"
+ },
+ {
+  "fa": "بابام خیلی سخت‌گیره",
+  "en": "My dad is really strict.",
+  "cat": "family"
+ },
+ {
+  "fa": "رفیقمه",
+  "en": "He's my buddy.",
+  "cat": "family",
+  "note": "رفیق = close friend; casual."
+ },
+ {
+  "fa": "فامیلمونه",
+  "en": "He's a relative of ours.",
+  "cat": "family",
+  "note": "Here فامیل means relative, not surname.",
+  "formal": "از اقوام ماست"
+ },
+ {
+  "fa": "دخترخاله‌مه",
+  "en": "She's my cousin.",
+  "cat": "family",
+  "note": "Specifically mother's sister's daughter."
+ },
+ {
+  "fa": "از کجا می‌شناسیش؟",
+  "en": "How do you know him?",
+  "cat": "family",
+  "note": "Gender-neutral: him or her.",
+  "formal": "او را از کجا می‌شناسی؟"
+ },
+ {
+  "fa": "معرفی می‌کنم، دوستم علی",
+  "en": "Let me introduce my friend Ali.",
+  "cat": "family"
+ },
+ {
+  "fa": "با هم خیلی صمیمی‌ایم",
+  "en": "We're really close.",
+  "cat": "family",
+  "formal": "با هم خیلی صمیمی هستیم"
+ },
+ {
+  "fa": "هوامو داره",
+  "en": "He's got my back.",
+  "cat": "family",
+  "note": "Gender-neutral.",
+  "formal": "هوای من را دارد"
+ },
+ {
+  "fa": "با هم کنار نمیایم",
+  "en": "We don't get along.",
+  "cat": "family",
+  "formal": "با هم کنار نمی‌آییم"
+ },
+ {
+  "fa": "ازش خوشم میاد",
+  "en": "I like him.",
+  "cat": "family",
+  "note": "Can mean a crush. Gender-neutral.",
+  "formal": "از او خوشم می‌آید"
+ },
+ {
+  "fa": "باهاش به هم زدم",
+  "en": "I broke up with her.",
+  "cat": "family",
+  "note": "Gender-neutral.",
+  "formal": "با او به هم زدم"
+ },
+ {
+  "fa": "نامزد کرده",
+  "en": "She got engaged.",
+  "cat": "family",
+  "note": "Gender-neutral."
+ },
+ {
+  "fa": "عروسی دعوتیم",
+  "en": "We're invited to a wedding.",
+  "cat": "family",
+  "formal": "به عروسی دعوت هستیم"
+ },
+ {
+  "fa": "تازه بچه‌دار شدن",
+  "en": "They just had a baby.",
+  "cat": "family",
+  "formal": "تازه بچه‌دار شده‌اند"
+ },
+ {
+  "fa": "کادو چی بگیریم؟",
+  "en": "What gift should we get?",
+  "cat": "family",
+  "formal": "چه هدیه‌ای بگیریم؟"
+ },
+ {
+  "fa": "ناراحتش کردم",
+  "en": "I upset her.",
+  "cat": "family",
+  "note": "Gender-neutral."
+ },
+ {
+  "fa": "ازش معذرت خواستم",
+  "en": "I apologized to him.",
+  "cat": "family",
+  "note": "Gender-neutral.",
+  "formal": "از او عذرخواهی کردم"
+ },
+ {
+  "fa": "تقصیر من نبود",
+  "en": "It wasn't my fault.",
+  "cat": "family"
+ },
+ {
+  "fa": "بهش قول دادم",
+  "en": "I promised him.",
+  "cat": "family",
+  "note": "Gender-neutral.",
+  "formal": "به او قول دادم"
+ },
+ {
+  "fa": "بی‌معرفت!",
+  "en": "You've totally vanished on me!",
+  "cat": "family",
+  "note": "Affectionate jab at a friend who hasn't kept in touch."
+ },
+ {
+  "fa": "خیلی بهم کمک کرد",
+  "en": "She helped me a lot.",
+  "cat": "family",
+  "note": "Gender-neutral.",
+  "formal": "خیلی به من کمک کرد"
+ },
+ {
+  "fa": "بهش حسودیم می‌شه",
+  "en": "I'm jealous of him.",
+  "cat": "family",
+  "note": "Gender-neutral.",
+  "formal": "به او حسادت می‌کنم"
+ },
+ {
+  "fa": "باید به مامانم خبر بدم",
+  "en": "I need to let my mom know.",
+  "cat": "family",
+  "formal": "باید به مادرم خبر بدهم"
+ },
+ {
+  "fa": "خوشبخت باشید",
+  "en": "Wishing you every happiness.",
+  "cat": "family",
+  "note": "Said to a newly married or engaged couple."
+ },
+ {
+  "fa": "به پای هم پیر شید",
+  "en": "May you grow old together.",
+  "cat": "family",
+  "note": "Classic wedding wish.",
+  "formal": "به پای هم پیر شوید"
+ },
+ {
+  "fa": "تسلیت می‌گم",
+  "en": "My condolences.",
+  "cat": "family",
+  "formal": "تسلیت می‌گویم"
+ },
+ {
+  "fa": "خدا رحمتش کنه",
+  "en": "May God rest his soul.",
+  "cat": "family",
+  "note": "Said when someone mentions a person who has died.",
+  "formal": "خدا رحمتش کند"
+ },
+ {
+  "fa": "سرم خیلی شلوغه",
+  "en": "I'm really busy.",
+  "cat": "work",
+  "formal": "سرم خیلی شلوغ است"
+ },
+ {
+  "fa": "جلسه دارم",
+  "en": "I have a meeting.",
+  "cat": "work"
+ },
+ {
+  "fa": "خسته نباشی",
+  "en": "Good work today.",
+  "cat": "work",
+  "note": "Said to someone working or finishing work; reply «سلامت باشی».",
+  "formal": "خسته نباشید"
+ },
+ {
+  "fa": "سلامت باشی",
+  "en": "Thanks.",
+  "cat": "work",
+  "note": "Standard reply to «خسته نباشی»."
+ },
+ {
+  "fa": "الان سر کارم",
+  "en": "I'm at work right now.",
+  "cat": "work",
+  "formal": "الان سر کار هستم"
+ },
+ {
+  "fa": "کار دارم",
+  "en": "I've got stuff to do.",
+  "cat": "work",
+  "note": "Common polite excuse to leave or decline."
+ },
+ {
+  "fa": "وقت ندارم",
+  "en": "I don't have time.",
+  "cat": "work"
+ },
+ {
+  "fa": "دارم روش کار می‌کنم",
+  "en": "I'm working on it.",
+  "cat": "work",
+  "formal": "دارم رویش کار می‌کنم"
+ },
+ {
+  "fa": "تقریباً تموم شده",
+  "en": "It's almost done.",
+  "cat": "work",
+  "formal": "تقریباً تمام شده است"
+ },
+ {
+  "fa": "کارم تموم شد",
+  "en": "I'm done with work.",
+  "cat": "work",
+  "formal": "کارم تمام شد"
+ },
+ {
+  "fa": "ببخشید دیر کردم",
+  "en": "Sorry I'm late.",
+  "cat": "work"
+ },
+ {
+  "fa": "یه لحظه وقت داری؟",
+  "en": "Do you have a minute?",
+  "cat": "work",
+  "formal": "یک لحظه وقت داری؟"
+ },
+ {
+  "fa": "بذار یه نگاهی بندازم",
+  "en": "Let me take a look.",
+  "cat": "work",
+  "formal": "بگذار نگاهی بیندازم"
+ },
+ {
+  "fa": "پیگیری می‌کنم",
+  "en": "I'll follow up on it.",
+  "cat": "work"
+ },
+ {
+  "fa": "بعداً راجع بهش حرف می‌زنیم",
+  "en": "We'll talk about it later.",
+  "cat": "work",
+  "formal": "بعداً درباره‌اش صحبت می‌کنیم"
+ },
+ {
+  "fa": "جلسه عقب افتاد",
+  "en": "The meeting got pushed back.",
+  "cat": "work"
+ },
+ {
+  "fa": "جلسه کنسل شد",
+  "en": "The meeting got cancelled.",
+  "cat": "work",
+  "formal": "جلسه لغو شد"
+ },
+ {
+  "fa": "هنوز جواب ندادن",
+  "en": "They haven't replied yet.",
+  "cat": "work",
+  "formal": "هنوز جواب نداده‌اند"
+ },
+ {
+  "fa": "فایلو برام بفرست",
+  "en": "Send me the file.",
+  "cat": "work",
+  "formal": "فایل را برایم بفرست"
+ },
+ {
+  "fa": "یه ایمیل برات فرستادم",
+  "en": "I sent you an email.",
+  "cat": "work",
+  "formal": "یک ایمیل برایت فرستادم"
+ },
+ {
+  "fa": "تا کی باید تحویل بدم؟",
+  "en": "When's the deadline?",
+  "cat": "work",
+  "note": "Lit. 'until when should I hand it in?'",
+  "formal": "تا کی باید تحویل بدهم؟"
+ },
+ {
+  "fa": "فردا تحویلش می‌دم",
+  "en": "I'll hand it in tomorrow.",
+  "cat": "work",
+  "formal": "فردا تحویلش می‌دهم"
+ },
+ {
+  "fa": "امروز مرخصی‌ام",
+  "en": "I'm off today.",
+  "cat": "work",
+  "note": "Taking leave, not a public holiday.",
+  "formal": "امروز مرخصی هستم"
+ },
+ {
+  "fa": "فردا تعطیله",
+  "en": "Tomorrow's a holiday.",
+  "cat": "work",
+  "formal": "فردا تعطیل است"
+ },
+ {
+  "fa": "امروز باید بیشتر بمونم",
+  "en": "I have to stay late today.",
+  "cat": "work",
+  "formal": "امروز باید بیشتر بمانم"
+ },
+ {
+  "fa": "از خونه کار می‌کنم",
+  "en": "I'm working from home.",
+  "cat": "work",
+  "formal": "از خانه کار می‌کنم"
+ },
+ {
+  "fa": "کارت چیه؟",
+  "en": "What do you do for work?",
+  "cat": "work",
+  "formal": "کارت چیست؟"
+ },
+ {
+  "fa": "کجا کار می‌کنی؟",
+  "en": "Where do you work?",
+  "cat": "work"
+ },
+ {
+  "fa": "پنجشنبه‌ها کار می‌کنی؟",
+  "en": "Do you work Thursdays?",
+  "cat": "work",
+  "note": "Many Iranians have Thursdays off or half-day."
+ },
+ {
+  "fa": "کارت درسته!",
+  "en": "Nice work! You're the best!",
+  "cat": "work",
+  "note": "Praise for someone competent."
+ },
+ {
+  "fa": "رئیسم گیر داده",
+  "en": "My boss is on my case.",
+  "cat": "work",
+  "note": "گیر دادن = to nitpick, hassle someone."
+ },
+ {
+  "fa": "با همکارم حرفم شد",
+  "en": "I had words with my coworker.",
+  "cat": "work",
+  "note": "A minor argument.",
+  "formal": "با همکارم بحثم شد"
+ },
+ {
+  "fa": "دنبال کارم",
+  "en": "I'm looking for a job.",
+  "cat": "work",
+  "formal": "دنبال کار هستم"
+ },
+ {
+  "fa": "مصاحبه‌ی کاری دارم",
+  "en": "I have a job interview.",
+  "cat": "work"
+ },
+ {
+  "fa": "هفته‌ی دیگه شروع می‌کنم",
+  "en": "I start next week.",
+  "cat": "work",
+  "formal": "هفته‌ی دیگر شروع می‌کنم"
+ },
+ {
+  "fa": "استعفا دادم",
+  "en": "I quit.",
+  "cat": "work",
+  "note": "Lit. 'I resigned'."
+ },
+ {
+  "fa": "اخراجش کردن",
+  "en": "They fired him.",
+  "cat": "work",
+  "note": "Gender-neutral.",
+  "formal": "اخراجش کردند"
+ },
+ {
+  "fa": "حقوقم کمه",
+  "en": "My salary is low.",
+  "cat": "work",
+  "formal": "حقوقم کم است"
+ },
+ {
+  "fa": "هنوز حقوق‌ها رو نریختن",
+  "en": "They still haven't paid us.",
+  "cat": "work",
+  "note": "ریختن = deposit (salary).",
+  "formal": "هنوز حقوق‌ها را واریز نکرده‌اند"
+ },
+ {
+  "fa": "امتحان دارم",
+  "en": "I have an exam.",
+  "cat": "work"
+ },
+ {
+  "fa": "دارم درس می‌خونم",
+  "en": "I'm studying.",
+  "cat": "work",
+  "formal": "دارم درس می‌خوانم"
+ },
+ {
+  "fa": "چه رشته‌ای می‌خونی؟",
+  "en": "What's your major?",
+  "cat": "work",
+  "formal": "چه رشته‌ای می‌خوانی؟"
+ },
+ {
+  "fa": "ترم آخرم",
+  "en": "I'm in my last semester.",
+  "cat": "work",
+  "formal": "ترم آخر هستم"
+ },
+ {
+  "fa": "کلاس تشکیل نشد",
+  "en": "Class was cancelled.",
+  "cat": "work",
+  "note": "Lit. 'class didn't convene'."
+ },
+ {
+  "fa": "استاده خیلی سخت می‌گیره",
+  "en": "The professor is really tough.",
+  "cat": "work",
+  "note": "استاده = 'the professor' (colloquial ـه).",
+  "formal": "استاد خیلی سخت می‌گیرد"
+ },
+ {
+  "fa": "امتحانو خراب کردم",
+  "en": "I messed up the exam.",
+  "cat": "work",
+  "formal": "امتحان را خراب کردم"
+ },
+ {
+  "fa": "شب امتحانی خوندم",
+  "en": "I crammed the night before.",
+  "cat": "work",
+  "formal": "شب امتحان خواندم"
+ },
+ {
+  "fa": "قبول شدم",
+  "en": "I passed.",
+  "cat": "work",
+  "note": "Also 'I got in' (university, job)."
+ },
+ {
+  "fa": "افتادم",
+  "en": "I failed the course.",
+  "cat": "work",
+  "note": "Lit. 'I fell'; context makes it clear."
+ },
+ {
+  "fa": "کنکور دارم",
+  "en": "I'm taking the konkur.",
+  "cat": "work",
+  "note": "Iran's university entrance exam."
+ },
+ {
+  "fa": "صدات قطع و وصل می‌شه",
+  "en": "You're breaking up.",
+  "cat": "phone",
+  "formal": "صدایت قطع و وصل می‌شود"
+ },
+ {
+  "fa": "بهت پیام می‌دم",
+  "en": "I'll text you.",
+  "cat": "phone",
+  "formal": "به تو پیام می‌دهم"
+ },
+ {
+  "fa": "شارژم تموم شد",
+  "en": "My battery died.",
+  "cat": "phone",
+  "formal": "شارژم تمام شد"
+ },
+ {
+  "fa": "بعداً بهت زنگ می‌زنم",
+  "en": "I'll call you later.",
+  "cat": "phone",
+  "formal": "بعداً به تو زنگ می‌زنم"
+ },
+ {
+  "fa": "چرا جواب نمی‌دی؟",
+  "en": "Why aren't you answering?",
+  "cat": "phone",
+  "formal": "چرا جواب نمی‌دهی؟"
+ },
+ {
+  "fa": "صداتو ندارم",
+  "en": "I can't hear you.",
+  "cat": "phone",
+  "note": "Lit. 'I don't have your voice'.",
+  "formal": "صدایت را ندارم"
+ },
+ {
+  "fa": "آنتن نمی‌ده",
+  "en": "There's no signal.",
+  "cat": "phone",
+  "formal": "آنتن نمی‌دهد"
+ },
+ {
+  "fa": "اینترنت خیلی کنده",
+  "en": "The internet is really slow.",
+  "cat": "phone",
+  "formal": "اینترنت خیلی کند است"
+ },
+ {
+  "fa": "اینترنت قطعه",
+  "en": "The internet's down.",
+  "cat": "phone",
+  "formal": "اینترنت قطع است"
+ },
+ {
+  "fa": "فیلترشکن داری؟",
+  "en": "Do you have a VPN?",
+  "cat": "phone",
+  "note": "Used to reach blocked sites and apps."
+ },
+ {
+  "fa": "فیلتره",
+  "en": "It's blocked.",
+  "cat": "phone",
+  "note": "Said of websites and apps blocked in Iran.",
+  "formal": "فیلتر است"
+ },
+ {
+  "fa": "گوشیم سایلنت بود",
+  "en": "My phone was on silent.",
+  "cat": "phone"
+ },
+ {
+  "fa": "گوشیم داره خاموش می‌شه",
+  "en": "My phone's about to die.",
+  "cat": "phone",
+  "formal": "گوشی‌ام دارد خاموش می‌شود"
+ },
+ {
+  "fa": "شارژر داری؟",
+  "en": "Do you have a charger?",
+  "cat": "phone"
+ },
+ {
+  "fa": "می‌تونم گوشیمو بزنم به شارژ؟",
+  "en": "Can I charge my phone?",
+  "cat": "phone",
+  "formal": "می‌توانم گوشی‌ام را به شارژ بزنم؟"
+ },
+ {
+  "fa": "رمز وای‌فای چیه؟",
+  "en": "What's the Wi-Fi password?",
+  "cat": "phone",
+  "formal": "رمز وای‌فای چیست؟"
+ },
+ {
+  "fa": "شماره‌تو بده",
+  "en": "Give me your number.",
+  "cat": "phone",
+  "formal": "شماره‌ات را بده"
+ },
+ {
+  "fa": "پیامتو دیدم",
+  "en": "I saw your message.",
+  "cat": "phone",
+  "formal": "پیامت را دیدم"
+ },
+ {
+  "fa": "سین کرد جواب نداد",
+  "en": "She left me on read.",
+  "cat": "phone",
+  "note": "سین کردن = to see/read a message. Gender-neutral."
+ },
+ {
+  "fa": "برام ویس بفرست",
+  "en": "Send me a voice message.",
+  "cat": "phone",
+  "formal": "برایم پیام صوتی بفرست"
+ },
+ {
+  "fa": "لوکیشن‌تو بفرست",
+  "en": "Send me your location.",
+  "cat": "phone",
+  "formal": "موقعیتت را بفرست"
+ },
+ {
+  "fa": "عکسو برام بفرست",
+  "en": "Send me the photo.",
+  "cat": "phone",
+  "formal": "عکس را برایم بفرست"
+ },
+ {
+  "fa": "لینکشو بفرست",
+  "en": "Send me the link.",
+  "cat": "phone",
+  "formal": "لینکش را بفرست"
+ },
+ {
+  "fa": "تو گروه گذاشتم",
+  "en": "I posted it in the group.",
+  "cat": "phone",
+  "formal": "در گروه گذاشتم"
+ },
+ {
+  "fa": "گوشی دستت باشه",
+  "en": "Hold on a sec.",
+  "cat": "phone",
+  "note": "On the phone: 'stay on the line'.",
+  "formal": "گوشی دستت باشد"
+ },
+ {
+  "fa": "پشت خطی دارم",
+  "en": "I've got another call.",
+  "cat": "phone",
+  "note": "Call waiting."
+ },
+ {
+  "fa": "گوشیت داره زنگ می‌خوره",
+  "en": "Your phone's ringing.",
+  "cat": "phone",
+  "formal": "گوشی‌ات دارد زنگ می‌خورد"
+ },
+ {
+  "fa": "گوشیتو جواب بده",
+  "en": "Answer your phone.",
+  "cat": "phone",
+  "formal": "گوشی‌ات را جواب بده"
+ },
+ {
+  "fa": "کی بود زنگ زد؟",
+  "en": "Who was that on the phone?",
+  "cat": "phone",
+  "formal": "چه کسی زنگ زد؟"
+ },
+ {
+  "fa": "یه زنگ بهش بزن",
+  "en": "Give him a call.",
+  "cat": "phone",
+  "note": "Gender-neutral.",
+  "formal": "یک زنگ به او بزن"
+ },
+ {
+  "fa": "بهت میس‌کال انداختم",
+  "en": "I gave you a missed call.",
+  "cat": "phone",
+  "note": "Often a signal, e.g. 'I'm here'."
+ },
+ {
+  "fa": "خطت مشغول بود",
+  "en": "Your line was busy.",
+  "cat": "phone"
+ },
+ {
+  "fa": "گوشیش خاموشه",
+  "en": "Her phone is off.",
+  "cat": "phone",
+  "note": "Gender-neutral.",
+  "formal": "گوشی‌اش خاموش است"
+ },
+ {
+  "fa": "در دسترس نیست",
+  "en": "He's unreachable.",
+  "cat": "phone",
+  "note": "The operator's message when a phone is off or out of range."
+ },
+ {
+  "fa": "اشتباه گرفتید",
+  "en": "You have the wrong number.",
+  "cat": "phone"
+ },
+ {
+  "fa": "بلندتر حرف بزن",
+  "en": "Speak up.",
+  "cat": "phone",
+  "formal": "بلندتر صحبت کن"
+ },
+ {
+  "fa": "شماره‌ام عوض شده",
+  "en": "My number has changed.",
+  "cat": "phone",
+  "formal": "شماره‌ام عوض شده است"
+ },
+ {
+  "fa": "باید خطمو شارژ کنم",
+  "en": "I need to top up my SIM.",
+  "cat": "phone",
+  "note": "شارژ also means phone credit.",
+  "formal": "باید خطم را شارژ کنم"
+ },
+ {
+  "fa": "بسته‌ی اینترنتم تموم شد",
+  "en": "I'm out of mobile data.",
+  "cat": "phone",
+  "formal": "بسته‌ی اینترنتم تمام شد"
+ },
+ {
+  "fa": "گوشیم هنگ کرده",
+  "en": "My phone froze.",
+  "cat": "phone",
+  "formal": "گوشی‌ام هنگ کرده است"
+ },
+ {
+  "fa": "خاموش روشنش کن",
+  "en": "Turn it off and on again.",
+  "cat": "phone",
+  "formal": "آن را خاموش و روشن کن"
+ },
+ {
+  "fa": "وصل نمی‌شه",
+  "en": "It won't connect.",
+  "cat": "phone",
+  "formal": "وصل نمی‌شود"
+ },
+ {
+  "fa": "کد برات اومد؟",
+  "en": "Did you get the code?",
+  "cat": "phone",
+  "note": "SMS verification code.",
+  "formal": "کد برایت آمد؟"
+ },
+ {
+  "fa": "رمزمو یادم رفته",
+  "en": "I forgot my password.",
+  "cat": "phone",
+  "formal": "رمزم را فراموش کرده‌ام"
+ },
+ {
+  "fa": "برنامه رو نصب کن",
+  "en": "Install the app.",
+  "cat": "phone",
+  "formal": "برنامه را نصب کن"
+ },
+ {
+  "fa": "ویدیوکال بزنیم؟",
+  "en": "Shall we video call?",
+  "cat": "phone",
+  "formal": "تماس تصویری بگیریم؟"
+ },
+ {
+  "fa": "اینستا داری؟",
+  "en": "Are you on Instagram?",
+  "cat": "phone"
+ },
+ {
+  "fa": "استوری‌تو دیدم",
+  "en": "I saw your story.",
+  "cat": "phone",
+  "formal": "استوری‌ات را دیدم"
+ },
+ {
+  "fa": "بلاکم کرده",
+  "en": "He blocked me.",
+  "cat": "phone",
+  "note": "Gender-neutral.",
+  "formal": "من را بلاک کرده است"
+ },
+ {
+  "fa": "گوشیم افتاد صفحه‌ش شکست",
+  "en": "I dropped my phone and the screen cracked.",
+  "cat": "phone",
+  "formal": "گوشی‌ام افتاد و صفحه‌اش شکست"
+ },
+ {
+  "fa": "حالم خوب نیست",
+  "en": "I don't feel well.",
+  "cat": "health"
+ },
+ {
+  "fa": "سرم درد می‌کنه",
+  "en": "I have a headache.",
+  "cat": "health",
+  "formal": "سرم درد می‌کند"
+ },
+ {
+  "fa": "سرما خوردم",
+  "en": "I caught a cold.",
+  "cat": "health"
+ },
+ {
+  "fa": "تب دارم",
+  "en": "I have a fever.",
+  "cat": "health"
+ },
+ {
+  "fa": "باید برم دکتر",
+  "en": "I need to see a doctor.",
+  "cat": "health",
+  "formal": "باید به دکتر بروم"
+ },
+ {
+  "fa": "خدا بد نده!",
+  "en": "Oh no, hope it's nothing serious!",
+  "cat": "health",
+  "note": "Said on hearing someone is sick or hurt."
+ },
+ {
+  "fa": "ایشالا زودتر خوب شی",
+  "en": "Get well soon.",
+  "cat": "health",
+  "formal": "ان‌شاءالله زودتر خوب شوی"
+ },
+ {
+  "fa": "حالم بهتره",
+  "en": "I'm feeling better.",
+  "cat": "health",
+  "formal": "حالم بهتر است"
+ },
+ {
+  "fa": "استراحت کن",
+  "en": "Get some rest.",
+  "cat": "health"
+ },
+ {
+  "fa": "دلم درد می‌کنه",
+  "en": "My stomach hurts.",
+  "cat": "health",
+  "note": "دل here means stomach/belly.",
+  "formal": "دلم درد می‌کند"
+ },
+ {
+  "fa": "گلودرد دارم",
+  "en": "I have a sore throat.",
+  "cat": "health"
+ },
+ {
+  "fa": "سرفه دارم",
+  "en": "I have a cough.",
+  "cat": "health"
+ },
+ {
+  "fa": "بی‌حالم",
+  "en": "I feel run-down.",
+  "cat": "health",
+  "note": "Low energy, sluggish, a bit ill.",
+  "formal": "بی‌حال هستم"
+ },
+ {
+  "fa": "سرم گیج می‌ره",
+  "en": "I feel dizzy.",
+  "cat": "health",
+  "formal": "سرم گیج می‌رود"
+ },
+ {
+  "fa": "حالت تهوع دارم",
+  "en": "I feel nauseous.",
+  "cat": "health"
+ },
+ {
+  "fa": "بالا آوردم",
+  "en": "I threw up.",
+  "cat": "health",
+  "formal": "استفراغ کردم"
+ },
+ {
+  "fa": "مسموم شدم",
+  "en": "I got food poisoning.",
+  "cat": "health"
+ },
+ {
+  "fa": "فشارم افتاده",
+  "en": "My blood pressure dropped.",
+  "cat": "health",
+  "note": "Common explanation for feeling faint or weak.",
+  "formal": "فشارم افتاده است"
+ },
+ {
+  "fa": "دیشب خوابم نبرد",
+  "en": "I couldn't sleep last night.",
+  "cat": "health"
+ },
+ {
+  "fa": "استرس دارم",
+  "en": "I'm stressed.",
+  "cat": "health"
+ },
+ {
+  "fa": "نوبت دکتر دارم",
+  "en": "I have a doctor's appointment.",
+  "cat": "health"
+ },
+ {
+  "fa": "کجات درد می‌کنه؟",
+  "en": "Where does it hurt?",
+  "cat": "health",
+  "formal": "کجایت درد می‌کند؟"
+ },
+ {
+  "fa": "از کی شروع شده؟",
+  "en": "When did it start?",
+  "cat": "health",
+  "formal": "از کی شروع شده است؟"
+ },
+ {
+  "fa": "به پنی‌سیلین حساسیت دارم",
+  "en": "I'm allergic to penicillin.",
+  "cat": "health"
+ },
+ {
+  "fa": "اینو بدون نسخه می‌دید؟",
+  "en": "Can I get this without a prescription?",
+  "cat": "health",
+  "note": "At the pharmacy.",
+  "formal": "این را بدون نسخه می‌دهید؟"
+ },
+ {
+  "fa": "قرص سرماخوردگی دارید؟",
+  "en": "Do you have cold medicine?",
+  "cat": "health"
+ },
+ {
+  "fa": "روزی سه بار بخور",
+  "en": "Take it three times a day.",
+  "cat": "health",
+  "formal": "روزی سه بار بخورید"
+ },
+ {
+  "fa": "بعد از غذا بخور",
+  "en": "Take it after meals.",
+  "cat": "health",
+  "formal": "بعد از غذا بخورید"
+ },
+ {
+  "fa": "آمپول زدم",
+  "en": "I got a shot.",
+  "cat": "health",
+  "note": "An injection, e.g. for a bad cold."
+ },
+ {
+  "fa": "بهم سرم وصل کردن",
+  "en": "They put me on an IV.",
+  "cat": "health",
+  "note": "سِرُم = IV drip.",
+  "formal": "به من سرم وصل کردند"
+ },
+ {
+  "fa": "آزمایش خون دادم",
+  "en": "I had a blood test.",
+  "cat": "health"
+ },
+ {
+  "fa": "جواب آزمایشم اومد",
+  "en": "My test results came back.",
+  "cat": "health",
+  "formal": "جواب آزمایشم آمد"
+ },
+ {
+  "fa": "پام پیچ خورد",
+  "en": "I twisted my ankle.",
+  "cat": "health"
+ },
+ {
+  "fa": "کمرم گرفته",
+  "en": "My back's out.",
+  "cat": "health",
+  "note": "Sudden back pain or spasm."
+ },
+ {
+  "fa": "دستم برید",
+  "en": "I cut my hand.",
+  "cat": "health"
+ },
+ {
+  "fa": "دستم سوخت",
+  "en": "I burned my hand.",
+  "cat": "health"
+ },
+ {
+  "fa": "ورم کرده",
+  "en": "It's swollen.",
+  "cat": "health"
+ },
+ {
+  "fa": "خارش داره",
+  "en": "It's itchy.",
+  "cat": "health",
+  "formal": "خارش دارد"
+ },
+ {
+  "fa": "چشمام می‌سوزه",
+  "en": "My eyes are stinging.",
+  "cat": "health",
+  "formal": "چشمانم می‌سوزد"
+ },
+ {
+  "fa": "نفسم بالا نمیاد",
+  "en": "I can't catch my breath.",
+  "cat": "health",
+  "formal": "نفسم بالا نمی‌آید"
+ },
+ {
+  "fa": "زنگ بزن اورژانس",
+  "en": "Call an ambulance.",
+  "cat": "health",
+  "note": "Emergency number in Iran is 115.",
+  "formal": "با اورژانس تماس بگیر"
+ },
+ {
+  "fa": "باید برم دندون‌پزشکی",
+  "en": "I need to go to the dentist.",
+  "cat": "health",
+  "formal": "باید به دندان‌پزشکی بروم"
+ },
+ {
+  "fa": "داروخونه‌ی شبانه‌روزی کجاست؟",
+  "en": "Where's a 24-hour pharmacy?",
+  "cat": "health",
+  "formal": "داروخانه‌ی شبانه‌روزی کجاست؟"
+ },
+ {
+  "fa": "ویزیت چنده؟",
+  "en": "How much is the consultation?",
+  "cat": "health",
+  "note": "ویزیت = doctor's visit fee.",
+  "formal": "هزینه‌ی ویزیت چقدر است؟"
+ },
+ {
+  "fa": "بستری شده",
+  "en": "He's been hospitalized.",
+  "cat": "health",
+  "note": "Gender-neutral.",
+  "formal": "بستری شده است"
+ },
+ {
+  "fa": "عملش کردن",
+  "en": "She had surgery.",
+  "cat": "health",
+  "note": "Lit. 'they operated on her'. Gender-neutral.",
+  "formal": "او را عمل کردند"
+ },
+ {
+  "fa": "رفتم ملاقاتش",
+  "en": "I went to visit him in the hospital.",
+  "cat": "health",
+  "note": "Gender-neutral.",
+  "formal": "به ملاقاتش رفتم"
+ },
+ {
+  "fa": "باید رژیم بگیرم",
+  "en": "I need to go on a diet.",
+  "cat": "health"
+ },
+ {
+  "fa": "باشگاه می‌ری؟",
+  "en": "Do you go to the gym?",
+  "cat": "health",
+  "formal": "به باشگاه می‌روی؟"
+ },
+ {
+  "fa": "سیگارو ترک کردم",
+  "en": "I quit smoking.",
+  "cat": "health",
+  "formal": "سیگار را ترک کردم"
+ }
+]

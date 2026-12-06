@@ -1,0 +1,1201 @@
+[
+ {
+  "fa": "بریم بیرون؟",
+  "en": "Shall we go out?",
+  "cat": "plans"
+ },
+ {
+  "fa": "امشب برنامه‌ات چیه؟",
+  "en": "What are your plans tonight?",
+  "cat": "plans",
+  "formal": "امشب برنامه‌ات چیست؟"
+ },
+ {
+  "fa": "کی بیام دنبالت؟",
+  "en": "When should I come pick you up?",
+  "cat": "plans",
+  "formal": "کی بیایم دنبالت؟"
+ },
+ {
+  "fa": "کجا همو ببینیم؟",
+  "en": "Where should we meet?",
+  "cat": "plans",
+  "note": "«همو» is short for «همدیگه رو», each other.",
+  "formal": "کجا همدیگر را ببینیم؟"
+ },
+ {
+  "fa": "ساعت چند خوبه؟",
+  "en": "What time works for you?",
+  "cat": "plans"
+ },
+ {
+  "fa": "پایه‌ای؟",
+  "en": "Are you in? / You up for it?",
+  "cat": "plans",
+  "note": "Casual slang. The answer is «پایه‌ام!» (I'm in!)."
+ },
+ {
+  "fa": "فردا وقت داری؟",
+  "en": "Are you free tomorrow?",
+  "cat": "plans"
+ },
+ {
+  "fa": "تو راهم.",
+  "en": "I'm on my way.",
+  "cat": "plans",
+  "formal": "در راهم."
+ },
+ {
+  "fa": "رسیدی؟",
+  "en": "Are you there yet? / Did you get there OK?",
+  "cat": "plans",
+  "note": "Also a caring check that someone arrived safely after a trip."
+ },
+ {
+  "fa": "من رسیدم، کجایی؟",
+  "en": "I'm here, where are you?",
+  "cat": "plans"
+ },
+ {
+  "fa": "پنج دقیقه دیگه اون‌جام.",
+  "en": "I'll be there in five minutes.",
+  "cat": "plans",
+  "formal": "پنج دقیقه‌ی دیگر آن‌جا هستم."
+ },
+ {
+  "fa": "الان راه می‌افتم.",
+  "en": "I'm heading out now.",
+  "cat": "plans"
+ },
+ {
+  "fa": "یه کم دیر می‌کنم.",
+  "en": "I'll be a little late.",
+  "cat": "plans",
+  "formal": "کمی دیر می‌کنم."
+ },
+ {
+  "fa": "تو ترافیک گیر کردم.",
+  "en": "I'm stuck in traffic.",
+  "cat": "plans"
+ },
+ {
+  "fa": "آخر هفته چی کار می‌کنی؟",
+  "en": "What are you doing this weekend?",
+  "cat": "plans",
+  "formal": "آخر هفته چه کار می‌کنی؟"
+ },
+ {
+  "fa": "بهم خبر بده.",
+  "en": "Let me know.",
+  "cat": "plans",
+  "formal": "به من خبر بده."
+ },
+ {
+  "fa": "خبرت می‌کنم.",
+  "en": "I'll let you know.",
+  "cat": "plans"
+ },
+ {
+  "fa": "بیا خونه‌مون.",
+  "en": "Come over to our place.",
+  "cat": "plans",
+  "formal": "به خانه‌ی ما بیا."
+ },
+ {
+  "fa": "بریم یه قهوه بخوریم؟",
+  "en": "Shall we grab a coffee?",
+  "cat": "plans"
+ },
+ {
+  "fa": "فردا چطوره؟",
+  "en": "How about tomorrow?",
+  "cat": "plans",
+  "formal": "فردا چطور است؟"
+ },
+ {
+  "fa": "هر وقت تو بگی.",
+  "en": "Whenever suits you.",
+  "cat": "plans"
+ },
+ {
+  "fa": "شرمنده، نمی‌تونم بیام.",
+  "en": "Sorry, I can't make it.",
+  "cat": "plans",
+  "formal": "شرمنده، نمی‌توانم بیایم."
+ },
+ {
+  "fa": "بمونه برای یه وقت دیگه.",
+  "en": "Let's do it another time.",
+  "cat": "plans",
+  "note": "Lit. 'let it stay for another time'; a polite rain check.",
+  "formal": "بماند برای وقتی دیگر."
+ },
+ {
+  "fa": "قرارمون سر جاشه؟",
+  "en": "Are we still on?",
+  "cat": "plans",
+  "note": "Lit. 'Is our appointment still in its place?'",
+  "formal": "قرارمان سر جایش است؟"
+ },
+ {
+  "fa": "برنامه کنسل شد.",
+  "en": "The plan got cancelled.",
+  "cat": "plans"
+ },
+ {
+  "fa": "منم میام.",
+  "en": "I'm coming too. / Count me in.",
+  "cat": "plans",
+  "formal": "من هم می‌آیم."
+ },
+ {
+  "fa": "من نیستم.",
+  "en": "Count me out.",
+  "cat": "plans",
+  "note": "Lit. 'I'm not (in)'. Casual way to decline."
+ },
+ {
+  "fa": "کیا میان؟",
+  "en": "Who's coming?",
+  "cat": "plans",
+  "formal": "چه کسانی می‌آیند؟"
+ },
+ {
+  "fa": "حاضری؟",
+  "en": "Are you ready?",
+  "cat": "plans"
+ },
+ {
+  "fa": "بیا پایین، دم درم.",
+  "en": "Come down, I'm at the door.",
+  "cat": "plans",
+  "note": "Said when picking someone up from their building."
+ },
+ {
+  "fa": "لوکیشن رو بفرست.",
+  "en": "Send me the location.",
+  "cat": "plans",
+  "note": "Very common; people share map pins in chats."
+ },
+ {
+  "fa": "منتظرتم.",
+  "en": "I'm waiting for you.",
+  "cat": "plans",
+  "formal": "منتظرت هستم."
+ },
+ {
+  "fa": "بیا بریم دیگه!",
+  "en": "Come on, let's go!",
+  "cat": "plans",
+  "note": "«دیگه» here adds urging or impatience."
+ },
+ {
+  "fa": "بذار ببینم چی می‌شه.",
+  "en": "Let me see how things go.",
+  "cat": "plans",
+  "note": "Non-committal; often a soft 'probably not'.",
+  "formal": "بگذار ببینم چه می‌شود."
+ },
+ {
+  "fa": "خیلی وقته همو ندیدیم.",
+  "en": "We haven't seen each other in ages.",
+  "cat": "plans",
+  "formal": "خیلی وقت است همدیگر را ندیده‌ایم."
+ },
+ {
+  "fa": "باید یه روز همو ببینیم.",
+  "en": "We should meet up sometime.",
+  "cat": "plans"
+ },
+ {
+  "fa": "یه سر بهمون بزن.",
+  "en": "Come and visit us sometime.",
+  "cat": "plans",
+  "note": "«سر زدن» = to drop by briefly."
+ },
+ {
+  "fa": "بریم سینما؟",
+  "en": "Want to go to the movies?",
+  "cat": "plans"
+ },
+ {
+  "fa": "بریم کوه؟",
+  "en": "Want to go hiking?",
+  "cat": "plans",
+  "note": "Tehranis often hike Darband or Tochal on Friday mornings."
+ },
+ {
+  "fa": "بریم دور دور؟",
+  "en": "Want to go for a drive?",
+  "cat": "plans",
+  "note": "Slang: driving around town for fun, usually at night."
+ },
+ {
+  "fa": "دوستم رو هم بیارم؟",
+  "en": "Can I bring my friend?",
+  "cat": "plans",
+  "formal": "دوستم را هم بیاورم؟"
+ },
+ {
+  "fa": "چند نفریم؟",
+  "en": "How many of us are there?",
+  "cat": "plans"
+ },
+ {
+  "fa": "تولدمه، حتماً بیا.",
+  "en": "It's my birthday, you have to come.",
+  "cat": "plans",
+  "formal": "تولدم است، حتماً بیا."
+ },
+ {
+  "fa": "تا کی هستی؟",
+  "en": "How long are you around?",
+  "cat": "plans"
+ },
+ {
+  "fa": "دیر وقته، من دیگه برم.",
+  "en": "It's late, I'd better get going.",
+  "cat": "plans",
+  "formal": "دیروقت است، من دیگر بروم."
+ },
+ {
+  "fa": "با اسنپ میام.",
+  "en": "I'll come by Snapp.",
+  "cat": "plans",
+  "note": "Snapp is Iran's main ride-hailing app."
+ },
+ {
+  "fa": "جا رزرو کنم؟",
+  "en": "Should I book a table?",
+  "cat": "plans"
+ },
+ {
+  "fa": "پس می‌بینمت.",
+  "en": "See you then.",
+  "cat": "plans"
+ },
+ {
+  "fa": "شب می‌مونی؟",
+  "en": "Are you staying the night?",
+  "cat": "plans",
+  "formal": "شب می‌مانی؟"
+ },
+ {
+  "fa": "یه جای خوب سراغ داری؟",
+  "en": "Do you know a good place?",
+  "cat": "plans"
+ },
+ {
+  "fa": "می‌شه یه لطفی بکنی؟",
+  "en": "Could you do me a favor?",
+  "cat": "requests",
+  "formal": "ممکن است لطفی بکنی؟"
+ },
+ {
+  "fa": "می‌شه کمکم کنی؟",
+  "en": "Can you help me?",
+  "cat": "requests",
+  "formal": "می‌شود کمکم کنی؟"
+ },
+ {
+  "fa": "زحمتش رو می‌کشی؟",
+  "en": "Would you mind taking care of it?",
+  "cat": "requests",
+  "note": "Lit. 'Will you take its trouble?' A warm, polite way to ask."
+ },
+ {
+  "fa": "بی‌زحمت در رو ببند.",
+  "en": "Close the door, would you?",
+  "cat": "requests",
+  "note": "«بی‌زحمت» = 'if it's no trouble'; a soft 'please'.",
+  "formal": "بی‌زحمت در را ببند."
+ },
+ {
+  "fa": "ببخشید، می‌شه یه سؤال بپرسم؟",
+  "en": "Excuse me, can I ask something?",
+  "cat": "requests",
+  "formal": "ببخشید، ممکن است سؤالی بپرسم؟"
+ },
+ {
+  "fa": "یه لحظه وقت داری؟",
+  "en": "Got a second?",
+  "cat": "requests"
+ },
+ {
+  "fa": "یه دقیقه صبر کن.",
+  "en": "Wait a minute.",
+  "cat": "requests"
+ },
+ {
+  "fa": "می‌شه یه بار دیگه بگی؟",
+  "en": "Could you say that again?",
+  "cat": "requests",
+  "formal": "ممکن است یک بار دیگر بگویی؟"
+ },
+ {
+  "fa": "می‌شه یه کم یواش‌تر حرف بزنی؟",
+  "en": "Could you speak a bit more slowly?",
+  "cat": "requests",
+  "formal": "ممکن است کمی آهسته‌تر صحبت کنی؟"
+ },
+ {
+  "fa": "می‌شه بلندتر بگی؟",
+  "en": "Could you speak up?",
+  "cat": "requests"
+ },
+ {
+  "fa": "اونو می‌دی؟",
+  "en": "Could you pass me that?",
+  "cat": "requests",
+  "formal": "آن را می‌دهی؟"
+ },
+ {
+  "fa": "یه خواهشی ازت دارم.",
+  "en": "I have a favor to ask you.",
+  "cat": "requests",
+  "formal": "خواهشی از تو دارم."
+ },
+ {
+  "fa": "اگه زحمتی نیست",
+  "en": "If it's not too much trouble...",
+  "cat": "requests",
+  "note": "Polite opener before a request.",
+  "formal": "اگر زحمتی نیست"
+ },
+ {
+  "fa": "می‌خوای کمکت کنم؟",
+  "en": "Do you want me to help?",
+  "cat": "requests",
+  "formal": "می‌خواهی کمکت کنم؟"
+ },
+ {
+  "fa": "کاری از دستم برمیاد؟",
+  "en": "Is there anything I can do?",
+  "cat": "requests",
+  "formal": "کاری از دستم برمی‌آید؟"
+ },
+ {
+  "fa": "حتماً، با کمال میل.",
+  "en": "Sure, with pleasure.",
+  "cat": "requests"
+ },
+ {
+  "fa": "شرمنده، از دستم برنمیاد.",
+  "en": "Sorry, there's nothing I can do.",
+  "cat": "requests",
+  "formal": "شرمنده، از دستم برنمی‌آید."
+ },
+ {
+  "fa": "منو می‌رسونی؟",
+  "en": "Can you give me a ride?",
+  "cat": "requests",
+  "note": "«رسوندن» = to give someone a lift.",
+  "formal": "مرا می‌رسانی؟"
+ },
+ {
+  "fa": "همین‌جا نگه دارید لطفاً.",
+  "en": "Stop right here, please.",
+  "cat": "requests",
+  "note": "To a taxi or Snapp driver."
+ },
+ {
+  "fa": "منو سر راه پیاده کن.",
+  "en": "Drop me off on the way.",
+  "cat": "requests",
+  "formal": "مرا سر راه پیاده کن."
+ },
+ {
+  "fa": "شارژر داری؟",
+  "en": "Do you have a charger?",
+  "cat": "requests"
+ },
+ {
+  "fa": "رمز وای‌فای چیه؟",
+  "en": "What's the Wi-Fi password?",
+  "cat": "requests",
+  "formal": "رمز وای‌فای چیست؟"
+ },
+ {
+  "fa": "می‌شه برام بفرستی؟",
+  "en": "Could you send it to me?",
+  "cat": "requests",
+  "formal": "ممکن است برایم بفرستی؟"
+ },
+ {
+  "fa": "یادم بنداز.",
+  "en": "Remind me.",
+  "cat": "requests",
+  "formal": "یادم بینداز."
+ },
+ {
+  "fa": "می‌شه یه نگاه بندازی؟",
+  "en": "Could you take a look?",
+  "cat": "requests",
+  "formal": "ممکن است نگاهی بیندازی؟"
+ },
+ {
+  "fa": "می‌تونی اینو برام توضیح بدی؟",
+  "en": "Can you explain this to me?",
+  "cat": "requests",
+  "formal": "می‌توانی این را برایم توضیح بدهی؟"
+ },
+ {
+  "fa": "یه کم پول قرض می‌دی؟",
+  "en": "Can you lend me some money?",
+  "cat": "requests",
+  "formal": "کمی پول قرض می‌دهی؟"
+ },
+ {
+  "fa": "حواست بهش باشه.",
+  "en": "Keep an eye on it.",
+  "cat": "requests",
+  "formal": "حواست به آن باشد."
+ },
+ {
+  "fa": "می‌شه یه عکس ازمون بگیری؟",
+  "en": "Could you take a photo of us?",
+  "cat": "requests",
+  "formal": "ممکن است عکسی از ما بگیری؟"
+ },
+ {
+  "fa": "یه جا برام نگه دار.",
+  "en": "Save me a seat.",
+  "cat": "requests",
+  "formal": "جایی برایم نگه دار."
+ },
+ {
+  "fa": "دستم بنده، می‌شه در رو باز کنی؟",
+  "en": "My hands are full, could you open the door?",
+  "cat": "requests",
+  "note": "«دستم بنده» = my hands are full / I'm busy."
+ },
+ {
+  "fa": "ببخشید که مزاحم شدم.",
+  "en": "Sorry to bother you.",
+  "cat": "requests"
+ },
+ {
+  "fa": "اشکال نداره پنجره رو باز کنم؟",
+  "en": "Do you mind if I open the window?",
+  "cat": "requests",
+  "formal": "اشکالی ندارد پنجره را باز کنم؟"
+ },
+ {
+  "fa": "اجازه هست؟",
+  "en": "May I?",
+  "cat": "requests",
+  "note": "Asking to enter, sit, take something, or interrupt."
+ },
+ {
+  "fa": "یه لحظه اینو نگه دار.",
+  "en": "Hold this for a sec.",
+  "cat": "requests",
+  "formal": "یک لحظه این را نگه دار."
+ },
+ {
+  "fa": "به کسی نگو.",
+  "en": "Don't tell anyone.",
+  "cat": "requests"
+ },
+ {
+  "fa": "بین خودمون بمونه.",
+  "en": "Keep this between us.",
+  "cat": "requests",
+  "formal": "بین خودمان بماند."
+ },
+ {
+  "fa": "قول می‌دی؟",
+  "en": "Do you promise?",
+  "cat": "requests",
+  "formal": "قول می‌دهی؟"
+ },
+ {
+  "fa": "صبر کن منم بیام.",
+  "en": "Wait, I'm coming too.",
+  "cat": "requests",
+  "formal": "صبر کن من هم بیایم."
+ },
+ {
+  "fa": "زود باش!",
+  "en": "Hurry up!",
+  "cat": "requests"
+ },
+ {
+  "fa": "بذار من انجامش بدم.",
+  "en": "Let me do it.",
+  "cat": "requests",
+  "formal": "بگذار من انجامش بدهم."
+ },
+ {
+  "fa": "گوشی دستت باشه.",
+  "en": "Hold on a sec.",
+  "cat": "requests",
+  "note": "On the phone: 'hold the line'."
+ },
+ {
+  "fa": "صداشو کم کن.",
+  "en": "Turn it down.",
+  "cat": "requests",
+  "formal": "صدایش را کم کن."
+ },
+ {
+  "fa": "یه کم برو اون‌ور.",
+  "en": "Scoot over a bit.",
+  "cat": "requests",
+  "formal": "کمی برو آن طرف."
+ },
+ {
+  "fa": "آروم‌تر برو.",
+  "en": "Slow down.",
+  "cat": "requests",
+  "note": "To a driver; also 'walk slower'.",
+  "formal": "آرام‌تر برو."
+ },
+ {
+  "fa": "سر راه نون هم بگیر.",
+  "en": "Pick up some bread on the way.",
+  "cat": "requests",
+  "formal": "سر راه نان هم بگیر."
+ },
+ {
+  "fa": "آدرس رو برام بنویس.",
+  "en": "Write the address down for me.",
+  "cat": "requests",
+  "formal": "آدرس را برایم بنویس."
+ },
+ {
+  "fa": "اینو برام ترجمه می‌کنی؟",
+  "en": "Can you translate this for me?",
+  "cat": "requests",
+  "formal": "این را برایم ترجمه می‌کنی؟"
+ },
+ {
+  "fa": "یه لیوان آب بهم می‌دی؟",
+  "en": "Could you give me a glass of water?",
+  "cat": "requests",
+  "formal": "یک لیوان آب به من می‌دهی؟"
+ },
+ {
+  "fa": "برام دعا کن.",
+  "en": "Wish me luck.",
+  "cat": "requests",
+  "note": "Lit. 'Pray for me.' Common even casually, e.g. before an exam.",
+  "formal": "برایم دعا کن."
+ },
+ {
+  "fa": "دستت درد نکنه.",
+  "en": "Thanks so much.",
+  "cat": "taarof",
+  "note": "Lit. 'May your hand not hurt.' Thanks for effort or a favor.",
+  "formal": "دستت درد نکند."
+ },
+ {
+  "fa": "بفرمایید.",
+  "en": "Please, go ahead / help yourself / come in.",
+  "cat": "taarof",
+  "note": "All-purpose offer: food, a seat, entering, or speaking first."
+ },
+ {
+  "fa": "خواهش می‌کنم.",
+  "en": "You're welcome. / Please, I insist.",
+  "cat": "taarof",
+  "note": "Standard reply to thanks; also used to insist politely."
+ },
+ {
+  "fa": "قابل نداره.",
+  "en": "It's nothing. / Be my guest.",
+  "cat": "taarof",
+  "note": "Shopkeepers say it when you ask the price. It's taarof: insist and pay.",
+  "formal": "قابل ندارد."
+ },
+ {
+  "fa": "خسته نباشی.",
+  "en": "Good work. / You must be tired.",
+  "cat": "taarof",
+  "note": "To someone working or just finished. Reply: «سلامت باشی»."
+ },
+ {
+  "fa": "سلامت باشی.",
+  "en": "Thank you. / Same to you.",
+  "cat": "taarof",
+  "note": "Standard reply to «خسته نباشی» and to thanks."
+ },
+ {
+  "fa": "تعارف نکن.",
+  "en": "Don't be shy. / Help yourself.",
+  "cat": "taarof",
+  "note": "Urging someone to accept or eat without polite refusals."
+ },
+ {
+  "fa": "خیلی لطف داری.",
+  "en": "That's really kind of you.",
+  "cat": "taarof"
+ },
+ {
+  "fa": "چرا زحمت کشیدی؟",
+  "en": "Oh, you shouldn't have!",
+  "cat": "taarof",
+  "note": "On receiving a gift, or when someone cooked or went out of their way."
+ },
+ {
+  "fa": "شرمنده.",
+  "en": "Sorry. / You're too kind.",
+  "cat": "taarof",
+  "note": "Casual apology; also thanks when someone has done too much for you."
+ },
+ {
+  "fa": "قربونت برم.",
+  "en": "Aww, thank you, dear.",
+  "cat": "taarof",
+  "note": "Lit. 'May I be your sacrifice.' Warm and affectionate.",
+  "formal": "قربانت بروم."
+ },
+ {
+  "fa": "دمت گرم.",
+  "en": "Nice one! / Thanks, man.",
+  "cat": "taarof",
+  "note": "Informal praise or thanks. Lit. 'May your breath be warm.'"
+ },
+ {
+  "fa": "زنده باشی.",
+  "en": "Thank you! / Bless you.",
+  "cat": "taarof",
+  "note": "Lit. 'May you live.' Warm reply to thanks or good wishes."
+ },
+ {
+  "fa": "خوش اومدید، بفرمایید تو.",
+  "en": "Welcome, please come in.",
+  "cat": "taarof",
+  "formal": "خوش آمدید، بفرمایید داخل."
+ },
+ {
+  "fa": "قدمت روی چشم.",
+  "en": "You're most welcome here.",
+  "cat": "taarof",
+  "note": "Lit. 'Your step is on my eye.' Said to an arriving guest."
+ },
+ {
+  "fa": "خونه‌ی خودته.",
+  "en": "Make yourself at home.",
+  "cat": "taarof",
+  "note": "Lit. 'It's your own home.'",
+  "formal": "خانه‌ی خودت است."
+ },
+ {
+  "fa": "بفرما بشین.",
+  "en": "Please, have a seat.",
+  "cat": "taarof",
+  "formal": "بفرمایید بنشینید."
+ },
+ {
+  "fa": "اول شما بفرمایید.",
+  "en": "After you.",
+  "cat": "taarof",
+  "note": "At doorways. Both sides insist; it can take a few rounds."
+ },
+ {
+  "fa": "چشم.",
+  "en": "Sure, will do.",
+  "cat": "taarof",
+  "note": "Lit. 'On my eye.' A respectful yes to a request."
+ },
+ {
+  "fa": "اختیار دارید.",
+  "en": "Not at all! / Don't mention it.",
+  "cat": "taarof",
+  "note": "Polite protest at a compliment or at someone's self-deprecation."
+ },
+ {
+  "fa": "نه بابا، این چه حرفیه؟",
+  "en": "Oh come on, don't mention it!",
+  "cat": "taarof",
+  "note": "Brushing off thanks or an apology among friends.",
+  "formal": "نه، این چه حرفی است؟"
+ },
+ {
+  "fa": "کاری نکردم.",
+  "en": "It was nothing.",
+  "cat": "taarof"
+ },
+ {
+  "fa": "وظیفه‌ست.",
+  "en": "Just doing my duty.",
+  "cat": "taarof",
+  "note": "Modest reply to thanks.",
+  "formal": "وظیفه است."
+ },
+ {
+  "fa": "زحمتی نیست.",
+  "en": "It's no trouble.",
+  "cat": "taarof"
+ },
+ {
+  "fa": "جبران می‌کنم.",
+  "en": "I'll make it up to you.",
+  "cat": "taarof"
+ },
+ {
+  "fa": "نمی‌دونم چطوری تشکر کنم.",
+  "en": "I don't know how to thank you.",
+  "cat": "taarof",
+  "formal": "نمی‌دانم چطور تشکر کنم."
+ },
+ {
+  "fa": "مزاحم نمی‌شیم.",
+  "en": "We don't want to impose.",
+  "cat": "taarof",
+  "note": "Politely declining an invitation; hosts usually insist anyway.",
+  "formal": "مزاحم نمی‌شویم."
+ },
+ {
+  "fa": "ببخشید، زحمت دادیم.",
+  "en": "Sorry for all the trouble.",
+  "cat": "taarof",
+  "note": "Guests say it when leaving. Reply: «خواهش می‌کنم» or «مراحمید»."
+ },
+ {
+  "fa": "مراحمید.",
+  "en": "You're always welcome.",
+  "cat": "taarof",
+  "note": "Reply to «مزاحم شدیم»; a pun on mozahem (bother) / marahem (kindness)."
+ },
+ {
+  "fa": "حالا کجا؟ زوده که!",
+  "en": "Leaving already? It's still early!",
+  "cat": "taarof",
+  "note": "Hosts say this when guests get up to leave.",
+  "formal": "حالا کجا؟ زود است!"
+ },
+ {
+  "fa": "حالا یه چایی بخور بعد برو.",
+  "en": "At least have some tea before you go.",
+  "cat": "taarof",
+  "formal": "حالا یک چای بخور بعد برو."
+ },
+ {
+  "fa": "خوش گذشت، دستتون درد نکنه.",
+  "en": "We had a great time, thank you.",
+  "cat": "taarof",
+  "note": "Said by guests to the host when leaving."
+ },
+ {
+  "fa": "بازم تشریف بیارید.",
+  "en": "Please come again.",
+  "cat": "taarof",
+  "note": "«تشریف آوردن» is the honorific 'to come'.",
+  "formal": "باز هم تشریف بیاورید."
+ },
+ {
+  "fa": "ببخشید پشتم به شماست.",
+  "en": "Sorry for having my back to you.",
+  "cat": "taarof",
+  "note": "Polite apology; the classic reply is «گل پشت و رو نداره».",
+  "formal": "ببخشید پشتم به شما است."
+ },
+ {
+  "fa": "گل پشت و رو نداره.",
+  "en": "No problem at all.",
+  "cat": "taarof",
+  "note": "Lit. 'A flower has no back or front.' Reply to the above.",
+  "formal": "گل پشت و رو ندارد."
+ },
+ {
+  "fa": "نوکرتم.",
+  "en": "Thanks, man. / At your service.",
+  "cat": "taarof",
+  "note": "Lit. 'I'm your servant.' Very informal, mostly among men."
+ },
+ {
+  "fa": "قربون دستت.",
+  "en": "Thanks (for handing me that).",
+  "cat": "taarof",
+  "note": "When someone passes or gives you something.",
+  "formal": "قربان دستت."
+ },
+ {
+  "fa": "این دفعه مهمون من.",
+  "en": "This one's on me.",
+  "cat": "taarof",
+  "note": "Iranians often compete to pay the bill.",
+  "formal": "این دفعه مهمان من."
+ },
+ {
+  "fa": "مبارک باشه!",
+  "en": "Congratulations!",
+  "cat": "taarof",
+  "formal": "مبارک باشد!"
+ },
+ {
+  "fa": "چشمت روشن!",
+  "en": "Congratulations! (on a return or a birth)",
+  "cat": "taarof",
+  "note": "When a loved one returns from a trip or a baby is born."
+ },
+ {
+  "fa": "به سلامتی!",
+  "en": "Cheers! / That's great news!",
+  "cat": "taarof",
+  "note": "For toasts, or reacting to someone's good news."
+ },
+ {
+  "fa": "خدا بد نده.",
+  "en": "I hope it's nothing serious.",
+  "cat": "taarof",
+  "note": "On hearing someone is ill or had an accident.",
+  "formal": "خدا بد ندهد."
+ },
+ {
+  "fa": "ایشالا زودتر خوب شی.",
+  "en": "Get well soon.",
+  "cat": "taarof",
+  "formal": "ان‌شاءالله زودتر خوب شوی."
+ },
+ {
+  "fa": "تسلیت می‌گم.",
+  "en": "My condolences.",
+  "cat": "taarof",
+  "formal": "تسلیت می‌گویم."
+ },
+ {
+  "fa": "غم آخرتون باشه.",
+  "en": "May this be your last sorrow.",
+  "cat": "taarof",
+  "note": "Standard condolence at funerals and mourning gatherings.",
+  "formal": "غم آخرتان باشد."
+ },
+ {
+  "fa": "سایه‌تون کم نشه.",
+  "en": "Thank you so much.",
+  "cat": "taarof",
+  "note": "Lit. 'May your shadow never shrink.' Respectful, to elders or hosts.",
+  "formal": "سایه‌تان کم نشود."
+ },
+ {
+  "fa": "بی‌تعارف بگم",
+  "en": "To be honest...",
+  "cat": "taarof",
+  "note": "Lit. 'Without taarof, let me say'. Signals frankness.",
+  "formal": "بی‌تعارف بگویم"
+ },
+ {
+  "fa": "تعارف که نمی‌کنی؟",
+  "en": "You're not just being polite, are you?",
+  "cat": "taarof",
+  "note": "Checking whether an offer is genuine or just taarof."
+ },
+ {
+  "fa": "جاتون خالی بود.",
+  "en": "We missed you.",
+  "cat": "taarof",
+  "note": "Lit. 'Your place was empty.' After an outing or meal without them.",
+  "formal": "جایتان خالی بود."
+ },
+ {
+  "fa": "شیرینی‌اش کو؟",
+  "en": "So where are the sweets?",
+  "cat": "taarof",
+  "note": "Teasing after good news (new job, engagement): you owe us a treat.",
+  "formal": "شیرینی‌اش کجاست؟"
+ },
+ {
+  "fa": "نوش جان.",
+  "en": "Enjoy! / Bon appétit.",
+  "cat": "food",
+  "note": "Said to someone eating, or in reply to thanks for food."
+ },
+ {
+  "fa": "سیر شدم.",
+  "en": "I'm full.",
+  "cat": "food"
+ },
+ {
+  "fa": "چی سفارش بدیم؟",
+  "en": "What should we order?",
+  "cat": "food",
+  "formal": "چه سفارش بدهیم؟"
+ },
+ {
+  "fa": "گشنمه.",
+  "en": "I'm hungry.",
+  "cat": "food",
+  "formal": "گرسنه‌ام."
+ },
+ {
+  "fa": "ناهار خوردی؟",
+  "en": "Have you had lunch?",
+  "cat": "food",
+  "note": "Also a caring check-in, not just a literal question."
+ },
+ {
+  "fa": "یه چیزی بخوریم؟",
+  "en": "Shall we grab a bite?",
+  "cat": "food",
+  "formal": "چیزی بخوریم؟"
+ },
+ {
+  "fa": "خیلی خوشمزه بود.",
+  "en": "That was delicious.",
+  "cat": "food"
+ },
+ {
+  "fa": "دستپختت حرف نداره.",
+  "en": "Your cooking is amazing.",
+  "cat": "food",
+  "note": "«دستپخت» = someone's cooking. A top compliment to a host.",
+  "formal": "دستپختت حرف ندارد."
+ },
+ {
+  "fa": "بفرمایید شام.",
+  "en": "Dinner's served, please come.",
+  "cat": "food",
+  "note": "Host calling guests to eat."
+ },
+ {
+  "fa": "غذا حاضره!",
+  "en": "Food's ready!",
+  "cat": "food",
+  "formal": "غذا حاضر است!"
+ },
+ {
+  "fa": "بازم بکش.",
+  "en": "Have some more.",
+  "cat": "food",
+  "note": "Lit. 'Serve yourself more.' Hosts will offer again and again.",
+  "formal": "باز هم بکش."
+ },
+ {
+  "fa": "مرسی، دیگه جا ندارم.",
+  "en": "Thanks, I couldn't eat another bite.",
+  "cat": "food",
+  "formal": "مرسی، دیگر جا ندارم."
+ },
+ {
+  "fa": "ناهار چی داریم؟",
+  "en": "What's for lunch?",
+  "cat": "food",
+  "formal": "ناهار چه داریم؟"
+ },
+ {
+  "fa": "شام چی درست کنم؟",
+  "en": "What should I make for dinner?",
+  "cat": "food",
+  "formal": "شام چه درست کنم؟"
+ },
+ {
+  "fa": "چایی می‌خوری؟",
+  "en": "Would you like some tea?",
+  "cat": "food",
+  "formal": "چای می‌خوری؟"
+ },
+ {
+  "fa": "چایی پررنگ می‌خوای یا کم‌رنگ؟",
+  "en": "Do you want your tea strong or weak?",
+  "cat": "food",
+  "formal": "چای پررنگ می‌خواهی یا کم‌رنگ؟"
+ },
+ {
+  "fa": "بیرون غذا بخوریم؟",
+  "en": "Shall we eat out?",
+  "cat": "food"
+ },
+ {
+  "fa": "از بیرون غذا بگیریم؟",
+  "en": "Shall we order in?",
+  "cat": "food",
+  "note": "Delivery is usually ordered through the SnappFood app."
+ },
+ {
+  "fa": "ببخشید، صورت‌حساب رو میارید؟",
+  "en": "Excuse me, could we have the bill?",
+  "cat": "food",
+  "formal": "ببخشید، صورت‌حساب را می‌آورید؟"
+ },
+ {
+  "fa": "چقدر شد؟",
+  "en": "How much is it?",
+  "cat": "food"
+ },
+ {
+  "fa": "دنگی حساب کنیم؟",
+  "en": "Shall we split the bill?",
+  "cat": "food",
+  "note": "«دنگی» = everyone pays an equal share."
+ },
+ {
+  "fa": "من کوبیده می‌خوام.",
+  "en": "I'll have the koobideh.",
+  "cat": "food",
+  "note": "Koobideh: ground-meat kabab, the classic order.",
+  "formal": "من کوبیده می‌خواهم."
+ },
+ {
+  "fa": "دو پرس جوجه بدید.",
+  "en": "Two portions of joojeh, please.",
+  "cat": "food",
+  "note": "«پرس» = a portion; joojeh = chicken kabab.",
+  "formal": "دو پرس جوجه بدهید."
+ },
+ {
+  "fa": "این‌جا میل می‌کنید یا می‌برید؟",
+  "en": "For here or to go?",
+  "cat": "food",
+  "note": "Waiter's question. «میل کردن» is the polite verb for eating."
+ },
+ {
+  "fa": "نوشیدنی چی می‌خورید؟",
+  "en": "What would you like to drink?",
+  "cat": "food",
+  "formal": "نوشیدنی چه می‌خورید؟"
+ },
+ {
+  "fa": "دوغ دارید؟",
+  "en": "Do you have doogh?",
+  "cat": "food",
+  "note": "Doogh: salty yogurt drink, the standard pairing with kabab."
+ },
+ {
+  "fa": "می‌شه منو رو بیارید؟",
+  "en": "Could you bring the menu?",
+  "cat": "food",
+  "note": "Here «منو» means 'menu', not «من رو».",
+  "formal": "ممکن است منو را بیاورید؟"
+ },
+ {
+  "fa": "این غذا چی توشه؟",
+  "en": "What's in this dish?",
+  "cat": "food",
+  "formal": "در این غذا چه هست؟"
+ },
+ {
+  "fa": "غذا سرد شد، بیا بخور.",
+  "en": "Come and eat, the food's getting cold.",
+  "cat": "food"
+ },
+ {
+  "fa": "ته‌دیگش مال من!",
+  "en": "Dibs on the tahdig!",
+  "cat": "food",
+  "note": "Tahdig: the crispy rice from the bottom of the pot. Everyone wants it.",
+  "formal": "ته‌دیگش مال من است!"
+ },
+ {
+  "fa": "برنج دم کشید؟",
+  "en": "Is the rice done steaming?",
+  "cat": "food",
+  "note": "«دم کشیدن»: the final slow steaming of Persian rice."
+ },
+ {
+  "fa": "زیر گاز رو کم کن.",
+  "en": "Turn the heat down.",
+  "cat": "food",
+  "note": "Lit. 'Lower (the flame) under the gas.'",
+  "formal": "زیر گاز را کم کن."
+ },
+ {
+  "fa": "غذا ته گرفت!",
+  "en": "The food's burnt on the bottom!",
+  "cat": "food"
+ },
+ {
+  "fa": "یه سر به غذا بزن.",
+  "en": "Check on the food.",
+  "cat": "food",
+  "formal": "سری به غذا بزن."
+ },
+ {
+  "fa": "سفره رو بنداز.",
+  "en": "Lay out the sofreh.",
+  "cat": "food",
+  "note": "Sofreh: cloth spread on the floor or table for meals; i.e. set the table.",
+  "formal": "سفره را بینداز."
+ },
+ {
+  "fa": "ظرف‌ها رو من می‌شورم.",
+  "en": "I'll do the dishes.",
+  "cat": "food",
+  "formal": "ظرف‌ها را من می‌شویم."
+ },
+ {
+  "fa": "اینو امتحان کن.",
+  "en": "Try this.",
+  "cat": "food",
+  "formal": "این را امتحان کن."
+ },
+ {
+  "fa": "مزه‌اش چطوره؟",
+  "en": "How does it taste?",
+  "cat": "food",
+  "formal": "مزه‌اش چطور است؟"
+ },
+ {
+  "fa": "یه لقمه بخور.",
+  "en": "Have a bite.",
+  "cat": "food",
+  "note": "«لقمه» = a mouthful, often food wrapped in bread.",
+  "formal": "یک لقمه بخور."
+ },
+ {
+  "fa": "چه بوی خوبی میاد!",
+  "en": "Something smells great!",
+  "cat": "food",
+  "formal": "چه بوی خوبی می‌آید!"
+ },
+ {
+  "fa": "آب دهنم راه افتاد.",
+  "en": "My mouth is watering.",
+  "cat": "food",
+  "formal": "آب دهانم راه افتاد."
+ },
+ {
+  "fa": "هوس پیتزا کردم.",
+  "en": "I'm craving pizza.",
+  "cat": "food",
+  "note": "«هوس کردن» = to crave or fancy something."
+ },
+ {
+  "fa": "دلم یه چیز شیرین می‌خواد.",
+  "en": "I feel like something sweet.",
+  "cat": "food",
+  "formal": "دلم یک چیز شیرین می‌خواهد."
+ },
+ {
+  "fa": "نمکش کمه.",
+  "en": "It needs more salt.",
+  "cat": "food",
+  "formal": "نمکش کم است."
+ },
+ {
+  "fa": "خیلی پرخوری کردم.",
+  "en": "I ate way too much.",
+  "cat": "food"
+ },
+ {
+  "fa": "گوشت نمی‌خورم.",
+  "en": "I don't eat meat.",
+  "cat": "food"
+ },
+ {
+  "fa": "رژیم دارم.",
+  "en": "I'm on a diet.",
+  "cat": "food"
+ },
+ {
+  "fa": "دستور پختش رو بهم می‌دی؟",
+  "en": "Can you give me the recipe?",
+  "cat": "food",
+  "formal": "دستور پختش را به من می‌دهی؟"
+ },
+ {
+  "fa": "چند پیمونه برنج بذارم؟",
+  "en": "How many cups of rice should I make?",
+  "cat": "food",
+  "note": "«پیمونه» = the measuring cup used for rice.",
+  "formal": "چند پیمانه برنج بگذارم؟"
+ },
+ {
+  "fa": "نمکدون رو بده بی‌زحمت.",
+  "en": "Pass the salt, please.",
+  "cat": "food",
+  "formal": "نمکدان را بده لطفاً."
+ }
+]

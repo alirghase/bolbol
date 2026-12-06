@@ -1,0 +1,1231 @@
+[
+ {
+  "fa": "دارم آماده می‌شم",
+  "en": "I'm getting ready.",
+  "cat": "home",
+  "formal": "دارم آماده می‌شوم"
+ },
+ {
+  "fa": "پاشو دیگه، دیر شد",
+  "en": "Get up already, it's late.",
+  "cat": "home",
+  "formal": "بلند شو دیگر، دیر شد"
+ },
+ {
+  "fa": "شام چی داریم؟",
+  "en": "What's for dinner?",
+  "cat": "home",
+  "formal": "شام چه داریم؟"
+ },
+ {
+  "fa": "چراغو خاموش کن",
+  "en": "Turn off the light.",
+  "cat": "home",
+  "formal": "چراغ را خاموش کن"
+ },
+ {
+  "fa": "رسیدم خونه",
+  "en": "I'm home. / I got home.",
+  "cat": "home",
+  "note": "Typical text to family after arriving somewhere.",
+  "formal": "به خانه رسیدم"
+ },
+ {
+  "fa": "غذا حاضره، بیاین",
+  "en": "Food's ready, come and eat.",
+  "cat": "home",
+  "formal": "غذا حاضر است، بیایید"
+ },
+ {
+  "fa": "بیا سر سفره",
+  "en": "Come and eat. / Come to the table.",
+  "cat": "home",
+  "note": "Sofreh is the meal cloth; said even when eating at a table."
+ },
+ {
+  "fa": "ظرفا رو می‌شورم",
+  "en": "I'll do the dishes.",
+  "cat": "home",
+  "formal": "ظرف‌ها را می‌شویم"
+ },
+ {
+  "fa": "کلیدامو ندیدی؟",
+  "en": "Have you seen my keys?",
+  "cat": "home",
+  "formal": "کلیدهایم را ندیدی؟"
+ },
+ {
+  "fa": "دیرم شده",
+  "en": "I'm running late.",
+  "cat": "home"
+ },
+ {
+  "fa": "خوابم میاد",
+  "en": "I'm sleepy.",
+  "cat": "home",
+  "formal": "خوابم می‌آید"
+ },
+ {
+  "fa": "من دیگه می‌رم بخوابم",
+  "en": "I'm off to bed.",
+  "cat": "home",
+  "formal": "من دیگر می‌روم بخوابم"
+ },
+ {
+  "fa": "صبحونه خوردی؟",
+  "en": "Have you had breakfast?",
+  "cat": "home",
+  "formal": "صبحانه خوردی؟"
+ },
+ {
+  "fa": "چایی دم کردم",
+  "en": "I've made tea.",
+  "cat": "home",
+  "note": "Tea is brewed (دم) in a pot; چایی is colloquial for چای."
+ },
+ {
+  "fa": "یه چایی بریزم برات؟",
+  "en": "Shall I pour you some tea?",
+  "cat": "home",
+  "formal": "یک چای برایت بریزم؟"
+ },
+ {
+  "fa": "آشغالا رو ببر بیرون",
+  "en": "Take the trash out.",
+  "cat": "home",
+  "formal": "زباله‌ها را بیرون ببر"
+ },
+ {
+  "fa": "یخچال خالیه",
+  "en": "The fridge is empty.",
+  "cat": "home",
+  "formal": "یخچال خالی است"
+ },
+ {
+  "fa": "باید برم خرید",
+  "en": "I have to go grocery shopping.",
+  "cat": "home",
+  "formal": "باید بروم خرید"
+ },
+ {
+  "fa": "نون گرفتی؟",
+  "en": "Did you get bread?",
+  "cat": "home",
+  "note": "Fresh bread is bought daily from the neighborhood bakery.",
+  "formal": "نان گرفتی؟"
+ },
+ {
+  "fa": "گازو خاموش کردی؟",
+  "en": "Did you turn off the stove?",
+  "cat": "home",
+  "note": "گاز here means the gas stove/burner.",
+  "formal": "گاز را خاموش کردی؟"
+ },
+ {
+  "fa": "برق رفت",
+  "en": "The power's gone out.",
+  "cat": "home"
+ },
+ {
+  "fa": "آب قطعه",
+  "en": "The water's off.",
+  "cat": "home",
+  "formal": "آب قطع است"
+ },
+ {
+  "fa": "کولرو روشن کن",
+  "en": "Turn on the AC.",
+  "cat": "home",
+  "note": "In Tehran کولر is often an evaporative cooler.",
+  "formal": "کولر را روشن کن"
+ },
+ {
+  "fa": "درو ببند، سرده",
+  "en": "Close the door, it's cold.",
+  "cat": "home",
+  "formal": "در را ببند، سرد است"
+ },
+ {
+  "fa": "پنجره رو باز کن، هوا عوض شه",
+  "en": "Open the window and let some air in.",
+  "cat": "home",
+  "formal": "پنجره را باز کن تا هوا عوض شود"
+ },
+ {
+  "fa": "صداشو کم کن",
+  "en": "Turn it down.",
+  "cat": "home",
+  "formal": "صدایش را کم کن"
+ },
+ {
+  "fa": "دستاتو بشور",
+  "en": "Wash your hands.",
+  "cat": "home",
+  "formal": "دست‌هایت را بشوی"
+ },
+ {
+  "fa": "کفشاتو دربیار",
+  "en": "Take off your shoes.",
+  "cat": "home",
+  "formal": "کفش‌هایت را دربیاور"
+ },
+ {
+  "fa": "دارم دوش می‌گیرم",
+  "en": "I'm in the shower.",
+  "cat": "home"
+ },
+ {
+  "fa": "دستشویی کسی هست؟",
+  "en": "Is anyone in the bathroom?",
+  "cat": "home",
+  "note": "دستشویی is the toilet; حموم is the shower room."
+ },
+ {
+  "fa": "اتاقتو جمع و جور کن",
+  "en": "Tidy up your room.",
+  "cat": "home",
+  "formal": "اتاقت را مرتب کن"
+ },
+ {
+  "fa": "لباسا رو بنداز تو ماشین",
+  "en": "Put the clothes in the washing machine.",
+  "cat": "home",
+  "note": "ماشین here means the washing machine.",
+  "formal": "لباس‌ها را در ماشین لباسشویی بینداز"
+ },
+ {
+  "fa": "لباسا رو پهن کن",
+  "en": "Hang the laundry up to dry.",
+  "cat": "home",
+  "formal": "لباس‌ها را پهن کن"
+ },
+ {
+  "fa": "جارو بکش",
+  "en": "Vacuum the floor. / Sweep up.",
+  "cat": "home",
+  "note": "Used for vacuuming too."
+ },
+ {
+  "fa": "غذا رو گرم کن",
+  "en": "Heat up the food.",
+  "cat": "home",
+  "formal": "غذا را گرم کن"
+ },
+ {
+  "fa": "برنجو دم گذاشتم",
+  "en": "I've put the rice on to steam.",
+  "cat": "home",
+  "note": "Persian rice is finished by steaming (دم) on low heat.",
+  "formal": "برنج را دم گذاشتم"
+ },
+ {
+  "fa": "میزو بچین",
+  "en": "Set the table.",
+  "cat": "home",
+  "formal": "میز را بچین"
+ },
+ {
+  "fa": "سفره رو جمع کن",
+  "en": "Clear the table.",
+  "cat": "home",
+  "note": "Literally 'gather up the sofreh (meal cloth)'.",
+  "formal": "سفره را جمع کن"
+ },
+ {
+  "fa": "مهمون داریم",
+  "en": "We've got guests coming.",
+  "cat": "home",
+  "note": "Usually means a big clean-up is about to start.",
+  "formal": "مهمان داریم"
+ },
+ {
+  "fa": "زنگ زدن، درو باز کن",
+  "en": "Someone's at the door, get it.",
+  "cat": "home",
+  "note": "Literally 'they rang'.",
+  "formal": "زنگ زدند، در را باز کن"
+ },
+ {
+  "fa": "گوشیمو بزن به شارژ",
+  "en": "Plug my phone in, please.",
+  "cat": "home",
+  "formal": "گوشی‌ام را به شارژ بزن"
+ },
+ {
+  "fa": "شیر آبو ببند",
+  "en": "Turn off the tap.",
+  "cat": "home",
+  "formal": "شیر آب را ببند"
+ },
+ {
+  "fa": "یه چرت می‌زنم",
+  "en": "I'm going to take a nap.",
+  "cat": "home",
+  "formal": "کمی چرت می‌زنم"
+ },
+ {
+  "fa": "دیشب خوب نخوابیدم",
+  "en": "I didn't sleep well last night.",
+  "cat": "home"
+ },
+ {
+  "fa": "صبح ساعت هفت بیدارم کن",
+  "en": "Wake me up at seven in the morning.",
+  "cat": "home"
+ },
+ {
+  "fa": "دارم غذا درست می‌کنم",
+  "en": "I'm cooking.",
+  "cat": "home"
+ },
+ {
+  "fa": "باید لباسامو اتو کنم",
+  "en": "I need to iron my clothes.",
+  "cat": "home",
+  "formal": "باید لباس‌هایم را اتو کنم"
+ },
+ {
+  "fa": "بچه خوابه، یواش",
+  "en": "The baby's asleep, keep it down.",
+  "cat": "home",
+  "formal": "بچه خواب است، آهسته"
+ },
+ {
+  "fa": "تا یه ساعت دیگه خونه‌ام",
+  "en": "I'll be home in an hour.",
+  "cat": "home",
+  "formal": "تا یک ساعت دیگر خانه هستم"
+ },
+ {
+  "fa": "امروز نوبت توئه",
+  "en": "It's your turn today.",
+  "cat": "home",
+  "note": "E.g. for the dishes or other chores.",
+  "formal": "امروز نوبت توست"
+ },
+ {
+  "fa": "ببخشید، تقصیر من بود",
+  "en": "Sorry, it was my fault.",
+  "cat": "problems"
+ },
+ {
+  "fa": "ببخشید دیر کردم",
+  "en": "Sorry I'm late.",
+  "cat": "problems"
+ },
+ {
+  "fa": "یه مشکلی پیش اومده",
+  "en": "Something's come up. / There's a problem.",
+  "cat": "problems",
+  "formal": "مشکلی پیش آمده است"
+ },
+ {
+  "fa": "حواسم نبود",
+  "en": "I wasn't paying attention.",
+  "cat": "problems"
+ },
+ {
+  "fa": "یادم رفت",
+  "en": "I forgot.",
+  "cat": "problems",
+  "formal": "فراموش کردم"
+ },
+ {
+  "fa": "شرمنده",
+  "en": "I'm really sorry. / I'm so embarrassed.",
+  "cat": "problems",
+  "note": "Warmer than ببخشید; also common in taarof."
+ },
+ {
+  "fa": "منظوری نداشتم",
+  "en": "I didn't mean anything by it.",
+  "cat": "problems"
+ },
+ {
+  "fa": "دیگه تکرار نمی‌شه",
+  "en": "It won't happen again.",
+  "cat": "problems",
+  "formal": "دیگر تکرار نمی‌شود"
+ },
+ {
+  "fa": "اصلاً قبول نیست",
+  "en": "That's not fair! / That doesn't count!",
+  "cat": "problems",
+  "note": "Common in games, deals, or anything that feels unfair."
+ },
+ {
+  "fa": "ای بابا",
+  "en": "Oh, come on! / Oh no.",
+  "cat": "problems",
+  "note": "Mild frustration or disappointment; extremely common."
+ },
+ {
+  "fa": "بد شد",
+  "en": "That's too bad. / That's awkward.",
+  "cat": "problems",
+  "note": "When something goes wrong or a moment turns awkward."
+ },
+ {
+  "fa": "ترافیک بود",
+  "en": "There was traffic.",
+  "cat": "problems",
+  "note": "The classic Tehran excuse for being late."
+ },
+ {
+  "fa": "یه کاری برام پیش اومد",
+  "en": "Something came up.",
+  "cat": "problems",
+  "note": "Vague, polite excuse for cancelling.",
+  "formal": "کاری برایم پیش آمد"
+ },
+ {
+  "fa": "نشد بیام",
+  "en": "I couldn't make it.",
+  "cat": "problems",
+  "note": "Soft excuse; no details needed.",
+  "formal": "نشد بیایم"
+ },
+ {
+  "fa": "گوشیم شارژ نداشت",
+  "en": "My phone was dead.",
+  "cat": "problems",
+  "formal": "گوشی‌ام شارژ نداشت"
+ },
+ {
+  "fa": "سرم شلوغ بود",
+  "en": "I was swamped.",
+  "cat": "problems",
+  "note": "Literally 'my head was crowded'."
+ },
+ {
+  "fa": "وقت نکردم",
+  "en": "I didn't get around to it.",
+  "cat": "problems"
+ },
+ {
+  "fa": "تقصیر من نیست",
+  "en": "It's not my fault.",
+  "cat": "problems"
+ },
+ {
+  "fa": "دست خودم نبود",
+  "en": "I couldn't help it.",
+  "cat": "problems"
+ },
+ {
+  "fa": "مجبور شدم",
+  "en": "I had no choice.",
+  "cat": "problems"
+ },
+ {
+  "fa": "باور کن نمی‌دونستم",
+  "en": "Believe me, I didn't know.",
+  "cat": "problems",
+  "formal": "باور کن نمی‌دانستم"
+ },
+ {
+  "fa": "جبران می‌کنم",
+  "en": "I'll make it up to you.",
+  "cat": "problems"
+ },
+ {
+  "fa": "ازم ناراحت نشو",
+  "en": "Don't be mad at me.",
+  "cat": "problems",
+  "formal": "از من ناراحت نشو"
+ },
+ {
+  "fa": "نمی‌خواستم ناراحتت کنم",
+  "en": "I didn't mean to upset you.",
+  "cat": "problems"
+ },
+ {
+  "fa": "ببخشید مزاحم شدم",
+  "en": "Sorry to bother you.",
+  "cat": "problems",
+  "note": "Polite opener or closer for calls and visits."
+ },
+ {
+  "fa": "عذر می‌خوام",
+  "en": "I apologize.",
+  "cat": "problems",
+  "note": "More formal and serious than ببخشید.",
+  "formal": "عذر می‌خواهم"
+ },
+ {
+  "fa": "خراب شده",
+  "en": "It's broken.",
+  "cat": "problems",
+  "formal": "خراب شده است"
+ },
+ {
+  "fa": "اینترنت قطعه",
+  "en": "The internet's down.",
+  "cat": "problems",
+  "formal": "اینترنت قطع است"
+ },
+ {
+  "fa": "فیلترشکنم وصل نمی‌شه",
+  "en": "My VPN won't connect.",
+  "cat": "problems",
+  "note": "فیلترشکن = VPN, needed to reach many blocked sites.",
+  "formal": "فیلترشکنم وصل نمی‌شود"
+ },
+ {
+  "fa": "جواب نمی‌ده",
+  "en": "It's not working. / No one's answering.",
+  "cat": "problems",
+  "note": "For unanswered calls and for fixes that don't work.",
+  "formal": "جواب نمی‌دهد"
+ },
+ {
+  "fa": "کارتم کار نمی‌کنه",
+  "en": "My card isn't working.",
+  "cat": "problems",
+  "formal": "کارتم کار نمی‌کند"
+ },
+ {
+  "fa": "کیف پولمو گم کردم",
+  "en": "I've lost my wallet.",
+  "cat": "problems",
+  "formal": "کیف پولم را گم کرده‌ام"
+ },
+ {
+  "fa": "ماشینم پنچر شد",
+  "en": "I got a flat tire.",
+  "cat": "problems"
+ },
+ {
+  "fa": "اعصابم خورده",
+  "en": "I'm really annoyed.",
+  "cat": "problems",
+  "formal": "اعصابم خرد است"
+ },
+ {
+  "fa": "کلافه شدم",
+  "en": "I'm at my wits' end.",
+  "cat": "problems"
+ },
+ {
+  "fa": "رو اعصابمه",
+  "en": "It's getting on my nerves.",
+  "cat": "problems",
+  "formal": "روی اعصابم است"
+ },
+ {
+  "fa": "بی‌پولم",
+  "en": "I'm broke.",
+  "cat": "problems"
+ },
+ {
+  "fa": "چقدر گرونه!",
+  "en": "It's so expensive!",
+  "cat": "problems",
+  "formal": "چقدر گران است!"
+ },
+ {
+  "fa": "این که نشد!",
+  "en": "That's not right! / That won't do!",
+  "cat": "problems"
+ },
+ {
+  "fa": "این چه وضعشه؟",
+  "en": "What kind of mess is this?",
+  "cat": "problems",
+  "note": "Exasperated; about a situation, a service, or a messy room.",
+  "formal": "این چه وضعی است؟"
+ },
+ {
+  "fa": "این چه کاری بود کردی؟",
+  "en": "Why on earth did you do that?",
+  "cat": "problems",
+  "formal": "این چه کاری بود که کردی؟"
+ },
+ {
+  "fa": "چرا زودتر نگفتی؟",
+  "en": "Why didn't you tell me sooner?",
+  "cat": "problems"
+ },
+ {
+  "fa": "بهت گفته بودم",
+  "en": "I told you so.",
+  "cat": "problems",
+  "formal": "به تو گفته بودم"
+ },
+ {
+  "fa": "ناراحتم کردی",
+  "en": "You hurt my feelings.",
+  "cat": "problems"
+ },
+ {
+  "fa": "دیگه داری شورشو درمیاری",
+  "en": "Now you're going too far.",
+  "cat": "problems",
+  "note": "Literally 'you're making it too salty'.",
+  "formal": "دیگر داری زیاده‌روی می‌کنی"
+ },
+ {
+  "fa": "به من چه؟",
+  "en": "Not my problem. / What's it to me?",
+  "cat": "problems",
+  "note": "Can sound rude.",
+  "formal": "به من چه مربوط است؟"
+ },
+ {
+  "fa": "دست از سرم بردار",
+  "en": "Leave me alone!",
+  "cat": "problems",
+  "note": "Literally 'take your hand off my head'. Blunt."
+ },
+ {
+  "fa": "واقعاً که!",
+  "en": "Unbelievable! / Shame on you!",
+  "cat": "problems",
+  "note": "Disappointed reproach at someone's behavior."
+ },
+ {
+  "fa": "حرفمو پس می‌گیرم",
+  "en": "I take that back.",
+  "cat": "problems",
+  "formal": "حرفم را پس می‌گیرم"
+ },
+ {
+  "fa": "حالم خوب نبود",
+  "en": "I wasn't feeling well.",
+  "cat": "problems"
+ },
+ {
+  "fa": "دمت گرم",
+  "en": "Nice one! / Thanks, man.",
+  "cat": "idioms",
+  "note": "Lit. 'may your breath be warm'. Casual, friendly thanks or praise."
+ },
+ {
+  "fa": "خسته نباشی",
+  "en": "Thanks for your hard work.",
+  "cat": "idioms",
+  "note": "Lit. 'may you not be tired'. Said to anyone who's been working.",
+  "formal": "خسته نباشید"
+ },
+ {
+  "fa": "دستت درد نکنه",
+  "en": "Thanks (for doing that).",
+  "cat": "idioms",
+  "note": "Lit. 'may your hand not hurt'. Thanks for an effort or favor.",
+  "formal": "دستتان درد نکند"
+ },
+ {
+  "fa": "خیالت راحت",
+  "en": "Don't worry, rest assured.",
+  "cat": "idioms",
+  "note": "Lit. 'your mind (is) at ease'.",
+  "formal": "خیالت راحت باشد"
+ },
+ {
+  "fa": "قربونت برم",
+  "en": "Thanks, dear. / You're a sweetheart.",
+  "cat": "idioms",
+  "note": "Lit. 'may I be sacrificed for you'. Affectionate.",
+  "formal": "قربانت بروم"
+ },
+ {
+  "fa": "نوش جان",
+  "en": "Enjoy! / Glad you liked it.",
+  "cat": "idioms",
+  "note": "Lit. 'may it be sweet to your soul'. Reply when thanked for food."
+ },
+ {
+  "fa": "چشم",
+  "en": "Sure, will do.",
+  "cat": "idioms",
+  "note": "Lit. 'eye', i.e. 'on my eyes'. Respectful yes to a request."
+ },
+ {
+  "fa": "حالشو بردم",
+  "en": "I really enjoyed it.",
+  "cat": "idioms",
+  "note": "Lit. 'I took its mood'. Slangy.",
+  "formal": "از آن لذت بردم"
+ },
+ {
+  "fa": "کم آوردم",
+  "en": "I can't take any more. / I've got no comeback.",
+  "cat": "idioms",
+  "note": "Lit. 'I came up short'."
+ },
+ {
+  "fa": "حرف نداره",
+  "en": "It's perfect. / It's the best.",
+  "cat": "idioms",
+  "note": "Lit. 'it has no words', i.e. nothing to criticize.",
+  "formal": "حرف ندارد"
+ },
+ {
+  "fa": "دلم برات تنگ شده",
+  "en": "I miss you.",
+  "cat": "idioms",
+  "note": "Lit. 'my heart has become tight for you'.",
+  "formal": "دلم برایت تنگ شده است"
+ },
+ {
+  "fa": "دلم گرفته",
+  "en": "I'm feeling down.",
+  "cat": "idioms",
+  "note": "Lit. 'my heart is clutched'."
+ },
+ {
+  "fa": "پایه‌ای؟",
+  "en": "Are you in? / Are you up for it?",
+  "cat": "idioms",
+  "note": "Lit. 'are you a pillar?'. Answer: «پایه‌ام!»."
+ },
+ {
+  "fa": "اعصاب ندارم",
+  "en": "I'm in a bad mood, don't push me.",
+  "cat": "idioms",
+  "note": "Lit. 'I have no nerves'."
+ },
+ {
+  "fa": "بی‌خیال",
+  "en": "Forget it. / Never mind.",
+  "cat": "idioms",
+  "note": "Lit. 'without a thought'. Also «بی‌خیالش شو»."
+ },
+ {
+  "fa": "جات خالی",
+  "en": "Wish you'd been there.",
+  "cat": "idioms",
+  "note": "Lit. 'your place was empty'. Said when telling about something fun.",
+  "formal": "جایت خالی"
+ },
+ {
+  "fa": "گل کاشتی",
+  "en": "You nailed it!",
+  "cat": "idioms",
+  "note": "Lit. 'you planted a flower'. Often sarcastic: 'great job, genius'."
+ },
+ {
+  "fa": "سرکارم گذاشتی؟",
+  "en": "Are you kidding me? / Is this a prank?",
+  "cat": "idioms",
+  "note": "Lit. 'did you put me to work?'."
+ },
+ {
+  "fa": "خوش به حالت",
+  "en": "Lucky you!",
+  "cat": "idioms",
+  "note": "Lit. 'good for your state'."
+ },
+ {
+  "fa": "دستت طلا",
+  "en": "Thanks, great job.",
+  "cat": "idioms",
+  "note": "Lit. 'your hand is gold'. Praise for handiwork or cooking."
+ },
+ {
+  "fa": "ضایع شد",
+  "en": "That was so embarrassing.",
+  "cat": "idioms",
+  "note": "Lit. 'it got spoiled'. Slang; «ضایع شدم» = I was embarrassed."
+ },
+ {
+  "fa": "تابلوئه",
+  "en": "It's so obvious.",
+  "cat": "idioms",
+  "note": "Lit. 'it's a billboard'. Slang."
+ },
+ {
+  "fa": "دلم ضعف رفت",
+  "en": "I'm starving. / That's so cute!",
+  "cat": "idioms",
+  "note": "Lit. 'my heart fainted'. For hunger or overwhelming cuteness."
+ },
+ {
+  "fa": "هواتو دارم",
+  "en": "I've got your back.",
+  "cat": "idioms",
+  "note": "Lit. 'I have your air'.",
+  "formal": "هوایت را دارم"
+ },
+ {
+  "fa": "گیر نده دیگه",
+  "en": "Stop nagging! / Give it a rest.",
+  "cat": "idioms",
+  "note": "Lit. 'don't latch on'. Slang."
+ },
+ {
+  "fa": "سرم کلاه رفت",
+  "en": "I got ripped off.",
+  "cat": "idioms",
+  "note": "Lit. 'a hat went over my head'."
+ },
+ {
+  "fa": "کار از کار گذشته",
+  "en": "It's too late now.",
+  "cat": "idioms",
+  "note": "Lit. 'the work has gone past the work'."
+ },
+ {
+  "fa": "شاخ درآوردم",
+  "en": "I was stunned.",
+  "cat": "idioms",
+  "note": "Lit. 'I grew horns'. For total disbelief."
+ },
+ {
+  "fa": "پیاده شو با هم بریم",
+  "en": "Come off it. / Get real.",
+  "cat": "idioms",
+  "note": "Lit. 'get off (your horse) and let's walk together'.",
+  "formal": "پیاده شو با هم برویم"
+ },
+ {
+  "fa": "هندونه زیر بغلم نذار",
+  "en": "Don't butter me up.",
+  "cat": "idioms",
+  "note": "Lit. 'don't put a watermelon under my arm'.",
+  "formal": "هندوانه زیر بغلم نگذار"
+ },
+ {
+  "fa": "زبونم مو درآورد",
+  "en": "I've told you a hundred times.",
+  "cat": "idioms",
+  "note": "Lit. 'my tongue grew hair'.",
+  "formal": "زبانم مو درآورد"
+ },
+ {
+  "fa": "چشمم آب نمی‌خوره",
+  "en": "I doubt it'll happen.",
+  "cat": "idioms",
+  "note": "Lit. 'my eye doesn't drink water'.",
+  "formal": "چشمم آب نمی‌خورد"
+ },
+ {
+  "fa": "از دماغم دراومد",
+  "en": "It wasn't worth the hassle.",
+  "cat": "idioms",
+  "note": "Lit. 'it came out of my nose'. Pleasure spoiled by its cost.",
+  "formal": "از دماغم درآمد"
+ },
+ {
+  "fa": "زیرآبمو زد",
+  "en": "He/She went behind my back.",
+  "cat": "idioms",
+  "note": "Lit. 'cut under my water'. Sabotaging someone, e.g. at work.",
+  "formal": "زیرآبم را زد"
+ },
+ {
+  "fa": "آبروم رفت",
+  "en": "I was so humiliated.",
+  "cat": "idioms",
+  "note": "Lit. 'my face-water (honor) went'.",
+  "formal": "آبرویم رفت"
+ },
+ {
+  "fa": "از کوره در رفت",
+  "en": "He/She lost it.",
+  "cat": "idioms",
+  "note": "Lit. 'came out of the kiln'. Sudden anger."
+ },
+ {
+  "fa": "کفرمو درآورد",
+  "en": "He/She drove me mad.",
+  "cat": "idioms",
+  "note": "Lit. 'brought out my blasphemy'.",
+  "formal": "کفرم را درآورد"
+ },
+ {
+  "fa": "جونم به لبم رسید",
+  "en": "I'm at the end of my rope.",
+  "cat": "idioms",
+  "note": "Lit. 'my soul reached my lips'.",
+  "formal": "جانم به لبم رسید"
+ },
+ {
+  "fa": "دلم هری ریخت",
+  "en": "My heart sank.",
+  "cat": "idioms",
+  "note": "Lit. 'my heart poured down'. Sudden fear or shock."
+ },
+ {
+  "fa": "سنگ تموم گذاشت",
+  "en": "He/She went all out.",
+  "cat": "idioms",
+  "note": "Lit. 'put down the full weight'. Generous hosting or effort.",
+  "formal": "سنگ تمام گذاشت"
+ },
+ {
+  "fa": "به دلم نشست",
+  "en": "I really liked it.",
+  "cat": "idioms",
+  "note": "Lit. 'it sat in my heart'."
+ },
+ {
+  "fa": "دل به دل راه داره",
+  "en": "I was just thinking of you too!",
+  "cat": "idioms",
+  "note": "Lit. 'heart has a path to heart'.",
+  "formal": "دل به دل راه دارد"
+ },
+ {
+  "fa": "اصلاً تو باغ نیستی",
+  "en": "You're totally clueless.",
+  "cat": "idioms",
+  "note": "Lit. 'you're not in the garden at all'. Not following what's happening.",
+  "formal": "اصلاً در باغ نیستی"
+ },
+ {
+  "fa": "اوضاع قمر در عقربه",
+  "en": "Things are a total mess.",
+  "cat": "idioms",
+  "note": "Lit. 'the moon is in Scorpio', an unlucky sign.",
+  "formal": "اوضاع قمر در عقرب است"
+ },
+ {
+  "fa": "ماست‌مالیش کردن",
+  "en": "They swept it under the rug.",
+  "cat": "idioms",
+  "note": "Lit. 'they smeared yogurt over it'.",
+  "formal": "ماست‌مالی‌اش کردند"
+ },
+ {
+  "fa": "از این ستون به اون ستون فرجه",
+  "en": "Don't lose hope, things can change.",
+  "cat": "idioms",
+  "note": "Lit. 'from this pillar to that pillar there's relief'.",
+  "formal": "از این ستون به آن ستون فرج است"
+ },
+ {
+  "fa": "مثل خر تو گل گیر کردم",
+  "en": "I'm totally stuck.",
+  "cat": "idioms",
+  "note": "Lit. 'I'm stuck like a donkey in mud'.",
+  "formal": "مثل خر در گل گیر کرده‌ام"
+ },
+ {
+  "fa": "آب پاکی رو ریخت رو دستم",
+  "en": "He/She gave me a flat no.",
+  "cat": "idioms",
+  "note": "Lit. 'poured clean water on my hands'. Ended all hope.",
+  "formal": "آب پاکی را روی دستم ریخت"
+ },
+ {
+  "fa": "یه تخته‌ش کمه",
+  "en": "He's/She's a bit nuts.",
+  "cat": "idioms",
+  "note": "Lit. 'he/she is missing a plank'.",
+  "formal": "یک تخته‌اش کم است"
+ },
+ {
+  "fa": "دستم بنده",
+  "en": "My hands are full. / I'm tied up.",
+  "cat": "idioms",
+  "note": "Lit. 'my hand is tied'.",
+  "formal": "دستم بند است"
+ },
+ {
+  "fa": "نگران نباش",
+  "en": "Don't worry.",
+  "cat": "support"
+ },
+ {
+  "fa": "درست می‌شه",
+  "en": "It'll work out.",
+  "cat": "support",
+  "formal": "درست می‌شود"
+ },
+ {
+  "fa": "از پسش برمیای",
+  "en": "You can handle it.",
+  "cat": "support",
+  "formal": "از پسش برمی‌آیی"
+ },
+ {
+  "fa": "تبریک می‌گم",
+  "en": "Congratulations!",
+  "cat": "support",
+  "formal": "تبریک می‌گویم"
+ },
+ {
+  "fa": "مواظب خودت باش",
+  "en": "Take care of yourself.",
+  "cat": "support"
+ },
+ {
+  "fa": "غصه نخور",
+  "en": "Don't be sad. / Don't fret.",
+  "cat": "support"
+ },
+ {
+  "fa": "خدا بیامرزه",
+  "en": "May he/she rest in peace.",
+  "cat": "support",
+  "note": "Said whenever a deceased person is mentioned.",
+  "formal": "خدا بیامرزدش"
+ },
+ {
+  "fa": "سرت سلامت باشه",
+  "en": "I'm sorry for your loss.",
+  "cat": "support",
+  "note": "Lit. 'may your head be healthy'. Standard condolence.",
+  "formal": "سرتان سلامت باشد"
+ },
+ {
+  "fa": "تسلیت می‌گم",
+  "en": "My condolences.",
+  "cat": "support",
+  "formal": "تسلیت می‌گویم"
+ },
+ {
+  "fa": "غم آخرت باشه",
+  "en": "May this be your last sorrow.",
+  "cat": "support",
+  "note": "Condolence to the bereaved.",
+  "formal": "غم آخرتان باشد"
+ },
+ {
+  "fa": "چشمت روشن",
+  "en": "Congratulations! (on a new arrival)",
+  "cat": "support",
+  "note": "Lit. 'may your eyes be bright'. For a new baby or someone's return."
+ },
+ {
+  "fa": "مبارک باشه",
+  "en": "Congrats! Enjoy it!",
+  "cat": "support",
+  "note": "For a new purchase, job, engagement, etc.",
+  "formal": "مبارک باشد"
+ },
+ {
+  "fa": "عیدت مبارک",
+  "en": "Happy holidays! / Happy Nowruz!",
+  "cat": "support",
+  "note": "Used for Nowruz and religious holidays."
+ },
+ {
+  "fa": "خدا بد نده",
+  "en": "I hope it's nothing serious.",
+  "cat": "support",
+  "note": "Lit. 'may God not give bad'. On hearing someone is ill or hurt.",
+  "formal": "خدا بد ندهد"
+ },
+ {
+  "fa": "بلا دوره",
+  "en": "Thank God you're OK.",
+  "cat": "support",
+  "note": "Lit. 'calamity is far'. After an accident or close call.",
+  "formal": "بلا دور است"
+ },
+ {
+  "fa": "ایشالا زود خوب می‌شی",
+  "en": "Hope you get better soon.",
+  "cat": "support",
+  "formal": "ان‌شاءالله زود خوب می‌شوی"
+ },
+ {
+  "fa": "ایشالا که خیره",
+  "en": "Hopefully it's for the best.",
+  "cat": "support",
+  "note": "Said about bad news or an uncertain outcome.",
+  "formal": "ان‌شاءالله که خیر است"
+ },
+ {
+  "fa": "خدا رو شکر",
+  "en": "Thank God.",
+  "cat": "support",
+  "formal": "خدا را شکر"
+ },
+ {
+  "fa": "اشکال نداره، پیش میاد",
+  "en": "It's fine, it happens.",
+  "cat": "support",
+  "formal": "اشکالی ندارد، پیش می‌آید"
+ },
+ {
+  "fa": "فدای سرت",
+  "en": "Don't worry about it.",
+  "cat": "support",
+  "note": "Lit. 'may it be sacrificed for your head'. When someone breaks or loses something."
+ },
+ {
+  "fa": "ولش کن",
+  "en": "Forget it. / Let it go.",
+  "cat": "support",
+  "formal": "رهایش کن"
+ },
+ {
+  "fa": "زیاد سخت نگیر",
+  "en": "Don't take it so hard. / Take it easy.",
+  "cat": "support"
+ },
+ {
+  "fa": "ارزششو نداره",
+  "en": "It's not worth it.",
+  "cat": "support",
+  "formal": "ارزشش را ندارد"
+ },
+ {
+  "fa": "آروم باش",
+  "en": "Calm down.",
+  "cat": "support",
+  "formal": "آرام باش"
+ },
+ {
+  "fa": "موفق باشی",
+  "en": "Good luck!",
+  "cat": "support",
+  "note": "For exams, interviews, new jobs."
+ },
+ {
+  "fa": "خوش بگذره",
+  "en": "Have fun!",
+  "cat": "support",
+  "formal": "خوش بگذرد"
+ },
+ {
+  "fa": "سفر بخیر",
+  "en": "Have a good trip!",
+  "cat": "support"
+ },
+ {
+  "fa": "بهت افتخار می‌کنم",
+  "en": "I'm proud of you.",
+  "cat": "support",
+  "formal": "به تو افتخار می‌کنم"
+ },
+ {
+  "fa": "خیلی بهت میاد",
+  "en": "It really suits you.",
+  "cat": "support",
+  "formal": "خیلی به تو می‌آید"
+ },
+ {
+  "fa": "ماشالا",
+  "en": "Wow, good for you!",
+  "cat": "support",
+  "note": "Praise that also wards off the evil eye.",
+  "formal": "ماشاءالله"
+ },
+ {
+  "fa": "زحمت کشیدی",
+  "en": "You shouldn't have. / Thanks for the trouble.",
+  "cat": "support",
+  "note": "Taarof thanks for a gift, meal, or effort."
+ },
+ {
+  "fa": "به سلامتی",
+  "en": "That's great! / Cheers!",
+  "cat": "support",
+  "note": "Lit. 'to health'. Reaction to good news; also a toast."
+ },
+ {
+  "fa": "حق داری",
+  "en": "You have every right to feel that way.",
+  "cat": "support",
+  "note": "Validating someone's feelings."
+ },
+ {
+  "fa": "می‌فهممت",
+  "en": "I get you. / I understand.",
+  "cat": "support"
+ },
+ {
+  "fa": "اتفاقیه که افتاده",
+  "en": "What's done is done.",
+  "cat": "support",
+  "formal": "اتفاقی است که افتاده"
+ },
+ {
+  "fa": "به نظرم بهتره باهاش حرف بزنی",
+  "en": "I think you should talk to him/her.",
+  "cat": "support",
+  "formal": "به نظرم بهتر است با او حرف بزنی"
+ },
+ {
+  "fa": "اگه جای تو بودم، قبول نمی‌کردم",
+  "en": "If I were you, I wouldn't accept.",
+  "cat": "support",
+  "formal": "اگر جای تو بودم، قبول نمی‌کردم"
+ },
+ {
+  "fa": "خودتو اذیت نکن",
+  "en": "Don't beat yourself up.",
+  "cat": "support",
+  "formal": "خودت را اذیت نکن"
+ },
+ {
+  "fa": "جای شکرش باقیه",
+  "en": "It could've been worse.",
+  "cat": "support",
+  "note": "Lit. 'there's still room to give thanks'.",
+  "formal": "جای شکرش باقی است"
+ },
+ {
+  "fa": "تجربه شد",
+  "en": "Chalk it up to experience.",
+  "cat": "support",
+  "note": "Lit. 'it became an experience'."
+ },
+ {
+  "fa": "حیف شد",
+  "en": "What a shame.",
+  "cat": "support"
+ },
+ {
+  "fa": "هر کاری داشتی بهم بگو",
+  "en": "Let me know if you need anything.",
+  "cat": "support",
+  "formal": "هر کاری داشتی به من بگو"
+ },
+ {
+  "fa": "لیاقتشو داری",
+  "en": "You deserve it.",
+  "cat": "support",
+  "formal": "لیاقتش را داری"
+ },
+ {
+  "fa": "چه خوشگل شدی!",
+  "en": "You look gorgeous!",
+  "cat": "support",
+  "formal": "چه زیبا شده‌ای!"
+ },
+ {
+  "fa": "خوش‌تیپ کردی!",
+  "en": "You look sharp!",
+  "cat": "support",
+  "note": "Said when someone's dressed up."
+ },
+ {
+  "fa": "دستپختت عالیه",
+  "en": "Your cooking is amazing.",
+  "cat": "support",
+  "formal": "دستپختت عالی است"
+ },
+ {
+  "fa": "ایشالا خوشبخت بشین",
+  "en": "Wishing you a happy life together.",
+  "cat": "support",
+  "note": "To newlyweds or an engaged couple.",
+  "formal": "ان‌شاءالله خوشبخت شوید"
+ },
+ {
+  "fa": "خدا حفظت کنه",
+  "en": "God bless you.",
+  "cat": "support",
+  "note": "Lit. 'may God protect you'. Often from elders.",
+  "formal": "خدا حفظت کند"
+ },
+ {
+  "fa": "پیر شی",
+  "en": "Bless you! / Thanks, dear.",
+  "cat": "support",
+  "note": "Lit. 'may you grow old'. Affectionate thanks, usually from older people.",
+  "formal": "پیر شوی"
+ },
+ {
+  "fa": "امیدوارم قبول شی",
+  "en": "I hope you pass.",
+  "cat": "support",
+  "note": "For exams, especially the university entrance exam (کنکور).",
+  "formal": "امیدوارم قبول شوی"
+ }
+]

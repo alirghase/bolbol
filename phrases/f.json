@@ -1,0 +1,580 @@
+[
+ {
+  "fa": "دلم می‌خواد یه روز برم شیراز.",
+  "en": "I'd love to go to Shiraz one day.",
+  "cat": "starters",
+  "note": "Pattern: دلم می‌خواد + subjunctive = I'd love to / I feel like…",
+  "formal": "دلم می‌خواهد روزی به شیراز بروم."
+ },
+ {
+  "fa": "باید یه فکری بکنیم.",
+  "en": "We need to figure something out.",
+  "cat": "starters",
+  "note": "Pattern: باید + subjunctive = must / need to."
+ },
+ {
+  "fa": "می‌خوام یه چیزی بهت بگم.",
+  "en": "I want to tell you something.",
+  "cat": "starters",
+  "note": "Pattern: می‌خوام + subjunctive = I want to…",
+  "formal": "می‌خواهم چیزی به تو بگویم."
+ },
+ {
+  "fa": "اگه وقت کنم، فردا بهت سر می‌زنم.",
+  "en": "If I get a chance, I'll drop by tomorrow.",
+  "cat": "starters",
+  "note": "Pattern: اگه وقت کنم + present = if I find the time…"
+ },
+ {
+  "fa": "تا حالا اصفهان رفتی؟",
+  "en": "Have you ever been to Isfahan?",
+  "cat": "starters",
+  "note": "Pattern: تا حالا + past = have you ever…?"
+ },
+ {
+  "fa": "یادم باشه فردا بهش زنگ بزنم.",
+  "en": "I must remember to call them tomorrow.",
+  "cat": "starters",
+  "note": "Pattern: یادم باشه + subjunctive = note to self / remind me to…"
+ },
+ {
+  "fa": "حوصله‌ی مهمونی رو ندارم.",
+  "en": "I'm not in the mood for a party.",
+  "cat": "starters",
+  "note": "Pattern: حوصله‌ی X رو ندارم = I can't be bothered with X."
+ },
+ {
+  "fa": "قرار بود ساعت شش بیاد.",
+  "en": "They were supposed to come at six.",
+  "cat": "starters",
+  "note": "Pattern: قرار بود + subjunctive = was supposed to…"
+ },
+ {
+  "fa": "داشتم می‌رفتم بیرون که زنگ زدی.",
+  "en": "I was just heading out when you called.",
+  "cat": "starters",
+  "note": "Pattern: داشتم + past continuous + که… = I was doing X when…"
+ },
+ {
+  "fa": "بهتره زودتر راه بیفتیم.",
+  "en": "We'd better set off earlier.",
+  "cat": "starters",
+  "note": "Pattern: بهتره + subjunctive = it's better to / we'd better…"
+ },
+ {
+  "fa": "لازم نیست چیزی بیاری.",
+  "en": "You don't need to bring anything.",
+  "cat": "starters",
+  "note": "Pattern: لازم نیست + subjunctive = there's no need to…"
+ },
+ {
+  "fa": "کاش زودتر گفته بودی.",
+  "en": "I wish you'd told me sooner.",
+  "cat": "starters",
+  "note": "Pattern: کاش + past perfect = I wish you had…"
+ },
+ {
+  "fa": "نمی‌دونم چی کار کنم.",
+  "en": "I don't know what to do.",
+  "cat": "starters",
+  "note": "Pattern: نمی‌دونم + question word + subjunctive = I don't know what/how to…",
+  "formal": "نمی‌دانم چه کار کنم."
+ },
+ {
+  "fa": "فکرشو نمی‌کردم این‌قدر شلوغ باشه.",
+  "en": "I didn't expect it to be this busy.",
+  "cat": "starters",
+  "note": "Pattern: فکرشو نمی‌کردم + subjunctive = I didn't expect…"
+ },
+ {
+  "fa": "شنیدم کارتو عوض کردی.",
+  "en": "I heard you changed jobs.",
+  "cat": "starters",
+  "note": "Pattern: شنیدم + clause = I heard that…"
+ },
+ {
+  "fa": "می‌دونستی علی ازدواج کرده؟",
+  "en": "Did you know Ali got married?",
+  "cat": "starters",
+  "note": "Pattern: می‌دونستی + clause? = did you know (that)…?"
+ },
+ {
+  "fa": "به نظرت میاد؟",
+  "en": "Do you think they'll come?",
+  "cat": "starters",
+  "note": "Pattern: به نظرت + clause? = do you think…?"
+ },
+ {
+  "fa": "چطوره بریم یه جای دیگه؟",
+  "en": "How about we go somewhere else?",
+  "cat": "starters",
+  "note": "Pattern: چطوره + subjunctive? = how about we…?"
+ },
+ {
+  "fa": "مطمئن نیستم بتونم بیام.",
+  "en": "I'm not sure I can make it.",
+  "cat": "starters",
+  "note": "Pattern: مطمئن نیستم + subjunctive = I'm not sure (that)…"
+ },
+ {
+  "fa": "ممکنه بارون بیاد.",
+  "en": "It might rain.",
+  "cat": "starters",
+  "note": "Pattern: ممکنه + subjunctive = might / may."
+ },
+ {
+  "fa": "هر وقت خواستی، بهم زنگ بزن.",
+  "en": "Call me whenever you like.",
+  "cat": "starters",
+  "note": "Pattern: هر وقت + past/subjunctive = whenever…"
+ },
+ {
+  "fa": "ترجیح می‌دم خونه بمونم.",
+  "en": "I'd rather stay home.",
+  "cat": "starters",
+  "note": "Pattern: ترجیح می‌دم + subjunctive = I'd rather…",
+  "formal": "ترجیح می‌دهم خانه بمانم."
+ },
+ {
+  "fa": "سعی می‌کنم زود برسم.",
+  "en": "I'll try to get there early.",
+  "cat": "starters",
+  "note": "Pattern: سعی می‌کنم + subjunctive = I'll try to…"
+ },
+ {
+  "fa": "نکنه یادت رفته؟",
+  "en": "Don't tell me you forgot!",
+  "cat": "starters",
+  "note": "Pattern: نکنه + verb = worried 'what if… / don't tell me…'"
+ },
+ {
+  "fa": "مگه تعطیل نیست؟",
+  "en": "Isn't it closed today?",
+  "cat": "starters",
+  "note": "Pattern: مگه + clause? = surprised 'isn't it…? / don't you…?'"
+ },
+ {
+  "fa": "حتماً باید اون فیلمو ببینی.",
+  "en": "You absolutely have to see that film.",
+  "cat": "starters",
+  "note": "Pattern: حتماً باید + subjunctive = you really must…"
+ },
+ {
+  "fa": "چرا یه کم استراحت نمی‌کنی؟",
+  "en": "Why don't you rest a bit?",
+  "cat": "starters",
+  "note": "Pattern: چرا + negative verb? = friendly suggestion 'why don't you…?'"
+ },
+ {
+  "fa": "تصمیم گرفتم برم باشگاه.",
+  "en": "I've decided to join a gym.",
+  "cat": "starters",
+  "note": "Pattern: تصمیم گرفتم + subjunctive = I've decided to…"
+ },
+ {
+  "fa": "کارم که تموم شد، میام.",
+  "en": "I'll come once I've finished work.",
+  "cat": "starters",
+  "note": "Pattern: X که + past, … = once/when X happens…"
+ },
+ {
+  "fa": "اگه زودتر می‌گفتی، میومدم.",
+  "en": "If you'd told me sooner, I'd have come.",
+  "cat": "starters",
+  "note": "Pattern: اگه + past continuous, past continuous = unreal past 'if…would have'."
+ },
+ {
+  "fa": "اگه بخوای، با هم می‌ریم.",
+  "en": "If you like, we can go together.",
+  "cat": "starters",
+  "note": "Pattern: اگه + subjunctive = if…"
+ },
+ {
+  "fa": "هنوز تصمیم نگرفتم.",
+  "en": "I haven't decided yet.",
+  "cat": "starters",
+  "note": "Pattern: هنوز + negative past = not yet."
+ },
+ {
+  "fa": "دیگه اون‌جا نمی‌رم.",
+  "en": "I don't go there any more.",
+  "cat": "starters",
+  "note": "Pattern: دیگه + negative verb = not any more."
+ },
+ {
+  "fa": "یه وقت دیر نکنی‌ها!",
+  "en": "Make sure you're not late!",
+  "cat": "starters",
+  "note": "Pattern: یه وقت + negative subjunctive = make sure you don't…"
+ },
+ {
+  "fa": "راستشو بخوای، خوشم نیومد.",
+  "en": "To be honest, I didn't like it.",
+  "cat": "starters",
+  "note": "Pattern: راستشو بخوای، … = to tell you the truth…"
+ },
+ {
+  "fa": "مهم اینه که سالمی.",
+  "en": "The main thing is you're OK.",
+  "cat": "starters",
+  "note": "Pattern: مهم اینه که… = the main thing is…"
+ },
+ {
+  "fa": "مشکل اینه که کسی جواب نمی‌ده.",
+  "en": "The problem is nobody's answering.",
+  "cat": "starters",
+  "note": "Pattern: مشکل اینه که… = the thing/problem is…"
+ },
+ {
+  "fa": "فقط می‌خواستم مطمئن شم.",
+  "en": "I just wanted to make sure.",
+  "cat": "starters",
+  "note": "Pattern: فقط می‌خواستم + subjunctive = I just wanted to…"
+ },
+ {
+  "fa": "حواست باشه کیفتو جا نذاری.",
+  "en": "Make sure you don't leave your bag behind.",
+  "cat": "starters",
+  "note": "Pattern: حواست باشه + subjunctive = be careful to / make sure…"
+ },
+ {
+  "fa": "یادته کجا پارک کردیم؟",
+  "en": "Do you remember where we parked?",
+  "cat": "starters",
+  "note": "Pattern: یادته + clause? = do you remember…?"
+ },
+ {
+  "fa": "فکر می‌کردم امروز جمعه‌ست.",
+  "en": "I thought today was Friday.",
+  "cat": "starters",
+  "note": "Pattern: فکر می‌کردم + clause = I (wrongly) thought…"
+ },
+ {
+  "fa": "بعید می‌دونم بیاد.",
+  "en": "I doubt they'll come.",
+  "cat": "starters",
+  "note": "Pattern: بعید می‌دونم + subjunctive = I doubt that…"
+ },
+ {
+  "fa": "می‌ترسم دیر برسیم.",
+  "en": "I'm worried we'll be late.",
+  "cat": "starters",
+  "note": "Pattern: می‌ترسم + subjunctive = I'm afraid that…"
+ },
+ {
+  "fa": "دیگه وقتشه بریم.",
+  "en": "It's about time we left.",
+  "cat": "starters",
+  "note": "Pattern: دیگه وقتشه + subjunctive = it's time to…"
+ },
+ {
+  "fa": "حالا که این‌جایی، ناهار بمون.",
+  "en": "Since you're here, stay for lunch.",
+  "cat": "starters",
+  "note": "Pattern: حالا که… = now that / since…"
+ },
+ {
+  "fa": "با اینکه خسته بودم، رفتم.",
+  "en": "Even though I was tired, I went.",
+  "cat": "starters",
+  "note": "Pattern: با اینکه… = even though…"
+ },
+ {
+  "fa": "به جای اینکه غر بزنی، یه کاری بکن.",
+  "en": "Instead of moaning, do something.",
+  "cat": "starters",
+  "note": "Pattern: به جای اینکه + subjunctive = instead of…"
+ },
+ {
+  "fa": "یه جوری بهش بگو که ناراحت نشه.",
+  "en": "Tell them in a way that won't upset them.",
+  "cat": "starters",
+  "note": "Pattern: یه جوری + verb + که… = in such a way that…"
+ },
+ {
+  "fa": "هر چی گفتم، گوش نداد.",
+  "en": "No matter what I said, they wouldn't listen.",
+  "cat": "starters",
+  "note": "Pattern: هر چی + verb = whatever / no matter what…"
+ },
+ {
+  "fa": "اون‌قدر خسته بودم که خوابم برد.",
+  "en": "I was so tired I fell asleep.",
+  "cat": "starters",
+  "note": "Pattern: اون‌قدر… که… = so… that…"
+ },
+ {
+  "fa": "هم خسته‌ام، هم گشنمه.",
+  "en": "I'm tired and hungry.",
+  "cat": "starters",
+  "note": "Pattern: هم… هم… = both… and…"
+ },
+ {
+  "fa": "یعنی می‌گی نریم؟",
+  "en": "So you're saying we shouldn't go?",
+  "cat": "starters",
+  "note": "Pattern: یعنی می‌گی + subjunctive? = so you're saying…?"
+ },
+ {
+  "fa": "کی گفته من ناراحتم؟",
+  "en": "Who said I'm upset?",
+  "cat": "starters",
+  "note": "Pattern: کی گفته + clause? = who says…? (rejecting a claim)"
+ },
+ {
+  "fa": "چه خوب شد که اومدی!",
+  "en": "I'm so glad you came!",
+  "cat": "starters",
+  "note": "Pattern: چه خوب شد که… = how nice that…"
+ },
+ {
+  "fa": "تازه از سر کار اومدم.",
+  "en": "I've just got back from work.",
+  "cat": "starters",
+  "note": "Pattern: تازه + past = have just…"
+ },
+ {
+  "fa": "نزدیک بود بیفتم.",
+  "en": "I nearly fell.",
+  "cat": "starters",
+  "note": "Pattern: نزدیک بود + subjunctive = nearly / almost…"
+ },
+ {
+  "fa": "از وقتی اومدم، یه‌سره بارون میاد.",
+  "en": "It's rained nonstop since I got here.",
+  "cat": "starters",
+  "note": "Pattern: از وقتی + past, … = ever since…"
+ },
+ {
+  "fa": "قبلاً این‌جا یه نونوایی بود.",
+  "en": "There used to be a bakery here.",
+  "cat": "starters",
+  "note": "Pattern: قبلاً + past = used to / before…"
+ },
+ {
+  "fa": "سه ساله این‌جا کار می‌کنم.",
+  "en": "I've been working here for three years.",
+  "cat": "starters",
+  "note": "Pattern: [time] + ـه + present = have been doing for [time]."
+ },
+ {
+  "fa": "هر چی زودتر، بهتر.",
+  "en": "The sooner, the better.",
+  "cat": "starters",
+  "note": "Pattern: هر چی + comparative، + comparative = the more…, the more…"
+ },
+ {
+  "fa": "دارم فارسیمو قوی‌تر می‌کنم.",
+  "en": "I'm working on improving my Persian.",
+  "cat": "aboutme",
+  "formal": "دارم فارسی‌ام را قوی‌تر می‌کنم."
+ },
+ {
+  "fa": "این کلمه یعنی چی؟",
+  "en": "What does this word mean?",
+  "cat": "aboutme",
+  "formal": "این کلمه یعنی چه؟"
+ },
+ {
+  "fa": "اینو به فارسی چطوری می‌گن؟",
+  "en": "How do you say this in Persian?",
+  "cat": "aboutme",
+  "formal": "این را به فارسی چگونه می‌گویند؟"
+ },
+ {
+  "fa": "تو انگلیس زندگی می‌کنم.",
+  "en": "I live in the UK.",
+  "cat": "aboutme",
+  "note": "Colloquially «انگلیس» is used for the whole UK.",
+  "formal": "در انگلستان زندگی می‌کنم."
+ },
+ {
+  "fa": "همه‌شو نفهمیدم.",
+  "en": "I didn't catch all of it.",
+  "cat": "aboutme",
+  "formal": "همه‌اش را نفهمیدم."
+ },
+ {
+  "fa": "ببخشید، فارسیم دست‌وپاشکسته‌ست.",
+  "en": "Sorry, my Persian is a bit broken.",
+  "cat": "aboutme",
+  "note": "Self-deprecating; people will usually say it's fine."
+ },
+ {
+  "fa": "درست گفتم؟",
+  "en": "Did I say that right?",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "اگه اشتباه گفتم، درستش کن.",
+  "en": "If I say something wrong, correct me.",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "با من فارسی حرف بزن، می‌خوام تمرین کنم.",
+  "en": "Speak Persian with me, I want to practise.",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "به این چی می‌گن؟",
+  "en": "What do you call this?",
+  "cat": "aboutme",
+  "note": "Point at the thing. Literally 'what do they say to this?'"
+ },
+ {
+  "fa": "می‌فهمم، ولی حرف زدن برام سخته.",
+  "en": "I understand, but speaking is hard for me.",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "کلمه‌شو یادم نمیاد.",
+  "en": "I can't think of the word.",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "فرقشون چیه؟",
+  "en": "What's the difference between them?",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "یه مثال بزن.",
+  "en": "Give me an example.",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "اینو کتابی گفتم؟",
+  "en": "Did I say that too formally?",
+  "cat": "aboutme",
+  "note": "کتابی = bookish/written style, as opposed to spoken."
+ },
+ {
+  "fa": "خودمونی‌ترش چی می‌شه؟",
+  "en": "What's the more casual way to say it?",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "لهجه‌م خیلی بده؟",
+  "en": "Is my accent really bad?",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "این اصطلاحو تا حالا نشنیده بودم.",
+  "en": "I'd never heard that expression before.",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "کدوم درست‌تره؟",
+  "en": "Which one is more correct?",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "این کلمه بی‌ادبیه؟",
+  "en": "Is this a rude word?",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "اینو چطوری می‌نویسن؟",
+  "en": "How do you spell this?",
+  "cat": "aboutme",
+  "note": "Literally 'how do they write this?'"
+ },
+ {
+  "fa": "می‌خوام بتونم راحت حرف بزنم.",
+  "en": "I want to be able to speak comfortably.",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "بعضی کلمه‌ها رو قاطی می‌کنم.",
+  "en": "I mix up some words.",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "ممنون که این‌قدر صبوری.",
+  "en": "Thanks for being so patient.",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "تو انگلیس بزرگ شدم.",
+  "en": "I grew up in the UK.",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "اولین باره میام ایران.",
+  "en": "It's my first time in Iran.",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "برای دو هفته اومدم.",
+  "en": "I'm here for two weeks.",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "اومدم فامیلامو ببینم.",
+  "en": "I've come to see my relatives.",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "دلم برای غذای ایرانی تنگ می‌شه.",
+  "en": "I miss Iranian food.",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "تو یه شرکت کار می‌کنم.",
+  "en": "I work for a company.",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "انگلیسی بلدی؟",
+  "en": "Do you speak English?",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "بچه‌ی کجایی؟",
+  "en": "Where are you from originally?",
+  "cat": "aboutme",
+  "note": "Very common way to ask someone's hometown."
+ },
+ {
+  "fa": "کجای تهران می‌شینی؟",
+  "en": "Which part of Tehran do you live in?",
+  "cat": "aboutme",
+  "note": "نشستن = colloquial 'to live (somewhere)'."
+ },
+ {
+  "fa": "خواهر برادر داری؟",
+  "en": "Do you have any brothers or sisters?",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "خونواده‌ت ایرانن؟",
+  "en": "Is your family in Iran?",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "با کی زندگی می‌کنی؟",
+  "en": "Who do you live with?",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "از کارت راضی هستی؟",
+  "en": "Do you like your job?",
+  "cat": "aboutme",
+  "note": "Literally 'are you satisfied with your work?'"
+ },
+ {
+  "fa": "چی خوندی؟",
+  "en": "What did you study?",
+  "cat": "aboutme",
+  "note": "Asks about someone's degree/field."
+ },
+ {
+  "fa": "تو وقت آزادت چی کار می‌کنی؟",
+  "en": "What do you do in your free time?",
+  "cat": "aboutme"
+ },
+ {
+  "fa": "این‌جا معمولاً چی می‌گن؟",
+  "en": "What do people usually say here?",
+  "cat": "aboutme"
+ }
+]
