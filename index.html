@@ -831,7 +831,7 @@ function numHtml(anim){
   if(!ncur||!s.includes(ncur.kind))pickNum();const x=ncur;
   h+=`<div class="card${anim?' in':''}"><div class="meta"><span>${esc(NKINDS.find(k=>k[0]===x.kind)[1])}</span><span class="combo">${ngot} said</span></div>
   <div class="front" id="nfront"><div class="q" style="font-size:clamp(28px,9vw,40px)">${esc(x.cue)}</div>${x.sub?`<div class="hint">${esc(x.sub)}${x.sfa?` <span class="fa" lang="fa">${esc(x.sfa)}</span>`:''}</div>`:''}${nrev?'':'<div class="hint">Say it out loud in Persian, then tap to check.</div>'}</div>
-  ${nrev?`<div class="ans"><div class="fa big" lang="fa">${esc(x.fa)}</div>${x.note?`<div class="note">${esc(x.note)}</div>`:''}<div class="tools">${sayBtn(x.fa)}</div></div>`:''}</div>
+  ${nrev?`<div class="ans"><div class="fa big" lang="fa">${esc(x.fa)}</div>${x.note?`<div class="note">${esc(x.note).replace(/«([^»]*)»/g,'<span class="fa" lang="fa">«$1»</span>')}</div>`:''}<div class="tools">${sayBtn(x.fa)}</div></div>`:''}</div>
   <div class="act">${nrev?'<div class="grades" style="grid-template-columns:repeat(2,minmax(0,1fr))"><button class="g0" data-nok="0">Missed<small>comes back soon</small></button><button class="g2" data-nok="1">Got it<small>+1</small></button></div>':'<button class="show" id="nShow">Show answer</button>'}</div>`;
   return h;
 }
