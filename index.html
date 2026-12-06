@@ -118,8 +118,8 @@ select{max-width:46vw}
 .set label{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .set input[type=checkbox]{width:24px;height:24px;accent-color:var(--tq)}
 .danger{color:var(--red);border-color:var(--red)}
-nav{flex:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);background:var(--bg);padding-bottom:env(safe-area-inset-bottom,0px)}
-nav a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0 6px;min-height:56px;color:var(--mut);text-decoration:none;font-size:13px;font-weight:500}
+nav{flex:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--line);background:var(--bg);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0 6px;min-height:56px;color:var(--mut);text-decoration:none;font-size:12px;font-weight:500}
 nav a svg{width:24px;height:24px}
 nav a.on{color:var(--tq);font-weight:700}
 .dlg{position:fixed;inset:0;background:rgb(0 0 0/.45);display:none;align-items:flex-end;justify-content:center;z-index:9;padding:16px}
@@ -131,6 +131,59 @@ nav a.on{color:var(--tq);font-weight:700}
 .toast.on{opacity:1}
 @media(prefers-reduced-motion:no-preference){.card.in{animation:rise .22s ease-out}@keyframes rise{from{transform:translateY(8px);opacity:.4}to{transform:none;opacity:1}}}
 @media(max-width:430px){.figs{gap:10px}.figs b{font-size:18px}.figs small{font-size:12px}.logo b{font-size:28px}.logo span{display:none}.bar{grid-template-columns:7.5em minmax(0,1fr) 3.2em}}
+/* talk */
+.h2{font-size:24px;line-height:1.1;margin:4px 0 6px;letter-spacing:-.01em}
+.sub{color:var(--mut);margin:0 0 14px;font-size:15px}
+.partner{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;background:color-mix(in srgb,var(--co) 10%,var(--bg));border:1px solid color-mix(in srgb,var(--co) 30%,transparent);border-radius:18px;padding:14px;margin-bottom:16px}
+.partner .av{width:48px;height:48px;border-radius:50%;background:var(--co);color:#fff;display:grid;place-items:center;font:400 24px/1 Lalezar,Vazirmatn,sans-serif}
+.partner p{margin:0;font-size:14px;color:var(--mut)}
+.partner b{display:block;font-size:16px}
+.partner .row2{grid-column:1/-1;justify-content:flex-start}
+.dl{display:grid;gap:10px}
+.dl button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;text-align:start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;min-height:64px}
+.dl b{font-size:16px}.dl small{grid-column:1;color:var(--mut);font-size:14px}
+.dl .st{grid-row:1/3;grid-column:2;align-self:center;font-size:13px;font-weight:700;border-radius:99px;padding:2px 10px;background:var(--soft);color:var(--tq);white-space:nowrap}
+.dl .st.new{background:var(--sf);color:#2b1d00}
+.chat{display:grid;gap:8px;margin:10px 0}
+.bub{max-width:86%;padding:8px 12px;border-radius:16px;line-height:1.5}
+.bub.th{justify-self:start;background:var(--soft);border-end-start-radius:4px}
+.bub.me{justify-self:end;background:color-mix(in srgb,var(--tq) 16%,var(--bg));border-end-end-radius:4px}
+.bub .fa{display:block;font-size:19px;font-weight:600}
+.bub small{display:block;color:var(--mut);font-size:13px}
+.bub .who{font-size:12px;color:var(--mut);font-weight:700}
+.turn{background:var(--card);border:2px dashed var(--tq);border-radius:16px;padding:12px 14px;justify-self:end;max-width:92%}
+.turn .q{font-size:19px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.lnk{background:none;border:0;color:var(--tq);font-weight:700;min-height:44px;padding:0;font-size:15px}
+.kp{list-style:none;padding:0;margin:10px 0 0;text-align:start;border-top:1px solid var(--line)}
+.kp li{padding:8px 0;border-bottom:1px solid var(--line);display:grid}
+.kp .fa{font-size:18px;font-weight:600;text-align:right}
+/* verbs */
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.chip{min-height:38px;padding:0 12px;border-radius:99px;border:1px solid var(--line);background:var(--bg);font-size:14px;font-weight:600}
+.chip.on{background:var(--tq);border-color:var(--tq);color:light-dark(#fff,#062022)}
+.cue{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0}
+.cue span{background:var(--soft);border-radius:10px;padding:4px 10px;font-size:15px;font-weight:600}
+.cue .fa{font-size:20px}
+.vt{width:100%;border-collapse:collapse;font-size:15px}
+.vt th,.vt td{padding:6px 6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.vt th{color:var(--mut);font-weight:600;font-size:13px;width:3.2em}
+.vt td.hi{background:color-mix(in srgb,var(--sf) 30%,transparent);font-weight:700;border-radius:6px}
+.ex{color:var(--mut);font-size:15px}.ex .fa{color:var(--ink);font-size:17px;display:block}
+/* journal */
+.jr{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;display:grid;gap:10px}
+.jr .fa.p{font-size:22px;font-weight:700}
+.jr textarea{width:100%;min-height:110px;border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:10px 12px;font:17px/1.6 Vazirmatn,system-ui,sans-serif;direction:rtl;resize:vertical}
+.jl{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:10px}
+.jl li{border-top:1px solid var(--line);padding-top:10px;display:grid;gap:4px}
+.jl .fa{font-size:17px}
+.fix{background:color-mix(in srgb,var(--tq) 12%,var(--bg));border-radius:10px;padding:6px 10px}
+.prompt{background:color-mix(in srgb,var(--co) 10%,var(--bg));border-radius:16px;padding:12px 14px;margin:18px 0 0;text-align:start;display:grid;gap:4px}
+.prompt .fa{font-size:21px;font-weight:700}
+.prompt small.fa{font-size:15px;font-weight:400;color:var(--mut)}
+a.btn{display:inline-flex;align-items:center;text-decoration:none}
+.bub .tools{margin-top:2px;gap:4px}.bub .ib{min-height:36px;padding:0 8px;font-size:14px}
+.turn .fa.big{display:block;font-size:24px;font-weight:700;margin-top:4px}.turn .tools{margin-top:6px}
 </style>
 </head>
 <body>
@@ -144,6 +197,8 @@ nav a.on{color:var(--tq);font-weight:700}
 <main id="main">
   <div class="wrap">
     <section class="view on" id="v-review"><div id="news"></div><div class="modes"><button id="mStudy" class="on">Daily study</button><button id="mSprint">60-second sprint</button></div><div id="study"><p class="msg">Loading your phrases…</p></div></section>
+    <section class="view" id="v-talk"><div id="talk"><p class="msg">Loading conversations…</p></div></section>
+    <section class="view" id="v-verbs"><div id="verbs"><p class="msg">Loading verbs…</p></div></section>
     <section class="view" id="v-browse">
       <div class="filters"><input type="search" id="q" placeholder="Search phrases" autocomplete="off"><select id="cat" aria-label="Filter"></select></div>
       <p class="count" id="cnt"></p>
@@ -151,6 +206,7 @@ nav a.on{color:var(--tq);font-weight:700}
       <button class="btn more" id="moreBtn" hidden>Show more</button>
     </section>
     <section class="view" id="v-stats">
+      <div id="journal"></div>
       <div class="stats" id="stats"></div>
       <div class="sec"><h2>Your tile wall</h2><div class="mosaic" id="mosaic" aria-label="One tile per phrase, coloured by how well you know it"></div>
         <div class="legend"><span><i class="dot" style="background:var(--t0)"></i>Not started</span><span><i class="dot d1"></i>Learning</span><span><i class="dot d2"></i>Getting there</span><span><i class="dot d3"></i>Known</span><span><i class="dot d4"></i>Mastered</span></div></div>
@@ -169,6 +225,8 @@ nav a.on{color:var(--tq);font-weight:700}
 </main>
 <nav>
   <a href="#review" data-v="review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="14" height="15" rx="2"/><path d="M7 2h12a2 2 0 0 1 2 2v13"/></svg>Study</a>
+  <a href="#talk" data-v="talk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5h11a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M17 9h3a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-1v3l-4-3h-3"/></svg>Talk</a>
+  <a href="#verbs" data-v="verbs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h10M4 12h16M4 17h7"/><circle cx="18" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></svg>Verbs</a>
   <a href="#browse" data-v="browse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Phrases</a>
   <a href="#stats" data-v="stats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1" fill="currentColor"/></svg>Progress</a>
 </nav>
@@ -182,11 +240,11 @@ const dayNum=(d=new Date())=>Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.
 const dayStr=n=>new Date(n*864e5).toISOString().slice(0,10);
 const parseDay=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(s||'');return m?Math.floor(Date.UTC(+m[1],m[2]-1,+m[3])/864e5):0};
 const INT=[0,1,3,7,16,35,90,180];
-const CATS={starters:'Sentence starters',aboutme:'About me',stories:'Telling stories',followups:'Follow-up questions',banter:'Banter & humour',reactions:'Reactions',glue:'Conversation glue',smalltalk:'Small talk',opinions:'Opinions',plans:'Plans & invites',requests:'Requests',taarof:'Taarof & politeness',food:'Food & eating',shopping:'Shopping',transport:'Getting around',time:'Time & plans',feelings:'Feelings',family:'Family & friends',work:'Work & study',phone:'Phone & texting',health:'Health',home:'Home & routine',problems:'Problems & sorry',idioms:'Idioms',support:'Support & wishes'};
+const CATS={starters:'Sentence starters',aboutme:'About me',stories:'Telling stories',followups:'Follow-up questions',banter:'Banter & humour',reactions:'Reactions',glue:'Conversation glue',smalltalk:'Small talk',opinions:'Opinions',plans:'Plans & invites',requests:'Requests',taarof:'Taarof & politeness',food:'Food & eating',shopping:'Shopping',transport:'Getting around',time:'Time & plans',feelings:'Feelings',family:'Family & friends',work:'Work & study',phone:'Phone & texting',health:'Health',home:'Home & routine',problems:'Problems & sorry',idioms:'Idioms',support:'Support & wishes',mine:'My corrections'};
 const catName=c=>CATS[c]||(c?c[0].toUpperCase()+c.slice(1):'Other');
 const KEY='p1000-progress';
 let P=[],byId=new Map(),latest=null;
-let S={cards:{},settings:{newPerDay:20,dir:'en-fa',auto:true,goal:30},best:0,days:{},intro:{}};
+let S={cards:{},settings:{newPerDay:20,dir:'en-fa',auto:true,goal:30},best:0,days:{},intro:{},dlg:{},verbs:{}};
 let db=null,uid=null,tts=null,faVoice=null,canWrite=false;
 let queue=[],cur=null,revealed=false,extraNew=0,practice=false,today=dayNum(),combo=0,sprint=null;
 
@@ -286,7 +344,7 @@ function renderStudy(anim){
   if(sprint)return renderSprint(anim);
   if(!cur){
     const left=P.filter(p=>!S.cards[p.id]).length,n=S.days[dayStr(dayNum())]||0,goal=S.settings.goal||30;
-    el.innerHTML=`<div class="done"><div class="cele">${'<i></i>'.repeat(Math.min(n,60))}</div><h2>${practice?'Practice round done':n>=goal?'Goal reached. Great work!':'Today’s reviews are done'}</h2><p>${n} cards today${n<goal?', '+(goal-n)+' more to reach your goal':''}. ${left?'Keep going with new phrases, or do a sprint to speed up your speaking.':''}</p><div class="row2">${left?'<button class="btn solid" id="moreNew">Learn 10 more</button>':''}<button class="btn" id="sprintGo">60-second sprint</button><button class="btn" id="prac">Practise 20</button></div></div>`;
+    el.innerHTML=`<div class="done"><div class="cele">${'<i></i>'.repeat(Math.min(n,60))}</div><h2>${practice?'Practice round done':n>=goal?'Goal reached. Great work!':'Today’s reviews are done'}</h2><p>${n} cards today${n<goal?', '+(goal-n)+' more to reach your goal':''}. ${left?'Keep going with new phrases, or do a sprint to speed up your speaking.':''}</p><div class="row2">${left?'<button class="btn solid" id="moreNew">Learn 10 more</button>':''}<button class="btn" id="sprintGo">60-second sprint</button><button class="btn" id="prac">Practise 20</button></div>${promptCard()}</div>`;
     return;
   }
   const p=cur,c=S.cards[p.id],d=dirOf(p),fe=d==='en-fa';
@@ -334,7 +392,7 @@ function renderStats(){
   $('#autoRow').hidden=!canSpeak();
 }
 
-function renderAll(){renderFigs();renderNews();renderStudy();fillCats();if(view==='browse')renderBrowse();if(view==='stats')renderStats()}
+function renderAll(){renderFigs();renderNews();renderStudy();fillCats();if(view==='browse')renderBrowse();if(view==='stats'){renderStats();renderJournal()}if(view==='talk'&&!play)renderTalk();if(view==='verbs')renderVerbs()}
 
 /* sprint */
 function setMode(m){$('#mStudy').classList.toggle('on',m==='study');$('#mSprint').classList.toggle('on',m==='sprint')}
@@ -372,11 +430,11 @@ function sprintAnswer(ok){
 /* routing */
 let view='review';
 function route(){
-  const h=location.hash.slice(1);view=['review','browse','stats'].includes(h)?h:'review';
+  const h=location.hash.slice(1);view=['review','talk','verbs','browse','stats'].includes(h)?h:'review';
   document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+view));
   document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===view));
   $('#main').scrollTop=0;
-  if(view==='browse')renderBrowse();if(view==='stats')renderStats();
+  if(view==='browse')renderBrowse();if(view==='stats'){renderStats();renderJournal()}if(view==='talk')renderTalk();if(view==='verbs')renderVerbs();
 }
 addEventListener('hashchange',route);
 
@@ -405,7 +463,7 @@ document.addEventListener('click',e=>{
   if(b.id==='prac'){stopSprint();const pool=P.filter(p=>S.cards[p.id]).sort(()=>Math.random()-.5).slice(0,20);if(!pool.length){toast('Learn a few phrases first.');return}queue=pool;cur=queue.shift();practice=true;revealed=false;renderStudy(true);return}
   if(b.dataset.open){const li=b.parentElement,ex=li.querySelector('.bd');if(ex){ex.remove();return}const p=byId.get(b.dataset.open);if(!p)return;const d=document.createElement('div');d.className='bd';d.innerHTML=`<div class="formal">${esc(catName(p.cat))}${S.cards[p.id]?' · next review '+esc(fmtDue(S.cards[p.id][1])):''}</div>`+extraHtml(p)+toolsHtml(p);li.appendChild(d);return}
   if(b.id==='moreBtn'){shown+=50;renderBrowse();return}
-  if(b.id==='reset'){if(b.dataset.sure){S={cards:{},settings:S.settings,days:{},intro:{},best:0};save();buildQueue();renderAll();renderStats();toast('Progress reset.');delete b.dataset.sure;b.textContent='Reset progress'}else{b.dataset.sure=1;b.textContent='Tap again to confirm';setTimeout(()=>{delete b.dataset.sure;b.textContent='Reset progress'},4000)}}
+  if(b.id==='reset'){if(b.dataset.sure){S={cards:{},settings:S.settings,days:{},intro:{},best:0,dlg:{},verbs:{},vset:S.vset};vback=[];vcur=null;save();buildQueue();renderAll();renderStats();toast('Progress reset.');delete b.dataset.sure;b.textContent='Reset progress'}else{b.dataset.sure=1;b.textContent='Tap again to confirm';setTimeout(()=>{delete b.dataset.sure;b.textContent='Reset progress'},4000)}}
 });
 const fmtDue=d=>{const n=d-dayNum();return n<=0?'today':n===1?'tomorrow':'in '+fmtGap(n)};
 let qT;$('#q').addEventListener('input',()=>{clearTimeout(qT);qT=setTimeout(()=>renderBrowse(true),150)});
@@ -421,11 +479,200 @@ document.addEventListener('keydown',e=>{
   else if(revealed&&'1234'.includes(e.key)&&e.key.length===1)grade(+e.key-1);
 });
 
+/* ---------- talk: role-play dialogues ---------- */
+let DLG=[],dlgBase=[],dlgFile=[],dlgDb=[],VERBS=[],PROMPTS=[],play=null,saraText='',perDocs=[],jEntries=[],jOk=false,jDraft='';
+const getJSON=async u=>{try{const r=await fetch(u,{cache:'no-cache'});return r.ok?await r.json():null}catch(e){return null}};
+const dlgList=d=>Array.isArray(d)?d:d&&Array.isArray(d.dialogues)?d.dialogues:[];
+const okDlg=d=>d&&d.id&&d.title&&Array.isArray(d.lines)&&d.lines.length>1&&d.lines.every(l=>l&&(l.who==='them'||l.who==='you')&&l.fa&&l.en);
+const sayBtn=(t,label)=>canSpeak()?`<button class="ib" data-tts="${esc(t)}" aria-label="Play Persian">${SPK}${label||'Listen'}</button>`:'';
+function rebuildDlg(){
+  const wk=[...dlgFile,...dlgDb].filter(d=>d&&Array.isArray(d.dialogues)).sort((a,b)=>(+b.batch||0)-(+a.batch||0));
+  const seen=new Set();DLG=[];
+  for(const d of [...wk.flatMap(w=>w.dialogues),...dlgBase]){if(!okDlg(d)||seen.has(String(d.id)))continue;seen.add(String(d.id));DLG.push(d)}
+}
+function renderTalk(){
+  const el=$('#talk');
+  if(play)return renderPlay(true);
+  const dn=S.dlg||{},st=d=>dn[d.id]?`<span class="st">Done ×${dn[d.id]}</span>`:'<span class="st new">New</span>';
+  el.innerHTML=`<h2 class="h2">Talk</h2><p class="sub">Role-play real conversations. Say your lines out loud, then check.</p>
+  <div class="partner"><div class="av" lang="fa">س</div><div><b>Chat with Sara</b><p>A free speaking partner in the Claude app. She talks with you in Tehrani Persian and corrects you gently.</p></div>
+  <div class="row2"><button class="btn solid" id="copySara">Copy instructions</button><a class="btn" href="https://github.com/alirghase/persian-1000/blob/main/partner/README.md" target="_blank" rel="noopener">How to set up</a></div>
+  <textarea id="saraBox" class="fa" readonly hidden style="grid-column:1/-1;min-height:140px;border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:10px;font-size:14px;direction:ltr;text-align:left">${esc(saraText)}</textarea></div>
+  ${DLG.length?`<div class="dl">${DLG.map(d=>`<button data-dlg="${esc(d.id)}"><b>${esc(d.title)}</b><small>${esc(d.scene||'')}</small>${st(d)}</button>`).join('')}</div>`:'<p class="msg">Loading conversations…</p>'}`;
+}
+function startDlg(id,swap){const d=DLG.find(x=>String(x.id)===String(id));if(!d)return;play={d,swap:!!swap,i:0,rev:false,en:{},spoke:-1};renderPlay(true);$('#main').scrollTop=0}
+function renderPlay(scroll){
+  const {d,i}=play,L=d.lines,me=play.swap?'them':'you',el=$('#talk'),cast=d.cast||{};
+  const name=w=>w===me?'You':w==='them'?(cast.them||'Them'):'Partner';
+  const cur1=L[i],mineNow=cur1&&cur1.who===me;
+  const bub=k=>{const l=L[k],mine=l.who===me,en=mine||play.en[k];
+    return`<div class="bub ${mine?'me':'th'}"><span class="who">${esc(name(l.who))}</span><span class="fa" lang="fa">${esc(l.fa)}</span>${en?`<small>${esc(l.en)}</small>`:''}${en&&l.note?`<small>${esc(l.note)}</small>`:''}<div class="tools">${sayBtn(l.fa)}${mine?'':`<button class="ib q2" data-en="${k}">${play.en[k]?'Hide English':'English'}</button>`}</div></div>`};
+  let h=`<div class="top"><button class="lnk" id="dlgBack">← All conversations</button><button class="lnk" id="dlgSwap">⇄ Swap roles</button></div><h2 class="h2">${esc(d.title)}</h2><p class="sub">${esc(d.scene||'')}${play.swap?' · You’re playing the other side.':''}</p><div class="chat">`;
+  const shown=Math.min(L.length,cur1&&!mineNow?i+1:i);
+  for(let k=0;k<shown;k++)h+=bub(k);
+  if(mineNow)h+=`<div class="turn" id="dlgTurn"><span class="who">Your turn</span><div class="q">${esc(cur1.en)}</div>${play.rev?`<span class="fa big" lang="fa">${esc(cur1.fa)}</span>${cur1.note?`<small class="hint">${esc(cur1.note)}</small>`:''}<div class="say">Now say it again, copying it.</div><div class="tools">${sayBtn(cur1.fa)}</div>`:'<div class="hint">Say it in Persian, then tap to check.</div>'}</div>`;
+  h+='</div>';
+  if(i>=L.length){
+    const n=(S.dlg||{})[d.id]||0,kp=(d.phrases||[]).map(id=>byId.get(String(id))).filter(Boolean).slice(0,12);
+    h+=`<div class="done" style="padding:14px 0 6px"><h2>Conversation done!</h2><p>Practised ${n} time${n===1?'':'s'}. Swap roles, or run it again a bit faster.</p><div class="row2"><button class="btn solid" id="dlgAgain">Practise again</button><button class="btn" id="dlgSwap2">Swap roles</button></div>${kp.length?`<ul class="kp"><li><b>Key phrases</b></li>${kp.map(p=>`<li><span class="fa" lang="fa">${esc(p.fa)}</span><span>${esc(p.en)}</span></li>`).join('')}</ul>`:''}</div>`;
+  }else{
+    const nx=L[i+1],last=i===L.length-1;
+    h+=`<div class="act">${mineNow&&!play.rev?'<button class="show" id="dlgRev">Show answer</button>':`<button class="show" id="dlgNext">${last?'Finish':!mineNow&&nx&&nx.who===me?'Your turn':'Next'}</button>`}</div>`;
+  }
+  el.innerHTML=h;
+  if(scroll!==false){const m=$('#main'),dn=el.querySelector('.done');if(dn)dn.scrollIntoView({block:'start'});else m.scrollTop=m.scrollHeight}
+  if(cur1&&!mineNow&&play.spoke!==i&&S.settings.auto&&canSpeak()){play.spoke=i;speak(cur1.fa)}
+}
+function dlgReveal(){
+  if(!play||play.rev)return;const l=play.d.lines[play.i];if(!l||l.who!==(play.swap?'them':'you'))return;
+  play.rev=true;const k=dayStr(dayNum());S.days[k]=(S.days[k]||0)+1;save();renderFigs();
+  renderPlay(true);if(S.settings.auto&&canSpeak())speak(l.fa);
+}
+function dlgNext(){
+  if(!play)return;play.i++;play.rev=false;
+  if(play.i>=play.d.lines.length){S.dlg=S.dlg||{};S.dlg[play.d.id]=(S.dlg[play.d.id]||0)+1;save()}
+  renderPlay(true);
+}
+async function copySara(){
+  if(!saraText){toast('Still loading. Try again in a moment.');return}
+  try{await navigator.clipboard.writeText(saraText);toast('Copied. Paste it into a Claude Project’s instructions.')}
+  catch(e){const b=$('#saraBox');if(b){b.hidden=false;b.focus();b.select()}toast('Select all the text below and copy it.')}
+}
+
+/* ---------- verbs ---------- */
+const TENSES=[['present','Present'],['past','Past'],['prog','Was doing'],['subj','Subjunctive'],['neg','Negative'],['imp','Command']];
+const PERS=['من','تو','او','ما','شما','اونا'],PEN=['I','you','he / she','we','you (plural)','they'];
+let vOpen=false,vmode='drill',vcur=null,vrev=false,vgot=0,vback=[],vSel=0;
+const okVerb=v=>v&&v.id&&v.inf&&v.en&&v.forms&&typeof v.forms==='object';
+function vset(){if(!S.vset||!Array.isArray(S.vset.t)||!S.vset.t.length)S.vset={t:['present','past','prog'],n:20};return S.vset}
+function vItems(){
+  const s=vset(),out=[];
+  for(const v of VERBS.slice(0,s.n))for(const tn of s.t){const f=v.forms[tn];if(Array.isArray(f))f.forEach((x,p)=>{if(x)out.push({v,tn,p,k:v.id+'|'+tn+'|'+p})})}
+  return out;
+}
+function pickVerb(){
+  vrev=false;S.verbs=S.verbs||{};
+  for(const b of vback)b[1]--;const bi=vback.findIndex(b=>b[1]<=0);if(bi>=0){vcur=vback.splice(bi,1)[0][0];return}
+  const t=dayNum(),all=vItems();if(!all.length){vcur=null;return}
+  const due=all.filter(x=>{const c=S.verbs[x.k];return c&&c[1]<=t}),fresh=all.filter(x=>!S.verbs[x.k]);
+  let src=due.length&&(Math.random()<.6||!fresh.length)?due:fresh.length?fresh:all;
+  if(src.length>1&&vcur)src=src.filter(x=>x.k!==vcur.k);
+  vcur=src[Math.floor(Math.random()*src.length)];
+}
+function vtable(v,tn,hi){
+  const f=v.forms[tn];if(!Array.isArray(f))return'';
+  const td=i=>`<td${hi===i?' class="hi"':''}>${esc(f[i]||'')}</td>`;
+  if(tn==='imp')return`<table class="vt fa" dir="rtl" lang="fa"><tr><th>تو</th>${td(0)}<th>شما</th>${td(1)}</tr></table>`;
+  let r='';for(let i=0;i<3;i++)r+=`<tr><th>${PERS[i]}</th>${td(i)}<th>${PERS[i+3]}</th>${td(i+3)}</tr>`;
+  return`<table class="vt fa" dir="rtl" lang="fa">${r}</table>`;
+}
+function renderVerbs(anim){
+  const el=$('#verbs');
+  if(!VERBS.length){el.innerHTML='<p class="msg">Loading verbs…</p>';return}
+  const s=vset();
+  let h=`<h2 class="h2">Verbs</h2>${vOpen||vmode==='tables'?'':'<p class="sub">Say the right form out loud, then check.</p>'}<div class="modes"><button data-vm="drill" class="${vmode==='drill'?'on':''}">Drill</button><button data-vm="tables" class="${vmode==='tables'?'on':''}">Tables</button></div>`;
+  if(vmode==='tables'){
+    vSel=Math.min(vSel,VERBS.length-1);const v=VERBS[vSel];
+    h+=`<select id="vSel" aria-label="Verb" style="width:100%;max-width:none">${VERBS.map((x,i)=>`<option value="${i}"${i===vSel?' selected':''}>${esc(x.inf)} · ${esc(x.en)}</option>`).join('')}</select>`;
+    h+=TENSES.filter(([k])=>Array.isArray(v.forms[k])).map(([k,n])=>{const ex=v.ex&&v.ex[k];return`<div class="sec" style="margin:16px 0"><h2 style="font-size:18px;margin:0 0 6px">${n}</h2>${vtable(v,k,-1)}${ex?`<div class="ex" style="margin-top:6px"><span class="fa" lang="fa">${esc(ex.fa)}</span>${esc(ex.en)}</div>`:''}</div>`}).join('');
+  }else{
+    const sets=[...new Set([20,40,VERBS.length].filter(n=>n<=VERBS.length))];
+    const sum=s.t.map(k=>TENSES.find(t=>t[0]===k)[1]).join(', ')+' · '+(Math.min(s.n,VERBS.length)===VERBS.length?'all '+VERBS.length:'top '+s.n)+' verbs';
+    h+=`<div class="top" style="margin:-4px 0 8px"><span class="hint" style="font-size:14px">${esc(sum)}</span><button class="lnk" id="vOpen" aria-expanded="${vOpen}">${vOpen?'Done':'Change'}</button></div>`;
+    if(vOpen)h+=`<div class="chips" role="group" aria-label="Tenses">${TENSES.map(([k,n])=>`<button class="chip${s.t.includes(k)?' on':''}" data-vt="${k}" aria-pressed="${s.t.includes(k)}">${n}</button>`).join('')}</div>
+    <div class="chips" role="group" aria-label="Verbs">${sets.map(n=>`<button class="chip${Math.min(s.n,VERBS.length)===n?' on':''}" data-vn="${n}" aria-pressed="${Math.min(s.n,VERBS.length)===n}">${n===VERBS.length?'All '+n:'Top '+n} verbs</button>`).join('')}</div>`;
+    if(!vcur||!vItems().some(x=>x.k===vcur.k))pickVerb();
+    const x=vcur;
+    if(!x)h+='<p class="msg">Pick at least one tense.</p>';
+    else{
+      const tn=TENSES.find(t=>t[0]===x.tn)[1],pi=x.tn==='imp'?[1,4][x.p]:x.p,form=x.v.forms[x.tn][x.p],ex=x.v.ex&&x.v.ex[x.tn],c=(S.verbs||{})[x.k];
+      h+=`<div class="card${anim?' in':''}"><div class="meta"><span>Verb drill${c?'':' · <span class="pill">New</span>'}</span><span class="combo">${vgot} said</span></div>
+      <div class="front" id="vfront"><div class="q">${esc(x.v.en)}</div><div class="cue"><span class="fa" lang="fa">${PERS[pi]}</span><span>${PEN[pi]}</span><span>${tn}</span></div>${vrev?'':'<div class="hint">Say the form out loud, then tap to check.</div>'}</div>
+      ${vrev?`<div class="ans"><div class="fa big" lang="fa">${esc(form)}</div><div class="hint"><span class="fa" lang="fa">${esc(x.v.inf)}</span> · ${tn}</div>${vtable(x.v,x.tn,x.p)}${ex?`<div class="ex"><span class="fa" lang="fa">${esc(ex.fa)}</span>${esc(ex.en)}</div>`:''}<div class="tools">${sayBtn(form)}${ex?sayBtn(ex.fa,'Example'):''}</div></div>`:''}</div>
+      <div class="act">${vrev?'<div class="grades" style="grid-template-columns:repeat(2,minmax(0,1fr))"><button class="g0" data-vok="0">Missed<small>comes back soon</small></button><button class="g2" data-vok="1">Got it<small>+1</small></button></div>':'<button class="show" id="vShow">Show answer</button>'}</div>`;
+    }
+  }
+  el.innerHTML=h;
+}
+function vReveal(){if(!vcur||vrev)return;vrev=true;renderVerbs();if(S.settings.auto&&canSpeak())speak(vcur.v.forms[vcur.tn][vcur.p])}
+function vAnswer(ok){
+  if(!vcur||!vrev)return;S.verbs=S.verbs||{};
+  const t=dayNum(),c=S.verbs[vcur.k],box=ok?Math.min(7,(c?c[0]:0)+1):0;
+  S.verbs[vcur.k]=[box,ok?t+INT[box]:t];
+  if(ok)vgot++;else vback.push([vcur,3]);
+  const k=dayStr(t);S.days[k]=(S.days[k]||0)+1;save();
+  pickVerb();renderVerbs(true);renderFigs();
+}
+
+/* ---------- journal (owner, claude.ai version) ---------- */
+const todayPrompt=()=>PROMPTS.length?PROMPTS[dayNum()%PROMPTS.length]:null;
+function promptCard(){
+  const p=todayPrompt();if(!p)return'';
+  return`<div class="prompt"><small style="color:var(--mut)">Today’s speaking prompt · talk for one minute</small><div class="fa" lang="fa">${esc(p.fa)}</div><small>${esc(p.en)}</small>${p.hint?`<small class="fa" lang="fa">${esc(p.hint)}</small>`:''}${jOk?'<a class="lnk" href="#stats" style="text-decoration:none">Write it in your journal →</a>':''}</div>`;
+}
+function renderJournal(){
+  const el=$('#journal');
+  if(!jOk||!db){el.innerHTML='';return}
+  if(document.activeElement&&document.activeElement.id==='jText')return;
+  const p=todayPrompt()||{fa:'امروز چی کار کردی؟',en:'What did you do today?'},k=dayStr(dayNum()),mine=jEntries.find(e=>e.id===k);
+  const past=jEntries.filter(e=>e.id!==k||(mine&&mine.reviewed)).sort((a,b)=>a.id<b.id?1:-1).slice(0,20);
+  const item=e=>`<li><small class="hint">${esc(e.id)}${e.reviewed?' · reviewed':' · waiting for Sunday’s review'}</small>${e.prompt?`<span class="fa hint" lang="fa">${esc(e.prompt)}</span>`:''}<span class="fa" lang="fa">${esc(e.text)}</span>${e.corrected?`<div class="fix"><small class="hint">Better:</small> <span class="fa" lang="fa">${esc(e.corrected)}</span></div>`:''}${Array.isArray(e.notes)&&e.notes.length?`<ul style="margin:0;padding-inline-start:18px;font-size:15px">${e.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`:''}</li>`;
+  el.innerHTML=`<div class="sec" style="margin-top:4px"><h2>Speaking journal</h2><p class="sub">Answer out loud first, then type what you said. Use English where you got stuck. On Sunday you get corrections, and they become your own cards.</p>
+  ${mine&&mine.reviewed?'':`<div class="jr"><div class="fa p" lang="fa">${esc(p.fa)}</div><div class="hint">${esc(p.en)}</div>${p.hint?`<div class="ex">Try: <span class="fa" lang="fa">${esc(p.hint)}</span></div>`:''}<textarea id="jText" lang="fa" dir="auto" maxlength="2000" placeholder="بنویس…">${esc(mine?mine.text:jDraft)}</textarea><div class="row2" style="justify-content:flex-end"><button class="btn solid" id="jSave">${mine?'Update today’s entry':'Save entry'}</button></div></div>`}
+  ${past.length?`<ul class="jl">${past.map(item).join('')}</ul>`:''}</div>`;
+}
+async function saveJournal(){
+  const ta=$('#jText');if(!ta||!db)return;const text=ta.value.trim().slice(0,2000);
+  if(!text){toast('Type what you said first.');return}
+  const k=dayStr(dayNum()),p=todayPrompt()||{fa:'',en:''},doc={prompt:p.fa,promptEn:p.en,text,at:new Date().toISOString()};
+  try{await db.doc('journal/'+k).set(doc);jDraft='';ta.blur();const i=jEntries.findIndex(e=>e.id===k);if(i>=0)jEntries[i]=Object.assign({id:k},doc);else jEntries.push(Object.assign({id:k},doc));renderJournal();toast('Saved. Sunday’s review will correct it.')}
+  catch(e){toast('Couldn’t save. Try again.')}
+}
+
+/* ---------- extra events ---------- */
+document.addEventListener('click',e=>{
+  const t=e.target.closest('button,#vfront,#dlgTurn');if(!t)return;const ds=t.dataset;
+  if(ds.tts){speak(ds.tts);return}
+  if(ds.dlg)return startDlg(ds.dlg,false);
+  if(ds.en&&play){play.en[ds.en]=!play.en[ds.en];renderPlay(false);return}
+  if(ds.vm){vmode=ds.vm;renderVerbs();return}
+  if(ds.vt){const s=vset(),on=s.t.includes(ds.vt);if(on&&s.t.length===1){toast('Keep at least one tense.');return}s.t=on?s.t.filter(x=>x!==ds.vt):[...s.t,ds.vt];save();vcur=null;vback=[];renderVerbs(true);return}
+  if(ds.vn){vset().n=+ds.vn;save();vcur=null;vback=[];renderVerbs(true);return}
+  if(ds.vok)return vAnswer(ds.vok==='1');
+  switch(t.id){
+    case'dlgBack':play=null;renderTalk();$('#main').scrollTop=0;return;
+    case'dlgSwap':case'dlgSwap2':if(play)startDlg(play.d.id,!play.swap);return;
+    case'dlgAgain':if(play)startDlg(play.d.id,play.swap);return;
+    case'dlgNext':return dlgNext();
+    case'dlgRev':case'dlgTurn':return dlgReveal();
+    case'copySara':return copySara();
+    case'vfront':case'vShow':return vReveal();
+    case'jSave':return saveJournal();
+    case'vOpen':vOpen=!vOpen;renderVerbs();return;
+  }
+});
+document.addEventListener('change',e=>{if(e.target.id==='vSel'){vSel=+e.target.value;renderVerbs()}});
+document.addEventListener('input',e=>{if(e.target.id==='jText')jDraft=e.target.value});
+document.addEventListener('keydown',e=>{
+  if(e.target.closest('input,select,textarea'))return;
+  if(view==='verbs'&&vmode==='drill'){if((e.key===' '||e.key==='Enter')&&!vrev){e.preventDefault();vReveal()}else if(vrev&&(e.key==='1'||e.key==='2'))vAnswer(e.key==='2')}
+  else if(view==='talk'&&play&&(e.key===' '||e.key==='Enter')){e.preventDefault();const b=$('#dlgRev')||$('#dlgNext');if(b)b.click()}
+});
+async function loadExtras(){
+  const [b,v,pr]=await Promise.all([getJSON('dialogues/base.json'),getJSON('verbs.json'),getJSON('prompts.json')]);
+  dlgBase=dlgList(b);VERBS=(Array.isArray(v)?v:v&&Array.isArray(v.verbs)?v.verbs:[]).filter(okVerb);
+  PROMPTS=Array.isArray(pr)?pr.filter(x=>x&&x.fa&&x.en):[];
+  rebuildDlg();
+  if(view==='talk')renderTalk();if(view==='verbs')renderVerbs();if(view==='stats')renderJournal();if(P.length&&!cur&&!sprint)renderStudy();
+  try{const r=await fetch('partner/instructions.md');if(r.ok){saraText=await r.text();const x=$('#saraBox');if(x)x.value=saraText}}catch(e){}
+}
+
 /* ---------- boot ---------- */
 let base=null,dbDocs=[],fileDocs=[],fixes={},fileFixes={},graded=false;
 function rebuild(){
   const ds=[];if(base)ds.push(base);
   for(const d of [...fileDocs,...dbDocs])if(d&&Array.isArray(d.items))ds.push(d);
+  for(const d of perDocs)if(d&&Array.isArray(d.items))ds.push({batch:-1,part:+d.batch||0,added:d.added,items:d.items.map(x=>Object.assign({},x,{cat:'mine'}))});
   ds.sort((a,b)=>((+a.batch||0)-(+b.batch||0))||((+a.part||0)-(+b.part||0)));
   const out=[],ids=new Set();
   for(const d of ds)for(const raw of d.items){
@@ -439,7 +686,7 @@ function rebuild(){
   const last=ds[ds.length-1];latest=last?{batch:+last.batch||0,added:String(last.added||'')}:null;
 }
 function loadLocal(){try{const r=JSON.parse(localStorage.getItem(KEY)||'null');if(r&&r.cards)return r}catch(e){}return null}
-function merge(r){if(r&&r.cards){S={cards:r.cards||{},settings:Object.assign({},S.settings,r.settings||{}),days:r.days||{},intro:r.intro||{},best:+r.best||0}}}
+function merge(r){if(r&&r.cards){S={cards:r.cards||{},settings:Object.assign({},S.settings,r.settings||{}),days:r.days||{},intro:r.intro||{},best:+r.best||0,dlg:r.dlg||{},verbs:r.verbs||{},vset:r.vset||S.vset}}}
 const origGrade=grade;grade=g=>{graded=true;origGrade(g)};
 function refresh(rebuildQueue){
   rebuild();
@@ -448,12 +695,10 @@ function refresh(rebuildQueue){
   renderAll();
 }
 async function loadWeeks(){
-  const get=async u=>{try{const r=await fetch(u,{cache:'no-cache'});return r.ok?await r.json():null}catch(e){return null}};
-  const list=await get('weeks/index.json');
-  if(!list||!Array.isArray(list.batches))return;
-  const names=list.batches.filter(n=>/^w\d{3}\.json$/.test(n));
-  fileDocs=(await Promise.all(names.map(n=>get('weeks/'+n)))).filter(d=>d&&Array.isArray(d.items));
-  const fx=await get('weeks/fixes.json');if(fx&&typeof fx==='object'&&!Array.isArray(fx))fileFixes=fx;
+  const list=await getJSON('weeks/index.json');
+  if(list&&Array.isArray(list.batches)){const names=list.batches.filter(n=>/^w\d{3}\.json$/.test(n));fileDocs=(await Promise.all(names.map(n=>getJSON('weeks/'+n)))).filter(d=>d&&Array.isArray(d.items))}
+  if(list&&Array.isArray(list.dialogues)){const names=list.dialogues.filter(n=>/^d\d{3}\.json$/.test(n));dlgFile=(await Promise.all(names.map(n=>getJSON('weeks/'+n)))).filter(d=>d&&Array.isArray(d.dialogues));rebuildDlg();if(view==='talk'&&!play)renderTalk()}
+  const fx=await getJSON('weeks/fixes.json');if(fx&&typeof fx==='object'&&!Array.isArray(fx))fileFixes=fx;
 }
 function syncNote(){const el=$('#syncNote');if(el)el.textContent='100 new phrases arrive every Sunday. '+(canWrite?'Your progress syncs to your Claude account.':'Your progress is saved in this browser.')}
 async function startDb(){
@@ -466,11 +711,16 @@ async function startDb(){
   if(uid){try{const r=await db.doc('data/users/'+uid+'/progress').get();if(r.exists){merge(r.data());if(P.length&&!graded)refresh(true)}}catch(e){}}
   db.collection('phrases').onSnapshot(snap=>{dbDocs=snap.docs.map(d=>d.data());refresh(false)},()=>{});
   db.collection('fixes').onSnapshot(snap=>{fixes={};for(const d of snap.docs){const x=d.data();if(x)fixes[d.id]=x}refresh(false)},()=>{});
+  db.collection('dialogues').onSnapshot(snap=>{dlgDb=snap.docs.map(d=>d.data()).filter(d=>d&&Array.isArray(d.dialogues));rebuildDlg();if(view==='talk'&&!play)renderTalk()},()=>{});
+  if(canWrite){
+    db.collection('journal').onSnapshot(snap=>{jOk=true;jEntries=snap.docs.map(d=>Object.assign({id:d.id},d.data()));if(view==='stats')renderJournal();if(P.length&&!cur&&!sprint)renderStudy()},()=>{jOk=false;renderJournal()});
+    db.collection('personal').onSnapshot(snap=>{perDocs=snap.docs.map(d=>d.data());refresh(false)},()=>{});
+  }
 }
 async function boot(){
   route();
   merge(loadLocal());
-  const dbP=startDb(),wkP=loadWeeks();
+  const dbP=startDb(),wkP=loadWeeks();loadExtras();
   try{const r=await fetch('base.json');if(!r.ok)throw 0;base=await r.json()}
   catch(e){$('#study').innerHTML='<p class="msg">Couldn’t load the phrases. Check your connection and reopen the page.</p>'}
   await Promise.race([Promise.all([dbP,wkP]),new Promise(r=>setTimeout(r,4000))]);
