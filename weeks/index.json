@@ -1,5 +1,1 @@
-{
- "batches": [
-  "w001.json"
- ]
-}
+{"batches": ["w001.json", "w002.json"], "dialogues": ["d002.json"], "stories": ["s002.json"]}
