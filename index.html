@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Persian 1000">
-<meta name="theme-color" content="#0e7f82">
+<meta name="theme-color" content="#e63950">
 <meta name="description" content="Learn spoken Tehrani Persian: 1000 everyday phrases, plus 100 new every Sunday.">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -13,15 +13,15 @@
 <title>Persian 1000</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Nunito:wght@600;700;800;900&family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE everyday study: calm, warm, quick to use one-handed
-   IDEA an Isfahan tile panel: each phrase is a glazed tile set into the wall as you learn it
+/* VOICE everyday study: bright, friendly, quick to use one-handed
+   IDEA a Persian bazaar stall: pomegranate, saffron, pistachio and lapis, set on tiles you fill as you learn
    PICTURE the study card itself, large; Progress shows the whole mosaic filling tile by tile
-   COLOUR white / deep teal night, turquoise glaze dominant, cobalt support, saffron for mastered
-   TYPE Lalezar for the logotype, Vazirmatn for Persian and English text
+   COLOUR white / aubergine night, pomegranate band dominant, lapis for actions, saffron and pistachio for progress
+   TYPE Lalezar for the logotype, Nunito for English, Vazirmatn for Persian
    LAYOUT one column app: tiled band with today's figures, card, grade row; tab bar at the bottom */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1d20);--ink:light-dark(#0f2629,#e6f2f1);--mut:light-dark(#587074,#93adb0);--line:light-dark(#d6e5e5,#1e3a3e);--card:light-dark(#ffffff,#0f272b);--soft:light-dark(#eef6f6,#12302f);--tq:light-dark(#0e7f82,#3cbfbe);--band:light-dark(#0e7f82,#0c5b5e);--co:light-dark(#2747a8,#8aa4f2);--sf:#e9a321;--red:light-dark(#c3344a,#f07a8b);--t0:light-dark(#e4ebeb,#183235);--t1:light-dark(#9fd8d6,#1f6264);--t2:light-dark(#3fa9a8,#2f9c9b);--t3:light-dark(#0b6466,#5fd6d4)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1b1320);--ink:light-dark(#2a1b2b,#f5edf3);--mut:light-dark(#7b6878,#b6a3b3);--line:light-dark(#eee3e9,#3a2a3e);--card:light-dark(#ffffff,#241a2a);--soft:light-dark(#faf3f6,#2c2032);--tq:light-dark(#4361ee,#7d93ff);--tqd:light-dark(#2c45c9,#4d63d6);--tqt:light-dark(#eaeeff,#2a2c52);--on:light-dark(#ffffff,#0e1338);--band:light-dark(#e63950,#c92d47);--co:light-dark(#e63950,#ff6b81);--sf:light-dark(#ffb703,#ffc43d);--saft:light-dark(#fff4d6,#3a2e17);--sfl:light-dark(#f5d27a,#6b5220);--sfk:light-dark(#9a5f00,#ffcf5c);--red:light-dark(#d62845,#ff6b81);--redl:light-dark(#f6b3bf,#6e2a38);--pink:light-dark(#ffe9ed,#3a1d26);--pis:light-dark(#74c044,#8fd05f);--pist:light-dark(#ebf7e1,#1f3318);--pil:light-dark(#bfe3a3,#3c5e2a);--pik:light-dark(#2f7a12,#a8e07e);--t0:light-dark(#f1e8ed,#33263a);--t1:light-dark(#ffc2cc,#8a3a4c);--t2:light-dark(#b9c6ff,#4a5bb0);--t3:light-dark(#8fd05f,#4f8f2e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
@@ -185,6 +185,71 @@ nav a.on{color:var(--tq);font-weight:700}
 a.btn{display:inline-flex;align-items:center;text-decoration:none}
 .bub .tools{margin-top:2px;gap:4px}.bub .ib{min-height:36px;padding:0 8px;font-size:14px}
 .turn .fa.big{display:block;font-size:24px;font-weight:700;margin-top:4px}.turn .tools{margin-top:6px}
+/* restyle: bazaar colours, chunky buttons */
+body{font-family:Nunito,Vazirmatn,system-ui,sans-serif}
+.fa{font-family:Vazirmatn,system-ui,sans-serif}
+header svg.pat{opacity:.13}
+.figs{gap:8px;align-items:center}
+.figs>div:not(.ring){background:rgb(255 255 255/.17);border-radius:16px;padding:6px 10px;min-width:58px}
+.figs b{font-weight:900}
+.figs small{font-weight:700;opacity:.92}
+.ring circle{stroke:rgb(255 255 255/.3)}
+.card{border:2px solid var(--line);border-radius:24px;box-shadow:0 5px 0 var(--line)}
+.q{font-weight:800;letter-spacing:-.01em}
+.q.fa,.ans .fa.big{font-weight:800}
+.show,.btn,.grades button,.modes button,.chip,.dl button,.ib:not(.q2){border-width:2px;border-style:solid;box-shadow:0 4px 0 var(--ledge,var(--line));transition:transform .08s,box-shadow .08s}
+.show:active,.btn:active,.grades button:active,.modes button:active,.chip:active,.dl button:active,.ib:not(.q2):active{transform:translateY(3px);box-shadow:0 1px 0 var(--ledge,var(--line))}
+.show{background:var(--tq);border-color:var(--tqd);--ledge:var(--tqd);color:var(--on);font-weight:900;font-size:19px;border-radius:18px;margin-bottom:4px}
+.btn{border-color:var(--line);background:var(--card);color:var(--tq);font-weight:800;border-radius:16px}
+.btn.solid{background:var(--tq);border-color:var(--tqd);--ledge:var(--tqd);color:var(--on)}
+.btn.danger{color:var(--red)}
+.ib:not(.q2){border-color:var(--line);background:var(--card);font-weight:700;color:var(--tq)}
+.grades button{border-radius:16px;font-weight:900;margin-bottom:4px}
+.grades .g0{background:var(--pink);border-color:var(--redl);--ledge:var(--redl);color:var(--red)}
+.grades .g1{background:var(--saft);border-color:var(--sfl);--ledge:var(--sfl);color:var(--sfk)}
+.grades .g2{background:var(--tq);border-color:var(--tqd);--ledge:var(--tqd);color:var(--on)}
+.grades .g3{background:var(--pist);border-color:var(--pil);--ledge:var(--pil);color:var(--pik)}
+.grades small,.grades .g2 small{color:inherit;opacity:.85;font-weight:700}
+.modes button{border-color:var(--line);background:var(--card);border-radius:14px;font-weight:800;margin-bottom:4px}
+.modes button.on{background:var(--tqt);border-color:var(--tq);--ledge:var(--tq);color:var(--tq)}
+.chip{border-color:var(--line);background:var(--card);font-weight:800;margin-bottom:4px}
+.chip.on{background:var(--tq);border-color:var(--tqd);--ledge:var(--tqd);color:var(--on)}
+span.chip{box-shadow:none}
+.dl button{border-color:var(--line);border-radius:18px;margin-bottom:4px}
+.dl b{font-weight:800}
+.dl .st{background:var(--pist);color:var(--pik)}
+.dl .st.new{background:var(--sf);color:#3b2600}
+.pill{background:var(--sf);color:#3b2600;font-weight:800}
+.news{background:var(--saft);border:2px solid var(--sfl);border-radius:16px}
+.combo{color:var(--sfk)}
+.say{color:var(--tq);font-weight:800}
+.boxes i{border-radius:3px}.boxes i.f{background:var(--pis)}
+.partner{background:var(--pink);border:2px solid var(--redl)}
+.partner .av{background:var(--band)}
+.bub.th{background:var(--soft)}
+.bub.me{background:var(--tqt)}
+.turn{border-color:var(--tq);border-radius:18px}
+.prompt{background:var(--tqt)}
+.fix{background:var(--pist)}
+.h2,.done h2,.sec h2{font-weight:900;letter-spacing:-.02em}
+.score{color:var(--band);font-weight:900}
+.cele i{background:var(--band)}.cele i:nth-child(3n){background:var(--sf)}.cele i:nth-child(4n){background:var(--tq)}.cele i:nth-child(5n){background:var(--pis)}
+.stats div{border-radius:18px;background:var(--tqt)}
+.stats div:nth-child(3n+2){background:var(--pink)}
+.stats div:nth-child(3n){background:var(--pist)}
+.stats b{font-weight:900}
+.bar .tr i{background:var(--pis)}
+.mosaic{border-radius:18px}
+.mosaic i{border-radius:3px}
+input[type=search],select,.dlg input,.jr textarea{border-width:2px}
+.jr{border:2px solid var(--line);border-radius:20px}
+nav{border-top:2px solid var(--line)}
+nav a{font-weight:700;color:var(--mut)}
+nav a svg{width:54px;height:30px;padding:3px 15px;border-radius:15px}
+nav a.on{color:var(--tq)}
+nav a.on svg{background:var(--tqt)}
+.dlg form{border-radius:24px}
+.toast{border-radius:14px;font-weight:700}
 </style>
 </head>
 <body>

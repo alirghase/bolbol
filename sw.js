@@ -1,5 +1,5 @@
 /* Persian 1000 offline cache: network first, cache as fallback; fonts cache first. */
-const V='p1000-v2';
+const V='p1000-v3';
 const CORE=['./','index.html','icon.png','manifest.webmanifest','base.json','verbs.json','prompts.json','dialogues/base.json','stories/base.json','weeks/index.json'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>Promise.all(CORE.map(u=>c.add(u).catch(()=>{})))).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
