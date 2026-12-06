@@ -6,6 +6,9 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Persian 1000">
 <meta name="theme-color" content="#0e7f82">
+<meta name="description" content="Learn spoken Tehrani Persian: 1000 everyday phrases, plus 100 new every Sunday.">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="icon.png">
 <title>Persian 1000</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -160,6 +163,7 @@ nav a.on{color:var(--tq);font-weight:700}
         <label>Start over<button class="btn danger" id="reset">Reset progress</button></label>
       </div></div>
       <p class="count" id="syncNote">100 new phrases arrive every Sunday. Your progress is saved in this browser.</p>
+      <p class="count"><a href="https://github.com/alirghase/persian-1000" style="color:var(--tq)">About this app</a></p>
     </section>
   </div>
 </main>
@@ -413,15 +417,15 @@ document.addEventListener('keydown',e=>{
 });
 
 /* ---------- boot ---------- */
-let base=null,dbDocs=[],fixes={},graded=false;
+let base=null,dbDocs=[],fileDocs=[],fixes={},fileFixes={},graded=false;
 function rebuild(){
   const ds=[];if(base)ds.push(base);
-  for(const d of dbDocs)if(d&&Array.isArray(d.items))ds.push(d);
+  for(const d of [...fileDocs,...dbDocs])if(d&&Array.isArray(d.items))ds.push(d);
   ds.sort((a,b)=>((+a.batch||0)-(+b.batch||0))||((+a.part||0)-(+b.part||0)));
   const out=[],ids=new Set();
   for(const d of ds)for(const raw of d.items){
     if(!raw||!raw.id||ids.has(String(raw.id)))continue;
-    const f=fixes[String(raw.id)],it=f?Object.assign({},raw,f):raw;
+    const f=fixes[String(raw.id)]||fileFixes[String(raw.id)],it=f?Object.assign({},raw,f):raw;
     if(f&&f.remove)continue;
     if(!it.fa||!it.en)continue;ids.add(String(it.id));
     out.push({id:String(it.id),fa:String(it.fa),en:String(it.en),note:it.note?String(it.note):'',formal:it.formal?String(it.formal):'',cat:String(it.cat||''),batch:+d.batch||0});
@@ -438,7 +442,15 @@ function refresh(rebuildQueue){
   if(rebuildQueue||(!cur&&!practice&&!sprint))buildQueue();
   renderAll();
 }
-function syncNote(){const el=$('#syncNote');if(el)el.textContent='100 new phrases arrive every Sunday. '+(canWrite?'Your progress syncs to your Claude account.':db?'Your progress is saved in this browser.':'Your progress is saved in this browser. Sign in to claude.ai to get the weekly phrases.')}
+async function loadWeeks(){
+  const get=async u=>{try{const r=await fetch(u,{cache:'no-cache'});return r.ok?await r.json():null}catch(e){return null}};
+  const list=await get('weeks/index.json');
+  if(!list||!Array.isArray(list.batches))return;
+  const names=list.batches.filter(n=>/^w\d{3}\.json$/.test(n));
+  fileDocs=(await Promise.all(names.map(n=>get('weeks/'+n)))).filter(d=>d&&Array.isArray(d.items));
+  const fx=await get('weeks/fixes.json');if(fx&&typeof fx==='object'&&!Array.isArray(fx))fileFixes=fx;
+}
+function syncNote(){const el=$('#syncNote');if(el)el.textContent='100 new phrases arrive every Sunday. '+(canWrite?'Your progress syncs to your Claude account.':'Your progress is saved in this browser.')}
 async function startDb(){
   if(!window.claude||!window.claude.use)return;
   claude.use('tts').then(t=>{tts=t;if(P.length){renderStudy();if(view==='stats')renderStats()}}).catch(()=>{});
@@ -453,11 +465,12 @@ async function startDb(){
 async function boot(){
   route();
   merge(loadLocal());
-  const dbP=startDb();
+  const dbP=startDb(),wkP=loadWeeks();
   try{const r=await fetch('base.json');if(!r.ok)throw 0;base=await r.json()}
   catch(e){$('#study').innerHTML='<p class="msg">Couldn’t load the phrases. Check your connection and reopen the page.</p>'}
-  await Promise.race([dbP,new Promise(r=>setTimeout(r,4000))]);
+  await Promise.race([Promise.all([dbP,wkP]),new Promise(r=>setTimeout(r,4000))]);
   refresh(true);
+  wkP.then(()=>{if(fileDocs.length)refresh(false)});
 }
 boot();
 }

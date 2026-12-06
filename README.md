@@ -2,7 +2,9 @@
 
 A small, mobile-first web app for getting conversational in **spoken Tehrani Persian**, fast. It starts with 1,000 everyday phrases and adds 100 more every Sunday.
 
-**Live app:** https://claude.ai/artifact/QL3GZNFNcmRZJgFM8C3sfb (a private claude.ai artifact; open it in Safari and use *Add to Home Screen*)
+**Open the app: https://alirghase.github.io/persian-1000/**
+
+Free, no sign-up. On iPhone, open it in Safari, tap Share, then *Add to Home Screen*. Your progress is saved on your device.
 
 | Daily study | 60-second sprint | Progress |
 |---|---|---|
@@ -24,20 +26,22 @@ The deck is ordered conversation-first: reactions, connectors, sentence starters
 |---|---|
 | `index.html` | The whole app: vanilla JS, no build step |
 | `base.json` | The first 1,000 phrases (batch 0), loaded by the page |
+| `weeks/` | Weekly batches of 100 (`wNNN.json`), their list (`index.json`) and corrections (`fixes.json`) |
+| `icon.png` | Home-screen icon |
 | `phrases/*.json` | Source batches by topic (`a`–`f`), plus `BRIEF.md`, the writing guidelines |
 | `tools/build_base.py` | Rebuilds `base.json` from `phrases/`: de-duplicates and orders the deck |
 | `screens/` | Screenshots |
 
 ## Data
 
-In the artifact's database:
+The public site reads `base.json` and `weeks/`. The same page also runs as a claude.ai artifact, which reads the same batches from its database:
 
 - `phrases/wNNN`: each Sunday's batch of 100 (`{batch, added, items}`)
 - `fixes/<id>`: corrections that override a phrase (or `{remove: true}`)
 - `flags/<id>`: phrases reported from the app
 - `data/users/<id>/progress`: each learner's private review state
 
-A scheduled Claude task runs every **Sunday at 07:43 UK time**. It adds the next themed batch (stories, follow-up questions, plans, opinions, feelings, taarof, food, work, phone, slang, travel, banter, rotating) and handles reports. There are no API costs.
+A scheduled Claude task runs every **Sunday at 07:43 UK time**. It commits the next themed batch of 100 to `weeks/` (and the artifact database) (stories, follow-up questions, plans, opinions, feelings, taarof, food, work, phone, slang, travel, banter, rotating) and handles reports. There are no API costs.
 
 ## Phrase format
 
