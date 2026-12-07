@@ -119,7 +119,7 @@ Exit: the learner records a real friend session on 12–14 Dec and gets a useful
 
 | ID | Ticket | Spec |
 |---|---|---|
-| P4-01 | Sara Voice: push-to-talk, streaming reply, sentence TTS, modes, recap, background analysis; latency logging; model choice by eval | tools/11 |
+| P4-01 | ✅ Sara Voice: push-to-talk, streaming reply, sentence TTS, modes, recap, background analysis; latency logging; model choice by eval (built early, Dec 2026; eval run still to do) | tools/11 |
 | P4-02 | Shadow Coach: loop, record, alignment, timing strip, pronunciation focus sets | tools/12 |
 | P4-03 | Error Dashboard full: charts, recurring errors, Sunday review wizard, tests view, habit grid | tools/13 |
 | P4-04 | Weekly focus injected into all analysing prompts | claude.md |

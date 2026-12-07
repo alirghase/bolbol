@@ -29,3 +29,10 @@ export async function spendThisCycle(budgetUsd = 100, cycleDay = 26, now = new D
   const share = usd / budgetUsd;
   return { usd, share, level: share >= 0.9 ? 'pause' : share >= 0.7 ? 'warn' : 'ok', forecastUsd };
 }
+
+/** One tool's spend this credit cycle, for a tool with its own cap (Sara Voice, settings.saraCapUsd). */
+export async function toolSpendThisCycle(tool: string, cycleDay = 26, now = new Date()): Promise<number> {
+  const start = cycleStart(now, cycleDay).getTime();
+  const rows = await db.apiLog.where('at').aboveOrEqual(start).toArray();
+  return rows.filter((r) => r.tool === tool).reduce((s, r) => s + r.costUsd, 0);
+}

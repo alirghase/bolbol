@@ -1,0 +1,63 @@
+/* Sara Voice (docs/tools/11-sara-voice.md). Loaded with the tool, so it stays out of the start-up CSS. */
+.sara-hello { font-size: 1.5rem; font-weight: 600; color: var(--accent); line-height: 1.7; }
+.sara-intro .seg button { white-space: nowrap; font-size: 0.875rem; padding-inline: 4px; }
+.sara-how { display: grid; gap: 8px; color: var(--ink-2); }
+.sara-scenes { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 8px; }
+.sara-scene { display: grid; gap: 0; justify-items: center; padding: 10px 6px; min-block-size: 64px; border: 0; border-radius: 16px;
+  background: var(--surface-2); color: var(--ink); cursor: pointer; font: inherit; transition: background 200ms var(--ease); }
+.sara-scene[aria-checked='true'] { background: var(--accent-soft); color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.sara-scene-fa { font-size: 1.125rem; font-weight: 600; line-height: 1.6; }
+
+.sara-chat { display: grid; gap: 12px; }
+.sara-bar { gap: 8px; }
+.sara-bar .btn.sm { min-block-size: 36px; padding: 0 12px; font-size: 0.8125rem; }
+.sara-bar .btn.sm[aria-pressed='true'] { background: var(--accent-soft); color: var(--accent); }
+.sara-goal { margin: 0; }
+.sara-thread { display: grid; gap: 10px; padding-block: 4px; }
+.sara-b { max-inline-size: 86%; padding: 10px 16px; border-radius: 22px; box-shadow: var(--shadow-1); animation: sara-in 260ms var(--ease) both; }
+.sara-b .fa { font-size: 1.25rem; line-height: 1.85; }
+.sara-them { justify-self: start; background: var(--surface); border-end-start-radius: 8px; }
+.sara-me { justify-self: end; background: var(--accent-soft); border-end-end-radius: 8px; }
+.sara-live { opacity: 0.85; box-shadow: none; outline: 1.5px dashed color-mix(in srgb, var(--accent) 50%, transparent); }
+.sara-recap { max-inline-size: 100%; }
+.sara-recap-list { margin: 0; padding-inline-start: 1.1em; display: grid; gap: 4px; line-height: 1.6; }
+.sara-note { text-align: center; }
+.sara-tools { display: flex; gap: 12px; margin-block-start: 2px; }
+.sara-link { border: 0; background: none; padding: 6px 0; min-block-size: 32px; color: var(--accent); font: inherit; font-weight: 600;
+  cursor: pointer; display: inline-flex; align-items: center; gap: 4px; }
+.sara-say { justify-self: stretch; display: grid; gap: 2px; padding: 14px 18px; border-radius: 22px; background: var(--saffron-soft, var(--warning-soft));
+  box-shadow: var(--shadow-1); animation: sara-in 260ms var(--ease) both; }
+.sara-say .overline { color: var(--warning); }
+.sara-say-fa { font-size: 1.625rem; font-weight: 600; line-height: 1.7; }
+.sara-rep { display: flex; align-items: center; gap: 4px; font-weight: 600; margin-block-start: 2px; }
+.sara-rep.ok { color: var(--success); }
+.sara-rep.try { color: var(--warning); }
+.sara-dots { display: inline-flex; gap: 4px; padding-block: 10px; }
+.sara-dots i { inline-size: 7px; block-size: 7px; border-radius: 50%; background: var(--ink-3); animation: sara-dot 1s var(--ease) infinite; }
+.sara-dots i:nth-child(2) { animation-delay: 150ms; }
+.sara-dots i:nth-child(3) { animation-delay: 300ms; }
+
+.sara-compose { position: sticky; inset-block-end: calc(var(--nav-h, 72px) + 20px + env(safe-area-inset-bottom)); display: grid; gap: 8px;
+  padding: 10px 14px; border-radius: 28px; background: color-mix(in srgb, var(--surface) 92%, transparent);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: var(--shadow-2); }
+.sara-mic-row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px; }
+.sara-mic-row > :first-child { justify-self: start; }
+.sara-mic-row > :last-child { justify-self: end; }
+.sara-mic { inline-size: 64px; block-size: 64px; border-radius: 50%; border: 0; display: grid; place-items: center; cursor: pointer;
+  background: var(--accent); color: var(--on-accent); box-shadow: 0 8px 24px -8px var(--accent); transition: transform 160ms var(--ease), background 200ms var(--ease); }
+.sara-mic:active { transform: scale(0.94); }
+.sara-mic:disabled { opacity: 0.5; cursor: default; }
+.sara-mic.on { background: var(--danger); box-shadow: 0 0 0 8px var(--danger-soft); }
+.sara-mic.wait { box-shadow: 0 0 0 8px var(--accent-soft); }
+.sara-hint { margin: 0; text-align: center; }
+.sara-type { display: flex; gap: 8px; align-items: center; }
+.sara-type input { flex: 1; min-inline-size: 0; }
+.sara-type .icon-btn { flex: none; border: 0; color: var(--accent); cursor: pointer; }
+.sara-type .icon-btn:disabled { color: var(--ink-3); cursor: default; }
+.sara-wrong { color: var(--danger); }
+.sara-fixed { background: var(--success-soft); color: var(--success); margin-inline-start: 6px; }
+.sara-num { font-size: 1.75rem; font-variant-numeric: tabular-nums; }
+
+@keyframes sara-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes sara-dot { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .sara-b, .sara-say, .sara-dots i { animation: none; } }

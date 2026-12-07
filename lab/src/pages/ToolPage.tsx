@@ -22,6 +22,7 @@ const BUILT: Record<string, () => Promise<ToolComponent>> = {
   register: () => import('../tools/register').then((m) => m.RegisterSwitcher),
   'clip-miner': () => import('../tools/clip-miner').then((m) => m.ClipMiner),
   listening: () => import('../tools/listening').then((m) => m.Listening),
+  sara: () => import('../tools/sara').then((m) => m.Sara),
 };
 
 function Lazy({ slug, sub }: { slug: string; sub?: string }) {

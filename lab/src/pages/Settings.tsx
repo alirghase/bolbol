@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'preact/hooks';
 import { settings, updateSettings, initSettings } from '../ui/state';
 import { appearance, setAppearance, type Appearance } from '../ui/appearance';
-import { deleteEverything, exportAll, importAll, type ExportFile } from '../core/db';
-import { spendThisCycle, type Spend } from '../core/claude/budget';
+import { db, deleteEverything, exportAll, importAll, type ExportFile } from '../core/db';
+import { spendThisCycle, toolSpendThisCycle, type Spend } from '../core/claude/budget';
 import { KeySetup } from './KeySetup';
 
 function Field({ label, hint, children }: { label: string; hint?: string; children: preact.ComponentChildren }) {
@@ -23,9 +23,18 @@ export function SettingsPage({ focus }: { focus?: string }) {
   }, [focus]);
   const [spend, setSpend] = useState<Spend | null>(null);
   const [msg, setMsg] = useState('');
+  const [sara, setSara] = useState<{ spent: number; chats: number; perChat?: number }>();
   useEffect(() => {
     spendThisCycle(s.monthlyBudgetUsd, s.creditCycleDay).then(setSpend);
   }, [s.monthlyBudgetUsd, s.creditCycleDay]);
+  useEffect(() => {
+    (async () => {
+      const spent = await toolSpendThisCycle('sara', s.creditCycleDay);
+      const chats = (await db.sessions.where('tool').equals('sara').toArray()).filter((x) => x.status === 'done');
+      const costs = chats.slice(-10).map((x) => (x.analysis as { costUsd?: number } | undefined)?.costUsd ?? 0);
+      setSara({ spent, chats: chats.length, ...(costs.length ? { perChat: costs.reduce((a, b) => a + b, 0) / costs.length } : {}) });
+    })();
+  }, [s.creditCycleDay]);
 
 
   const doExport = async () => {
@@ -89,6 +98,26 @@ export function SettingsPage({ focus }: { focus?: string }) {
             </Field>
           </div>
         </div>
+      </section>
+
+      <section class="card stack" id="key-sara">
+        <h2>Sara Voice</h2>
+        {sara && (
+          <p style={{ margin: 0 }} class={sara.spent >= s.saraCapUsd ? 'error-box' : sara.spent >= s.saraCapUsd * 0.8 ? 'banner' : 'small muted'}>
+            ${sara.spent.toFixed(2)} of your ${s.saraCapUsd} Sara cap used this credit cycle.{' '}
+            {sara.perChat !== undefined
+              ? `Your chats cost about $${sara.perChat.toFixed(2)} each, so the cap covers about ${Math.max(0, Math.floor((s.saraCapUsd - sara.spent) / Math.max(sara.perChat, 0.01)))} more.`
+              : 'A 15-minute chat is roughly $0.15 to $0.30, so $20 covers a chat most days.'}
+            {sara.spent >= s.saraCapUsd && ' Sara is paused until the cycle renews, or raise the cap.'}
+          </p>
+        )}
+        <Field label="Monthly cap for Sara (US$)" hint="Comes out of the monthly credit above. Sara stops at the cap; the rest of Bolbol keeps working.">
+          <input type="number" min={0} step={1} value={s.saraCapUsd} onChange={(e) => updateSettings({ saraCapUsd: Math.max(0, Number(e.currentTarget.value) || 0) })} />
+        </Field>
+        <label class="row" style={{ flexWrap: 'nowrap' }}>
+          <input type="checkbox" checked={s.saraAutoSend} onChange={(e) => updateSettings({ saraAutoSend: e.currentTarget.checked })} />
+          <span>Send what I say straight away (faster). Turn off to check the words first.</span>
+        </label>
       </section>
 
       <section class="card stack">
