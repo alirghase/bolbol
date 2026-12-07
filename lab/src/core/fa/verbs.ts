@@ -21,7 +21,8 @@ export interface Verb {
   present?: string;
   spokenPresent?: string;
   spokenPresentAlt?: string;
-  compound?: { nonVerbal: string; light: string };
+  /** spokenNonVerbal: the Tehrani form of the non-verbal part when it differs (نشون for نشان). */
+  compound?: { nonVerbal: string; spokenNonVerbal?: string; light: string };
   special?: 'budan' | 'dashtan';
   irregular?: Record<string, string>;
   noImperative?: boolean;
@@ -189,7 +190,7 @@ function build(v: Verb, f: Form, p: Person, r: Register, alt = false): string {
   if (!v.compound) return simple(v, f, p, r, alt);
   const light = verbById(v.compound.light);
   if (!light) throw new Error(`Unknown light verb ${v.compound.light} for ${v.id}`);
-  const nv = v.compound.nonVerbal;
+  const nv = r === 'spoken' ? v.compound.spokenNonVerbal ?? v.compound.nonVerbal : v.compound.nonVerbal;
   const over = v.irregular?.[`${f}.${r}.${p}`];
   if (over) return over;
   // Compounds with کردن drop ب: کار کنم، کار کن.

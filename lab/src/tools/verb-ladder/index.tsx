@@ -9,6 +9,7 @@ import {
   Queue, SESSION_MS, activeVerbs, buildErrorReplay, buildSession, makeItem, openRungs, recordAnswer, saveSession, verbReviews,
   type Answer, type Item, type Mode, type Summary,
 } from './logic';
+import { Coach } from './coach';
 
 type CueStyle = 'english' | 'grid';
 const PREF = 'bolbol-verb-ladder';
@@ -52,7 +53,12 @@ function recognitionCtor(): (new () => Recognition) | undefined {
 
 // ---------- tool ----------
 
-export function VerbLadder() {
+export function VerbLadder({ sub }: { sub?: string }) {
+  if (sub === 'coach') return <Coach />;
+  return <Ladder />;
+}
+
+function Ladder() {
   const [prefs, setPrefs] = useState(loadPrefs);
   const [run, setRun] = useState<{ mode: Mode; ids: string[] } | null>(null);
   const [done, setDone] = useState<{ summary: Summary; answers: Answer[] } | null>(null);
@@ -113,6 +119,15 @@ function Home({ prefs, savePrefs, start, done }: { prefs: Prefs; savePrefs: (p: 
         </div>
         {pick && <VerbPicker reviews={reviews} start={(id) => start('ladder', id)} />}
       </section>
+
+      <a class="card vl-coach" href="#/tool/verb-ladder/coach">
+        <span class="icon"><Icon name="learn" size={22} /></span>
+        <span>
+          <span style={{ display: 'block', fontWeight: 600 }}>Coach</span>
+          <span class="small muted">One question at a time: fill the blank, spot the mistake, switch the person. Get the rule when you miss one.</span>
+        </span>
+        <Icon name="chevron" size={18} class="chev" />
+      </a>
 
       <section class="stats">
         <MetricTile label="Median answer time" value={medS.length ? medS.at(-1)! / 1000 : undefined} unit="s" before={medS.length > 1 ? medS.at(-2)! / 1000 : undefined} series={medS.slice(-20).map((x) => x / 1000)} />

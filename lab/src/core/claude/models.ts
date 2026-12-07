@@ -9,6 +9,8 @@ export const ROUTES: Record<Route, { model: string; effort: Effort; maxTokens: n
   converse: { model: 'claude-opus-5-5', effort: 'low', maxTokens: 600, fallbacks: true },
   extract: { model: 'claude-haiku-5-5', effort: 'low', maxTokens: 8_000, fallbacks: false },
   gloss: { model: 'claude-haiku-5-5', effort: 'low', maxTokens: 1_000, fallbacks: false },
+  /** Verb Coach: one short turn per answer, so fast and cheap matters most; the engine checks the forms (D-32). */
+  coach: { model: 'claude-haiku-5-5', effort: 'low', maxTokens: 1_500, fallbacks: false },
 };
 
 /** US$ per million tokens. Verify on the pricing page when changing models (decisions.md, D-06). */

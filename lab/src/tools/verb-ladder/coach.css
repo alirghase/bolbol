@@ -1,0 +1,77 @@
+/* Verb Coach (docs/tools/02-verb-ladder.md, Coach). Loaded with the tool. */
+.coach-eg { font-size: 1.125rem; color: var(--ink-2); }
+.coach-hi { font-size: 1.5rem; font-weight: 600; color: var(--accent); line-height: 1.7; }
+.coach-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; }
+.coach-pick { display: grid; gap: 0; justify-items: center; align-content: center; padding: 10px 8px; min-block-size: 64px; border: 0; border-radius: 16px;
+  background: var(--surface-2); color: var(--ink); cursor: pointer; font: inherit; text-align: center;
+  transition: background 200ms var(--ease), transform 160ms var(--ease); }
+.coach-pick:hover { background: var(--accent-soft); }
+.coach-pick:active { transform: scale(0.97); }
+.coach-pick:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.coach-pick-fa { font-size: 1.25rem; font-weight: 600; line-height: 1.6; }
+.coach-pick-ex { color: var(--accent); font-size: 1rem; line-height: 1.7; }
+.coach-done { box-shadow: 0 0 0 1.5px var(--success), var(--shadow-1); }
+
+.coach { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; align-content: start; min-block-size: 60vh; }
+.coach > * { min-inline-size: 0; }
+.coach-top > span { min-inline-size: 0; overflow-wrap: anywhere; }
+.coach-top { flex-wrap: nowrap; gap: 8px; }
+.coach-top .btn.sm { min-block-size: 36px; padding: 0 12px; font-size: 0.8125rem; }
+.coach-top .btn.sm[aria-pressed='true'] { background: var(--accent-soft); color: var(--accent); }
+
+.coach-q { display: grid; gap: 10px; text-align: center; padding-block: 24px; animation: coach-in 260ms var(--ease) both; }
+.coach-q .overline { color: var(--accent); }
+.coach-ask { font-size: 1.1875rem; font-weight: 600; line-height: 1.45; letter-spacing: -0.01em; }
+.coach-q-fa { font-size: 1.75rem; font-weight: 600; line-height: 1.7; }
+.coach-tr { font-size: 0.875rem; color: var(--ink-3); font-style: normal; }
+.coach-wait { justify-items: center; min-block-size: 140px; align-content: center; }
+.coach-dots { display: inline-flex; gap: 5px; padding-block: 8px; }
+.coach-dots i { inline-size: 8px; block-size: 8px; border-radius: 50%; background: var(--ink-3); animation: coach-dot 1s var(--ease) infinite; }
+.coach-dots i:nth-child(2) { animation-delay: 150ms; }
+.coach-dots i:nth-child(3) { animation-delay: 300ms; }
+
+.coach-quick { display: flex; align-items: center; justify-content: center; gap: 6px; padding: 12px 16px; border-radius: 16px; font-weight: 600;
+  animation: coach-in 200ms var(--ease) both; }
+.coach-quick.ok { background: var(--success-soft); color: var(--success); }
+
+.coach-fb { gap: 8px; animation: coach-in 260ms var(--ease) both; }
+.coach-fb.ok { box-shadow: 0 0 0 1.5px var(--success), var(--shadow-1); }
+.coach-fb.almost { box-shadow: 0 0 0 1.5px var(--warning), var(--shadow-1); }
+.coach-fb.wrong { box-shadow: 0 0 0 1.5px var(--danger), var(--shadow-1); }
+.coach-verdict { gap: 6px; font-weight: 600; }
+.coach-fb.ok .coach-verdict { color: var(--success); }
+.coach-fb.almost .coach-verdict { color: var(--warning); }
+.coach-fb.wrong .coach-verdict { color: var(--danger); }
+.coach-said { color: var(--danger); text-decoration: line-through; text-decoration-thickness: 1px; }
+.coach-answer { font-size: 2rem; font-weight: 600; line-height: 1.6; }
+.coach-line { font-size: 1.1875rem; line-height: 1.8; }
+.coach-parts { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 1.25rem; }
+.coach-parts b { color: var(--ink-3); font-weight: 500; margin-inline: 4px; }
+.coach-part { display: inline-block; padding: 2px 10px; border-radius: 10px; background: var(--surface-2); font-weight: 600; }
+.coach-part.whole { background: var(--accent-soft); color: var(--accent); }
+.coach-example { padding: 10px 14px; border-radius: 14px; background: var(--surface-2); }
+.coach-summary { box-shadow: 0 0 0 1.5px var(--accent), var(--shadow-1); }
+.coach-link { border: 0; background: none; padding: 6px 0; min-block-size: 32px; color: var(--accent); font: inherit; font-weight: 600; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 4px; }
+.coach-link:disabled { color: var(--ink-3); cursor: default; }
+
+.coach-compose { position: sticky; inset-block-end: calc(var(--nav-h, 72px) + 20px + env(safe-area-inset-bottom)); display: grid; gap: 4px;
+  padding: 10px 14px 4px; border-radius: 28px; background: color-mix(in srgb, var(--surface) 92%, transparent);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: var(--shadow-2); margin-block-start: 8px; }
+.coach-type { display: flex; gap: 8px; align-items: center; }
+.coach-type input { flex: 1 1 0; inline-size: 0; min-inline-size: 0; font-size: 1.125rem; min-block-size: 48px; }
+.coach-mic, .coach-send { flex: none; inline-size: 48px; block-size: 48px; border-radius: 50%; border: 0; display: grid; place-items: center; cursor: pointer;
+  transition: transform 160ms var(--ease), background 200ms var(--ease); }
+.coach-mic { background: var(--surface-2); color: var(--accent); }
+.coach-mic.on { background: var(--danger); color: var(--on-accent); box-shadow: 0 0 0 6px var(--danger-soft); }
+.coach-send { background: var(--accent); color: var(--on-accent); box-shadow: 0 6px 18px -8px var(--accent); }
+.coach-mic:active, .coach-send:active { transform: scale(0.94); }
+.coach-mic:disabled, .coach-send:disabled { opacity: 0.45; cursor: default; box-shadow: none; }
+.coach-mic:focus-visible, .coach-send:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.vl-coach { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 14px; text-decoration: none; color: inherit; }
+.vl-coach .icon { background: var(--accent-soft); color: var(--accent); flex: none; }
+
+@keyframes coach-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes coach-dot { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .coach-q, .coach-fb, .coach-quick, .coach-dots i { animation: none; } }

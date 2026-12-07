@@ -48,6 +48,16 @@ describe('conjugation engine', () => {
     ['budan', 'present', '3s', 'هست', 'است'],
     ['budan', 'negPresent', '1s', 'نیستم', 'نیستم'],
     ['budan', 'subjunctive', '3s', 'باشه', 'باشد'],
+    ['residan', 'subjunctive', '1p', 'برسیم', 'برسیم'],
+    ['residan', 'present', '3s', 'می|رسه', 'می|رسد'],
+    ['porsidan', 'negPast', '1s', 'نپرسیدم', 'نپرسیدم'],
+    ['tavanestan', 'negPast', '1s', 'نتونستم', 'نتوانستم'],
+    ['tavanestan', 'past', '3s', 'تونست', 'توانست'],
+    ['peyda-kardan', 'subjunctive', '3s', 'پیدا کنه', 'پیدا کند'],
+    ['peyda-kardan', 'negPast', '1s', 'پیدا نکردم', 'پیدا نکردم'],
+    ['neshun-dadan', 'imperative', '2s', 'نشون بده', 'نشان بده'],
+    ['neshun-dadan', 'subjunctive', '3s', 'نشون بده', 'نشان بدهد'],
+    ['esterahat-kardan', 'present', '1s', 'استراحت می|کنم', 'استراحت می|کنم'],
   ] as const)('%s %s %s → %s / %s', (id, f, p, spoken, formal) => {
     expect(sp(id, f, p)).toBe(spoken);
     expect(fo(id, f, p)).toBe(formal);

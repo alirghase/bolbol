@@ -249,8 +249,12 @@ export function gradeFor(correct: boolean, ms: number): Grade {
   return ms > SLOW_MS ? 2 : 3;
 }
 
-/** Store one answer: create the cell's card lazily, review it with FSRS, log the review. */
-export async function recordAnswer(id: string, correct: boolean, ms: number, now = Date.now()): Promise<void> {
+/**
+ * Store one answer: create the cell's card lazily, review it with FSRS, log the review.
+ * The Coach passes its own tool and grade: typed answers are slow by nature, so they don't count
+ * toward the ladder's speed rungs, but a miss still brings the cell back sooner.
+ */
+export async function recordAnswer(id: string, correct: boolean, ms: number, now = Date.now(), opts: { tool?: 'verb-ladder' | 'verb-coach'; grade?: Grade } = {}): Promise<void> {
   const item = makeItem(id);
   if (!item) return;
   let card = await db.cards.get(id);
@@ -260,14 +264,14 @@ export async function recordAnswer(id: string, correct: boolean, ms: number, now
       source: { tool: 'verb-ladder' }, fsrs: await fsrsNew(now), ladder: 'seen', useCount: 0, suspended: false, createdAt: now, updatedAt: now,
     } satisfies CardRow;
   }
-  const grade = gradeFor(correct, ms);
+  const grade = opts.grade ?? gradeFor(correct, ms);
   const before = card.fsrs;
   const fsrs = await fsrsReview(before, grade, now);
   await db.transaction('rw', db.cards, db.reviews, async () => {
     await db.cards.put({ ...card, fsrs, updatedAt: now });
     await db.reviews.add({
       id: ulid(now), cardId: id, at: now, rating: grade, elapsedMs: Math.round(ms),
-      stateBefore: before.state, stability: fsrs.stability, difficulty: fsrs.difficulty, tool: 'verb-ladder',
+      stateBefore: before.state, stability: fsrs.stability, difficulty: fsrs.difficulty, tool: opts.tool ?? 'verb-ladder',
     });
   });
 }

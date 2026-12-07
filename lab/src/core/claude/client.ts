@@ -44,6 +44,8 @@ export interface ParseOpts<S extends z.ZodType> {
   settings: Settings;
   maxTokens?: number;
   signal?: AbortSignal;
+  /** Also cache the tool's system prompt (a second breakpoint), for tools that call many times a session. */
+  cacheSystem?: boolean;
 }
 
 export interface ParseResult<T> { data: T; costUsd: number; model: string; cacheRead: number; persianFixes: number }
@@ -75,7 +77,7 @@ export async function parse<S extends z.ZodType>(o: ParseOpts<S>): Promise<Parse
           output_config: { effort: r.effort, format: zodHelper!.betaZodOutputFormat(o.schema) },
           system: [
             { type: 'text', text: PERSIAN_PACK, cache_control: { type: 'ephemeral', ttl: '1h' } },
-            { type: 'text', text: o.system },
+            o.cacheSystem ? { type: 'text', text: o.system, cache_control: { type: 'ephemeral', ttl: '1h' } } : { type: 'text', text: o.system },
           ],
           messages: [{ role: 'user', content: o.input }],
         },

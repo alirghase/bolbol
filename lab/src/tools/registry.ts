@@ -32,7 +32,7 @@ export const TOOLS: ToolInfo[] = [
   { slug: 'phrases', name: 'Phrase deck', fa: 'هزار جمله', icon: '🃏', tab: 'study', habit: 2, status: 'ready', phase: 'Live',
     blurb: 'Persian 1000: say each phrase out loud, then grade yourself. Over 2,000 everyday phrases, plus 100 new every Sunday.', href: '../' },
   { slug: 'verb-ladder', name: 'Verb Ladder', fa: 'نردبان فعل', icon: '🪜', tab: 'study', habit: 2, status: 'ready', phase: 'Phase 1',
-    blurb: 'Fast spoken conjugation drills in Tehrani forms, until the right ending comes out in under a second.', metric: 'Median answer time', spec: '02-verb-ladder.md' },
+    blurb: 'Fast spoken conjugation drills in Tehrani forms, until the right ending comes out in under a second. Plus a Coach: one question at a time, with the rule when you miss.', metric: 'Median answer time', spec: '02-verb-ladder.md' },
   { slug: 'dictation', name: 'Dictation Trainer', icon: '⌨️', tab: 'study', habit: 7, status: 'planned', phase: 'Phase 3',
     blurb: 'Hear it, type it, see a character diff.', metric: 'Character error rate', spec: '10-dictation-trainer.md' },
 
