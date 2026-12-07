@@ -57,3 +57,11 @@ z.object({ title: z.string(), speakers: z.tuple([z.string(), z.string()]),
 3. Turn segments line up with audio within ±150 ms (word boundary events or alignment pass).
 4. Passive playlist plays with the screen locked on iOS and Android with lock-screen controls.
 5. Monthly Azure character usage is shown in Settings and stays under the free tier with a warning at 80%.
+
+## As built (7 Dec, D-27)
+
+- Built before Graded Reader, so the generator is its own: the learner's lexicon words marked "seen" (being learned) are the targets, Claude picks the rest of the new-word budget, and coverage is checked on the device with one revision call if it's under 95%.
+- Each turn is rendered on its own (one short SSML per turn, cached by voice and text) and the turns are joined on the device with 300 ms between them. Turn times come from the joined samples, so drill segments line up exactly (acceptance 3) without word-boundary events.
+- Speed (0.9×/1.0×/1.1×) is playback rate with pitch kept, so one render serves every speed.
+- Azure characters are logged per render and the month's total (with the 80% warning) is shown on Graded Listening's home screen; Settings will show it once the key-setup work there lands.
+- Shadow Coach isn't built, so there's no "shadow this turn" yet. The shared batch library isn't built; every dialogue is personal and on-demand.
