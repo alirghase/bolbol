@@ -6,6 +6,7 @@ import { HABITS } from '../tools/registry';
 import { settings } from '../ui/state';
 import { MetricTile } from '../ui/Spark';
 import { SectionList } from './ToolList';
+import { Icon } from '../ui/Icon';
 
 /** Me: the few numbers that matter, the habit grid, and settings. */
 export function Progress() {
@@ -32,7 +33,7 @@ export function Progress() {
       <section class="card stack">
         <div class="row" style={{ justifyContent: 'space-between' }}>
           <h3 style={{ margin: 0 }}>Last 2 weeks</h3>
-          <span class="small muted">{s.days ? `🔥 ${s.days} day${s.days === 1 ? '' : 's'}` : ''}</span>
+          {s.days ? <span class="small streak"><Icon name="flame" size={16} />{s.days} day{s.days === 1 ? '' : 's'}</span> : null}
         </div>
         <div class="habit-grid" role="table" aria-label="Habits over the last 14 days">
           {HABITS.map((h) => (
@@ -44,27 +45,31 @@ export function Progress() {
         </div>
       </section>
 
-      <section style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
+      <h3 class="section-title">Your numbers</h3>
+      <section class="stats">
         <MetricTile label="Verb answer time" value={last('verbs.medianMs') === undefined ? undefined : last('verbs.medianMs')! / 1000} unit="s"
-          before={prev('verbs.medianMs') === undefined ? undefined : prev('verbs.medianMs')! / 1000} series={series['verbs.medianMs']?.slice(-20).map((x) => x / 1000)} />
+          before={prev('verbs.medianMs') === undefined ? undefined : prev('verbs.medianMs')! / 1000} series={series['verbs.medianMs']?.slice(-20).map((x) => x / 1000)} empty="Do one Verb Ladder session" />
         <MetricTile label="Verb accuracy" value={last('verbs.accuracy') === undefined ? undefined : last('verbs.accuracy')! * 100} unit="%" lowerIsBetter={false}
-          series={series['verbs.accuracy']?.slice(-20).map((x) => x * 100)} />
-        <MetricTile label="Errors per 100 words" value={last('speech.errorsPer100')} before={prev('speech.errorsPer100')} series={series['speech.errorsPer100']?.slice(-20)} />
-        <MetricTile label="English words a minute" value={last('speech.englishPerMin')} before={prev('speech.englishPerMin')} series={series['speech.englishPerMin']?.slice(-20)} />
+          series={series['verbs.accuracy']?.slice(-20).map((x) => x * 100)} empty="Do one Verb Ladder session" />
+        <MetricTile label="Errors per 100 words" value={last('speech.errorsPer100')} before={prev('speech.errorsPer100')} series={series['speech.errorsPer100']?.slice(-20)} empty="Debrief one chat" />
+        <MetricTile label="English words a minute" value={last('speech.englishPerMin')} before={prev('speech.englishPerMin')} series={series['speech.englishPerMin']?.slice(-20)} empty="Debrief one call" />
       </section>
 
-      <a class="card tool ready" href="#/settings">
-        <div class="icon" aria-hidden="true">⚙️</div>
-        <div class="grow">
-          <div class="name">Settings</div>
-          <div class="small muted">
-            Keys, speech service, names to hide, backup.
-            {spend && ` API credit: $${spend.usd.toFixed(2)} of $${settings.value.monthlyBudgetUsd} this month.`}
+      <h3 class="section-title">Settings and tools</h3>
+      <div class="card list">
+        <a class="tool ready" href="#/settings">
+          <div class="icon"><Icon name="settings" /></div>
+          <div class="grow">
+            <div class="name">Settings</div>
+            <div class="small muted">
+              Keys, speech, names to hide, backup.
+              {spend && ` API credit $${spend.usd.toFixed(2)} of $${settings.value.monthlyBudgetUsd}.`}
+            </div>
           </div>
-        </div>
-        <span class="go" aria-hidden="true">›</span>
-      </a>
-      <SectionList section="progress" />
+          <span class="go"><Icon name="chevron" size={20} /></span>
+        </a>
+        <SectionList section="progress" />
+      </div>
     </>
   );
 }

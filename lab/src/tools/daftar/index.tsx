@@ -50,8 +50,8 @@ function Home() {
     <>
       <section class="card stack">
         <div>
-          <div class="small muted" style={{ fontWeight: 800 }}>TONIGHT</div>
-          <div style={{ fontWeight: 800, fontSize: '1.15rem' }}>{p.en}</div>
+          <div class="overline">Tonight</div>
+          <div style={{ fontWeight: 650, fontSize: '1.125rem' }}>{p.en}</div>
           <FaText class="muted">{p.fa}</FaText>
         </div>
         <div class="seg" role="tablist" aria-label="Register">
@@ -163,7 +163,7 @@ function Results({ s, st, setS, saving, onSave }: {
       <section class="card stack">
         <h3 style={{ margin: 0 }}>Corrected</h3>
         {rewriting && !done ? <p class="muted small" style={{ margin: 0 }}>Hidden while you rewrite it from memory.</p> : <WordAlign ops={wordDiff(st.repaired, r.corrected)} />}
-        <p class="small" style={{ margin: 0 }}>💚 {r.praise}</p>
+        <p class="small" style={{ margin: 0 }}>{r.praise}</p>
       </section>
 
       {r.errors.length > 0 && (
@@ -180,7 +180,7 @@ function Results({ s, st, setS, saving, onSave }: {
                 {(open === i || e.unexplained) && (
                   <div class="small stack" style={{ gap: 6, marginBlockStart: 6 }}>
                     <span>{e.explanation}</span>
-                    {!done && <button class="btn ghost" style={{ padding: '6px 10px', justifySelf: 'start' }} onClick={() => toggleDispute(i)}>{disputed ? 'Count it after all' : 'I think this was right'}</button>}
+                    {!done && <button class="btn ghost sm" style={{ justifySelf: 'start' }} onClick={() => toggleDispute(i)}>{disputed ? 'Count it after all' : 'I think this was right'}</button>}
                   </div>
                 )}
               </div>
