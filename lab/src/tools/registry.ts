@@ -43,7 +43,7 @@ export const TOOLS: ToolInfo[] = [
     blurb: 'A 5-minute prep card before every friend session.', metric: 'Planned items used', spec: '06-session-prep.md' },
   { slug: 'debrief', name: 'Conversation Debrief', icon: '🗣️', tab: 'speak', habit: 5, status: 'ready', phase: 'Phase 1',
     blurb: 'Paste a chat with your friend, or tell a call back afterwards: your fixes, the Persian for your English gaps, and cards.', metric: 'Errors per 100 words', spec: '01-conversation-debrief.md' },
-  { slug: 'daftar', name: 'Daftar', fa: 'دفتر', icon: '📓', tab: 'speak', habit: 7, status: 'next', phase: 'Phase 1',
+  { slug: 'daftar', name: 'Daftar', fa: 'دفتر', icon: '📓', tab: 'speak', habit: 7, status: 'ready', phase: 'Phase 1',
     blurb: 'Bedtime journal: mechanical fixes, Claude corrections, spoken and formal rewrites, then rewrite from memory.', metric: 'Written errors per 100 words', spec: '03-daftar.md' },
   { slug: 'sara', name: 'Sara Voice', icon: '💬', tab: 'speak', habit: 5, status: 'planned', phase: 'Phase 4',
     blurb: 'A spoken chat partner for days your friend is busy.', metric: 'Minutes spoken', spec: '11-sara-voice.md' },
@@ -71,7 +71,7 @@ export const TOOLS: ToolInfo[] = [
     blurb: 'Spoken ↔ written Persian, every change explained.', metric: 'Register errors', spec: '17-register-switcher.md' },
 
   // Today / progress
-  { slug: 'use-it', name: 'Use-It Tracker', icon: '🎯', tab: 'speak', habit: 3, status: 'next', phase: 'Phase 1',
+  { slug: 'use-it', name: 'Use-It Tracker', icon: '🎯', tab: 'speak', habit: 3, status: 'ready', phase: 'Phase 1',
     blurb: '3 phrases of the day, ticked off when you really use them.', metric: 'Active phrases', spec: '04-use-it-tracker.md' },
   { slug: 'dashboard', name: 'Error Dashboard', icon: '📊', tab: 'progress', status: 'planned', phase: 'Phase 4',
     blurb: 'Errors by type over time and the Sunday review.', metric: 'Errors per 100 words', spec: '13-error-dashboard.md' },

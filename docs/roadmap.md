@@ -67,9 +67,13 @@ Exit: the learner records a real friend session on 12–14 Dec and gets a useful
 |---|---|
 | P1-14 | Register rules engine v1 (≈ 40 rules, 100-pair corpus) in `core/fa/register.ts` |
 | P1-15 | Daftar + `evals/daftar` |
+
+- [~] P1-15 (7 Dec) Daftar built: local mechanical fixes (not counted), Claude correction with word diff, unexplained-change check, "again" flags, dispute button, spoken/formal rewrites, rewrite from memory with `write.recallScore`, cards and errors with `source.tool = 'daftar'`, credit for corrections used right, habit 7. **Not yet:** `evals/daftar` (needs your OK to spend credit), phrases-of-the-day chips (with Use-It), voice entry, formal-piece mode.
 | P1-16 | Use-It Tracker: selection, `useIt.detect` (wired into Debrief and Daftar), Today card |
 | P1-17 | Minimal error list in Progress (last 50 errors, filters, counts) |
 | P1-18 | Monthly self-test recording flow (record only; metrics fill in once Mirror exists) |
+
+- [x] P1-16 (7 Dec) Use-It Tracker: today's 3 (stable per day, diverse), Swap, Hear, Copy, "I used it" (one manual tick a day), detection (`core/srs/useit.ts`, 40 labelled pairs) wired into Debrief and Daftar with borderline cases batched into one Haiku call, promotion to `active` after 3 correct uses in 2 places, `use.dailyHits` / `use.activePhrases`, habit 3. Today shows the card.
 
 **Phase 1 exit criteria**
 - Daily use of reviews, Verb Ladder, Daftar and Debrief for the last week of December.

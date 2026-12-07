@@ -1,11 +1,12 @@
-import { db, londonDate, recordMetric, setHabit, ulid, type ErrorRow, type SessionRow, type Settings, type TranscriptRow } from '../../core/db';
-import { key, tokenise, wordCount } from '../../core/fa';
+import { db, DEFAULT_SETTINGS, londonDate, recordMetric, setHabit, ulid, type ErrorRow, type SessionRow, type Settings, type TranscriptRow } from '../../core/db';
+import { tokenise, wordCount } from '../../core/fa';
 import { parse } from '../../core/claude/client';
 import { clampSeverity, type CardDraft } from '../../core/claude/schemas';
 import { redact } from '../../core/privacy/redact';
 import { availableTranscribers, TranscribeError, type Transcript } from '../../core/speech';
-import { cardFromDraft, dedupeDrafts, existingKeys } from '../../core/srs/cards';
-import { loadP1000, p1000Progress } from '../../core/srs/p1000';
+import { cardForError, cardFromDraft, dedupeDrafts, existingKeys } from '../../core/srs/cards';
+import { knownPhrases } from '../../core/srs/known';
+import { detectAndRecord } from '../../core/srs/useit';
 import { AnalysisOut, CleanupOut } from './schema';
 import { ANALYSE_SYSTEM, CLEANUP_SYSTEM } from './prompts';
 
@@ -229,16 +230,6 @@ export async function setTurns(s: SessionRow, turns: Turn[]): Promise<SessionRow
 
 // ---------- step 3: analyse ----------
 
-/** Up to 300 known phrases most relevant to this conversation, by shared words (keeps tokens down). */
-export async function knownPhrases(text: string, limit = 300): Promise<string[]> {
-  const words = new Set(tokenise(text).flatMap((t) => t.keys));
-  const progress = p1000Progress();
-  const p1000 = (await loadP1000().catch(() => [])).filter((p) => (progress[p.id]?.[0] ?? 0) >= 1).map((p) => p.fa);
-  const lab = (await db.cards.toArray()).map((c) => c.fa);
-  const scored = [...new Set([...lab, ...p1000])].map((fa) => ({ fa, n: tokenise(fa).filter((t) => t.keys.some((k) => words.has(k))).length }));
-  return scored.filter((x) => x.n > 0).sort((a, b) => b.n - a.n).slice(0, limit).map((x) => x.fa);
-}
-
 export async function analyseStep(s: SessionRow, settings: Settings): Promise<SessionRow> {
   const st = await getState(s);
   if (!st.turns?.length) return put(s, { ...st, error: 'There is nothing to analyse yet.' });
@@ -299,19 +290,18 @@ export function computeMetrics(turns: Turn[], result: Pick<AnalysisOut, 'errors'
 
 // ---------- step 4: save ----------
 
-export async function saveStep(s: SessionRow, accepted: CardDraft[]): Promise<SessionRow> {
+export async function saveStep(s: SessionRow, accepted: CardDraft[], settings?: Settings): Promise<SessionRow> {
   const st = await getState(s);
   if (!st.result || !st.metrics) return s;
   const now = Date.now();
   const source = { tool: 'debrief' as const, sessionId: s.id };
   const cards = accepted.map((d) => cardFromDraft(d, source, now));
-  const byWrong = new Map(cards.filter((c) => c.wrong).map((c) => [key(c.wrong!), c.id]));
   const kind = st.kind ?? 'audio';
   const spoken = kind === 'audio' || !!s.transcriptId;
   const errors: ErrorRow[] = st.result.errors.map((e) => ({
     id: ulid(now), at: now, source: { ...source, at: e.at }, channel: spoken ? 'speech' : 'writing', type: e.type, wrong: e.wrong, right: e.right,
     context: e.context, explanation: e.explanation, severity: clampSeverity(e.severity), selfCorrected: e.selfCorrected,
-    friendCorrected: e.partnerCorrected, cardId: byWrong.get(key(e.wrong)), correctUsesSince: 0,
+    friendCorrected: e.partnerCorrected, cardId: cardForError(cards, e.wrong), correctUsesSince: 0,
   }));
   await db.transaction('rw', [db.cards, db.errors, db.sessions, db.metrics, db.habits], async () => {
     await db.cards.bulkPut(cards);
@@ -331,6 +321,10 @@ export async function saveStep(s: SessionRow, accepted: CardDraft[]): Promise<Se
     await setHabit(5, true, londonDate(now));
     await db.sessions.put({ ...s, status: 'done', wordCount: m.learnerWords, metrics: { ...m, wpm: m.wpm ?? -1 }, analysis: { ...st, stage: 'done' }, updatedAt: now });
   });
+  // Use-It: today's phrases said or written for real (after the save, so a failure never loses it).
+  const where = kind === 'chat' ? 'text' : kind === 'retell' ? 'monologue' : 'friend';
+  const lines = (st.turns ?? []).filter((t) => t.speaker === 'learner').map((t) => t.clean);
+  await detectAndRecord(lines, { where, sessionId: s.id, tool: 'debrief', settings: settings ?? DEFAULT_SETTINGS }).catch(() => []);
   return (await db.sessions.get(s.id))!;
 }
 

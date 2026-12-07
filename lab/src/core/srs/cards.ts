@@ -46,3 +46,11 @@ export function cardFromDraft(d: CardDraft, source: SourceRef, now = Date.now())
   if (d.wrong) row.wrong = d.wrong;
   return row;
 }
+
+/** The fix card that teaches an error: its `wrong` equals or contains the error's wrong words. */
+export function cardForError(cards: CardRow[], wrong: string): string | undefined {
+  const w = key(wrong);
+  if (!w) return undefined;
+  const fixes = cards.filter((c) => c.wrong);
+  return (fixes.find((c) => key(c.wrong!) === w) ?? fixes.find((c) => ` ${key(c.wrong!)} `.includes(` ${w} `)))?.id;
+}

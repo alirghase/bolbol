@@ -85,6 +85,14 @@ z.object({
 - Very long entry (> 400 words) → warn about cost; split into paragraphs for the UI but send in one call.
 - Learner disagrees with a correction → "I think this was right" button stores feedback on the error (`disputed: true`), excluded from the metric, reviewed by the friend on Sunday.
 
+## Deviations (7 Dec 2026)
+
+- Mechanical fixes use Bolbol's own `fa.repair` (D-14), not Virastar.
+- Rewrite from memory is scored after mechanical fixes on both sides, so a missing half-space doesn't cost points.
+- Unexplained changes are shown as `lexical.wrong-word` items marked "changed without an explanation" and left out of `write.errorsPer100` (they're stored as disputed until reviewed).
+- Not yet built: phrases-of-the-day chips (come with Use-It), voice entry, the formal-piece mode for months 4–6, the 400-word cost warning.
+- `write.wordsPerWeek` is computed from the `write.words` metric per entry.
+
 ## Acceptance criteria
 
 1. Mechanical fixes are applied locally, shown separately, and not counted as errors.
