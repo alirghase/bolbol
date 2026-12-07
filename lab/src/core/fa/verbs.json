@@ -716,6 +716,63 @@
    ],
    "rank": 41,
    "reviewed": false
+  },
+  {
+   "id": "peyda-kardan",
+   "inf": "پیدا کردن",
+   "en": "find",
+   "enPast": "found",
+   "enIng": "finding",
+   "enPp": "found",
+   "compound": {
+    "nonVerbal": "پیدا",
+    "light": "kardan"
+   },
+   "tags": [
+    "core",
+    "compound",
+    "coach"
+   ],
+   "rank": 42,
+   "reviewed": false
+  },
+  {
+   "id": "neshun-dadan",
+   "inf": "نشان دادن",
+   "en": "show",
+   "enPast": "showed",
+   "enIng": "showing",
+   "enPp": "shown",
+   "compound": {
+    "nonVerbal": "نشان",
+    "spokenNonVerbal": "نشون",
+    "light": "dadan"
+   },
+   "tags": [
+    "core",
+    "compound",
+    "coach"
+   ],
+   "rank": 43,
+   "reviewed": false
+  },
+  {
+   "id": "esterahat-kardan",
+   "inf": "استراحت کردن",
+   "en": "rest",
+   "enPast": "rested",
+   "enIng": "resting",
+   "enPp": "rested",
+   "compound": {
+    "nonVerbal": "استراحت",
+    "light": "kardan"
+   },
+   "tags": [
+    "compound",
+    "coach"
+   ],
+   "rank": 44,
+   "reviewed": false
   }
  ]
 }
