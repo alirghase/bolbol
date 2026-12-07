@@ -259,7 +259,8 @@ function buildQueue(){
   today=dayNum();practice=false;
   const due=P.filter(p=>{const c=S.cards[p.id];return c&&c[1]<=today}).sort((a,b)=>S.cards[a.id][1]-S.cards[b.id][1]||S.cards[a.id][0]-S.cards[b.id][0]);
   const room=Math.max(0,S.settings.newPerDay+extraNew-(S.intro[today]||0));
-  const fresh=P.filter(p=>!S.cards[p.id]).slice(0,room);
+  const un=P.filter(p=>!S.cards[p.id]),core=un.filter(p=>p.id.startsWith('c-')),rest=un.filter(p=>!p.id.startsWith('c-')),fresh=[];
+  while(fresh.length<room&&(core.length||rest.length)){if(rest.length)fresh.push(rest.shift());if(fresh.length<room&&core.length)fresh.push(core.shift())}
   queue=[];let i=0,j=0;
   while(i<due.length||j<fresh.length){for(let k=0;k<3&&i<due.length;k++)queue.push(due[i++]);if(j<fresh.length)queue.push(fresh[j++])}
   cur=queue.shift()||null;revealed=false;
@@ -583,6 +584,7 @@ function refresh(rebuildQueue){
 async function loadWeeks(){
   const list=await getJSON('weeks/index.json');
   if(list&&Array.isArray(list.batches)){const names=list.batches.filter(n=>/^w\d{3}\.json$/.test(n));fileDocs=(await Promise.all(names.map(n=>getJSON('weeks/'+n)))).filter(d=>d&&Array.isArray(d.items))}
+  const core=await getJSON('core.json');if(core&&Array.isArray(core.items))fileDocs.push(core);
   const fx=await getJSON('weeks/fixes.json');if(fx&&typeof fx==='object'&&!Array.isArray(fx))fileFixes=fx;
 }
 async function startDb(){

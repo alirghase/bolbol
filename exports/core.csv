@@ -1,0 +1,755 @@
+﻿id,fa,formal,finglish,en,cat,note,words,freq_rank
+c-0001,توی ترافیکم، دیر می‌رسم.,در ترافیک هستم، دیر می‌رسم.,"tooye teraafikam, dir miresam.","I'm stuck in traffic, I'll be late.",transport,,توی,45
+c-0002,گوشیم توی کیفمه.,گوشی‌ام در کیفم است.,gooshim tooye kifame.,My phone's in my bag.,home,,توی,45
+c-0003,اما و اگه نیار.,اما و اگر نیاور.,amaa vo age nayaar.,No ifs or buts.,idioms,Said when someone keeps making excuses.,اما,50
+c-0004,هی، چه خبر؟,,"hey, che khabar?","Hey, what's up?",starters,,هی,84
+c-0005,هی می‌گه نمی‌تونم.,مدام می‌گوید نمی‌توانم.,hey mige nemitoonam.,He keeps saying he can't.,glue,«هی» before a verb = 'keeps doing'.,هی,84
+c-0006,چون خسته بودم نیومدم.,چون خسته بودم نیامدم.,chon khaste boodam nayoomadam.,I didn't come because I was tired.,glue,,چون,106
+c-0007,هنوز انجامش ندادم.,هنوز انجامش نداده‌ام.,hanooz anjaamesh nadaadam.,I haven't done it yet.,work,,انجام,115
+c-0008,کارامو انجام دادم.,کارهایم را انجام دادم.,kaaraamo anjaam daadam.,I've done my stuff.,work,,انجام,115
+c-0009,شاید یه کاری داشته.,شاید کاری داشته است.,shaayad ye kaari daashte.,Maybe he had something to do.,opinions,,داشته,123
+c-0010,حتماً دلیلی داشته.,حتماً دلیلی داشته است.,hatman dalili daashte.,He must have had a reason.,opinions,,دلیلی داشته,123
+c-0011,در این مورد باهاش حرف زدم.,در این مورد با او صحبت کردم.,dar in mored baahaash harf zadam.,I talked to him about this.,glue,,مورد,139
+c-0012,مرد حسابی، چرا زنگ نزدی؟,مرد حسابی، چرا تلفن نکردی؟,"mard-e hesaabi, cheraa zang nazadi?","Man, why didn't you call?!",reactions,"Exasperated, friendly scolding.",مرد حسابی,141
+c-0013,تنها نرو، باهات میام.,تنها نرو، با تو می‌آیم.,"tanhaa naro, baahaat miyaam.","Don't go alone, I'll come with you.",support,,تنها,153
+c-0014,تنها زندگی می‌کنی؟,,tanhaa zendegi mikoni?,Do you live alone?,smalltalk,,تنها,153
+c-0015,آقای رضایی هستن؟,آیا آقای رضایی هستند؟,aaghaa-ye rezaayi hastan?,Is Mr. Rezaei in?,phone,Polite plural هستن for one respected person.,آقای هستن,160
+c-0016,از اول همین‌جوری بوده.,از اول همین‌طور بوده است.,az avval hamin-joori boode.,It's always been like this.,opinions,,بوده,161
+c-0017,حتی یه زنگ هم نزد.,حتی یک زنگ هم نزد.,hattaa ye zang ham nazad.,He didn't even call once.,problems,,حتی,164
+c-0018,بازی دیشبو دیدی؟,بازی دیشب را دیدی؟,baazi-ye dishabo didi?,Did you see last night's game?,smalltalk,,بازی دیدی,169
+c-0019,بچه‌ها دارن بازی می‌کنن.,بچه‌ها دارند بازی می‌کنند.,bachche-haa daaran baazi mikonan.,The kids are playing.,family,,دارن بازی,169
+c-0020,پسر خوبیه.,پسر خوبی است.,pesar-e khoobiye.,He's a good guy.,opinions,,پسر,174
+c-0021,آدم خسته می‌شه دیگه.,آدم خسته می‌شود دیگر.,aadam khaste mishe dige.,"You get tired, you know.",feelings,«آدم» = generic 'one/you'.,آدم,178
+c-0022,آدم خوبیه، بهش اعتماد دارم.,آدم خوبی است، به او اعتماد دارم.,"aadam-e khoobiye, behesh e'temaad daaram.","He's a good guy, I trust him.",opinions,,آدم,178
+c-0023,مغز آدم سوت می‌کشه!,مغز آدم سوت می‌کشد!,maghz-e aadam soot mikeshe!,It blows your mind!,idioms,Lit. 'your brain whistles'.,مغز آدم,178
+c-0024,باید یه کاری کنن.,باید یک کاری بکنند.,baayad ye kaari konan.,They need to do something about it.,opinions,,کنن,181
+c-0025,دارن میان، تو راهن.,دارند می‌آیند، در راه هستند.,"daaran miyaan, too raahan.","They're coming, they're on their way.",plans,,دارن,182
+c-0026,یه دختر و یه پسر دارن.,یک دختر و یک پسر دارند.,ye dokhtar-o ye pesar daaran.,They have a daughter and a son.,family,,دختر دارن,182
+c-0027,همه هستن؟,همه هستند؟,hame hastan?,Is everyone here?,starters,,هستن,184
+c-0028,عزیزم، کجایی؟,,"azizam, kojaa'i?","Where are you, dear?",phone,,عزیزم,191
+c-0029,مرسی عزیزم، لطف داری.,ممنون عزیزم، لطف داری.,"mersi azizam, lotf daari.","Thanks dear, that's sweet of you.",taarof,,عزیزم,191
+c-0030,خانم، ببخشید، این چنده؟,خانم، ببخشید، این چند است؟,"khaanoom, bebakhshid, in chande?","Excuse me, ma'am, how much is this?",shopping,,خانم,192
+c-0031,متاسفم که دیر کردم.,,moteassefam ke dir kardam.,Sorry I'm late.,reactions,,متاسفم,199
+c-0032,واقعاً متاسفم، نمی‌دونستم.,واقعاً متأسفم، نمی‌دانستم.,"vaaghe'an moteassefam, nemidoonestam.","I'm really sorry, I didn't know.",support,,متاسفم,199
+c-0033,برای چند نفر؟,,baraa-ye chand nafar?,For how many people?,food,Typical waiter question at a restaurant.,نفر,203
+c-0034,یه میز برای چهار نفر.,یک میز برای چهار نفر.,ye miz baraa-ye chaahaar nafar.,A table for four.,food,,نفر,203
+c-0035,یه نفر زنگ زده بود.,یک نفر زنگ زده بود.,ye nafar zang zade bood.,Someone called.,phone,,نفر زده,203
+c-0036,ساعت هشت باید اون‌جا باشم.,ساعت هشت باید آن‌جا باشم.,saa'at-e hasht baayad oonjaa baasham.,I have to be there at eight.,plans,,باشم,206
+c-0037,به خاطر من نگران نباش.,,be khaater-e man negaraan nabaash.,Don't worry on my account.,support,,خاطر بخاطر,212
+c-0038,به خاطر ترافیک دیر رسیدم.,,be khaater-e teraafik dir residam.,I was late because of the traffic.,transport,,بخاطر خاطر,212
+c-0039,اصلاً همچین چیزی وجود نداره.,اصلاً چنین چیزی وجود ندارد.,aslan hamchin chizi vojood nadaare.,There's no such thing.,opinions,,وجود,219
+c-0040,مردم چی می‌گن؟,مردم چه می‌گویند؟,mardom chi migan?,What will people say?,opinions,Classic worry about appearances.,مردم,221
+c-0041,می‌تونی از ماشین من استفاده کنی.,می‌توانی از ماشین من استفاده کنی.,mitooni az maashin-e man estefaade koni.,You can use my car.,requests,,استفاده,225
+c-0042,خودش بهم گفت.,خودش به من گفت.,khodesh behem goft.,She told me herself.,glue,,خودش,227
+c-0043,بذار خودش تصمیم بگیره.,بگذار خودش تصمیم بگیرد.,bezaar khodesh tasmim begire.,Let him decide for himself.,opinions,,خودش,227
+c-0044,کجا می‌خوای بری؟,کجا می‌خواهی بروی؟,kojaa mikhaay beri?,Where do you want to go?,plans,,بری,243
+c-0045,اسم این به فارسی چیه؟,اسم این به فارسی چیست؟,esm-e in be faarsi chiye?,What's this called in Persian?,starters,,اسم,252
+c-0046,حال می‌ده!,لذت‌بخش است!,haal mide!,That's so much fun!,reactions,Very colloquial; said about fun activities.,میده,267
+c-0047,بوی خوبی می‌ده.,بوی خوبی می‌دهد.,boo-ye khoobi mide.,It smells good.,food,,میده,267
+c-0048,به کمک نیاز داری؟,,be komak niyaaz daari?,Do you need help?,requests,,نیاز,273
+c-0049,زن و بچه داره.,زن و بچه دارد.,zan o bachche daare.,He's got a wife and kids.,family,,زن,279
+c-0050,زن داداشم امروز میاد.,زن برادرم امروز می‌آید.,zan-daadaasham emrooz miaad.,My sister-in-law is coming today.,family,«زن داداش» = brother's wife.,زن,279
+c-0051,دارن چی کار می‌کنن؟,دارند چه کار می‌کنند؟,daaran chi kaar mikonan?,What are they doing?,glue,,میکنن,299
+c-0052,نباید این‌کارو می‌کردی.,نباید این کار را می‌کردی.,nabaayad in kaaro mikardi.,You shouldn't have done that.,opinions,,نباید اینکار,303
+c-0053,نباید بهش می‌گفتم.,نباید به او می‌گفتم.,nabaayad behesh migoftam.,I shouldn't have told him.,feelings,,نباید,303
+c-0054,یه کم زمان می‌بره.,کمی زمان می‌برد.,ye kam zamaan mibare.,It takes a bit of time.,time,,زمان میبره,307
+c-0055,ترافیک باعث شد دیر برسم.,,teraafik baa'es shod dir beresam.,The traffic made me late.,problems,,باعث,319
+c-0056,نشون بده ببینم.,نشان بده ببینم.,neshoon bede bebinam.,"Show me, let me see.",requests,,نشون,327
+c-0057,من همچین حرفی نزدم.,من چنین حرفی نزدم.,man hamchin harfi nazadam.,I never said anything like that.,problems,,همچین,342
+c-0058,همچین آدمی نیست.,چنین آدمی نیست.,hamchin aadami nist.,He's not that kind of person.,opinions,,همچین,342
+c-0059,رفیق صمیمیمه.,رفیق صمیمی من است.,rafigh-e samimime.,He's my best friend.,aboutme,,رفیق,349
+c-0060,رفیق نیمه‌راه نباش.,,rafigh-e nime-raah nabaash.,Don't bail on me halfway.,idioms,Lit. 'don't be a halfway friend'.,رفیق,349
+c-0061,این‌کارو نکن، تو رو خدا.,این کار را نکن، تو را به خدا.,"in kaaro nakon, to ro khodaa.","Please, don't do that.",requests,,اینکارو,350
+c-0062,کارو تموم کردی؟,کار را تمام کردی؟,kaaro tamoom kardi?,Did you finish the job?,work,,کارو,352
+c-0063,بهترین دوستمه.,بهترین دوستم است.,behtarin doostame.,She's my best friend.,aboutme,,بهترین,364
+c-0064,بهترین کار اینه که صبر کنیم.,بهترین کار این است که صبر کنیم.,behtarin kaar ine ke sabr konim.,The best thing is to wait.,opinions,,بهترین,364
+c-0065,احساس می‌کنم یه چیزی درست نیست.,احساس می‌کنم چیزی درست نیست.,ehsaas mikonam ye chizi dorost nist.,I feel like something's not right.,feelings,,احساس,370
+c-0066,بذار بره، کاریش نداشته باش.,بگذار برود، کاری به کارش نداشته باش.,"bezaar bere, kaarish nadaashte baash.","Let him go, leave him alone.",requests,,بره,374
+c-0067,آقا، همین سمت راست نگه دارید.,,"aaghaa, hamin samt-e raast negah daarin.","Just pull over on the right here, please.",transport,Said to a taxi driver.,آقا سمت,378
+c-0068,چی کار می‌تونم بکنم؟,چه کار می‌توانم بکنم؟,chi kaar mitoonam bokonam?,What can I do?,support,,بکنم,387
+c-0069,باید یه فکری بکنم.,باید فکری بکنم.,baayad ye fekri bokonam.,I need to figure something out.,problems,,بکنم,387
+c-0070,رمزو اشتباه وارد کردم.,رمز را اشتباه وارد کردم.,ramzo eshtebaah vaared kardam.,I entered the password wrong.,phone,,وارد,388
+c-0071,پولو بهش دادی؟,پول را به او دادی؟,poolo behesh daadi?,Did you give him the money?,glue,,دادی,398
+c-0072,باهات حرف دارم.,با تو حرف دارم.,baahaat harf daaram.,I need to talk to you.,starters,"Can sound serious, like 'we need to talk'.",باهات,400
+c-0073,بهشون زنگ زدی؟,به آن‌ها زنگ زدی؟,beheshoon zang zadi?,Did you call them?,phone,,بهشون,403
+c-0074,بهشون بگو دیر میام.,به آن‌ها بگو دیر می‌آیم.,beheshoon begoo dir miyaam.,Tell them I'll be late.,plans,,بهشون,403
+c-0075,بهت خبر دادن؟,آیا به تو خبر دادند؟,behet khabar daadan?,Did they let you know?,glue,,دادن,404
+c-0076,فردا می‌تونیم همدیگه رو ببینیم؟,فردا می‌توانیم همدیگر را ببینیم؟,fardaa mitoonim hamdige ro bebinim?,Can we meet up tomorrow?,plans,,میتونیم,411
+c-0077,ماه دیگه می‌رم مسافرت.,ماه دیگر به مسافرت می‌روم.,maah-e dige miram mosaaferat.,I'm going on a trip next month.,plans,,ماه,412
+c-0078,تیر ماه می‌ریم شمال.,تیرماه به شمال می‌رویم.,tir-maah mirim shomaal.,We're going up north in Tir.,plans,"Tir: Iranian month, late June to late July.",تیر ماه,412
+c-0079,نمی‌خوام برم.,نمی‌خواهم بروم.,nemikhaam beram.,I don't want to go.,feelings,,نمیخوام,415
+c-0080,نمی‌خوام مزاحمت بشم.,نمی‌خواهم مزاحمت شوم.,nemikhaam mozaahemet sham.,I don't want to bother you.,taarof,,نمیخوام,415
+c-0081,نمی‌خوام بحث کنم.,نمی‌خواهم بحث کنم.,nemikhaam bahs konam.,I don't want to argue.,problems,,نمیخوام بحث,415
+c-0082,اندازه نیست، کوچیکه.,اندازه نیست، کوچک است.,"andaaze nist, koochike.","It doesn't fit, it's too small.",shopping,,اندازه,421
+c-0083,می‌خوام دکتر بشم.,می‌خواهم دکتر بشوم.,mikhaam doktor besham.,I want to become a doctor.,aboutme,,بشم,424
+c-0084,امیدوارم زود خوب بشی.,امیدوارم زود خوب شوی.,omidvaaram zood khoob beshi.,I hope you get better soon.,health,,بشی,425
+c-0085,بهش اعتماد دارم.,به او اعتماد دارم.,behesh e'temaad daaram.,I trust him.,opinions,,اعتماد,436
+c-0086,بهش اعتماد نکن.,به او اعتماد نکن.,behesh e'temaad nakon.,Don't trust him.,opinions,,اعتماد,436
+c-0087,حس خوبی بهش ندارم.,حس خوبی به آن ندارم.,hess-e khoobi behesh nadaaram.,I don't have a good feeling about it.,feelings,,حس,439
+c-0088,اصلاً حس رفتن ندارم.,,aslan hess-e raftan nadaaram.,I really don't feel like going.,feelings,,حس,439
+c-0089,اگه وقت نداری، اشکال نداره.,اگر وقت نداری، اشکالی ندارد.,"age vaght nadaari, eshkaal nadaare.","If you don't have time, no worries.",taarof,,نداری,442
+c-0090,بریم فیلم ببینیم؟,برویم فیلم ببینیم؟,berim film bebinim?,Shall we go see a movie?,plans,,فیلم,445
+c-0091,تو این فیلم نقش کیو بازی می‌کنه؟,در این فیلم نقش چه کسی را بازی می‌کند؟,too in film naghsh-e kio baazi mikone?,Who does he play in this movie?,smalltalk,,نقش فیلم,445
+c-0092,ممنونم که اومدی.,ممنونم که آمدی.,mamnoonam ke oomadi.,Thanks for coming.,taarof,,ممنونم,450
+c-0093,روز مادر مبارک!,,rooz-e maadar mobaarak!,Happy Mother's Day!,family,,مادر,451
+c-0094,خیلی شبیه باباشه.,خیلی شبیه پدرش است.,kheyli shabih-e baabaashe.,He looks a lot like his dad.,family,,شبیه,456
+c-0095,کلی عشق کردیم.,خیلی لذت بردیم.,kolli eshgh kardim.,We had a blast.,reactions,Slang: «عشق کردن» = to really enjoy.,عشق,459
+c-0096,موضوع چیه؟,موضوع چیست؟,mozoo' chiye?,What's going on? / What's it about?,glue,,موضوع,471
+c-0097,موضوع این نیست.,,mozoo' in nist.,That's not the point.,opinions,,موضوع,471
+c-0098,نمی‌تونی بیای؟,نمی‌توانی بیایی؟,nemitooni biyaay?,Can't you come?,plans,,نمیتونی,473
+c-0099,براش یه کادو خریدم.,برایش یک هدیه خریدم.,baraash ye kaado kharidam.,I bought him a present.,shopping,,براش,482
+c-0100,اصلاً براش اهمیت نداره.,اصلاً برایش اهمیت ندارد.,aslan baraash ahammiyat nadaare.,He doesn't care at all.,opinions,,اهمیت براش,482
+c-0101,غیر از این راهی نداریم.,,gheyr az in raahi nadaarim.,We have no other option.,problems,,غیر,483
+c-0102,بعداً بهتون زنگ می‌زنم.,بعداً به شما زنگ می‌زنم.,ba'dan behetoon zang mizanam.,I'll call you later.,phone,,بهتون,484
+c-0103,بهتون خبر می‌دم.,به شما خبر می‌دهم.,behetoon khabar midam.,I'll let you know.,work,Polite/plural 'you'.,بهتون,484
+c-0104,بررسی می‌کنم و بهتون خبر می‌دم.,بررسی می‌کنم و به شما خبر می‌دهم.,barresi mikonam-o behetoon khabar midam.,I'll look into it and get back to you.,work,,بررسی بهتون,484
+c-0105,باک رو پر کن.,باک را پر کن.,baak ro por kon.,Fill up the tank.,transport,,پر,486
+c-0106,مشکل واقعی اینه که وقت نداریم.,مشکل واقعی این است که وقت نداریم.,moshkel-e vaaghe'i ine ke vaght nadaarim.,The real problem is we don't have time.,opinions,,واقعی,489
+c-0107,به اندازه کافی خوردم.,به اندازه‌ی کافی خوردم.,be andaaze-ye kaafi khordam.,I've had enough to eat.,food,Polite way to decline more food.,کافی,493
+c-0108,سریع برمی‌گردم.,,sari' barmigardam.,I'll be right back.,time,,سریع,494
+c-0109,یه سؤال سریع دارم.,یک سؤال سریع دارم.,ye so'aal-e sari' daaram.,I have a quick question.,starters,,سریع,494
+c-0110,منتظر بودم زنگ بزنی.,,montazer boodam zang bezani.,I was waiting for you to call.,phone,,منتظر,495
+c-0111,منتظر چی هستی؟ برو دیگه!,منتظر چه هستی؟ برو دیگر!,montazer-e chi hasti? boro dige!,What are you waiting for? Go!,requests,,منتظر,495
+c-0112,یه زمانی این‌جا زندگی می‌کردیم.,زمانی این‌جا زندگی می‌کردیم.,ye zamaani injaa zendegi mikardim.,We used to live here once.,aboutme,,زمانی,496
+c-0113,احتمالاً دیر می‌رسم.,,ehtemaalan dir miresam.,I'll probably be late.,time,,احتمالا,500
+c-0114,عاشق غذای ایرانی‌ام.,عاشق غذای ایرانی هستم.,aashegh-e ghazaa-ye iraani-am.,I love Iranian food.,food,,عاشق,502
+c-0115,عاشق شده.,عاشق شده است.,aashegh shode.,He's fallen in love.,feelings,,عاشق,502
+c-0116,کی زنگ زده بود؟,چه کسی زنگ زده بود؟,ki zang zade bood?,Who called?,phone,,زده,503
+c-0117,خشکم زده بود.,,khoshkam zade bood.,I was frozen in shock.,idioms,Lit. 'I had dried up'.,زده,503
+c-0118,خودشو زده به اون راه.,خودش را به آن راه زده است.,khodesho zade be oon raah.,He's playing dumb.,idioms,Lit. 'he's struck himself onto that road'.,خودشو زده,503
+c-0119,کلیدت این‌جاست، رو میز.,کلیدت این‌جاست، روی میز.,"kilidet injaast, roo miz.","Your key's here, on the table.",home,,اینجاست,504
+c-0120,این‌جا به دنیا اومدم ولی پدر مادرم ایرانی‌ان.,این‌جا به دنیا آمدم ولی پدر و مادرم ایرانی هستند.,injaa be donyaa oomadam vali pedar maadaram iraani-an.,"I was born here, but my parents are Iranian.",aboutme,Handy diaspora intro.,اومدم,505
+c-0121,هنوز درست نشده.,هنوز درست نشده است.,hanooz dorost nashode.,It still hasn't been fixed.,problems,,نشده,509
+c-0122,دیدی گفتم؟,,didi goftam?,"See, I told you!",reactions,,دیدی,515
+c-0123,مسابقه رو دیدی؟,مسابقه را دیدی؟,mosaabeghe ro didi?,Did you watch the match?,smalltalk,,مسابقه دیدی,515
+c-0124,همینه که هست.,همین است که هست.,hamine ke hast.,It is what it is.,idioms,Also 'take it or leave it'.,همینه,521
+c-0125,بچه‌ها رو بردم مدرسه.,بچه‌ها را به مدرسه بردم.,bachche-haa ro bordam madrese.,I took the kids to school.,family,,مدرسه,526
+c-0126,دیشب بازی تیم ملی رو دیدی؟,دیشب بازی تیم ملی را دیدی؟,dishab baazi-ye tim-e melli ro didi?,Did you watch the national team's game last night?,smalltalk,,تیم,527
+c-0127,برنامه تغییر کرده.,برنامه تغییر کرده است.,barnaame taghyir karde.,The plan has changed.,plans,,تغییر,529
+c-0128,چقدر تغییر کردی!,چقدر تغییر کرده‌ای!,cheghadr taghyir kardi!,You've changed so much!,smalltalk,,تغییر,529
+c-0129,خیلی خوشحالم که اومدی.,خیلی خوشحالم که آمدی.,kheyli khoshhaalam ke oomadi.,I'm so glad you came.,feelings,,خوشحالم,531
+c-0130,اونم میاد؟,او هم می‌آید؟,oonam miaad?,Is he coming too?,plans,,اونم,536
+c-0131,داستان چیه؟,داستان چیست؟,daastaan chiye?,What's the story?,glue,Asking what happened or what's going on.,داستان,548
+c-0132,اون یه داستان دیگه‌ست.,آن داستان دیگری است.,oon ye daastaan-e dige-ast.,That's a whole other story.,idioms,,داستان,548
+c-0133,همیشه این کارو می‌کرد.,همیشه این کار را می‌کرد.,hamishe in kaaro mikard.,He always used to do that.,glue,,میکرد,550
+c-0134,مطمئنم درست می‌شه.,مطمئنم درست می‌شود.,motma'ennam dorost mishe.,I'm sure it'll work out.,support,,مطمئنم,551
+c-0135,سیگار رو ترک کردم.,سیگار را ترک کردم.,sigaar ro tark kardam.,I quit smoking.,health,,ترک سیگار,568
+c-0136,صدای منو داری؟,صدای مرا داری؟,sedaa-ye mano daari?,Can you hear me?,phone,,صدای,570
+c-0137,صدای تلویزیونو کم کن.,صدای تلویزیون را کم کن.,sedaa-ye televiziyono kam kon.,Turn the TV down.,home,,صدای,570
+c-0138,یه سوال دارم.,یک سؤال دارم.,ye so'aal daaram.,I have a question.,requests,,سوال,577
+c-0139,جدا؟ باورم نمی‌شه!,جداً؟ باورم نمی‌شود!,jedan? baavaram nemishe!,Seriously? I can't believe it!,reactions,«جدا؟» = 'really?',جدا,578
+c-0140,خارج زندگی می‌کنه.,در خارج زندگی می‌کند.,khaarej zendegi mikone.,He lives abroad.,family,«خارج» alone means abroad.,خارج,579
+c-0141,برادرم خارج درس می‌خونه.,برادرم در خارج درس می‌خواند.,baraadaram khaarej dars mikhoone.,My brother's studying abroad.,family,,برادرم خارج,579
+c-0142,همش تقصیر منه.,همه‌اش تقصیر من است.,hamash taghsir-e mane.,It's all my fault.,feelings,,همش,580
+c-0143,همش سرش تو گوشیشه.,همیشه سرش در گوشی‌اش است.,hamash sarash too gooshishe.,He's always on his phone.,family,,همش سرش,580
+c-0144,نون نداریم.,نان نداریم.,noon nadaarim.,We're out of bread.,home,,نداریم,582
+c-0145,وقت نداریم، عجله کن.,,"vaght nadaarim, ajale kon.","We don't have time, hurry up.",time,,نداریم,582
+c-0146,این همون چیزیه که می‌خواست.,این همان چیزی است که می‌خواست.,in hamoon chiziye ke mikhaast.,That's exactly what he wanted.,glue,,چیزیه میخواست,583
+c-0147,ورزش برای بدن خوبه.,ورزش برای بدن خوب است.,varzesh baraa-ye badan khoobe.,Exercise is good for your body.,health,,بدن,585
+c-0148,اگه بفهمن عصبانی می‌شن.,اگر بفهمند عصبانی می‌شوند.,age befahman asabaani mishan.,"If they find out, they'll be angry.",problems,,میشن عصبانی,586
+c-0149,بچه‌ها زود بزرگ می‌شن.,بچه‌ها زود بزرگ می‌شوند.,bachche-haa zood bozorg mishan.,Kids grow up fast.,family,,میشن,586
+c-0150,کنترل تلویزیون کجاست؟,,kontorol-e televiziyon kojaast?,Where's the TV remote?,home,,کنترل,596
+c-0151,این دلیل نمی‌شه.,این دلیل نمی‌شود.,in dalil nemishe.,That's no excuse.,opinions,Lit. 'this doesn't make a reason'.,دلیل,610
+c-0152,این فیلمو قبلاً دیده.,این فیلم را قبلاً دیده است.,in filmo ghablan dide.,He's already seen this movie.,smalltalk,,دیده,611
+c-0153,به چیزی احتیاج داری؟,,be chizi ehtiyaaj daari?,Do you need anything?,requests,,احتیاج,612
+c-0154,درک می‌کنم چی می‌گی.,درک می‌کنم چه می‌گویی.,dark mikonam chi migi.,I understand what you're saying.,support,,درک,616
+c-0155,هیچ‌کس جواب نداد.,,hichkas javaab nadaad.,Nobody picked up.,phone,,هیچکس,620
+c-0156,هیچ‌کس نمی‌دونه.,هیچ‌کس نمی‌داند.,hichkas nemidoone.,Nobody knows.,glue,,نمیدونه هیچکس,620
+c-0157,یه لیوان آب برام بیار.,یک لیوان آب برایم بیاور.,ye livaan aab baraam biyaar.,Bring me a glass of water.,requests,,بیار,621
+c-0158,اونو بیار این‌جا.,آن را بیاور این‌جا.,oono biyaar injaa.,Bring that over here.,requests,,بیار,621
+c-0159,دوتا چایی لطفاً.,دو تا چای لطفاً.,do taa chaayi lotfan.,"Two teas, please.",food,,دوتا,628
+c-0160,این کتاب رو خوندی؟,این کتاب را خواندی؟,in ketaab ro khoondi?,Have you read this book?,smalltalk,,کتاب,630
+c-0161,پدرم بازنشسته‌ست.,پدرم بازنشسته است.,pedaram baazneshaste-ast.,My father's retired.,aboutme,,پدرم,639
+c-0162,می‌خوام بدونم چی شده.,می‌خواهم بدانم چه شده.,mikhaam bedoonam chi shode.,I want to know what happened.,requests,,بدونم,651
+c-0163,داشتن دعوا می‌کردن.,داشتند دعوا می‌کردند.,daashtan da'vaa mikardan.,They were fighting.,family,,داشتن میکردن,652
+c-0164,یه کوچولو صبر کن.,کمی صبر کن.,ye koochoolo sabr kon.,Wait just a sec.,requests,"Cute, softened version of «یه کم».",کوچولو,661
+c-0165,نمی‌تونه بیاد.,نمی‌تواند بیاید.,nemitoone biyaad.,He can't come.,plans,,نمیتونه,662
+c-0166,حداقل یه زنگ می‌زدی!,حداقل یک زنگ می‌زدی!,hadde-aghal ye zang mizadi!,You could at least have called!,problems,,حداقل,669
+c-0167,بلیت‌ها رو گرفتن؟,بلیت‌ها را گرفتند؟,belit-haa ro gereftan?,Did they get the tickets?,plans,,گرفتن,670
+c-0168,پسرم کلاس اوله.,پسرم کلاس اول است.,pesaram kelaas-e avvale.,My son's in first grade.,family,,پسرم,677
+c-0169,بهش توجه نکن.,به او توجه نکن.,behesh tavajjoh nakon.,Don't pay any attention to him.,support,,توجه,678
+c-0170,تو آینده می‌خوای چی کاره بشی؟,در آینده می‌خواهی چه کاره شوی؟,too aayande mikhaay chi kaare beshi?,What do you want to be in the future?,smalltalk,,آینده,679
+c-0171,صدا قطع و وصل می‌شه.,صدا قطع و وصل می‌شود.,sedaa ghat' o vasl mishe.,The sound keeps cutting out.,phone,,صدا,680
+c-0172,ساعت چهار می‌بینمت.,,saa'at-e chaahaar mibinamet.,See you at four.,plans,,چهار,683
+c-0173,شما چی پیشنهاد می‌کنید؟,شما چه پیشنهاد می‌کنید؟,shomaa chi pishnahaad mikonid?,What do you recommend?,food,Ask a waiter or shopkeeper.,پیشنهاد,687
+c-0174,دوستت هم بیاد.,دوستت هم بیاید.,doostet ham biyaad.,Your friend can come too.,plans,,دوستت,695
+c-0175,منم دوستت دارم.,من هم دوستت دارم.,manam doostet daaram.,I love you too.,feelings,,دوستت,695
+c-0176,چرا این‌قدر داد می‌زنی؟,چرا این‌قدر فریاد می‌زنی؟,cheraa inghadr daad mizani?,Why are you yelling so much?,problems,,میزنی,700
+c-0177,کی بهم سر می‌زنی؟,کی به من سر می‌زنی؟,key behem sar mizani?,When are you coming to see me?,plans,,میزنی,700
+c-0178,باید زودتر آماده بشیم.,باید زودتر آماده بشویم.,baayad zoodtar aamaade beshim.,We need to get ready sooner.,plans,,بشیم,701
+c-0179,شماها کی میاین؟,شما کی می‌آیید؟,shomaa-haa key miyaayn?,When are you guys coming?,plans,"«شماها» = you all, informal plural.",شماها,702
+c-0180,رابطه‌ت با خانواده‌ت چطوره؟,رابطه‌ات با خانواده‌ات چطور است؟,raabete-t baa khaanevaade-t chetore?,How's your relationship with your family?,family,,رابطه,703
+c-0181,رابطه‌شون خراب شده.,رابطه‌شان خراب شده است.,raabete-shoon kharaab shode.,Things have gone bad between them.,problems,,رابطه,703
+c-0182,کی می‌رسه؟,کی می‌رسد؟,key mirese?,When will it get here?,time,,میرسه,711
+c-0183,بهش بگو بهم زنگ بزنه.,به او بگو به من زنگ بزند.,behesh begoo behem zang bezane.,Tell him to call me.,phone,,بزنه,712
+c-0184,نفر بعدی کیه؟,نفر بعدی کیست؟,nafar-e ba'di kiye?,Who's next?,glue,,بعدی,713
+c-0185,قسمت بعدی رو دیدی؟,قسمت بعدی را دیدی؟,ghesmat-e ba'di ro didi?,Have you watched the next episode?,smalltalk,,قسمت بعدی,713
+c-0186,تلفنو جواب نمی‌ده.,تلفن را جواب نمی‌دهد.,telefono javaab nemide.,She's not picking up.,phone,,تلفن,716
+c-0187,این چیزا مهم نیست.,این چیزها مهم نیست.,in chizaa mohem nist.,These things don't matter.,support,,چیزا,720
+c-0188,من از این‌جور چیزا خوشم نمیاد.,من از این‌جور چیزها خوشم نمی‌آید.,man az injoor chizaa khosham nemiyaad.,I'm not into that kind of thing.,opinions,,اینجور چیزا,720
+c-0189,رفتار زشتی بود.,,raftaar-e zeshti bood.,That was rude.,opinions,,رفتار,721
+c-0190,طبیعی رفتار کن.,,tabi'i raftaar kon.,Act natural.,requests,,طبیعی رفتار,721
+c-0191,از جات تکون نخور.,از جایت تکان نخور.,az jaat tekoon nakhor.,Don't move from your spot.,requests,,تکون,722
+c-0192,یه چیزایی شنیدم.,چیزهایی شنیده‌ام.,ye chizaa'i shenidam.,I've heard a few things.,smalltalk,,چیزایی,723
+c-0193,پدرت چی کاره‌ست؟,پدرت چه کاره است؟,pedaret chi kaarast?,What does your dad do?,family,,پدرت,724
+c-0194,مواظب خودتون باشین.,مواظب خودتان باشید.,movaazeb-e khodetoon baashin.,Take care of yourselves.,support,,باشین,725
+c-0195,بالاخره رسیدی!,,baalaakhare residi!,You finally made it!,reactions,,بالاخره,727
+c-0196,یه کاپشن سیاه می‌خوام.,یک کاپشن سیاه می‌خواهم.,ye kaapshan-e siyaah mikhaam.,I want a black jacket.,shopping,,سیاه,731
+c-0197,دختره خیلی بامزه بود.,آن دختر خیلی بامزه بود.,dokhtare kheyli baamaze bood.,That girl was really funny.,opinions,ـه here means 'that girl' we talked about.,دختره بامزه,732
+c-0198,به فوتبال علاقه داری؟,,be footbaal alaaghe daari?,Are you into football?,smalltalk,,علاقه,735
+c-0199,قسمت نبود.,,ghesmat nabood.,It wasn't meant to be.,idioms,"«قسمت» = fate, destiny here.",قسمت,736
+c-0200,مسئول این قسمت کیه؟,مسئول این قسمت کیست؟,mas'ool-e in ghesmat kiye?,Who's in charge of this section?,work,,مسئول قسمت,736
+c-0201,می‌خوام بدونی که روت حساب می‌کنم.,می‌خواهم بدانی که رویت حساب می‌کنم.,mikhaam bedooni ke rut hesaab mikonam.,I want you to know I'm counting on you.,support,,بدونی,737
+c-0202,باید بدونی که دوستت دارم.,باید بدانی که دوستت دارم.,baayad bedooni ke doostet daaram.,You should know that I love you.,feelings,,بدونی,737
+c-0203,توش چی هست؟,داخلش چه هست؟,tush chi hast?,What's in it?,food,,توش,740
+c-0204,می‌بینی؟ گفتم که!,,mibini? goftam ke!,See? I told you!,reactions,,بینی,743
+c-0205,کامل توضیح بده.,,kaamel tozih bede.,Explain it fully.,requests,,کامل,745
+c-0206,اون که نمی‌تونه کاری بکنه.,او که نمی‌تواند کاری بکند.,oon ke nemitoone kaari bokone.,There's nothing he can do.,problems,,بکنه,747
+c-0207,هیچ راهی نداره؟,هیچ راهی ندارد؟,hich raahi nadaare?,Is there no way at all?,problems,,راهی,755
+c-0208,باشه، فعلاً خداحافظ.,,"baashe, fe'lan khodaahaafez.","Okay, bye for now.",phone,,خداحافظ,757
+c-0209,پا شو دیگه!,برخیز دیگر!,paa sho dige!,Get up already!,requests,,پا,759
+c-0210,باهام میای؟,با من می‌آیی؟,baaham miyaay?,Will you come with me?,plans,,باهام,760
+c-0211,باهام حرف بزن.,با من حرف بزن.,baaham harf bezan.,Talk to me.,support,,باهام,760
+c-0212,هر وقت آزاد شدی بهم زنگ بزن.,هر وقت آزاد شدی به من زنگ بزن.,har vaght aazaad shodi behem zang bezan.,Call me whenever you're free.,phone,,آزاد,768
+c-0213,این‌جا چی نوشته؟,این‌جا چه نوشته است؟,injaa chi neveshte?,What does it say here?,requests,,نوشته,771
+c-0214,یه دوست قدیمی رو دیدم.,یک دوست قدیمی را دیدم.,ye doost-e ghadimi ro didam.,I ran into an old friend.,smalltalk,,قدیمی,774
+c-0215,خدا می‌دونه.,خدا می‌داند.,khodaa midoone.,God knows.,reactions,,میدونه,777
+c-0216,کسی می‌دونه کجاست؟,کسی می‌داند کجاست؟,kasi midoone kojaast?,Does anyone know where it is?,glue,,میدونه,777
+c-0217,پرواز ساعت چنده؟,پرواز ساعت چند است؟,parvaaz saa'at chande?,What time is the flight?,transport,,پرواز,778
+c-0218,از کدوم کشور اومدی؟,از کدام کشور آمده‌ای؟,az kodoom keshvar oomadi?,Which country are you from?,smalltalk,,کشور,779
+c-0219,منو مسخره می‌کنی؟,مرا مسخره می‌کنی؟,mano maskhare mikoni?,Are you making fun of me?,feelings,,مسخره,783
+c-0220,باید وقت بیشتری بذاری.,باید وقت بیشتری بگذاری.,baayad vaght-e bishtari bezaari.,You need to put in more time.,work,,بیشتری,791
+c-0221,فرصت نکردم.,,forsat nakardam.,I didn't get a chance.,work,Common excuse for not doing something.,فرصت,800
+c-0222,دلم خواست.,,delam khaast.,I just felt like it.,feelings,,خواست,802
+c-0223,هر چی دلت خواست سفارش بده.,هر چه دلت خواست سفارش بده.,har chi delet khaast sefaaresh bede.,Order whatever you like.,food,,خواست,802
+c-0224,زودباش، دیرمون شد!,زود باش، دیرمان شد!,"zood baash, diremoon shod!","Hurry up, we're late!",time,,زودباش,804
+c-0225,صبر کن بچه‌ها آماده بشن.,صبر کن بچه‌ها آماده شوند.,sabr kon bachche-haa aamaade beshan.,Wait for the kids to get ready.,family,,بشن,806
+c-0226,رفتیم دیدن مادربزرگم.,رفتیم به دیدن مادربزرگم.,raftim didan-e maadarbozorgam.,We went to visit my grandma.,family,,دیدن,808
+c-0227,خطر نداره؟,خطر ندارد؟,khatar nadaare?,Isn't it dangerous?,problems,,خطر,811
+c-0228,اون زنی که دیروز اومد کی بود؟,آن زنی که دیروز آمد که بود؟,oon zani ke dirooz oomad ki bood?,Who was that woman who came yesterday?,glue,,زنی,827
+c-0229,خیلی تلاش کرد.,,kheyli talaash kard.,He tried really hard.,work,,تلاش,828
+c-0230,چه عجیب!,,che ajib!,How weird!,reactions,,عجیب,830
+c-0231,تو هم همراه ما میای؟,تو هم همراه ما می‌آیی؟,to ham hamraah-e maa miaay?,Are you coming with us too?,plans,,همراه,833
+c-0232,از جون من چی می‌خوان؟,از جان من چه می‌خواهند؟,az joon-e man chi mikhaan?,What do they want from me?!,problems,Exasperated.,میخوان خوان,835
+c-0233,زود برگرد.,,zood bargard.,Come back soon.,family,,برگرد,837
+c-0234,ما بهتون خبر می‌دیم.,ما به شما خبر می‌دهیم.,maa behetoon khabar midim.,We'll let you know.,work,,میدیم,838
+c-0235,دست نزن، داغه!,دست نزن، داغ است!,"dast nazan, daaghe!","Don't touch, it's hot!",home,,نزن,839
+c-0236,باید ببریمش بیمارستان.,باید او را به بیمارستان ببریم.,baayad bebarimesh bimaarestaan.,We have to take him to the hospital.,health,,بیمارستان,840
+c-0237,شما اهل کجا هستین؟,شما اهل کجا هستید؟,shomaa ahl-e kojaa hastin?,Where are you from?,smalltalk,Polite.,اهل هستین,841
+c-0238,مادرت چطوره؟,مادرت چطور است؟,maadaret chetore?,How's your mother?,family,,مادرت,842
+c-0239,فشار کار خیلی زیاده.,فشار کار خیلی زیاد است.,feshaar-e kaar kheyli ziyaade.,The work pressure is huge.,work,,فشار,845
+c-0240,فشار خونش بالاست.,,feshaar-e khoonesh baalaast.,His blood pressure is high.,health,,فشار,845
+c-0241,گزارش رو تا فردا می‌فرستم.,گزارش را تا فردا می‌فرستم.,gozaaresh ro taa fardaa miferestam.,I'll send the report by tomorrow.,work,,گزارش,848
+c-0242,برام خیلی مهمه.,برایم خیلی مهم است.,baraam kheyli mohemme.,It really matters to me.,feelings,,مهمه,850
+c-0243,تورو خدا بیا.,تو را به خدا بیا.,to ro khodaa biyaa.,"Please, come!",requests,Pleading; lit. 'by God'.,تورو,853
+c-0244,این‌جا قهوه هم می‌دن؟,این‌جا قهوه هم می‌دهند؟,injaa ghahve ham midan?,Do they serve coffee here too?,food,,میدن,854
+c-0245,چه خبره این‌جا؟,این‌جا چه خبر است؟,che khabare injaa?,What's going on here?,reactions,,خبره,857
+c-0246,خانوم، ببخشید...,خانم، ببخشید...,"khaanoom, bebakhshid...","Excuse me, ma'am...",starters,,خانوم,859
+c-0247,خانومش دکتره.,همسرش پزشک است.,khaanoomesh doktore.,His wife is a doctor.,family,"«خانومش» = his wife, colloquial.",خانوم,859
+c-0248,خودشون می‌دونن.,خودشان می‌دانند.,khodeshoon midoonan.,That's up to them.,opinions,,خودشون,860
+c-0249,اصلاً انتظار نداشتم.,,aslan entezaar nadaashtam.,I really didn't expect that.,reactions,,انتظار,862
+c-0250,چندتا می‌خوای؟,چند تا می‌خواهی؟,chand-taa mikhaay?,How many do you want?,shopping,,چندتا,863
+c-0251,امیدوارم بتونیم بیایم.,امیدوارم بتوانیم بیاییم.,omidvaaram betoonim biyaaym.,I hope we can make it.,plans,,بتونیم,872
+c-0252,اینو چجوری درست کردی؟,این را چگونه درست کردی؟,ino chejoori dorost kardi?,How did you make this?,food,,چجوری,875
+c-0253,اگه بتونی بیای خیلی خوب می‌شه.,اگر بتوانی بیایی خیلی خوب می‌شود.,age betooni biyaay kheyli khoob mishe.,It'd be great if you could come.,requests,,بتونی,881
+c-0254,چرا عصبانی‌ای؟,چرا عصبانی هستی؟,cheraa asabaani-i?,Why are you angry?,feelings,,عصبانی,883
+c-0255,اگه بتونه، میاد.,اگر بتواند، می‌آید.,"age betoone, miyaad.","If he can, he'll come.",plans,,بتونه,884
+c-0256,مشکلت حل شد؟,,moshkelet hal shod?,Did your problem get sorted?,problems,,حل,885
+c-0257,سر خیابون منتظرتم.,سر خیابان منتظرت هستم.,sar-e khiyaaboon montazeretam.,I'm waiting for you at the top of the street.,transport,,خیابون,886
+c-0258,کی برنده شد؟,چه کسی برنده شد؟,ki barande shod?,Who won?,smalltalk,,برنده,887
+c-0259,چک کن ببین رسیده یا نه.,بررسی کن ببین رسیده است یا نه.,chek kon bebin reside yaa na.,Check whether it's arrived.,work,,چک,888
+c-0260,اون‌وقت تو چی گفتی؟,آن‌وقت تو چه گفتی؟,oon vaght to chi gofti?,And then what did you say?,glue,,اونوقت,889
+c-0261,یه نفس راحت کشیدم.,یک نفس راحت کشیدم.,ye nafas-e raahat keshidam.,I breathed a sigh of relief.,feelings,,نفس,891
+c-0262,می‌بینی چی می‌گم؟,می‌بینی چه می‌گویم؟,mibini chi migam?,See what I mean?,glue,,میبینی,892
+c-0263,معنی نداره!,معنی ندارد!,ma'ni nadaare!,That's not on! / That makes no sense!,reactions,Scolding: 'there's no excuse for this'.,معنی,893
+c-0264,کاش می‌شد بیشتر بمونم.,کاش می‌شد بیشتر بمانم.,kaash mishod bishtar bemoonam.,I wish I could stay longer.,feelings,,میشد,894
+c-0265,ارزش نداره.,ارزش ندارد.,arzesh nadaare.,It's not worth it.,opinions,,ارزش,899
+c-0266,زیاد انتظار نداشته باش.,,ziyaad entezaar nadaashte baash.,Don't expect too much.,opinions,,نداشته,903
+c-0267,جشن تولدش کیه؟,جشن تولدش کی است؟,jashn-e tavalodesh keye?,When's her birthday party?,plans,,جشن,905
+c-0268,درمورد چی حرف می‌زنی؟,درباره‌ی چه حرف می‌زنی؟,dar mored-e chi harf mizani?,What are you talking about?,glue,,درمورد,908
+c-0269,شرط می‌بندم یادش رفته.,شرط می‌بندم یادش رفته است.,shart mibandam yaadesh rafte.,I bet he forgot.,opinions,,شرط,909
+c-0270,من این‌جام اگه کاری داشتی.,من این‌جا هستم اگر کاری داشتی.,man injaam age kaari daashti.,I'm here if you need anything.,support,,اینجام,912
+c-0271,تنهایی رفتی؟,,tanhaayi rafti?,Did you go on your own?,smalltalk,,تنهایی,916
+c-0272,هر چی بگه قبول دارم.,هر چه بگوید قبول دارم.,har chi bege ghabool daaram.,"Whatever he says, I'll go with it.",opinions,,بگه,918
+c-0273,آدمی نیست که دروغ بگه.,آدمی نیست که دروغ بگوید.,aadami nist ke doroogh bege.,He's not the kind of person who lies.,opinions,,آدمی بگه,918
+c-0274,خونه نیستن.,خانه نیستند.,khoone nistan.,They're not home.,phone,,نیستن,923
+c-0275,صدمه ندیدی؟,آسیب ندیدی؟,sadame nadidi?,You didn't get hurt?,support,,صدمه,924
+c-0276,امشب نمی‌تونیم بیایم.,امشب نمی‌توانیم بیاییم.,emshab nemitoonim biyaaym.,We can't come tonight.,plans,,نمیتونیم,925
+c-0277,خیلی ساده بگم...,خیلی ساده بگویم...,kheyli saade begam...,To put it simply...,glue,,ساده,929
+c-0278,همین کافیه، مرسی.,همین کافی است، ممنون.,"hamin kaafiye, mersi.","That's enough, thanks.",food,,کافیه,931
+c-0279,طبقه چندم می‌شینید؟,در طبقه‌ی چندم زندگی می‌کنید؟,tabaghe-ye chandom mishinin?,What floor do you live on?,home,«نشستن» = to live (somewhere) in Tehrani.,طبقه,932
+c-0280,مارو هم دعوت کن.,ما را هم دعوت کن.,maaro ham da'vat kon.,Invite us too.,plans,,مارو,933
+c-0281,مارو یادت نره.,ما را فراموش نکن.,maaro yaadet nare.,Don't forget about us.,taarof,,مارو,933
+c-0282,نذار ببینه.,نگذار ببیند.,nazaar bebine.,Don't let him see.,requests,,ببینه,934
+c-0283,جز تو کسی رو ندارم.,جز تو کسی را ندارم.,joz to kasi ro nadaaram.,I've got no one but you.,feelings,,جز,937
+c-0284,ایشون همکارم هستن.,ایشان همکارم هستند.,ishoon hamkaaram hastan.,This is my colleague.,work,Polite 'he/she' for introducing someone.,ایشون,939
+c-0285,لازم نیست چیزی رو ثابت کنی.,لازم نیست چیزی را ثابت کنی.,laazem nist chizi ro saabet koni.,You don't have to prove anything.,support,,ثابت,941
+c-0286,اشتباه بزرگی کردم.,,eshtebaah-e bozorgi kardam.,I made a big mistake.,problems,,بزرگی,947
+c-0287,سر خیابون اصلی پیاده‌ام کنید.,سر خیابان اصلی پیاده‌ام کنید.,sar-e khiyaaboon-e asli piyaade-am konid.,Drop me off at the main road.,transport,,اصلی,948
+c-0288,داری به من تیکه می‌ندازی؟,داری به من کنایه می‌زنی؟,daari be man tike mindaazi?,Are you taking a dig at me?,idioms,«تیکه انداختن» = make a snide remark.,تیکه,950
+c-0289,یه تیکه کیک برام بذار.,یک تکه کیک برایم بگذار.,ye tike keyk baraam bezaar.,Save me a piece of cake.,food,,تیکه,950
+c-0290,داداش، چه خبر؟,برادر، چه خبر؟,"daadaash, che khabar?","Hey bro, what's up?",starters,Also used for male friends.,داداش,952
+c-0291,اصلاً ایده ندارم.,اصلاً ایده‌ای ندارم.,aslan ide nadaaram.,I have no idea.,reactions,,ایده,953
+c-0292,تمومش کن دیگه!,تمامش کن دیگر!,tamoomesh kon dige!,Cut it out already!,reactions,,تمومش,956
+c-0293,اون پیرهن سفیده رو نشونم بدین.,آن پیراهن سفید را نشانم بدهید.,oon pirhan sefide ro neshoonam bedin.,Show me that white shirt.,shopping,,سفید,958
+c-0294,خودشه!,خودش است!,khodeshe!,That's it! / That's the one!,reactions,,خودشه,960
+c-0295,کارش خیلی خوبه.,کارش خیلی خوب است.,kaaresh kheyli khoobe.,He's really good at what he does.,work,,کارش,961
+c-0296,قسم می‌خورم راست می‌گم.,قسم می‌خورم راست می‌گویم.,ghasam mikhoram raast migam.,I swear I'm telling the truth.,opinions,,قسم,963
+c-0297,درخواستمو قبول کردن.,درخواستم را قبول کردند.,darkhaastamo ghabool kardan.,They accepted my application.,work,,درخواست,965
+c-0298,فردا می‌رم دفتر.,فردا به دفتر می‌روم.,fardaa miram daftar.,I'm going to the office tomorrow.,work,,دفتر,967
+c-0299,بریم یه قدم بزنیم؟,برویم کمی قدم بزنیم؟,berim ye ghadam bezanim?,Shall we go for a walk?,plans,,قدم,970
+c-0300,بابت دیشب ببخشید.,,baabat-e dishab bebakhshid.,Sorry about last night.,support,,بابت,971
+c-0301,مرسی بابت همه‌چی.,متشکرم بابت همه‌چیز.,mersi baabat-e hame chi.,Thanks for everything.,taarof,,بابت,971
+c-0302,تا حالا این‌طوری نبوده.,تا حالا این‌طور نبوده است.,taa haalaa intori naboode.,It's never been like this before.,problems,,نبوده,973
+c-0303,طبقه‌ی دوم، واحد سه.,,"tabaghe-ye dovvom, vaahed-e se.","Second floor, unit three.",home,,دوم واحد,974
+c-0304,جریان چیه؟,جریان چیست؟,jaryaan chiye?,What's the story?,glue,Asking what's going on.,جریان,976
+c-0305,مراسم کِیه؟,مراسم کی است؟,maraasem keye?,When's the ceremony?,plans,"Weddings, funerals, memorials.",مراسم,979
+c-0306,باید برم اداره.,باید به اداره بروم.,baayad beram edaare.,I have to go to the office.,work,اداره: a government or company office.,اداره,980
+c-0307,وضعیت خیلی خرابه.,وضعیت خیلی خراب است.,vaz'iyat kheyli kharaabe.,Things are really bad.,problems,,وضعیت,981
+c-0308,براتون چایی بیارم؟,برایتان چای بیاورم؟,baraatoon chaayi biyaaram?,Can I get you some tea?,taarof,,براتون,983
+c-0309,یه ثانیه صبر کن.,یک ثانیه صبر کن.,ye saaniye sabr kon.,Hang on a second.,requests,,ثانیه,984
+c-0310,چی آوردی؟,چه آوردی؟,chi aavordi?,What did you bring?,home,,آوردی,986
+c-0311,بهترین روز زندگیم بود.,بهترین روز زندگی‌ام بود.,behtarin rooz-e zendegim bood.,It was the best day of my life.,feelings,,زندگیم,987
+c-0312,پیامم بهت رسیده؟,پیامم به تو رسیده است؟,payaamam behet reside?,Did you get my message?,phone,,رسیده,988
+c-0313,اگه تو موقعیت من بودی چی کار می‌کردی؟,اگر در موقعیت من بودی چه کار می‌کردی؟,age too mogheiyat-e man boodi chi kaar mikardi?,What would you do in my position?,opinions,,موقعیت,991
+c-0314,مسئله این نیست.,,mas'ale in nist.,That's not the point.,opinions,,مسئله,993
+c-0315,ما هم کم کم بلند می‌شیم.,ما هم کم‌کم بلند می‌شویم.,maa ham kam-kam boland mishim.,We'll be heading off soon too.,taarof,Polite signal that guests are about to leave.,میشیم,997
+c-0316,شنیدی چی شد؟,شنیدی چه شد؟,shenidi chi shod?,Did you hear what happened?,smalltalk,,شنیدی,1002
+c-0317,به‌زودی می‌بینمت.,,be zoodi mibinamet.,See you soon.,time,,زودی,1003
+c-0318,چرا خبرم نکردی؟,چرا به من خبر ندادی؟,cheraa khabaram nakardi?,Why didn't you let me know?,problems,,نکردی,1004
+c-0319,کیفت اون‌جاست.,کیفت آن‌جاست.,kifet oonjaast.,Your bag's over there.,home,,اونجاست,1005
+c-0320,محل کارم نزدیکه.,محل کارم نزدیک است.,mahall-e kaaram nazdike.,My work is close by.,aboutme,,محل,1006
+c-0321,نیازی نیست.,,niyaazi nist.,There's no need.,taarof,,نیازی,1009
+c-0322,سرش خیلی شلوغه.,سرش خیلی شلوغ است.,sarash kheyli shoologhe.,He's really busy.,work,,سرش,1010
+c-0323,نمی‌خوای بیای؟,نمی‌خواهی بیایی؟,nemikhaay biyaay?,Don't you want to come?,plans,,نمیخوای,1011
+c-0324,برا چی؟,برای چه؟,baraa chi?,What for?,glue,,برا,1013
+c-0325,همون‌طور که گفتم…,همان‌طور که گفتم…,hamoon-toor ke goftam…,As I said…,glue,,همونطور,1015
+c-0326,زود باش وگرنه دیر می‌رسیم.,,zood baash vagarna dir mirasim.,Hurry up or we'll be late.,time,,وگرنه,1017
+c-0327,یه ذره بیشتر بریز.,کمی بیشتر بریز.,ye zarre bishtar beriz.,Pour a little more.,food,,ذره,1019
+c-0328,امکان داره یه لحظه بیاید؟,امکان دارد یک لحظه بیایید؟,emkaan daare ye lahze biyaayd?,Could you come over for a sec?,requests,,امکان,1027
+c-0329,به نظرت احترام می‌ذارم ولی…,به نظرت احترام می‌گذارم ولی…,be nazaret ehteraam mizaaram vali…,"I respect your opinion, but…",opinions,,احترام,1030
+c-0330,می‌بینم که سرت شلوغه.,می‌بینم که سرت شلوغ است.,mibinam ke saret shoologhe.,I can see you're busy.,work,,بینم,1036
+c-0331,چه کار احمقانه‌ای!,,che kaar-e ahmaghaane'i!,What a stupid thing to do!,reactions,,احمقانه,1038
+c-0332,نتیجه کنکور اومد؟,نتیجه‌ی کنکور آمد؟,natije-ye konkoor oomad?,Are the entrance exam results out?,smalltalk,,نتیجه,1041
+c-0333,امیدوارم به موقع برسه.,امیدوارم به موقع برسد.,omidvaaram be moghe' berese.,I hope it gets there on time.,time,,برسه,1044
+c-0334,محض اطلاع,,mahz-e ettelaa',Just so you know,glue,FYI; often before passing on news.,محض,1045
+c-0335,محض رضای خدا یه بار گوش کن.,محض رضای خدا یک بار گوش کن.,mahz-e rezaa-ye khodaa ye baar goosh kon.,"For God's sake, listen for once.",requests,,محض,1045
+c-0336,از کله‌ی سحر بیدارم.,از سحر بیدارم.,az kalle-ye sahar bidaaram.,I've been up since the crack of dawn.,idioms,Lit. 'since the head of dawn'.,کله,1046
+c-0337,شک دارم بیاد.,شک دارم بیاید.,shak daaram biyaad.,I doubt he'll come.,opinions,,شک,1048
+c-0338,بین خودمون می‌مونه.,بین خودمان می‌ماند.,beyn-e khodemoon mimoone.,It stays between us.,idioms,,میمونه,1050
+c-0339,قیمتش دو برابر شده.,قیمتش دو برابر شده است.,gheymatesh do baraabar shode.,Its price has doubled.,shopping,,برابر,1054
+c-0340,سر چی بحث‌تون شد؟,سر چه بحث‌تان شد؟,sar-e chi bahsetoon shod?,What did you argue about?,problems,,بحث,1061
+c-0341,دیگه از حد گذشته.,دیگر از حد گذشته است.,dige az hadd gozashte.,This has gone too far.,problems,,حد,1063
+c-0342,بیش از حد شلوغه.,بیش از حد شلوغ است.,bish az hadd shoologhe.,It's way too crowded.,problems,,بیش حد,1063
+c-0343,همه رو اشتباهی پاک کردم.,همه را اشتباهی پاک کردم.,hame ro eshtebaahi paak kardam.,I deleted them all by mistake.,problems,,پاک,1064
+c-0344,یه لحظه ساکت باشید.,یک لحظه ساکت باشید.,ye lahze saaket baashin.,"Be quiet for a second, everyone.",requests,,ساکت,1065
+c-0345,الو، صدامو داری؟,الو، صدایم را داری؟,"alo, sedaamo daari?","Hello, can you hear me?",phone,,الو,1067
+c-0346,فک کنم دیر کنه.,فکر کنم دیر کند.,fek konam dir kone.,I think he'll be late.,opinions,فک کنم is the chat spelling of فکر کنم.,فک,1068
+c-0347,فک نکنم.,فکر نکنم.,fek nakonam.,I don't think so.,reactions,,فک,1068
+c-0348,آدمای این‌جا خیلی مهربونن.,آدم‌های این‌جا خیلی مهربان‌اند.,aadamaa-ye injaa kheyli mehraboonan.,People here are really kind.,opinions,,آدمای,1071
+c-0349,از این نوع چیزا خوشم نمیاد.,از این نوع چیزها خوشم نمی‌آید.,az in no' chizaa khosham nemiyaad.,I'm not into this kind of thing.,opinions,,نوع,1074
+c-0350,امروز خیلی باد میاد.,امروز باد زیادی می‌آید.,emrooz kheyli baad miyaad.,It's really windy today.,smalltalk,,باد,1078
+c-0351,می‌تونی امشب بمونی؟,می‌توانی امشب بمانی؟,mitooni emshab bemooni?,Can you stay tonight?,plans,,بمونی,1079
+c-0352,هنوز باهاش در ارتباطی؟,هنوز با او در ارتباط هستی؟,hanooz baahaash dar ertebaati?,Are you still in touch with her?,smalltalk,,ارتباط,1082
+c-0353,این اطراف داروخونه هست؟,این اطراف داروخانه هست؟,in atraaf daaroo-khoone hast?,Is there a pharmacy around here?,transport,,اطراف,1083
+c-0354,از دست من کاری ساخته نیست.,,az dast-e man kaari saakhte nist.,There's nothing I can do.,idioms,,ساخته,1084
+c-0355,چقدر فاصله داره تا این‌جا؟,تا این‌جا چقدر فاصله دارد؟,cheghadr faasele daare taa injaa?,How far is it from here?,transport,,فاصله,1087
+c-0356,اگه خدا بخواد.,اگر خدا بخواهد.,age khodaa bekhaad.,God willing.,reactions,,بخواد,1091
+c-0357,هر وقت بخواد می‌تونه بیاد.,هر وقت بخواهد می‌تواند بیاید.,har vaght bekhaad mitoone biyaad.,He can come whenever he wants.,plans,,بخواد,1091
+c-0358,واسه خودت دردسر درست نکن.,برای خودت دردسر درست نکن.,vaase khodet dardesar dorost nakon.,Don't get yourself into trouble.,problems,,دردسر,1093
+c-0359,ببخشید دردسر دادم.,ببخشید زحمت دادم.,bebakhshid dardesar daadam.,Sorry for the trouble.,taarof,,دردسر,1093
+c-0360,بالاخره تونستم بخوابم.,بالاخره توانستم بخوابم.,baalaakhare toonestam bekhaabam.,I finally managed to get some sleep.,health,,تونستم,1094
+c-0361,همشون رفتن.,همه‌شان رفتند.,hamashoon raftan.,They've all left.,glue,,همشون,1095
+c-0362,یه مقدار گرونه.,کمی گران است.,ye meghdaar geroone.,It's a bit pricey.,shopping,,مقدار,1096
+c-0363,حسابی خسته‌ام.,حسابی خسته هستم.,hesaabi khaste-am.,I'm really tired.,feelings,,حسابی,1101
+c-0364,تاریخ انقضاش کیه؟,تاریخ انقضایش کی است؟,taarikh-e enghezaash keye?,When does it expire?,shopping,,تاریخ,1105
+c-0365,زیر تخت قایم شده بود.,زیر تخت پنهان شده بود.,zir-e takht ghaayem shode bood.,He was hiding under the bed.,home,,تخت قایم,1107
+c-0366,چیزای لازم رو خریدی؟,چیزهای لازم را خریدی؟,chizaa-ye laazem ro kharidi?,Did you buy the stuff we need?,shopping,,چیزای,1108
+c-0367,این آهنگ مال کیه؟,این آهنگ مال کیست؟,in aahang maal-e kiye?,Who's this song by?,smalltalk,,آهنگ,1109
+c-0368,اگه بخوام راستشو بگم...,اگر بخواهم راستش را بگویم...,age bekhaam raastesho begam...,To be honest...,glue,,بخوام,1110
+c-0369,دیگه تحمل ندارم.,دیگر تحمل ندارم.,dige tahammol nadaaram.,I can't take it anymore.,feelings,,تحمل,1113
+c-0370,یه جای امن بذارش.,آن را یک جای امن بگذار.,ye jaa-ye amn bezaaresh.,Put it somewhere safe.,home,,امن,1114
+c-0371,دوربین گوشیم خرابه.,دوربین گوشی‌ام خراب است.,doorbin-e gooshim kharaabe.,My phone camera's broken.,phone,,دوربین,1117
+c-0372,کِی پخش می‌شه؟,کی پخش می‌شود؟,key pakhsh mishe?,When's it on? / When does it air?,smalltalk,"For TV shows, matches, episodes.",پخش,1121
+c-0373,همه‌جا دنبالش گشتم.,,hame jaa dombaalesh gashtam.,I looked everywhere for it.,problems,,دنبالش,1123
+c-0374,امشب ماهی داریم.,,emshab maahi daarim.,We're having fish tonight.,food,,ماهی,1125
+c-0375,با این شرایط نمی‌شه.,با این شرایط نمی‌شود.,baa in sharaayet nemishe.,It's not possible under these conditions.,problems,,شرایط,1126
+c-0376,نسبت به پارسال گرون‌تر شده.,نسبت به پارسال گران‌تر شده است.,nesbat be paarsaal geroon-tar shode.,It's pricier than last year.,shopping,,نسبت,1130
+c-0377,اونی که دیروز دیدیم.,آن که دیروز دیدیم.,ooni ke diruz didim.,The one we saw yesterday.,glue,,اونی دیدیم,1132
+c-0378,با هزار سختی پیداش کردم.,با هزار سختی پیدایش کردم.,baa hezaar sakhti peydaash kardam.,It was a real struggle to find it.,problems,,سختی,1134
+c-0379,مقصر اونه، نه من.,مقصر اوست، نه من.,"moghasser oone, na man.","It's his fault, not mine.",problems,,اونه,1135
+c-0380,جاده خیلی شلوغ بود.,,jaadde kheyli sholoogh bood.,The road was really busy.,transport,,جاده,1136
+c-0381,بگو بیان تو.,بگو بیایند داخل.,begoo biyaan too.,Tell them to come in.,home,,بیان,1137
+c-0382,کِی قراره بیان؟,کی قرار است بیایند؟,key gharaare biyaan?,When are they supposed to come?,plans,,بیان,1137
+c-0383,اینو واست گرفتم.,این را برایت گرفتم.,ino vaaset gereftam.,I got this for you.,home,,واست,1138
+c-0384,ببینید، مسئله اینه که…,ببینید، مسئله این است که…,"bebinin, mas'ale ine ke…","Look, the thing is…",glue,,ببینید,1140
+c-0385,ازشون بپرس.,از آن‌ها بپرس.,azeshoon bepors.,Ask them.,requests,,ازشون,1141
+c-0386,ما که بچه نیستیم!,,maa ke bachche nistim!,We're not kids!,reactions,,نیستیم,1144
+c-0387,سرعت اینترنت خیلی پایینه.,سرعت اینترنت خیلی پایین است.,sor'at-e internet kheyli paayine.,The internet's really slow.,problems,,سرعت,1145
+c-0388,یه شلوار جین می‌خوام.,یک شلوار جین می‌خواهم.,ye shalvaar jin mikhaam.,I'd like a pair of jeans.,shopping,,جین,1148
+c-0389,کارت تمومه؟,کارت تمام است؟,kaaret tamoome?,Are you done?,work,,تمومه,1149
+c-0390,دخترم کلاس اوله.,دخترم کلاس اول است.,dokhtaram kelaas avvale.,My daughter's in first grade.,family,,دخترم,1150
+c-0391,یه سؤال شخصی بپرسم؟,یک سؤال شخصی بپرسم؟,ye so'aal-e shakhsi beporsam?,Can I ask a personal question?,starters,,شخصی,1152
+c-0392,این‌جا نور کمه.,این‌جا نور کم است.,injaa noor kame.,It's too dark in here.,home,,نور,1154
+c-0393,نیومدم، چون‌که خیلی خسته بودم.,نیامدم، چون خیلی خسته بودم.,"nayoomadam, choon ke kheyli khaste boodam.",I didn't come because I was really tired.,glue,,چونکه,1155
+c-0394,شکل مامانشه.,شبیه مادرش است.,shekl-e maamaaneshe.,She looks like her mom.,family,,شکل,1157
+c-0395,دلیلی نداره نگران باشی.,دلیلی ندارد نگران باشی.,dalili nadaare negaraan baashi.,There's no reason to worry.,support,,دلیلی,1159
+c-0396,باید برگردم خونه.,باید به خانه برگردم.,baayad bargardam khoone.,I have to go back home.,plans,,برگردم,1161
+c-0397,خودمو رسوندم.,خودم را رساندم.,khodamo resoondam.,I got there as fast as I could.,transport,,خودمو,1164
+c-0398,هواپیما تأخیر داره.,هواپیما تأخیر دارد.,havaapeymaa ta'khir daare.,The plane is delayed.,transport,,هواپیما,1165
+c-0399,سلام به همگی!,,salaam be hamegi!,Hi everyone!,starters,,همگی,1166
+c-0400,خودش خواسته.,خودش خواسته است.,khodesh khaaste.,He asked for it.,opinions,Also 'it was his own choice'.,خواسته,1167
+c-0401,کمتر شکر بریز.,,kamtar shekar beriz.,Put in less sugar.,food,,کمتر,1168
+c-0402,چراغ قرمز بود.,,cheraagh ghermez bood.,The light was red.,transport,,قرمز,1171
+c-0403,آقایون، بفرمایید.,آقایان، بفرمایید.,"aaghaayoon, befarmaayid.","Gentlemen, please, go ahead.",taarof,,آقایون,1174
+c-0404,آدما عوض نمی‌شن.,آدم‌ها عوض نمی‌شوند.,aadamaa avaz nemishan.,People don't change.,opinions,,آدما,1178
+c-0405,برم یه سیگار بکشم.,بروم یک سیگار بکشم.,beram ye sigaar bekesham.,I'm going out for a smoke.,plans,,بکشم,1181
+c-0406,متاسفانه نمی‌تونم بیام.,متأسفانه نمی‌توانم بیایم.,moteassefaane nemitoonam biyaam.,Unfortunately I can't come.,plans,,متاسفانه,1185
+c-0407,باهاشون حرف زدی؟,با آن‌ها حرف زدی؟,baahaashoon harf zadi?,Did you talk to them?,glue,,باهاشون,1186
+c-0408,جاش این‌جا نیست.,جایش این‌جا نیست.,jaash injaa nist.,It doesn't go here.,home,,جاش,1187
+c-0409,بجنب دیگه، دیر شد!,بجنب دیگر، دیر شد!,"bejomb dige, dir shod!","Hurry up, we're late!",time,,بجنب,1188
+c-0410,حدود ساعت پنج می‌رسم.,,hodood-e saa'at-e panj miresam.,I'll get there around five.,time,,حدود,1192
+c-0411,به تو ربطی نداره.,به تو ربطی ندارد.,be to rabti nadaare.,It's none of your business.,reactions,Blunt.,ربطی,1195
+c-0412,هتل رزرو کردی؟,,hotel rezerv kardi?,Did you book a hotel?,plans,,هتل,1197
+c-0413,لازمه منم بیام؟,لازم است من هم بیایم؟,laazeme manam biyaam?,Do I need to come too?,plans,,لازمه,1198
+c-0414,لیست خرید رو برام بفرست.,لیست خرید را برایم بفرست.,list-e kharid ro baraam befrest.,Send me the shopping list.,shopping,,لیست,1199
+c-0415,یه کیلو گوشت چرخ‌کرده می‌خوام.,یک کیلو گوشت چرخ‌کرده می‌خواهم.,ye kilo goosht-e charkh-karde mikhaam.,"A kilo of ground meat, please.",shopping,,گوشت,1203
+c-0416,جعبه دستمال کاغذی کجاست؟,جعبه‌ی دستمال کاغذی کجاست؟,ja'be-ye dastmaal kaaghazi kojaast?,Where's the tissue box?,home,,جعبه,1205
+c-0417,بدتر شد که!,بدتر شد!,badtar shod ke!,Now it's even worse!,problems,,بدتر,1206
+c-0418,از این بدتر نمی‌شه.,از این بدتر نمی‌شود.,az in badtar nemishe.,It can't get any worse.,reactions,,بدتر,1206
+c-0419,بیست دقیقه دیگه می‌رسم.,بیست دقیقه‌ی دیگر می‌رسم.,bist daghighe-ye dige miresam.,I'll be there in twenty minutes.,time,,بیست,1211
+c-0420,نمی‌دونی چقدر خوشحالم!,نمی‌دانی چقدر خوشحالم!,nemidooni cheghadr khoshhaalam!,You have no idea how happy I am!,feelings,,نمیدونی,1218
+c-0421,چه بچه‌ی بامزه‌ایه!,چه بچه‌ی بامزه‌ای است!,che bachche-ye baamaze-iye!,What a cute kid!,reactions,,ایه,1220
+c-0422,ازتون یه خواهش دارم.,از شما یک خواهش دارم.,azetoon ye khaahesh daaram.,I have a favor to ask you.,requests,,ازتون,1221
+c-0423,نباید تنهاش بذاری.,نباید او را تنها بگذاری.,nabaayad tanhaash bezaari.,You shouldn't leave him alone.,support,,بذاری,1223
+c-0424,انگار با دیوار حرف می‌زنم.,,engaar baa divaar harf mizanam.,It's like talking to a wall.,idioms,,دیوار,1227
+c-0425,حرفاش روم تاثیر گذاشت.,حرف‌هایش روی من تأثیر گذاشت.,harfaash room ta'sir gozaasht.,What he said really affected me.,feelings,,تاثیر,1228
+c-0426,هممون می‌دونیم چی شد.,همه‌مان می‌دانیم چه شد.,hamamoon midoonim chi shod.,We all know what happened.,glue,,هممون میدونیم,1230
+c-0427,کمکی از دستم برمیاد؟,کمکی از دستم برمی‌آید؟,komaki az dastam barmiyaad?,Is there anything I can do?,support,,کمکی,1232
+c-0428,وقت غذا خوردن نداشتم.,,vaght-e ghazaa khordan nadaashtam.,I didn't have time to eat.,food,,خوردن,1233
+c-0429,قصد ندارم برم.,قصد ندارم بروم.,ghasd nadaaram beram.,I don't intend to go.,plans,,قصد,1234
+c-0430,خبر ندارن.,خبر ندارند.,khabar nadaaran.,They don't know about it.,glue,,ندارن,1237
+c-0431,عزیز دلم,,aziz-e delam,My dear / sweetheart,family,"Affectionate; to children, partners, close friends.",عزیز,1238
+c-0432,دانشگاه می‌ری یا کار می‌کنی؟,دانشگاه می‌روی یا کار می‌کنی؟,daaneshgaah miri yaa kaar mikoni?,Are you at uni or working?,smalltalk,,دانشگاه,1239
+c-0433,اتاقتو تمیز کن.,اتاقت را تمیز کن.,otaaghet-o tamiz kon.,Clean your room.,home,,تمیز,1240
+c-0434,سر چهارراه بپیچ سمت چپ.,سر چهارراه به سمت چپ بپیچ.,sar-e chaahaar-raah bepich samt-e chap.,Turn left at the intersection.,transport,,چپ,1241
+c-0435,امید داشته باش، درست می‌شه.,امید داشته باش، درست می‌شود.,"omid daashte baash, dorost mishe.","Don't lose hope, it'll work out.",support,,امید,1242
+c-0436,رسیدی یه تک بزن.,رسیدی یک تک بزن.,residi ye tak bezan.,Give me a missed call when you get there.,phone,«تک» = a quick ring to signal.,تک,1243
+c-0437,دلم آتیش گرفت.,دلم سوخت.,delam aatish gereft.,It broke my heart.,idioms,Lit. 'my heart caught fire'; strong pity.,آتیش,1244
+c-0438,واو، چه خوشگله!,وای، چه زیباست!,"vaav, che khoshgele!","Wow, it's so pretty!",reactions,,واو,1250
+c-0439,امشب چی کار می‌کنین؟,امشب چه کار می‌کنید؟,emshab chi kaar mikonin?,What are you guys doing tonight?,plans,,میکنین,1263
+c-0440,نگهش دار، لازمش دارم.,,"negahesh daar, laazemesh daaram.","Keep it, I need it.",requests,,نگهش,1264
+c-0441,بذار برن.,بگذار بروند.,bezaar beran.,Let them go.,glue,,برن,1265
+c-0442,قرصه اثر نکرد.,قرص اثر نکرد.,ghorse asar nakard.,The pill didn't work.,health,,اثر,1268
+c-0443,درد سینه داره.,درد سینه دارد.,dard-e sine daare.,He has chest pain.,health,,سینه,1269
+c-0444,اشتباهی زنگ زدم.,,eshtebaahi zang zadam.,I called by mistake.,phone,Also 'wrong number'.,اشتباهی,1271
+c-0445,کلید رو جا گذاشتم.,کلید را جا گذاشتم.,kelid ro jaa gozaashtam.,I left the key behind.,home,,کلید,1276
+c-0446,رییس امروز نیومده.,رئیس امروز نیامده است.,ra'is emrooz nayoomade.,The boss didn't come in today.,work,,رییس,1279
+c-0447,نکنه اتفاقی بیفته.,نکند اتفاقی بیفتد.,nakone ettefaaghi biofte.,What if something happens?,feelings,,بیفته,1280
+c-0448,از ترس نزدیک بود سکته کنم.,,az tars nazdik bood sekte konam.,"I almost had a heart attack, I was so scared.",feelings,,ترس,1283
+c-0449,بگو نونم بیاره.,بگو نان هم بیاورد.,begoo noonam biyaare.,Tell him to bring bread too.,home,,بیاره,1286
+c-0450,من که چیزی نگفتم!,,man ke chizi nagoftam!,I didn't say anything!,reactions,,نگفتم,1290
+c-0451,به خاطر دوستی‌مون چیزی نگفتم.,به خاطر دوستی‌مان چیزی نگفتم.,be khaater-e doosti-moon chizi nagoftam.,I kept quiet for the sake of our friendship.,feelings,,دوستی نگفتم,1290
+c-0452,دنبال شغل می‌گردم.,,donbaal-e shoghl migardam.,I'm looking for a job.,work,,شغل,1293
+c-0453,برامون یه چایی بریز.,برایمان یک چای بریز.,baraamoon ye chaayi beriz.,Pour us some tea.,food,,برامون,1296
+c-0454,بچه‌هاشون رو هم آوردن.,بچه‌هایشان را هم آوردند.,bachche-haashoon ro ham aavordan.,They brought their kids too.,family,,هاشون,1298
+c-0455,باید یه وکیل بگیری.,باید یک وکیل بگیری.,baayad ye vakil begiri.,You need to get a lawyer.,problems,,وکیل,1302
+c-0456,شب می‌ریم خونه‌ی عمو اینا.,شب به خانه‌ی عمو و خانواده‌اش می‌رویم.,shab mirim khoone-ye amoo inaa.,Tonight we're going to my uncle's.,family,«اینا» after a name = 'and family'.,عمو,1304
+c-0457,برای کسایی که دیر میان صبر نمی‌کنیم.,برای کسانی که دیر می‌آیند صبر نمی‌کنیم.,baraa-ye kasaayi ke dir miyaan sabr nemikonim.,We're not waiting for people who come late.,plans,,کسایی,1306
+c-0458,بالای یخچاله.,بالای یخچال است.,baalaa-ye yakhchaale.,It's on top of the fridge.,home,,بالای,1308
+c-0459,اینا کجا می‌رن؟,این‌ها کجا می‌روند؟,inaa kojaa miran?,Where are they off to?,glue,,میرن,1309
+c-0460,اینو کجا بذارم؟,این را کجا بگذارم؟,ino kojaa bezaaram?,Where should I put this?,home,,بذارم,1310
+c-0461,برام عکس فرستاده.,برایم عکس فرستاده است.,baraam aks ferestaade.,He's sent me a photo.,phone,,فرستاده,1313
+c-0462,اون پسره کی بود؟,آن پسر که بود؟,oon pesare ki bood?,Who was that guy?,smalltalk,,پسره,1316
+c-0463,نصف شب بیدار شدم.,نیمه‌شب بیدار شدم.,nesf-e shab bidaar shodam.,I woke up in the middle of the night.,health,,نصف,1318
+c-0464,نصف نصف حساب کنیم.,,nesf nesf hesaab konim.,Let's split it half and half.,food,,نصف,1318
+c-0465,ظاهرا جلسه کنسل شده.,ظاهراً جلسه لغو شده است.,zaaheran jalase kansel shode.,Apparently the meeting's been cancelled.,work,,ظاهرا,1328
+c-0466,یه گاف گنده دادم.,یک اشتباه بزرگ کردم.,ye gaaf-e gonde daadam.,I made a huge blunder.,idioms,,گنده,1329
+c-0467,کرم برای پوست خشک دارید؟,,kerem baraa-ye poost-e khoshk daarin?,Do you have cream for dry skin?,shopping,,پوست,1332
+c-0468,دوستش دارم.,او را دوست دارم.,doostesh daaram.,I love her / I like it.,feelings,,دوستش,1335
+c-0469,بفرمایید، خدمت شما.,,"befarmaayid, khedmat-e shomaa.",Here you are.,taarof,Polite when handing something over.,خدمت,1336
+c-0470,هیچ حسی بهش ندارم.,هیچ حسی به او ندارم.,hich hessi behesh nadaaram.,I don't feel anything for him.,feelings,,حسی,1337
+c-0471,چه غلطی کردی؟,چه کار اشتباهی کردی؟,che ghalati kardi?,What the hell did you do?,problems,Rude; only with close people or when angry.,غلطی,1339
+c-0472,این همیشه برای من اتفاق میفته.,این همیشه برای من اتفاق می‌افتد.,in hamishe baraa-ye man ettefaagh miofte.,This always happens to me.,problems,,میفته,1342
+c-0473,یادت می‌مونه؟,یادت می‌ماند؟,yaadet mimoone?,Will you remember?,glue,,مونه,1343
+c-0474,الان برات میارم.,الان برایت می‌آورم.,alaan baraat miyaaram.,I'll bring it to you right now.,requests,,میارم,1344
+c-0475,واسم بفرست.,برایم بفرست.,vaasam befrest.,Send it to me.,phone,,واسم,1345
+c-0476,تا میدون آزادی چقدر می‌شه؟,تا میدان آزادی چقدر می‌شود؟,taa meydoon-e aazaadi cheghadr mishe?,How much to Azadi Square?,transport,,آزادی,1346
+c-0477,با همسر و بچه‌هاش اومد.,با همسر و بچه‌هایش آمد.,baa hamsar o bachche-haash oomad.,He came with his wife and kids.,family,«همسر» is the polite word for spouse.,همسر,1347
+c-0478,همین‌طوره.,همین‌طور است.,hamintore.,That's right. / That's how it is.,reactions,,همینطوره,1348
+c-0479,آشغال‌ها رو ببر بیرون.,آشغال‌ها را بیرون ببر.,aashghaal-haa ro bebar biroon.,Take the trash out.,home,,آشغال,1350
+c-0480,همیشه بهونه میاره.,همیشه بهانه می‌آورد.,hamishe bahoone miyaare.,He's always making excuses.,opinions,,میاره,1353
+c-0481,بهتری؟,حالت بهتر است؟,behtari?,Are you feeling better?,health,,بهتری,1354
+c-0482,اونا هم می‌تونن بیان؟,آن‌ها هم می‌توانند بیایند؟,oonaa ham mitoonan biyaan?,Can they come too?,plans,,میتونن,1356
+c-0483,ساختمون آسانسور داره؟,ساختمان آسانسور دارد؟,saakhtemoon aasaansor daare?,Does the building have an elevator?,home,,ساختمون,1359
+c-0484,خیلی هیجان دارم!,,kheyli hayajaan daaram!,I'm so excited!,feelings,,هیجان,1363
+c-0485,یه روز عادی بود.,یک روز عادی بود.,ye rooz-e aadi bood.,It was just a normal day.,smalltalk,,عادی,1370
+c-0486,محکم بگیرش.,,mohkam begiresh.,Hold it tight.,requests,,محکم,1371
+c-0487,چه بلایی سرت اومده؟,چه بلایی سرت آمده؟,che balaa'i saret oomade?,What on earth happened to you?,reactions,,بلایی,1372
+c-0488,طبق معمول دیر کرد.,,tebgh-e ma'mool dir kard.,"As usual, he was late.",time,,طبق,1375
+c-0489,دخترا هنوز آماده نشدن.,دخترها هنوز آماده نشده‌اند.,dokhtaraa hanooz aamaade nashodan.,The girls aren't ready yet.,family,,دخترا,1377
+c-0490,واقعیت اینه که خسته شدم.,واقعیت این است که خسته شده‌ام.,vaagheiyat ine ke khaste shodam.,"The truth is, I'm tired of it.",feelings,,واقعیت,1379
+c-0491,باید برم بانک.,باید به بانک بروم.,baayad beram baank.,I have to go to the bank.,plans,,بانک,1380
+c-0492,از این کار متنفرم.,,az in kaar motenafferam.,I hate doing this.,feelings,,متنفرم,1381
+c-0493,این گرما منو کشت.,این گرما مرا کشت.,in garmaa mano kosht.,This heat is killing me.,reactions,,کشت,1383
+c-0494,چیزی می‌خوای بخوری؟,چیزی می‌خواهی بخوری؟,chizi mikhaay bokhori?,Do you want something to eat?,food,,بخوری,1384
+c-0495,یه کم نمک اضافه کن.,کمی نمک اضافه کن.,ye kam namak ezaafe kon.,Add a little salt.,food,,اضافه,1385
+c-0496,کار خاصی نمی‌کنم.,,kaar-e khaasi nemikonam.,"Nothing special, really.",smalltalk,Answer to «چی کار می‌کنی؟»,خاصی,1386
+c-0497,بابا دراز کشیده، آروم.,بابا دراز کشیده است، آرام.,"baabaa deraaz keshide, aaroom.","Dad's lying down, keep it down.",family,,کشیده,1388
+c-0498,فکر کنم خوشش اومد.,فکر کنم خوشش آمد.,fekr konam khoshesh oomad.,I think he liked it.,opinions,,خوشش,1392
+c-0499,اینو به عنوان هدیه برات گرفتم.,این را به عنوان هدیه برایت گرفتم.,ino be onvaan-e hediye baraat gereftam.,I got this for you as a gift.,shopping,,بعنوان,1393
+c-0500,بزرگ‌ترین اشتباهم بود.,,bozorg-tarin eshtebaaham bood.,It was my biggest mistake.,feelings,,بزرگترین,1398
+c-0501,وسیله داری؟,,vasile daari?,Do you have a ride?,transport,وسیله here means a car or way to get there.,وسیله,1401
+c-0502,گند زدم.,خراب کردم.,gand zadam.,I screwed up.,problems,Slangy but very common.,گند,1402
+c-0503,باشه بابا، تسلیم!,باشه، تسلیم!,"baashe baabaa, taslim!","Okay, okay, I give up!",reactions,Playful surrender in an argument.,تسلیم,1403
+c-0504,یه چیزی بخورم، میام.,چیزی بخورم، می‌آیم.,"ye chizi bokhoram, miyaam.","Let me grab a bite, then I'll come.",food,,بخورم,1405
+c-0505,اسمت یادم رفت، ببخشید.,اسمت را فراموش کردم، ببخشید.,"esmet yaadam raft, bebakhshid.","Sorry, I forgot your name.",smalltalk,,اسمت,1411
+c-0506,امروز تخفیف ویژه داریم.,,emrooz takhfif-e vizhe daarim.,We have a special discount today.,shopping,,ویژه,1412
+c-0507,امروز هوا چهل درجه بود.,,emrooz havaa chehel daraje bood.,It was forty degrees today.,smalltalk,,درجه,1413
+c-0508,چی می‌خواستی بگی؟,چه می‌خواستی بگویی؟,chi mikhaasti begi?,What were you going to say?,glue,,میخواستی,1414
+c-0509,چه جور موسیقی گوش می‌دی؟,چه نوع موسیقی گوش می‌دهی؟,che jur moosighi goosh midi?,What kind of music do you listen to?,smalltalk,,موسیقی,1417
+c-0510,کی قراره برگردی؟,کی قرار است برگردی؟,key gharaare bargardi?,When are you supposed to be back?,plans,,برگردی,1421
+c-0511,خیلی عجیبه، نه؟,خیلی عجیب است، نه؟,"kheyli ajibe, na?","That's really weird, isn't it?",reactions,,عجیبه,1422
+c-0512,هر روز این اتفاق می‌افته.,هر روز این اتفاق می‌افتد.,har rooz in ettefaagh miofte.,This happens every day.,problems,,افته,1423
+c-0513,رنگ آبی بهت میاد.,رنگ آبی به تو می‌آید.,rang-e aabi behet miyaad.,Blue suits you.,shopping,,آبی,1425
+c-0514,تو زندگیت چی می‌خوای؟,در زندگی‌ات چه می‌خواهی؟,too zendegit chi mikhaay?,What do you want out of life?,opinions,,زندگیت,1428
+c-0515,من چایی می‌خورم.,من چای می‌خورم.,man chaayi mikhoram.,I'll have tea.,food,,میخورم,1429
+c-0516,مریض شدم، نمی‌تونم بیام.,بیمار شده‌ام، نمی‌توانم بیایم.,"mariz shodam, nemitoonam biyaam.","I'm sick, I can't come.",health,,مریض,1430
+c-0517,اهمیتی نداره.,اهمیتی ندارد.,ahamiyyati nadaare.,It doesn't matter.,reactions,,اهمیتی,1431
+c-0518,موقعی که رسیدی زنگ بزن.,وقتی رسیدی زنگ بزن.,mowghe'i ke residi zang bezan.,Call me when you get there.,phone,,موقعی,1449
+c-0519,ببخشید، این صندلی خالیه؟,ببخشید، این صندلی خالی است؟,"bebakhshid, in sandali khaaliye?","Excuse me, is this seat free?",transport,,صندلی,1450
+c-0520,یه دسته گل گرفتم.,یک دسته گل گرفتم.,ye daste gol gereftam.,I got a bunch of flowers.,shopping,,دسته,1451
+c-0521,کارمون تموم شد.,کارمان تمام شد.,kaaremoon tamoom shod.,We're done.,work,,کارمون,1452
+c-0522,اصلاً انگیزه ندارم.,,aslan angize nadaaram.,I have zero motivation.,feelings,,انگیزه,1454
+c-0523,بچه‌هامون با هم دوستن.,بچه‌هایمان با هم دوست هستند.,bachche-haamoon baa ham doostan.,Our kids are friends.,family,,هامون,1455
+c-0524,دیشب تونستی بخوابی؟,دیشب توانستی بخوابی؟,dishab toonesti bekhaabi?,Did you manage to sleep last night?,health,,تونستی,1457
+c-0525,رانندگی بلدی؟,,raanandegi baladi?,Can you drive?,transport,,رانندگی,1459
+c-0526,مجبورم برم.,مجبورم بروم.,majbooram beram.,I have to go.,plans,,مجبورم,1460
+c-0527,دوستان، یه لحظه گوش کنین.,دوستان، یک لحظه گوش کنید.,"doostaan, ye lahze goosh konin.","Guys, listen for a sec.",work,"Addressing a group, e.g. at work.",دوستان,1471
+c-0528,دیگه سن و سالی ازش گذشته.,دیگر سن و سالی از او گذشته است.,dige sen o saali azash gozashte.,He's getting on in years.,idioms,,سن,1472
+c-0529,بهتره برگردیم.,بهتر است برگردیم.,behtare bargardim.,We'd better head back.,plans,,برگردیم,1474
+c-0530,خیلی بد برخورد کرد.,,kheyli bad barkhord kard.,He was really rude about it.,problems,,برخورد,1475
+c-0531,می‌تونی منو ببری فرودگاه؟,می‌توانی مرا به فرودگاه ببری؟,mitooni mano bebari foroodgaah?,Can you take me to the airport?,transport,,ببری,1478
+c-0532,یه نفرو می‌شناسم که...,کسی را می‌شناسم که...,ye nafaro mishenaasam ke...,I know someone who...,glue,,میشناسم,1479
+c-0533,یه سرماخوردگی شدید گرفتم.,یک سرماخوردگی شدید گرفته‌ام.,ye sarmaa-khordegi-ye shadid gereftam.,I've caught a bad cold.,health,,شدید,1480
+c-0534,باید با مدیر حرف بزنم.,باید با مدیر صحبت کنم.,baayad baa modir harf bezanam.,I need to speak to the manager.,shopping,,مدیر,1481
+c-0535,گمونم یادش رفته.,گمانم یادش رفته است.,gamoonam yaadesh rafte.,I guess he forgot.,opinions,,گمونم,1483
+c-0536,بیا، بگیرش.,,"biyaa, begiresh.","Here, take it.",requests,,بگیرش,1489
+c-0537,بلیتامونو گرفتیم.,بلیت‌هایمان را گرفتیم.,belitaamoono gereftim.,We've got our tickets.,plans,,گرفتیم,1495
+c-0538,جالبه، نمی‌دونستم.,جالب است، نمی‌دانستم.,"jaalebe, nemidoonestam.","Interesting, I didn't know that.",reactions,,جالبه,1496
+c-0539,بالاخره خلاص شدم!,,baalaakhare khalaas shodam!,"Finally, I'm done with it!",feelings,,خلاص,1498
+c-0540,نتونستم بیام، ببخشید.,نتوانستم بیایم، ببخشید.,"natoonestam biyaam, bebakhshid.","Sorry, I couldn't make it.",problems,,نتونستم,1506
+c-0541,چی بهش بگیم؟,چه به او بگوییم؟,chi behesh begim?,What should we tell him?,glue,,بگیم,1507
+c-0542,یه بخشی از پولو دادم.,بخشی از پول را دادم.,ye bakhshi az poolo daadam.,I paid part of the money.,shopping,,بخشی,1509
+c-0543,من به این چیزا اعتقاد ندارم.,من به این چیزها اعتقاد ندارم.,man be in chizaa e'teghaad nadaaram.,I don't believe in that stuff.,opinions,,اعتقاد,1512
+c-0544,بعضی وقتا می‌رم باشگاه.,بعضی وقت‌ها به باشگاه می‌روم.,ba'zi vaghtaa miram baashgaah.,Sometimes I go to the gym.,aboutme,,وقتا,1515
+c-0545,عین باباشه.,عین پدرش است.,eyn-e baabaashe.,He's just like his dad.,family,,عین,1516
+c-0546,اسمتونو بگید لطفاً.,لطفاً اسمتان را بگویید.,esmetoono begid lotfan.,"Your name, please.",requests,,بگید,1519
+c-0547,صبر کن خوابش ببره.,صبر کن خوابش ببرد.,sabr kon khaabesh bebare.,Wait till he falls asleep.,family,,ببره,1520
+c-0548,نقاشی بلدی؟,,naghghaashi baladi?,Can you draw?,aboutme,,نقاشی,1522
+c-0549,بذار یه چیزی بخوره.,بگذار چیزی بخورد.,bezaar ye chizi bokhore.,Let him eat something.,food,,بخوره,1527
+c-0550,براش پیغام گذاشتم.,برایش پیغام گذاشتم.,baraash peyghaam gozaashtam.,I left him a message.,phone,,پیغام,1528
+c-0551,مگه روانی‌ای؟,مگر دیوانه هستی؟,mage ravaani-i?,Are you crazy or what?,reactions,Teasing among friends; can be rude.,روانی,1529
+c-0552,هیچ کاری نکرد.,,hich kaari nakard.,He didn't do a thing.,problems,,نکرد,1530
+c-0553,شوهر خواهرم مهندسه.,شوهر خواهرم مهندس است.,shohar-khaaharam mohandese.,My sister's husband is an engineer.,family,,شوهر,1531
+c-0554,کاش می‌تونستم بیام.,کاش می‌توانستم بیایم.,kaash mitoonestam biyaam.,I wish I could come.,feelings,,میتونستم,1533
+c-0555,ولم کن!,رهایم کن!,velam kon!,Leave me alone!,problems,,ولم,1534
+c-0556,یخ کردم!,,yakh kardam!,I'm freezing!,feelings,,یخ,1536
+c-0557,نباید کسی بدونه.,نباید کسی بداند.,nabaayad kasi bedoone.,Nobody can know.,glue,,بدونه,1537
+c-0558,یه کم احساسی شدم.,کمی احساساتی شدم.,ye kam ehsaasi shodam.,I got a bit emotional.,feelings,,احساسی,1541
+c-0559,موهامو کوتاه کردم.,موهایم را کوتاه کردم.,moohaamo kootaah kardam.,I got my hair cut.,aboutme,,کوتاه,1545
+c-0560,وسایل رو بذار تو ماشین.,وسایل را در ماشین بگذار.,vasaayel ro bezaar tu maashin.,Put the stuff in the car.,home,,وسایل,1547
+c-0561,آخر هفته بریم ساحل؟,آخر هفته به ساحل برویم؟,aakhar-e hafte berim saahel?,Shall we go to the beach this weekend?,plans,,ساحل,1549
+c-0562,بچه‌هاتون چطورن؟,بچه‌هایتان چطورند؟,bachche-haatoon chetoran?,How are your kids?,smalltalk,,هاتون,1551
+c-0563,ببخشید، می‌تونید کمکم کنید؟,ببخشید، می‌توانید به من کمک کنید؟,"bebakhshid, mitoonid komakam konid?","Excuse me, could you help me?",requests,,میتونید,1554
+c-0564,رسیدن خونه؟,به خانه رسیدند؟,residan khoone?,Did they get home?,family,,رسیدن,1556
+c-0565,بچه که بودیم این کارو می‌کردیم.,وقتی بچه بودیم این کار را می‌کردیم.,bachche ke boodim in kaaro mikardim.,We used to do this as kids.,aboutme,,میکردیم,1557
+c-0566,کم‌کم عادت کردم.,,kam-kam aadat kardam.,I've gradually got used to it.,feelings,,عادت,1558
+c-0567,هرکاری از دستم بربیاد می‌کنم.,هر کاری از دستم بربیاید می‌کنم.,har kaari az dastam barbiyaad mikonam.,I'll do whatever I can.,support,,هرکاری,1561
+c-0568,تا حالا ندیدم.,تا حالا ندیده‌ام.,taa haalaa nadidam.,I've never seen it.,glue,,ندیدم,1563
+c-0569,می‌تونم اینو ببرم؟,می‌توانم این را ببرم؟,mitoonam ino bebaram?,Can I take this?,requests,,ببرم,1566
+c-0570,هیچ‌وقت گردن نمی‌گیره.,هیچ‌وقت مسئولیت را نمی‌پذیرد.,hichvaght gardan nemigire.,He never takes responsibility.,idioms,Lit. 'doesn't take it on his neck'.,گردن,1569
+c-0571,می‌خوام بفهمم چی شده.,می‌خواهم بفهمم چه شده است.,mikhaam befahmam chi shode.,I want to find out what happened.,problems,,بفهمم,1573
+c-0572,می‌دونید کجاست؟,می‌دانید کجاست؟,midoonid kojaast?,Do you know where it is?,requests,Polite/plural.,میدونید,1577
+c-0573,این چیزو از کجا خریدی؟,این چیز را از کجا خریدی؟,in chizo az kojaa kharidi?,Where'd you buy this thing?,shopping,,چیزو,1578
+c-0574,تا برگرده صبر می‌کنم.,تا برگردد صبر می‌کنم.,taa bargarde sabr mikonam.,I'll wait till he gets back.,time,,برگرده,1579
+c-0575,غذا رو آوردن.,غذا را آوردند.,ghazaa ro aavordan.,The food's here.,food,,آوردن,1582
+c-0576,ذهنم درگیر این قضیه‌ست.,ذهنم درگیر این قضیه است.,zehnam dargir-e in ghaziye-ast.,I can't stop thinking about this.,feelings,,درگیر,1584
+c-0577,گناه داره!,گناه دارد!,gonaah daare!,Poor thing!,reactions,Pity for a person or animal.,گناه,1587
+c-0578,چیزی لازمه بیاریم؟,چیزی لازم است بیاوریم؟,chizi laazeme biyaarim?,Should we bring anything?,plans,,بیاریم,1589
+c-0579,جوون که بودیم، کلی سفر می‌رفتیم.,جوان که بودیم، خیلی سفر می‌رفتیم.,"javoon ke boodim, kolli safar miraftim.","When we were young, we travelled a lot.",aboutme,,جوون,1590
+c-0580,همین‌جوری پرسیدم.,همین‌طوری پرسیدم.,hamin-joori porsidam.,Just asking.,glue,,همینجوری,1592
+c-0581,اوکی، پس فردا می‌بینمت.,باشد، پس فردا می‌بینمت.,"okey, pas fardaa mibinamet.","Okay, see you tomorrow then.",phone,,اوکی,1595
+c-0582,قراره بهم زنگ بزنن.,قرار است به من زنگ بزنند.,gharaare behem zang bezanan.,They're supposed to call me.,phone,,بزنن,1602
+c-0583,هنوز مشخص نیست.,,hanooz moshakhkhas nist.,It's not clear yet.,plans,,مشخص,1605
+c-0584,یه شونه تخم‌مرغ بدید.,یک شانه تخم‌مرغ بدهید.,ye shoone tokhm-e morgh bedid.,"A tray of eggs, please.",shopping,,تخم,1607
+c-0585,کی اینو آورد؟,چه کسی این را آورد؟,ki ino aavord?,Who brought this?,home,,آورد,1613
+c-0586,راس ساعت هشت اون‌جا باش.,رأس ساعت هشت آن‌جا باش.,raas-e saa'at-e hasht oonjaa baash.,Be there at eight sharp.,time,,راس,1616
+c-0587,صاحب این ماشین کیه؟,صاحب این ماشین کیست؟,saahab-e in maashin kiye?,Whose car is this?,problems,,صاحب,1618
+c-0588,یه رستوران خوب سراغ داری؟,یک رستوران خوب سراغ داری؟,ye restooraan-e khoob soraagh daari?,Know any good restaurants?,food,,رستوران,1621
+c-0589,این‌جا رو امضا کنید.,این‌جا را امضا کنید.,injaa ro emzaa konid.,"Sign here, please.",work,,امضا,1622
+c-0590,مادرش مریضه.,مادرش مریض است.,maadaresh marize.,Her mom is sick.,family,,مادرش,1623
+c-0591,یه تیکه کیک می‌خوری؟,یک تکه کیک می‌خوری؟,ye tikke keyk mikhori?,Want a piece of cake?,food,,کیک,1624
+c-0592,نمی‌تونم تمرکز کنم.,نمی‌توانم تمرکز کنم.,nemitoonam tamarkoz konam.,I can't concentrate.,work,,تمرکز,1630
+c-0593,خیلی باهوش و زرنگه.,خیلی باهوش و زرنگ است.,kheyli baahoosh o zerange.,He's really smart and sharp.,opinions,,باهوش,1636
+c-0594,امشب مرغ داریم.,,emshab morgh daarim.,We're having chicken tonight.,food,,مرغ,1638
+c-0595,تویی؟ نشناختمت.,تو هستی؟ نشناختمت.,toyi? nashnaakhtamet.,Is that you? I didn't recognise you.,phone,,تویی,1639
+c-0596,باید اول عضو بشی.,باید اول عضو شوی.,baayad avval ozv beshi.,You have to sign up first.,requests,,عضو,1640
+c-0597,ماجرا رو برام تعریف کن.,ماجرا را برایم تعریف کن.,maajaraa ro baraam ta'rif kon.,Tell me the whole story.,starters,,ماجرا,1641
+c-0598,همون دختری که بهت گفتم.,همان دختری که به تو گفتم.,hamoon dokhtari ke behet goftam.,The girl I told you about.,glue,,دختری,1645
+c-0599,داروهاتو خوردی؟,داروهایت را خوردی؟,daaroo-haato khordi?,Did you take your medicine?,health,,دارو,1647
+c-0600,مغازه تا چند بازه؟,مغازه تا ساعت چند باز است؟,maghaaze taa chand baaze?,Until what time is the shop open?,shopping,,مغازه,1650
+c-0601,چرا دیروز نبودی؟,,cheraa diruz naboodi?,Why weren't you there yesterday?,smalltalk,,نبودی,1652
+c-0602,این برای فروش نیست.,,in baraa-ye foroosh nist.,This isn't for sale.,shopping,,فروش,1657
+c-0603,زیرنویس فارسی داره؟,زیرنویس فارسی دارد؟,zirnevis-e faarsi daare?,Does it have Persian subtitles?,smalltalk,,زیرنویس,1659
+c-0604,طبقه‌ی سوم زندگی می‌کنیم.,در طبقه‌ی سوم زندگی می‌کنیم.,tabaghe-ye sevvom zendegi mikonim.,We live on the third floor.,home,,سوم,1663
+c-0605,چرا قیافه گرفتی؟,چرا اخم کرده‌ای؟,cheraa ghiyaafe gerefti?,Why are you sulking?,feelings,«قیافه گرفتن» = to sulk or act aloof.,قیافه,1664
+c-0606,این چه کاریه؟,این چه کاری است؟,in che kaariye?,Why would you do that?,reactions,Mild reproach; also used in taarof: 'you shouldn't have!',کاریه,1665
+c-0607,مصرف بنزینش خیلی بالاست.,,masraf-e benzinesh kheyli baalaast.,It uses a lot of petrol.,transport,,مصرف,1667
+c-0608,تلویزیون چی داره؟,تلویزیون چه برنامه‌ای دارد؟,televiziyoon chi daare?,What's on TV?,home,,تلویزیون,1668
+c-0609,مثه همیشه.,مثل همیشه.,mese hamishe.,Same as always.,reactions,,مثه,1669
+c-0610,بذارید این دفعه من حساب کنم.,بگذارید این دفعه من حساب کنم.,bezaarid in daf'e man hesaab konam.,Let me pay this time.,taarof,,بذارید,1672
+c-0611,سرویس بهداشتی کجاست؟,,servis-e behdaashti kojaast?,Where's the restroom?,requests,,سرویس,1673
+c-0612,براشون یه کادو گرفتم.,برایشان یک هدیه گرفتم.,baraashoon ye kaado gereftam.,I got them a present.,family,,براشون,1674
+c-0613,من خودم کلی مشکلات دارم.,,man khodam kolli moshkelaat daaram.,I've got plenty of problems of my own.,problems,,مشکلات,1677
+c-0614,سفارشمو ثبت کردم.,سفارشم را ثبت کردم.,sefaareshamo sabt kardam.,I placed my order.,shopping,,ثبت,1681
+c-0615,نمی‌خوام بشنوم!,نمی‌خواهم بشنوم!,nemikhaam beshnavam!,I don't want to hear it!,reactions,,بشنوم,1685
+c-0616,لباسام کثیف شد.,لباس‌هایم کثیف شد.,lebaasaam kasif shod.,My clothes got dirty.,home,,کثیف,1686
+c-0617,یه کم آرامش می‌خوام.,کمی آرامش می‌خواهم.,ye kam aaraamesh mikhaam.,I just want some peace and quiet.,feelings,,آرامش,1687
+c-0618,ما که نمی‌دونیم.,ما که نمی‌دانیم.,maa ke nemidoonim.,How would we know?,reactions,,دونیم,1690
+c-0619,بلیت رفت و برگشت گرفتی؟,,belit-e raft o bargasht gerefti?,Did you get a round-trip ticket?,transport,,برگشت,1692
+c-0620,از نگهبان بپرس.,,az negahbaan bepors.,Ask the security guard.,transport,,نگهبان,1696
+c-0621,یه هدیه مناسب پیدا نکردم.,یک هدیه‌ی مناسب پیدا نکردم.,ye hediye-ye monaaseb peydaa nakardam.,I couldn't find a suitable gift.,shopping,,مناسب,1697
+c-0622,ناراحت نمی‌شم، بگو.,ناراحت نمی‌شوم، بگو.,"naaraahat nemisham, begoo.","Go ahead, I won't be upset.",support,,نمیشم,1699
+c-0623,از طریق اینستا پیداش کردم.,از طریق اینستاگرام پیدایش کردم.,az tarigh-e instaa peydaash kardam.,I found him through Instagram.,smalltalk,,طریق,1702
+c-0624,ماشینو بردن تعمیرگاه.,ماشین را به تعمیرگاه بردند.,maashino bordan ta'mirgaah.,They took the car to the mechanic.,transport,,بردن,1703
+c-0625,لو نده!,,low nade!,Don't give it away!,requests,Don't reveal a secret or surprise.,لو,1704
+c-0626,باید برنامه‌ریزی کنیم.,,baayad barnaame-rizi konim.,We need to plan this.,plans,,ریزی,1706
+c-0627,می‌تونن فردا بیان؟,می‌توانند فردا بیایند؟,mitoonan fardaa biyaan?,Can they come tomorrow?,plans,,تونن,1707
+c-0628,دلم برای همتون تنگ شده.,دلم برای همه‌تان تنگ شده است.,delam baraa-ye hamatoon tang shode.,I miss you all.,feelings,,همتون,1710
+c-0629,امیدوار باش!,,omidvaar baash!,Stay hopeful!,support,,امیدوار,1712
+c-0630,تازه استخدام شدم.,تازه استخدام شده‌ام.,taaze estekhdaam shodam.,I just got hired.,work,,استخدام,1715
+c-0631,این شیر بو می‌ده.,این شیر بو می‌دهد.,in shir boo mide.,This milk smells off.,food,«بو دادن» = to smell bad.,بو,1716
+c-0632,صفحه‌ی گوشیم شکسته.,صفحه‌ی گوشی‌ام شکسته است.,safhe-ye gooshim shekaste.,My phone screen is cracked.,problems,,صفحه شکسته,1719
+c-0633,شایدم نیاد.,شاید هم نیاید.,shaayadam nayaad.,Or maybe he won't come.,glue,,شایدم,1723
+c-0634,خیلی هیجان‌انگیز بود!,,kheyli hayajaan-angiz bood!,It was so exciting!,reactions,,انگیز,1727
+c-0635,قضیه خیلی پیچیده شده.,قضیه خیلی پیچیده شده است.,ghaziye kheyli pichide shode.,It's gotten really complicated.,problems,,پیچیده,1728
+c-0636,چهره‌اش خیلی آشناست.,,chehre-ash kheyli aashenaast.,Her face looks really familiar.,smalltalk,,چهره,1729
+c-0637,به کسی نمی‌گم.,به کسی نمی‌گویم.,be kasi nemigam.,I won't tell anyone.,support,,نمیگم,1732
+c-0638,گاهی اوقات بهمون سر می‌زنه.,گاهی اوقات به ما سر می‌زند.,gaahi oghaat behemoon sar mizane.,He drops by to see us sometimes.,family,,گاهی اوقات,1734
+c-0639,مدرکت چیه؟,مدرک تحصیلی‌ات چیست؟,madraket chiye?,What's your degree?,aboutme,,مدرک,1735
+c-0640,نون و کره بیار.,نان و کره بیاور.,noon o kare biyaar.,Bring the bread and butter.,food,,کره,1738
+c-0641,قیمت‌ها خیلی رفته بالا.,قیمت‌ها خیلی بالا رفته است.,gheymat-haa kheyli rafte baalaa.,Prices have gone way up.,shopping,,قیمت,1739
+c-0642,اونایی که دیروز خریدیم کجان؟,آن‌هایی که دیروز خریدیم کجا هستند؟,oonaayi ke diruz kharidim kojaan?,Where are the ones we bought yesterday?,home,,اونایی,1740
+c-0643,اصلاً نا ندارم.,اصلاً توان ندارم.,aslan naa nadaaram.,I've got no energy at all.,health,,نا,1742
+c-0644,یه روز قرار بذاریم.,یک روز قرار بگذاریم.,ye rooz gharaar bezaarim.,Let's set a day to meet.,plans,,بذاریم,1746
+c-0645,تازه از سفر برگشته.,تازه از سفر برگشته است.,taaze az safar bargashte.,He's just back from a trip.,smalltalk,,برگشته,1747
+c-0646,چه قشنگ!,چه زیبا!,che ghashang!,How pretty!,reactions,,قشنگ,1748
+c-0647,بیا دنبالم.,,biyaa donbaalam.,Come pick me up.,transport,,دنبالم,1749
+c-0648,جرات نداره بهش بگه.,جرئت ندارد به او بگوید.,jor'at nadaare behesh bege.,He doesn't dare tell her.,opinions,,جرات,1750
+c-0649,با یه شرکت همکاری می‌کنم.,با یک شرکت همکاری می‌کنم.,baa ye sherkat hamkaari mikonam.,I work with a company (freelance / on projects).,work,,همکاری,1751
+c-0650,کلاس خصوصی می‌ره.,کلاس خصوصی می‌رود.,kelaas-e khosoosi mire.,She takes private lessons.,aboutme,,خصوصی,1755
+c-0651,به ایمیلم دسترسی ندارم.,,be imeylam dastresi nadaaram.,I can't get into my email.,work,,دسترسی,1756
+c-0652,این‌جا امنه؟,این‌جا امن است؟,injaa amne?,Is it safe here?,problems,,امنه,1759
+c-0653,این روزا خیلی عصبی‌ام.,این روزها خیلی عصبی هستم.,in roozaa kheyli asabi-am.,I'm really on edge these days.,feelings,,عصبی,1763
+c-0654,فقط لباس مارک می‌پوشه.,فقط لباس مارک می‌پوشد.,faghat lebaas-e maark mipooshe.,She only wears designer clothes.,shopping,,مارک,1766
+c-0655,بدو بیا!,,bodo biyaa!,Come quick!,requests,,بدو,1767
+c-0656,چند تا زبان بلدی؟,چند زبان بلدی؟,chand taa zabaan baladi?,How many languages do you speak?,aboutme,,زبان,1769
+c-0657,زبان فرانسه می‌خونم.,زبان فرانسه می‌خوانم.,zabaan-e faraanse mikhoonam.,I'm learning French.,aboutme,,زبان فرانسه,1769
+c-0658,دیر وقته، برو بخواب.,دیر وقت است، برو بخواب.,"dir vaghte, boro bekhaab.","It's late, go to bed.",home,,بخواب,1770
+c-0659,امروز اصلاً انرژی ندارم.,,emrooz aslan enerzhi nadaaram.,I have zero energy today.,feelings,,انرژی,1771
+c-0660,سیب‌زمینی سرخ‌کرده می‌خوای؟,سیب‌زمینی سرخ‌کرده می‌خواهی؟,sib-zamini sorkh-karde mikhaay?,Do you want fries?,food,,زمینی,1772
+c-0661,فردا جشن تولد دخترمه.,فردا جشن تولد دخترم است.,fardaa jashn-e tavallod-e dokhtarame.,Tomorrow's my daughter's birthday party.,family,,تولد,1775
+c-0662,یه مدتی نبودم.,مدتی نبودم.,ye moddati naboodam.,I was away for a while.,smalltalk,,مدتی,1778
+c-0663,هرچیزی لازم داشتی بگو.,هر چیزی لازم داشتی بگو.,har chizi laazem daashti begoo.,Just say if you need anything.,support,,هرچیزی,1779
+c-0664,پولی همراهم نیست.,,pooli hamraaham nist.,I don't have any money on me.,shopping,,پولی,1781
+c-0665,مدل موهاتو عوض کردی؟,مدل موهایت را عوض کردی؟,model-e moohaato avaz kardi?,Did you change your hairstyle?,smalltalk,,مدل,1787
+c-0666,بذارین کمکتون کنم.,بگذارید کمکتان کنم.,bezaarin komaketoon konam.,Let me help you.,taarof,,بذارین,1788
+c-0667,خودشون باید تصمیم بگیرن.,خودشان باید تصمیم بگیرند.,khodeshoon baayad tasmim begiran.,They have to decide for themselves.,opinions,,بگیرن,1790
+c-0668,پسرت چند سالشه؟,پسرت چند سالش است؟,pesaret chand saaleshe?,How old is your son?,family,,پسرت,1791
+c-0669,خونه‌شون جنوب شهره.,خانه‌شان جنوب شهر است.,khoone-shoon jonoob-e shahre.,They live in the south of the city.,smalltalk,,جنوب,1795
+c-0670,قبلاً زیاد این‌جا میومد.,قبلاً زیاد این‌جا می‌آمد.,ghablan ziyaad injaa miyoomad.,He used to come here a lot.,time,,میومد,1796
+c-0671,یه سایز بزرگ‌تر دارین؟,یک سایز بزرگ‌تر دارید؟,ye saayz bozorg-tar daarin?,Do you have a bigger size?,shopping,,بزرگتر,1800
+c-0672,فایده نداره.,فایده ندارد.,faayede nadaare.,It's no use.,reactions,,فایده,1805
+c-0673,کجا بودین تا حالا؟,تا حالا کجا بودید؟,kojaa boodin taa haalaa?,Where have you been all this time?,family,,بودین,1808
+c-0674,می‌تونی اینو برداری؟,می‌توانی این را برداری؟,mitooni ino bardaari?,Can you pick this up?,requests,,برداری,1810
+c-0675,خیلی خرج برداشت.,,kheyli kharj bardaasht.,It ended up costing a lot.,shopping,,خرج,1813
+c-0676,از کار اخراج شد.,,az kaar ekhraaj shod.,He got fired.,work,,اخراج,1821
+c-0677,احتمال داره دیر برسم.,احتمال دارد دیر برسم.,ehtemaal daare dir beresam.,I might be late.,time,,احتمال,1822
+c-0678,از دیدنت خوشحال شدم.,,az didanet khoshhaal shodam.,It was nice seeing you.,taarof,,دیدنت,1824
+c-0679,یه کم سریع‌تر برید، دیرم شده.,کمی سریع‌تر بروید، دیرم شده است.,"ye kam sari'tar berid, diram shode.","Go a bit faster, I'm late.",transport,To a taxi driver.,سریعتر,1826
+c-0680,تاحالا رفتی شمال؟,تا به حال شمال رفته‌ای؟,taa haalaa rafti shomaal?,Have you ever been up north?,smalltalk,«شمال» = Caspian coast provinces.,تاحالا,1831
+c-0681,یادمه وقتی بچه بودم...,یادم است وقتی بچه بودم...,yaadame vaghti bachche boodam...,I remember when I was a kid...,aboutme,,یادمه,1836
+c-0682,خیلی خطرناک رانندگی می‌کنه.,خیلی خطرناک رانندگی می‌کند.,kheyli khatarnaak raanandegi mikone.,He drives really dangerously.,transport,,خطرناک,1841
+c-0683,این کت چنده؟,این کت چند است؟,in kot chande?,How much is this jacket?,shopping,,کت,1843
+c-0684,امیدوارم بفهمی چی می‌گم.,امیدوارم بفهمی چه می‌گویم.,omidvaaram befahmi chi migam.,I hope you get what I'm saying.,opinions,,بفهمی,1844
+c-0685,فعلاً موجود نداریم.,,fe'lan mojood nadaarim.,We're out of stock right now.,shopping,,موجود,1845
+c-0686,نذار بفهمه.,نگذار بفهمد.,nazaar befahme.,Don't let him find out.,requests,,بفهمه,1847
+c-0687,پولم به این نمی‌رسه.,پولم به این نمی‌رسد.,poolam be in nemirese.,I can't afford this.,shopping,,رسه,1848
+c-0688,با پست برات می‌فرستم.,با پست برایت می‌فرستم.,baa post baraat miferestam.,I'll mail it to you.,shopping,,پست,1854
+c-0689,صدامو می‌شنوی؟,صدایم را می‌شنوی؟,sedaamo mishenavi?,Can you hear me?,phone,,میشنوی,1855
+c-0690,امشب همین‌جا بمونیم.,امشب همین‌جا بمانیم.,emshab hamin-jaa bemoonim.,Let's stay right here tonight.,plans,,بمونیم,1859
+c-0691,مامانت چطوره؟,مادرت چطور است؟,maamaanet chetore?,How's your mom?,family,,مامانت,1860
+c-0692,گمشو بابا!,گم شو!,gomsho baabaa!,Get outta here!,reactions,"Rude, but jokey between close friends.",گمشو,1863
+c-0693,بدترین روز عمرم بود.,,badtarin rooz-e omram bood.,It was the worst day of my life.,feelings,,بدترین,1865
+c-0694,باهاتون تماس می‌گیرم.,با شما تماس می‌گیرم.,baahaatoon tamaas migiram.,I'll get in touch with you.,phone,,باهاتون,1866
+c-0695,کارت ملی‌تون لطفاً.,کارت ملی‌تان لطفاً.,kaart-e melli-toon lotfan.,"Your national ID card, please.",work,"Asked at banks, offices, etc.",ملی,1867
+c-0696,دیروز تو خیابون دیدمش.,دیروز در خیابان دیدمش.,diruz too khiyaaboon didamesh.,I saw him on the street yesterday.,smalltalk,,دیدمش,1869
+c-0697,اولش ترسیدم.,,avvalesh tarsidam.,At first I was scared.,feelings,,اولش,1872
+c-0698,بابات خونه‌ست؟,پدرت خانه است؟,baabaat khoone-ast?,Is your dad home?,family,,بابات,1873
+c-0699,با پسرا رفتیم بیرون.,با پسرها بیرون رفتیم.,baa pesaraa raftim biroon.,I went out with the guys.,smalltalk,,پسرا,1877
+c-0700,خیلی تعجب کردم!,,kheyli ta'ajjob kardam!,I was really surprised!,reactions,,تعجب,1878
+c-0701,تابستون می‌ریم دریا.,تابستان به دریا می‌رویم.,taabestoon mirim daryaa.,We're going to the seaside this summer.,plans,,دریا,1879
+c-0702,فصل جدیدش اومده.,فصل جدیدش آمده است.,fasl-e jadidesh oomade.,The new season is out.,smalltalk,,فصل,1883
+c-0703,آرزو کن!,,aarezoo kon!,Make a wish!,reactions,Before blowing out birthday candles.,آرزو,1884
+c-0704,بالاخره تونست کار پیدا کنه.,بالاخره توانست کار پیدا کند.,baalaakhare toonest kaar peydaa kone.,He finally managed to find a job.,work,,تونست,1885
+c-0705,نرو، بمون.,نرو، بمان.,"naro, bemoon.","Don't go, stay.",requests,,نرو,1888
+c-0706,یاد دوران دانشجویی افتادم.,,yaad-e dowraan-e daaneshjooyi oftaadam.,It reminded me of my student days.,feelings,,دوران,1889
+c-0707,بچه‌ها کجان؟,بچه‌ها کجا هستند؟,bachche-haa kojaan?,Where is everyone?,glue,"«بچه_ها» often means 'the guys', not kids.",کجان,1892
+c-0708,تازه برگشتم خونه.,تازه به خانه برگشته‌ام.,taaze bargashtam khoone.,I just got back home.,home,,برگشتم,1893
+c-0709,شلوارم پاره شد.,,shalvaaram paare shod.,My trousers ripped.,problems,,پاره,1896
+c-0710,من مسئولیت قبول نمی‌کنم.,,man mas'ooliyat ghabool nemikonam.,I'm not taking responsibility for that.,work,,مسئولیت,1897
+c-0711,بچه‌ها رو هم ببریم؟,بچه‌ها را هم ببریم؟,bachchehaa ro ham bebarim?,Should we take the kids too?,family,,ببریم,1899
+c-0712,کار مهمی داشتی؟,,kaar-e mohemmi daashti?,Was it something important?,phone,Asked when returning a missed call.,مهمی,1901
+c-0713,راجب چی حرف می‌زنین؟,راجع به چه حرف می‌زنید؟,raajeb-e chi harf mizanin?,What are you talking about?,glue,«راجب» is the spoken/chat spelling of «راجع به».,راجب,1902
+c-0714,هیچ‌کدوم رو دوست ندارم.,هیچ‌کدام را دوست ندارم.,hichkodoom ro doost nadaaram.,I don't like either of them.,opinions,,هیچکدوم,1904
+c-0715,دیشب دزد اومده بود خونه‌شون.,دیشب دزد به خانه‌شان آمده بود.,dishab dozd oomade bood khoone-shoon.,Their house got burgled last night.,problems,,دزد,1906
+c-0716,داریم فیلم تماشا می‌کنیم.,,daarim film tamaashaa mikonim.,We're watching a movie.,home,,تماشا,1908
+c-0717,یه عالمه کار دارم.,کلی کار دارم.,ye aalame kaar daaram.,I've got loads to do.,work,,عالمه,1910
+c-0718,این برام بزرگه.,این برایم بزرگ است.,in baraam bozorge.,This is too big for me.,shopping,,بزرگه,1911
+c-0719,درست کردنش سخت نیست.,,dorost kardanesh sakht nist.,It's not hard to make.,food,,کردنش,1912
+c-0720,همونی که بهت گفتم.,همانی که به تو گفتم.,hamooni ke behet goftam.,The one I told you about.,glue,,همونی,1913
+c-0721,برات آرزوی موفقیت می‌کنم.,برایت آرزوی موفقیت می‌کنم.,baraat aarezoo-ye movaffaghiyat mikonam.,I wish you all the best.,support,,موفقیت,1914
+c-0722,هرکسی یه نظری داره.,هرکسی نظری دارد.,har kasi ye nazari daare.,Everyone's got an opinion.,opinions,,هرکسی,1920
+c-0723,انگشت به دهن موندم.,انگشت به دهان ماندم.,angosht be dahan moondam.,I was stunned.,idioms,Lit. 'I stayed with my finger in my mouth'.,انگشت,1922
+c-0724,می‌تونید کمکم کنید؟,می‌توانید کمکم کنید؟,mitoonid komakam konid?,Could you help me?,requests,Polite.,تونید,1923
+c-0725,چه خوشگله!,چه زیباست!,che khoshgele!,It's so pretty!,reactions,,خوشگله,1924
+c-0726,منظور من این نبود.,,manzoor-e man in nabood.,That's not what I meant.,glue,,منظور,1925
+c-0727,قلبم وایستاد!,قلبم ایستاد!,ghalbam vaaysaad!,My heart stopped!,reactions,After a scare.,قلبم,1926
+c-0728,ببخشید، می‌دونین بانک کجاست؟,ببخشید، می‌دانید بانک کجاست؟,"bebakhshid, midoonin baank kojaast?","Excuse me, do you know where the bank is?",transport,,میدونین,1930
+c-0729,خیلی قشنگه، مبارکه.,خیلی زیباست، مبارک است.,"kheyli ghashange, mobaarake.","It's lovely, congrats on it.",taarof,Said about someone's new purchase.,قشنگه,1932
+c-0730,ماشینش تو تصادف داغون شد.,ماشینش در تصادف داغان شد.,maashinesh too tasaadof daaghoon shod.,His car got wrecked in the crash.,problems,,داغون,1936
+c-0731,چیز جدیدی نیست.,,chiz-e jadidi nist.,Nothing new.,smalltalk,,جدیدی,1938
+c-0732,باید بفهمیم چی کار کنیم.,باید بفهمیم چه کار کنیم.,baayad befahmim chi kaar konim.,We need to figure out what to do.,plans,,بفهمیم,1939
+c-0733,دارن در می‌زنن، باز کن.,دارند در می‌زنند، باز کن.,"daaran dar mizanan, baaz kon.","Someone's knocking, get the door.",home,,میزنن,1940
+c-0734,غذای مخصوص امروز چیه؟,غذای مخصوص امروز چیست؟,ghazaa-ye makhsoos-e emrooz chiye?,What's today's special?,food,,مخصوص,1941
+c-0735,از آدمایی که دروغ می‌گن بدم میاد.,از آدم‌هایی که دروغ می‌گویند بدم می‌آید.,az aadamaa'i ke doroogh migan badam miyaad.,I can't stand people who lie.,opinions,,آدمایی,1942
+c-0736,بعداً دربارش حرف می‌زنیم.,بعداً درباره‌اش حرف می‌زنیم.,ba'dan darbaarash harf mizanim.,We'll talk about it later.,plans,,دربارش,1944
+c-0737,یه مرتبه برق رفت.,ناگهان برق رفت.,ye martabe bargh raft.,Suddenly the power went out.,glue,«یه مرتبه» = all of a sudden.,مرتبه,1949
+c-0738,درو بازش کن.,در را باز کن.,daro baazesh kon.,Open the door.,requests,,بازش,1955
+c-0739,دیشب کلی حرف زدیم.,,dishab kolli harf zadim.,We talked a lot last night.,smalltalk,,زدیم,1956
+c-0740,شما بلیت بگیرین، من الان میام.,شما بلیت بگیرید، من الان می‌آیم.,"shomaa belit begirin, man alaan miyaam.","You get the tickets, I'll be right there.",plans,,بگیرین,1962
+c-0741,معلم زبانم خیلی خوبه.,معلم زبانم خیلی خوب است.,mo'allem-e zabaanam kheyli khoobe.,My language teacher is really good.,aboutme,,معلم,1963
+c-0742,جای نگرانی نیست.,,jaa-ye negaraani nist.,There's nothing to worry about.,support,,نگرانی,1965
+c-0743,امروز چه کارایی کردی؟,امروز چه کارهایی کردی؟,emrooz che kaaraayi kardi?,What did you get up to today?,smalltalk,,کارایی,1972
+c-0744,دخترت چند سالشه؟,دخترت چند سالش است؟,dokhtaret chand saaleshe?,How old is your daughter?,family,,دخترت,1975
+c-0745,چراغ سبز شد، برو.,,"cheraagh sabz shod, boro.","The light's green, go.",transport,,سبز,1976
+c-0746,حامله شده.,باردار شده است.,haamele shode.,She's pregnant.,family,,حامله,1980
+c-0747,آسون نیست.,آسان نیست.,aasoon nist.,It's not easy.,opinions,,آسون,1983
+c-0748,می‌خوام ببینمش.,می‌خواهم ببینمش.,mikhaam bebinamesh.,I want to see him.,plans,,ببینمش,1985
+c-0749,شبکه‌ی سه فوتبال داره.,شبکه‌ی سه فوتبال پخش می‌کند.,shabake-ye se footbaal daare.,Channel 3 has the football on.,home,,شبکه,1986
+c-0750,وایستا ببینم!,بایست ببینم!,vaaysaa bebinam!,Hold on a sec!,reactions,,وایستا,1987
+c-0751,مخصوصاً تو!,,makhsoosan to!,Especially you!,reactions,,مخصوصا,1990
+c-0752,بریم غذای چینی بخوریم؟,برویم غذای چینی بخوریم؟,berim ghazaa-ye chini bokhorim?,Shall we get Chinese food?,food,,چینی,1993
+c-0753,همه‌جا آب ریخته.,همه‌جا آب ریخته است.,hame-jaa aab rikhte.,There's water spilled everywhere.,home,,ریخته,1997
+c-0754,فراموشش کن.,,faraamooshesh kon.,Forget about it.,support,,فراموشش,2000

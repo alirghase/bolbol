@@ -1,6 +1,6 @@
 /* Persian 1000 offline cache: network first, cache as fallback; fonts cache first. */
-const V='p1000-v5';
-const CORE=['./','index.html','icon.png','manifest.webmanifest','base.json','weeks/index.json','weeks/w001.json','weeks/w002.json','weeks/fixes.json','glossary.json'];
+const V='p1000-v6';
+const CORE=['./','index.html','icon.png','manifest.webmanifest','base.json','weeks/index.json','weeks/w001.json','weeks/w002.json','weeks/w003.json','core.json','weeks/fixes.json','glossary.json'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>Promise.all(CORE.map(u=>c.add(u).catch(()=>{})))).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{
