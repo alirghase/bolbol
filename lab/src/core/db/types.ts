@@ -6,7 +6,7 @@ export type ToolSlug =
   | 'reviews' | 'debrief' | 'verb-ladder' | 'daftar' | 'use-it' | 'mirror' | 'prep'
   | 'clip-miner' | 'coverage' | 'reader' | 'dictation' | 'sara' | 'shadow'
   | 'dashboard' | 'popup-reader' | 'listening' | 'majid' | 'register' | 'news'
-  | 'transcribe-test' | 'p1000' | 'manual';
+  | 'transcribe-test' | 'p1000' | 'manual' | 'mine';
 
 export interface SourceRef {
   tool: ToolSlug;

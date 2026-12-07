@@ -14,6 +14,7 @@ const BUILT: Record<string, () => Promise<ToolComponent>> = {
   'verb-ladder': () => import('../tools/verb-ladder').then((m) => m.VerbLadder),
   daftar: () => import('../tools/daftar').then((m) => m.Daftar),
   'use-it': () => import('../tools/use-it').then((m) => m.UseIt),
+  mine: () => import('../tools/mine').then((m) => m.Mine),
 };
 
 function Lazy({ slug, sub }: { slug: string; sub?: string }) {

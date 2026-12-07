@@ -75,6 +75,8 @@ Exit: the learner records a real friend session on 12–14 Dec and gets a useful
 
 - [x] P1-16 (7 Dec) Use-It Tracker: today's 3 (stable per day, diverse), Swap, Hear, Copy, "I used it" (one manual tick a day), detection (`core/srs/useit.ts`, 40 labelled pairs) wired into Debrief and Daftar with borderline cases batched into one Haiku call, promotion to `active` after 3 correct uses in 2 places, `use.dailyHits` / `use.activePhrases`, habit 3. Today shows the card.
 
+- [x] P1-19 (7 Dec) Sentence mining (D-23, `docs/tools/19-sentence-mining.md`): paste text, one-new-word sentences first, tap the words you don't know (the rest become known), up to 10 per haul, one Haiku call for translations and glosses, cloze cards with spoken and written forms, FSRS review of mined sentences, `mine.*` metrics, habits 8 and 2. **Not yet:** `evals/mine` (needs your OK to spend credit), audio for mined sentences (comes with Clip Miner).
+
 **Phase 1 exit criteria**
 - Daily use of reviews, Verb Ladder, Daftar and Debrief for the last week of December.
 - Metrics recorded: `speech.errorsPer100`, `speech.englishPerMin`, `write.errorsPer100`, `verbs.medianMs`, `use.dailyHits`.
