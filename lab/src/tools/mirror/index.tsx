@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { db, londonDate, type SessionRow } from '../../core/db';
 import { estimateUsd } from '../../core/claude/models';
-import { startRecording, type Recording } from '../../core/speech';
+import { availableTranscribers, startRecording, type Recording } from '../../core/speech';
 import { settings } from '../../ui/state';
 import { go } from '../../ui/router';
 import { FaText } from '../../ui/FaText';
@@ -66,7 +66,9 @@ function Home() {
     const s = await createMirror(mode, topic);
     go(`/tool/mirror/${s.id}`);
   };
-  const hasStt = !!(settings.value.keys.openai || settings.value.keys.azureSpeech?.key || settings.value.bridgeUrl);
+  const stt = availableTranscribers(settings.value);
+  const hasStt = stt.length > 0;
+  const hasTimes = stt.some((t) => t.caps.words);
 
   return (
     <>
@@ -83,7 +85,8 @@ function Home() {
           <div class="muted">{topic.en}</div>
           {mode !== 'self-test' && <button class="btn ghost" style={{ padding: '4px 10px', marginBlockStart: 8 }} onClick={() => setN(n + 1)}>Another topic</button>}
         </div>
-        {!hasStt && <div class="error-box">Recording works now, but measuring needs a transcriber: add an OpenAI or Azure Speech key in <a href="#/settings">Settings</a>.</div>}
+        {!hasStt && <div class="error-box">Recording works now, but measuring needs a transcriber: <a href="#/settings/azureSpeech">add your Azure Speech key</a> (about 10 minutes, free tier).</div>}
+        {hasStt && !hasTimes && <div class="banner">Words per minute works with OpenAI, but pauses need word timings: <a href="#/settings/azureSpeech">add your Azure Speech key</a>.</div>}
         <button class="btn" disabled={busy} onClick={start}>Start {MODES[mode].rounds.length > 1 ? 'round 1' : 'speaking'}</button>
         <p class="small muted" style={{ margin: 0 }}>
           Recordings stay on this phone. Speed and pauses are measured here; the transcript goes to Claude for your 3 fixes, about ${estimateUsd('correct', 9000, 2500).toFixed(2)} a session.
@@ -271,7 +274,7 @@ function Processing({ s, onChange }: { s: SessionRow; onChange: (s: SessionRow) 
         {needClaude && !busy && (
           <>
             <p style={{ margin: 0 }}>Your speed and pauses are below. The 3 fixes need your Anthropic key.</p>
-            <a class="btn" href="#/settings">Add it in Settings</a>
+            <a class="btn" href="#/settings/anthropic">Add your Claude key</a>
           </>
         )}
       </section>

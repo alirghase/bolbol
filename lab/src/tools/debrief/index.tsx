@@ -19,7 +19,7 @@ const mmss = (sec?: number) => (sec === undefined ? '' : `${Math.floor(sec / 60)
 
 export function Debrief({ sub }: { sub?: string }) {
   return (
-    <KeyGate need={['anthropic']}>
+    <KeyGate need={['anthropic']} why="Claude finds your mistakes, gives you the Persian for the bits you said in English, and makes cards.">
       {sub ? <SessionView id={sub} /> : <Home />}
     </KeyGate>
   );

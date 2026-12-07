@@ -15,7 +15,7 @@ function resolve(path: string): { tab: Tab; title: string; fa?: string; body: pr
     const t = toolBySlug(b);
     return { tab: tabOf(t), title: t?.name ?? 'Not found', fa: t?.fa, body: <ToolPage slug={b} sub={c} /> };
   }
-  if (a === 'settings') return { tab: 'me', title: 'Settings', fa: 'تنظیمات', body: <SettingsPage /> };
+  if (a === 'settings') return { tab: 'me', title: 'Settings', fa: 'تنظیمات', body: <SettingsPage focus={b} /> };
   // Old links (#/study, #/speak, #/listen, #/progress) still land somewhere sensible.
   const alias: Record<string, Tab> = { study: 'practice', speak: 'practice', listen: 'practice', progress: 'me' };
   const tab = (TABS.find((t) => t.id === a)?.id ?? alias[a] ?? 'today') as Tab;
@@ -47,7 +47,7 @@ export function App() {
           <h1>
             {title} {fa && <FaText>{fa}</FaText>}
           </h1>
-          {route.value !== '/settings' && <a class="icon-btn" href="#/settings" aria-label="Settings"><Icon name="settings" size={20} /></a>}
+          {!route.value.startsWith('/settings') && <a class="icon-btn" href="#/settings" aria-label="Settings"><Icon name="settings" size={20} /></a>}
         </div>
         {tab === 'today' && title === 'Bolbol' && <p>{greeting()}</p>}
       </header>

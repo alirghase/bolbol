@@ -87,3 +87,7 @@ GET  /health              → {models, gpu, version}
 - Pairing: Bolbol shows a one-time code; the bridge requires it as a bearer token, so other sites can't use it.
 - `uv run` with a lockfile; model downloads cached in `~/.cache/bolbol/`.
 - Runs on Apple Silicon CPU at roughly real-time for large-v3 int8; a 25-minute session ≈ 10–25 min. Show progress via polling `/jobs/<id>`.
+
+## Key test (Settings)
+
+The Azure Test key button calls the free token endpoint (`/sts/v1.0/issueToken`) to check key and region, then sends one second of quiet WAV made on the device to fast transcription, the same call Speaking and Debrief use. That catches a wrong region, a region without fast transcription, a pricing tier without it, and a browser (CORS) block before the first real recording. A 400 about the audio itself counts as a pass. When Azure passes and there's no OpenAI key, it becomes the default transcriber. The OpenAI test lists models (free).

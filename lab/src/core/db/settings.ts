@@ -2,8 +2,14 @@ import type { ErrorType } from '../fa/taxonomy';
 
 export type Route = 'correct' | 'generate' | 'converse' | 'extract' | 'gloss';
 
+export type KeyName = 'anthropic' | 'openai' | 'azureSpeech';
+
+/** The last result of a key's Test button, shown as its status in Settings. Cleared when the key changes. */
+export interface KeyCheck { ok: boolean; at: number; message: string }
+
 export interface Settings {
   keys: { anthropic?: string; openai?: string; azureSpeech?: { key: string; region: string } };
+  keyChecks?: Partial<Record<KeyName, KeyCheck>>;
   transcriber: 'bridge' | 'openai' | 'azure';
   bridgeUrl: string;
   /** Pairing code the bridge prints when it starts; required so other sites can't use it. */

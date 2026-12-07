@@ -5,6 +5,7 @@ import { HABITS, toolBySlug, type Habit, type ToolInfo } from '../tools/registry
 import { Icon } from '../ui/Icon';
 import { UseItCard } from '../ui/UseItCard';
 import { Modes } from './Modes';
+import { SetupNudge } from './KeySetup';
 
 /** The habit order that fits the time of day (fluency plan: reviews in the morning, journal at night). */
 function order(hour: number): HabitNo[] {
@@ -63,6 +64,7 @@ export function Today() {
           {next && <UpNext h={next} onDone={() => toggle(next.n)} />}
         </section>
 
+        <SetupNudge />
         <UseItCard onChange={load} />
         </div>
         <div class="col">
