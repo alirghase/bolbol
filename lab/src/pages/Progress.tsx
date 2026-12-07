@@ -72,6 +72,14 @@ export function Progress() {
           </div>
           <span class="go"><Icon name="chevron" size={20} /></span>
         </a>
+        <a class="tool ready" href="#/milestones">
+          <div class="icon"><Icon name="flag" /></div>
+          <div class="grow">
+            <div class="name">Milestones</div>
+            <div class="small muted">Checkpoints on the way to your self-tests, and phone notifications.</div>
+          </div>
+          <span class="go"><Icon name="chevron" size={20} /></span>
+        </a>
         <SectionList section="progress" />
       </div>
     </>

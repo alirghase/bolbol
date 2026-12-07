@@ -86,6 +86,7 @@ Exit: the learner records a real friend session on 12–14 Dec and gets a useful
 - Daily use of reviews, Verb Ladder, Daftar and Debrief for the last week of December.
 - Metrics recorded: `speech.errorsPer100`, `speech.englishPerMin`, `write.errorsPer100`, `verbs.medianMs`, `use.dailyHits`.
 - Test 1 (2 Jan): 3 minutes with no pause over 5 s; 600 phrases known.
+- [x] (7 Dec) **Milestones and phone notifications** (D-31): 37 checkpoints in 8 families lined up with the self-test pass marks (streak, phrases known, phrases in real use, verb speed, speaking pace, time speaking, words written, self-test monologues), each family switchable; an in-app celebration; Me → Milestones with progress to the next one; optional ntfy notifications for milestones and an evening nudge that is cancelled once a habit is ticked (`core/milestones/`, `core/notify/`, `ui/milestones.ts`). **Not yet:** the listening and friend-rating parts of the self-tests. Sara Voice chats count toward time spent speaking.
 
 ---
 

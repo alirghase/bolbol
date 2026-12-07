@@ -43,6 +43,7 @@ const P: Record<string, string> = {
   external: 'M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4',
   learn: 'M3 9l9-5l9 5l-9 5zM7 11v5c0 1 2.2 3 5 3s5-2 5-3v-5',
   speak: 'M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3',
+  flag: 'M5 21V4M5 4h12l-2.5 4.5L17 13H5',
   send: 'M4 12l16-8l-6 16l-3-7zM11 13l9-9',
   stop: 'M7 7h10v10H7z',
   help: 'M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18zM9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17h.01',

@@ -4,6 +4,7 @@ import { appearance, setAppearance, type Appearance } from '../ui/appearance';
 import { db, deleteEverything, exportAll, importAll, type ExportFile } from '../core/db';
 import { spendThisCycle, toolSpendThisCycle, type Spend } from '../core/claude/budget';
 import { KeySetup } from './KeySetup';
+import { Icon } from '../ui/Icon';
 
 function Field({ label, hint, children }: { label: string; hint?: string; children: preact.ComponentChildren }) {
   return (
@@ -77,6 +78,15 @@ export function SettingsPage({ focus }: { focus?: string }) {
           ))}
         </div>
       </section>
+
+      <a class="card tool ready" href="#/milestones">
+        <span class="icon"><Icon name="flag" size={22} /></span>
+        <div class="grow">
+          <div class="name">Milestones and notifications</div>
+          <div class="small muted">What to celebrate, and an evening nudge on your phone.</div>
+        </div>
+        <span class="go"><Icon name="chevron" size={20} /></span>
+      </a>
 
       <section class="card stack">
         <h2>Budget</h2>
