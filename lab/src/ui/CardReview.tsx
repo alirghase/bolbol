@@ -11,7 +11,7 @@ export function CardReview({ drafts, onSave, saving }: { drafts: CardDraft[]; on
   return (
     <div class="stack">
       {items.map(({ d, on, editing }, i) => (
-        <div class="card" style={{ padding: 12, opacity: on ? 1 : 0.5, borderColor: d.kind === 'fix' ? 'var(--saffron)' : undefined }}>
+        <div class="card" style={{ padding: 14, opacity: on ? 1 : 0.5, boxShadow: d.kind === 'fix' ? '0 0 0 1.5px var(--warning)' : undefined }}>
           <div class="row" style={{ alignItems: 'flex-start' }}>
             <div class="grow stack" style={{ gap: 2 }}>
               {editing ? (
@@ -30,8 +30,8 @@ export function CardReview({ drafts, onSave, saving }: { drafts: CardDraft[]; on
               )}
             </div>
             <div class="stack" style={{ gap: 6 }}>
-              <button class="btn ghost" style={{ padding: '6px 10px' }} aria-pressed={on} onClick={() => set(i, { on: !on })}>{on ? '✓' : '✗'}</button>
-              <button class="btn ghost" style={{ padding: '6px 10px' }} onClick={() => set(i, { editing: !editing })}>{editing ? 'Done' : 'Edit'}</button>
+              <button class="btn ghost sm" aria-pressed={on} onClick={() => set(i, { on: !on })}>{on ? '✓' : '✗'}</button>
+              <button class="btn ghost sm" onClick={() => set(i, { editing: !editing })}>{editing ? 'Done' : 'Edit'}</button>
             </div>
           </div>
         </div>

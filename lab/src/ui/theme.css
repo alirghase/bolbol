@@ -168,6 +168,10 @@ a.card.tool:active { transform: scale(0.99); }
 .habit.done .name { color: var(--ink-3); text-decoration: line-through; text-decoration-thickness: 1px; }
 .habit.done .muted { color: var(--ink-3); }
 
+/* Today's phrases (UseItCard) */
+.phrase { font-size: 1.5rem; font-weight: 600; line-height: 1.7; }
+.used { inline-size: 26px; block-size: 26px; border-radius: 50%; background: var(--success); color: #fff; display: grid; place-items: center; flex: none; }
+
 /* ---------- Me ---------- */
 .habit-grid { display: grid; gap: 6px; }
 .hg-row { display: grid; grid-template-columns: 76px repeat(14, minmax(0, 1fr)); gap: 3px; align-items: center; }
