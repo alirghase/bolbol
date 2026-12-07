@@ -10,7 +10,7 @@ import { Recorder } from '../../ui/Recorder';
 import { CardReview } from '../../ui/CardReview';
 import { MetricTile } from '../../ui/Spark';
 import {
-  analyseStep, average, cleanupStep, createSession, debriefSessions, deleteSession, pickSpeaker, saveStep, setTurns, transcribeStep,
+  analyseStep, average, chatSpeakers, cleanupStep, createSession, createTextSession, debriefSessions, deleteSession, parseChat, pickSpeaker, saveStep, setTurns, transcribeStep,
   type DebriefState, type Turn,
 } from './logic';
 
@@ -29,72 +29,56 @@ export function Debrief({ sub }: { sub?: string }) {
 function Consent({ onDone }: { onDone: () => void }) {
   const who = settings.value.friendName || 'my friend';
   return (
-    <section class="card stack">
-      <h2>First, ask your friend</h2>
-      <p style={{ margin: 0 }}>Read this to {who}, or send it:</p>
-      <blockquote class="small" style={{ margin: 0, padding: '10px 14px', background: 'var(--soft)', borderRadius: 12 }}>
-        I'd like to record some of our chats to practise my Persian. The audio stays on my phone. A transcript, with your name removed, is sent to a speech-to-text service and to Claude (an AI) to find my mistakes. You can ask me to delete any recording at any time.
+    <div class="stack" style={{ background: 'var(--soft)', borderRadius: 12, padding: 12 }}>
+      <p class="small" style={{ margin: 0 }}>To include {who}'s messages, ask once. Read this to them, or send it:</p>
+      <blockquote class="small" style={{ margin: 0 }}>
+        I'd like to paste some of our chats into my study app to find my mistakes. Your name is removed, and the text goes to Claude (an AI) only to check my Persian. Nothing is kept anywhere else, and I'll delete any chat you ask me to.
       </blockquote>
-      <button class="btn" onClick={async () => { await updateSettings({ consents: [...settings.value.consents, { who, at: Date.now() }] }); onDone(); }}>
+      <button class="btn ghost" onClick={async () => { await updateSettings({ consents: [...settings.value.consents, { who, at: Date.now() }] }); onDone(); }}>
         {who === 'my friend' ? 'My friend agreed' : `${who} agreed`}
       </button>
-      <p class="small muted" style={{ margin: 0 }}>Add your friend's name in <a href="#/settings">Settings</a> so it's removed before anything is sent.</p>
-    </section>
+    </div>
   );
 }
 
+type Input = 'chat' | 'retell';
+
 function Home() {
   const [sessions, setSessions] = useState<SessionRow[]>([]);
-  const [series, setSeries] = useState<{ e: number[]; en: number[] }>({ e: [], en: [] });
-  const [consentGiven, setConsentGiven] = useState(settings.value.consents.length > 0);
-  const [partnerOk, setPartnerOk] = useState(true);
-  const [busy, setBusy] = useState(false);
+  const [series, setSeries] = useState<{ chat: number[]; speech: number[] }>({ chat: [], speech: [] });
+  const [mode, setMode] = useState<Input>('chat');
   useEffect(() => {
     debriefSessions().then(setSessions);
-    Promise.all([metricSeries('speech.errorsPer100'), metricSeries('speech.englishPerMin')]).then(([e, en]) =>
-      setSeries({ e: e.map((m) => m.value), en: en.map((m) => m.value) }));
+    Promise.all([metricSeries('chat.errorsPer100'), metricSeries('speech.errorsPer100')]).then(([c, sp]) =>
+      setSeries({ chat: c.map((m) => m.value), speech: sp.map((m) => m.value) }));
   }, []);
-
-  const start = async (audio: Blob, marks: number[]) => {
-    setBusy(true);
-    const s = await createSession(audio, { consent: partnerOk, marks, durationSec: await audioDuration(audio) });
-    go(`/tool/debrief/${s.id}`);
-  };
-  const last = sessions.find((s) => s.status === 'done');
-  const lastM = last ? (last.analysis as DebriefState).metrics : undefined;
 
   return (
     <>
-      {!consentGiven ? <Consent onDone={() => setConsentGiven(true)} /> : (
-        <section class="card stack">
-          <h2>New debrief</h2>
-          <p class="small" style={{ margin: 0 }}>
-            Record your session here, or record the call with another app (WhatsApp, a call recorder, Voice Memos) and upload it. On iPhone, recording here stops if the screen locks.
-          </p>
-          <Recorder onAudio={start} markable uploadLabel="Upload the call" />
-          <label class="row small">
-            <input type="checkbox" checked={partnerOk} onChange={(e) => setPartnerOk(e.currentTarget.checked)} />
-            My friend agreed to this session being analysed
-          </label>
-          {!partnerOk && <p class="small muted" style={{ margin: 0 }}>Only your own lines will be sent. This needs a service that separates voices (Azure Speech).</p>}
-          {busy && <div class="banner">Saving…</div>}
-        </section>
-      )}
+      <section class="card stack">
+        <div class="seg" role="tablist">
+          <button role="tab" aria-selected={mode === 'chat'} onClick={() => setMode('chat')}>💬 A text chat</button>
+          <button role="tab" aria-selected={mode === 'retell'} onClick={() => setMode('retell')}>📞 After a call</button>
+        </div>
+        {mode === 'chat' ? <ChatInput /> : <RetellInput />}
+      </section>
 
-      {(series.e.length > 0 || lastM) && (
+      {(series.chat.length > 0 || series.speech.length > 0) && (
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
-          <MetricTile label="Errors per 100 words" value={lastM?.errorsPer100} series={series.e} />
-          <MetricTile label="English words a minute" value={lastM?.englishPerMin} series={series.en} />
+          <MetricTile label="Chat errors per 100 words" value={series.chat.at(-1)} before={series.chat.at(-2)} series={series.chat} />
+          <MetricTile label="Spoken errors per 100 words" value={series.speech.at(-1)} before={series.speech.at(-2)} series={series.speech} />
         </div>
       )}
 
       {sessions.length > 0 && (
         <section class="card stack">
-          <h2>Past sessions</h2>
+          <h3 style={{ margin: 0 }}>Past debriefs</h3>
           {sessions.map((s) => {
             const st = s.analysis as DebriefState;
+            const icon = st.kind === 'chat' ? '💬' : st.kind === 'retell' ? '📞' : '🎙️';
             return (
-              <a href={`#/tool/debrief/${s.id}`} class="row" style={{ textDecoration: 'none', color: 'inherit', borderBlockStart: '1px solid var(--line)', paddingBlockStart: 8 }}>
+              <a key={s.id} href={`#/tool/debrief/${s.id}`} class="row" style={{ textDecoration: 'none', color: 'inherit', borderBlockStart: '1px solid var(--line)', paddingBlockStart: 8, flexWrap: 'nowrap' }}>
+                <span aria-hidden="true">{icon}</span>
                 <span class="grow">{new Date(s.startedAt).toLocaleString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}</span>
                 {st.metrics ? <span class="small">{st.metrics.errorsPer100.toFixed(1)} errors/100</span> : <span class="pill next">{st.error ? 'Needs a retry' : 'In progress'}</span>}
               </a>
@@ -102,6 +86,82 @@ function Home() {
           })}
         </section>
       )}
+    </>
+  );
+}
+
+function ChatInput() {
+  const [text, setText] = useState('');
+  const [me, setMe] = useState('');
+  const [withFriend, setWithFriend] = useState(settings.value.consents.length > 0);
+  const [asked, setAsked] = useState(settings.value.consents.length > 0);
+  const [busy, setBusy] = useState(false);
+  const lines = parseChat(text);
+  const people = chatSpeakers(lines);
+  const meName = me || (people.length === 1 ? people[0]! : '');
+  const mine = lines.filter((l) => l.who === meName).length;
+
+  const start = async () => {
+    setBusy(true);
+    const s = await createTextSession(settings.value, { kind: 'chat', lines, me: meName, consent: withFriend && asked });
+    go(`/tool/debrief/${s.id}`);
+  };
+
+  return (
+    <>
+      <p class="small" style={{ margin: 0 }}>
+        Paste a stretch of your chat with your friend. In WhatsApp: hold a message, tap <i>Copy</i>, or <i>Export chat</i> without media. Lines like <code>Ali: سلام</code> work too.
+      </p>
+      <textarea dir="auto" placeholder="Ali: سلام، خوبی؟&#10;Me: مرسی، خوبم. دیروز رفتم..." value={text} onInput={(e) => setText(e.currentTarget.value)} />
+      {people.length > 1 && (
+        <label class="row" style={{ flexWrap: 'nowrap' }}>
+          <span class="grow small">Which one is you?</span>
+          <select style={{ inlineSize: 'auto' }} value={meName} onChange={(e) => setMe(e.currentTarget.value)}>
+            <option value="">Pick…</option>
+            {people.map((p) => <option key={p} value={p}>{p}</option>)}
+          </select>
+        </label>
+      )}
+      <label class="row small" style={{ flexWrap: 'nowrap' }}>
+        <input type="checkbox" checked={withFriend} onChange={(e) => setWithFriend(e.currentTarget.checked)} />
+        <span>Include my friend's messages (for context and their best phrases)</span>
+      </label>
+      {withFriend && !asked && <Consent onDone={() => setAsked(true)} />}
+      {!withFriend && <p class="small muted" style={{ margin: 0 }}>Only your own messages will be sent.</p>}
+      <button class="btn" disabled={busy || !mine} onClick={start}>
+        {busy ? 'Saving…' : mine ? `Debrief ${mine} message${mine === 1 ? '' : 's'} of mine` : lines.length ? 'Pick which one is you' : 'Paste a chat first'}
+      </button>
+    </>
+  );
+}
+
+function RetellInput() {
+  const [text, setText] = useState('');
+  const [busy, setBusy] = useState(false);
+  const fromAudio = async (audio: Blob) => {
+    setBusy(true);
+    const s = await createSession(audio, { consent: false, marks: [], durationSec: await audioDuration(audio), kind: 'retell' });
+    go(`/tool/debrief/${s.id}`);
+  };
+  const fromText = async () => {
+    setBusy(true);
+    const s = await createTextSession(settings.value, { kind: 'retell', text });
+    go(`/tool/debrief/${s.id}`);
+  };
+  return (
+    <>
+      <p class="small" style={{ margin: 0 }}>
+        Right after the call, tell it back in Persian in a minute or two: what you talked about, and what you wanted to say but couldn't. Use English for the gaps, e.g. <i>I wanted to say "I've been meaning to call you"</i>. You get the Persian for each gap, and fixes, as cards. Only your own voice is recorded, and it stays on this phone.
+      </p>
+      <Recorder onAudio={fromAudio} uploadLabel="Upload a voice note" />
+      <details>
+        <summary class="small">Or type it</summary>
+        <div class="stack" style={{ marginBlockStart: 8 }}>
+          <textarea dir="auto" placeholder="امروز با … حرف زدیم درباره‌ی … I wanted to say …" value={text} onInput={(e) => setText(e.currentTarget.value)} />
+          <button class="btn" disabled={busy || text.trim().length < 10} onClick={fromText}>Debrief this</button>
+        </div>
+      </details>
+      {busy && <div class="banner">Saving…</div>}
     </>
   );
 }
@@ -163,8 +223,10 @@ function SessionView({ id }: { id: string }) {
     audioEl.current.currentTime = Math.max(0, at - 2);
     void audioEl.current.play();
   };
-  const show = (t: string) => (tr ? restore(t, tr.redactions) : t);
-  const stepIndex = STEPS.findIndex(([stages]) => stages.includes(st.stage));
+  const show = (t: string) => restore(t, tr?.redactions ?? st.redactions ?? []);
+  // Text debriefs skip transcription and the speaker check.
+  const steps = st.kind === 'chat' || (st.kind === 'retell' && !s.transcriptId && st.stage !== 'captured') ? STEPS.slice(2) : STEPS;
+  const stepIndex = steps.findIndex(([stages]) => stages.includes(st.stage));
 
   return (
     <>
@@ -174,7 +236,7 @@ function SessionView({ id }: { id: string }) {
       {stepIndex >= 0 && (
         <section class="card stack">
           <h2>Working on it</h2>
-          {STEPS.map(([, label], i) => (
+          {steps.map(([, label], i) => (
             <div class="row"><span>{i < stepIndex ? '✓' : i === stepIndex ? (running ? '⏳' : '•') : '○'}</span><span class={i > stepIndex ? 'muted' : ''}>{label}</span></div>
           ))}
           <p class="small muted" style={{ margin: 0 }}>You can leave this screen; it carries on from the last finished step next time.</p>
@@ -257,6 +319,9 @@ function Results({ s, st, all, show, play, onSaved }: {
 }) {
   const r = st.result!;
   const m = st.metrics!;
+  // Compare like with like: chats with chats, spoken with spoken.
+  const written = !s.transcriptId;
+  const same = all.filter((x) => !x.transcriptId === written && ((x.analysis as DebriefState).kind ?? 'audio') === (st.kind ?? 'audio'));
   const [saving, setSaving] = useState(false);
   const counted = r.errors.filter((e) => !e.selfCorrected);
   const self = r.errors.filter((e) => e.selfCorrected);
@@ -266,10 +331,19 @@ function Results({ s, st, all, show, play, onSaved }: {
   return (
     <>
       <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
-        <MetricTile label="Errors per 100 words" value={m.errorsPer100} before={average(all, 'errorsPer100', s.id)} />
-        <MetricTile label="English words a minute" value={m.englishPerMin} before={average(all, 'englishPerMin', s.id)} />
-        <MetricTile label="Your share of talk" value={m.talkShare * 100} unit="%" before={(() => { const a = average(all, 'talkShare', s.id); return a === undefined ? undefined : a * 100; })()} lowerIsBetter={false} />
-        <MetricTile label="Minutes you spoke" value={m.minutesSpoken} lowerIsBetter={false} />
+        {written ? (
+          <>
+            <MetricTile label="Errors per 100 words" value={m.errorsPer100} before={average(same, 'errorsPer100', s.id)} />
+            <MetricTile label="English per 100 words" value={m.learnerWords ? (m.english / m.learnerWords) * 100 : 0} />
+          </>
+        ) : (
+          <>
+            <MetricTile label="Errors per 100 words" value={m.errorsPer100} before={average(same, 'errorsPer100', s.id)} />
+            <MetricTile label="English words a minute" value={m.englishPerMin} before={average(same, 'englishPerMin', s.id)} />
+            {st.kind !== 'retell' && <MetricTile label="Your share of talk" value={m.talkShare * 100} unit="%" before={(() => { const a = average(same, 'talkShare', s.id); return a === undefined ? undefined : a * 100; })()} lowerIsBetter={false} />}
+            <MetricTile label="Minutes you spoke" value={m.minutesSpoken} lowerIsBetter={false} />
+          </>
+        )}
       </div>
 
       <section class="card stack" style={{ borderColor: 'var(--pistachio)' }}>
@@ -296,7 +370,7 @@ function Results({ s, st, all, show, play, onSaved }: {
               {es.map((e) => (
                 <button onClick={() => play(e.at)} style={{ textAlign: 'start', border: 0, background: 'var(--soft)', borderRadius: 12, padding: 10 }}>
                   <div class="fa" dir="rtl" lang="fa"><del style={{ color: 'var(--pomegranate)' }}>{show(e.wrong)}</del> ← <b style={{ color: 'var(--pistachio-ink)' }}>{show(e.right)}</b></div>
-                  <div class="small">{e.explanation}{e.partnerCorrected ? ' · your friend corrected this' : ''}{e.at !== undefined ? ` · ▶ ${mmss(e.at)}` : ''}</div>
+                  <div class="small">{e.explanation}{e.partnerCorrected ? ' · your friend corrected this' : ''}{e.at ? ` · ▶ ${mmss(e.at)}` : ''}</div>
                 </button>
               ))}
             </div>

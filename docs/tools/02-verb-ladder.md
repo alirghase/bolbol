@@ -72,6 +72,15 @@ The output is validated by the engine (re-conjugate and compare with Claude's ex
 6. The rung-unlock rule (≥ 80% and median < 1.5 s) is enforced and visible ("2 more fast correct answers to unlock subjunctive").
 7. `verbs.medianMs` and `verbs.accuracy` per tense are charted on the Verb Ladder home.
 
+## Deviations (7 Dec 2026)
+
+- `verbs.json` is bundled with the tool (`src/core/fa/verbs.json`) instead of fetched from `public/data/`, so drills work offline with no extra request; the tool's code loads on first visit, so it doesn't slow start-up.
+- Unreviewed verbs are shown, with a note, instead of hidden until the friend's check. Hiding them would leave the tool empty for weeks.
+- Grading: wrong → Again, right but over 2 s → Hard, right and fast → Good. Easy isn't used.
+- Cue styles: English sentence and grid. The Persian-prompt style («فردا؟») comes later.
+- Audio: the device's Persian voice (Web Speech) until Azure TTS with cache (P1-07). Where a device has no Persian voice, answers are silent.
+- Error replay picks up errors at once, not only the next day.
+
 ## Later
 
 - Compound-verb mode: pick the right light verb (عکس گرفتن، زنگ زدن، تصمیم گرفتن).

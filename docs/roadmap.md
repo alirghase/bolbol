@@ -43,6 +43,8 @@ If time runs short, the first four tools (Debrief, Verb Ladder, Daftar, Use-It) 
 - [x] P1-08 `core/claude`: client (lazy-loaded SDK, structured outputs, cached Persian pack, Opus refusal fallbacks, typed errors, cost log, 90% pause for non-essential tools), routes, Persian pack v1; `core/privacy/redact` with tests.
 - [x] P1-09 Debrief pipeline (capture → transcribe → redact → clean → speaker check → analyse → review → store), resumable per step. Lives in `tools/debrief/logic.ts` for now; moves to `core/pipeline.ts` when Mirror needs it.
 - [~] P1-10 Conversation Debrief: upload or record (with marked moments), consent note, per-session partner toggle, speaker pick/check, results (numbers vs last 7, top 3 fixes, errors by type, self-corrections, English fallbacks, friend's phrases, marked moments, card review), transcript tab with tap-to-play, delete session. **Not yet:** `evals/debrief` (needs your OK to spend credit), Use-It detection (comes with Use-It), fix-card retirement counts.
+- [x] P1-10 follow-up (7 Dec): Debrief reworked for text chats and after-call retellings, no call recording (D-22).
+- [x] Minimal app (D-21): Today / Practice / Me, Up next, streak.
 - [ ] P1-05, P1-07, P1-11
 
 Exit: the learner records a real friend session on 12–14 Dec and gets a useful Debrief with cards in the deck the next morning.
@@ -53,6 +55,11 @@ Exit: the learner records a real friend session on 12–14 Dec and gets a useful
 |---|---|
 | P1-12 | `verbs.json` drafted by a Claude Code batch run (top 150 verbs), engine + snapshot tests; friend reviews the first 30 verbs |
 | P1-13 | Verb Ladder tool (Ladder, Mixed, Contrast, Error replay; self-graded; TTS cache) |
+
+**Progress (7 Dec)**
+
+- [~] P1-12 Engine (`core/fa/verbs.ts`) with a golden table of every cell (`__fixtures__/verbs.golden.tsv`) and 40 hand-checked forms. `verbs.json` has 41 verbs (30 simple, 9 compounds, بودن and داشتن), drafted by Claude Code in this session rather than a batch run. **Not yet:** the friend's review (`reviewed` is false on all of them), and the next ~110 verbs.
+- [x] P1-13 Verb Ladder: Today's ladder, Mixed (60% due, 25% weak, 15% new), Contrast, Error replay (verb errors from Debrief/Daftar), One verb; self-graded with time to reveal, optional Web Speech check; FSRS per cell; rung unlock at 80% and median < 1.5 s; `verbs.medianMs`/`verbs.accuracy` overall and per tense. Answers are read aloud with the device's Persian voice until Azure TTS lands (P1-07).
 
 ### 1c · Daftar + Use-It (week 4, 28 Dec – 3 Jan)
 

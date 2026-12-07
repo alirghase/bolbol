@@ -1,7 +1,7 @@
 // @vitest-environment node
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { db, DEFAULT_SETTINGS, metricSeries, type Settings } from '../../core/db';
-import { analyseStep, cleanupStep, computeMetrics, createSession, pickSpeaker, saveStep, transcribeStep, type Turn } from './logic';
+import { analyseStep, chatSpeakers, cleanupStep, computeMetrics, createSession, createTextSession, parseChat, pickSpeaker, saveStep, transcribeStep, type DebriefState, type Turn } from './logic';
 
 const settings: Settings = {
   ...DEFAULT_SETTINGS,
@@ -145,5 +145,58 @@ describe('metrics', () => {
     expect(m.talkShare).toBe(0.5);
     expect(m.englishPerMin).toBe(4);
     expect(m.wpm).toBe(12);
+  });
+});
+
+describe('text chats (no recording)', () => {
+  const CHAT = [
+    '07/12/2026, 21:15 - Sara: سلام! خوبی؟ دیروز با مریم بودی؟',
+    '07/12/2026, 21:16 - Me: آره، من می‌ره خونه‌ی مریم',
+    'it was really nice',
+    '07/12/2026, 21:16 - Sara: <Media omitted>',
+    '[07/12/2026, 21:17:03] Me: فردا می‌خوام برم بازار',
+  ].join('\n');
+
+  it('parses WhatsApp exports, joins continuation lines and drops media', () => {
+    const lines = parseChat(CHAT);
+    expect(lines).toHaveLength(3);
+    expect(lines[1]).toEqual({ who: 'Me', text: 'آره، من می‌ره خونه‌ی مریم\nit was really nice' });
+    expect(chatSpeakers(lines)).toEqual(['Me', 'Sara']); // most messages first
+    expect(parseChat('Ali: سلام\nMe: سلام عزیزم')).toHaveLength(2);
+  });
+
+  it('without consent sends only my messages, with names hidden, and saves written metrics', async () => {
+    const s = await createTextSession(settings, { kind: 'chat', lines: parseChat(CHAT), me: 'Me', consent: false });
+    const st = s.analysis as DebriefState;
+    expect(st.stage).toBe('cleaned');
+    expect(st.turns?.every((t) => t.speaker === 'learner')).toBe(true);
+    const a = await analyseStep(s, settings);
+    const sent = bodies.join('\n');
+    expect(sent).toContain('text chat');
+    expect(sent).not.toContain('مریم');
+    expect(sent).not.toContain('خوبی؟ دیروز');
+    expect((a.analysis as DebriefState).result?.partnerPhrases).toEqual([]);
+    await saveStep(a, []);
+    expect((await metricSeries('chat.errorsPer100')).length).toBe(1);
+    expect((await metricSeries('speech.errorsPer100')).length).toBe(0);
+    expect((await db.errors.toArray())[0]?.channel).toBe('writing');
+  });
+
+  it('a typed retelling goes straight to analysis as the learner', async () => {
+    const s = await createTextSession(settings, { kind: 'retell', text: 'امروز با سارا حرف زدیم. I wanted to say I miss Iran' });
+    const st = s.analysis as DebriefState;
+    expect(st.turns).toHaveLength(1);
+    expect(st.turns?.[0]?.clean).toContain('[دوست]');
+    await analyseStep(s, settings);
+    expect(bodies.join('\n')).toContain('retelling of a call');
+  });
+
+  it('a spoken retelling is transcribed without diarisation and never asks who is who', async () => {
+    const s = await createSession(new Blob(['x'], { type: 'audio/webm' }), { consent: true, marks: [], kind: 'retell' });
+    expect((s.analysis as DebriefState).consent).toBe(false);
+    const t = await transcribeStep(s, settings);
+    const st = t.analysis as DebriefState;
+    expect(st.stage).toBe('transcribed');
+    expect(st.learnerLabel).toBe('learner');
   });
 });

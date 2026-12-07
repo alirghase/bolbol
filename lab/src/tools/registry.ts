@@ -4,7 +4,10 @@ import type { ToolSlug } from '../core/db/types';
  * Every brick of Bolbol, built or not. The portal shows them all so you can see what's coming;
  * a tool flips to 'ready' in the PR that builds it (privacy-and-sharing.md, feature flags).
  */
-export type Tab = 'today' | 'study' | 'speak' | 'listen' | 'progress';
+/** Where a tool sits inside Practice (and Progress for the dashboard). */
+export type Section = 'study' | 'speak' | 'listen' | 'progress';
+/** The bottom bar: three tabs, Today first (decisions.md, D-21). */
+export type Tab = 'today' | 'practice' | 'me';
 export type Status = 'ready' | 'next' | 'planned';
 
 export interface ToolInfo {
@@ -12,7 +15,7 @@ export interface ToolInfo {
   name: string;
   fa?: string;
   icon: string;
-  tab: Tab;
+  tab: Section;
   habit?: number;
   status: Status;
   phase: string;
@@ -28,18 +31,18 @@ export const TOOLS: ToolInfo[] = [
   // Study
   { slug: 'phrases', name: 'Phrase deck', fa: 'هزار جمله', icon: '🃏', tab: 'study', habit: 2, status: 'ready', phase: 'Live',
     blurb: 'Persian 1000: say each phrase out loud, then grade yourself. Over 2,000 everyday phrases, plus 100 new every Sunday.', href: '../' },
-  { slug: 'verb-ladder', name: 'Verb Ladder', fa: 'نردبان فعل', icon: '🪜', tab: 'study', habit: 2, status: 'next', phase: 'Phase 1',
+  { slug: 'verb-ladder', name: 'Verb Ladder', fa: 'نردبان فعل', icon: '🪜', tab: 'study', habit: 2, status: 'ready', phase: 'Phase 1',
     blurb: 'Fast spoken conjugation drills in Tehrani forms, until the right ending comes out in under a second.', metric: 'Median answer time', spec: '02-verb-ladder.md' },
   { slug: 'dictation', name: 'Dictation Trainer', icon: '⌨️', tab: 'study', habit: 7, status: 'planned', phase: 'Phase 3',
     blurb: 'Hear it, type it, see a character diff.', metric: 'Character error rate', spec: '10-dictation-trainer.md' },
 
   // Speak & write
-  { slug: 'transcribe-test', name: 'Transcription test', icon: '🎙️', tab: 'speak', status: 'ready', phase: 'Phase 1',
+  { slug: 'transcribe-test', name: 'Transcription test', icon: '🎙️', tab: 'progress', status: 'ready', phase: 'Phase 1',
     blurb: 'Try each speech-to-text service on your own recordings and pick the one that hears colloquial Persian best.' },
   { slug: 'prep', name: 'Session Prep', icon: '📝', tab: 'speak', habit: 5, status: 'planned', phase: 'Phase 2',
     blurb: 'A 5-minute prep card before every friend session.', metric: 'Planned items used', spec: '06-session-prep.md' },
   { slug: 'debrief', name: 'Conversation Debrief', icon: '🗣️', tab: 'speak', habit: 5, status: 'ready', phase: 'Phase 1',
-    blurb: 'Upload a friend session: your errors, English fallbacks and the friend\'s best phrases, turned into cards.', metric: 'Errors per 100 words', spec: '01-conversation-debrief.md' },
+    blurb: 'Paste a chat with your friend, or tell a call back afterwards: your fixes, the Persian for your English gaps, and cards.', metric: 'Errors per 100 words', spec: '01-conversation-debrief.md' },
   { slug: 'daftar', name: 'Daftar', fa: 'دفتر', icon: '📓', tab: 'speak', habit: 7, status: 'next', phase: 'Phase 1',
     blurb: 'Bedtime journal: mechanical fixes, Claude corrections, spoken and formal rewrites, then rewrite from memory.', metric: 'Written errors per 100 words', spec: '03-daftar.md' },
   { slug: 'sara', name: 'Sara Voice', icon: '💬', tab: 'speak', habit: 5, status: 'planned', phase: 'Phase 4',
@@ -68,7 +71,7 @@ export const TOOLS: ToolInfo[] = [
     blurb: 'Spoken ↔ written Persian, every change explained.', metric: 'Register errors', spec: '17-register-switcher.md' },
 
   // Today / progress
-  { slug: 'use-it', name: 'Use-It Tracker', icon: '🎯', tab: 'today', habit: 3, status: 'next', phase: 'Phase 1',
+  { slug: 'use-it', name: 'Use-It Tracker', icon: '🎯', tab: 'speak', habit: 3, status: 'next', phase: 'Phase 1',
     blurb: '3 phrases of the day, ticked off when you really use them.', metric: 'Active phrases', spec: '04-use-it-tracker.md' },
   { slug: 'dashboard', name: 'Error Dashboard', icon: '📊', tab: 'progress', status: 'planned', phase: 'Phase 4',
     blurb: 'Errors by type over time and the Sunday review.', metric: 'Errors per 100 words', spec: '13-error-dashboard.md' },
@@ -76,24 +79,42 @@ export const TOOLS: ToolInfo[] = [
 
 export const TABS: { id: Tab; label: string; icon: string; title: string; fa: string }[] = [
   { id: 'today', label: 'Today', icon: '☀️', title: 'Today', fa: 'امروز' },
-  { id: 'study', label: 'Study', icon: '🃏', title: 'Study', fa: 'تمرین' },
-  { id: 'speak', label: 'Speak', icon: '🗣️', title: 'Speak & write', fa: 'حرف بزن' },
-  { id: 'listen', label: 'Listen', icon: '🎧', title: 'Listen & read', fa: 'گوش کن' },
-  { id: 'progress', label: 'Progress', icon: '📈', title: 'Progress', fa: 'پیشرفت' },
+  { id: 'practice', label: 'Practice', icon: '🎯', title: 'Practice', fa: 'تمرین' },
+  { id: 'me', label: 'Me', icon: '📈', title: 'Progress', fa: 'پیشرفت' },
 ];
+
+export const SECTIONS: { id: Section; title: string; fa: string }[] = [
+  { id: 'study', title: 'Remember', fa: 'مرور' },
+  { id: 'speak', title: 'Speak & write', fa: 'حرف بزن' },
+  { id: 'listen', title: 'Listen & read', fa: 'گوش کن' },
+  { id: 'progress', title: 'Progress', fa: 'پیشرفت' },
+];
+
+/** The tab a tool's page belongs to (for the bottom bar). */
+export const tabOf = (t: ToolInfo | undefined): Tab => (t?.tab === 'progress' ? 'me' : 'practice');
 
 export function toolBySlug(slug: string): ToolInfo | undefined {
   return TOOLS.find((t) => t.slug === slug);
 }
 
 /** The 8 daily habits from the fluency plan, with the minimum that counts on a bad day. */
-export const HABITS: { n: 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8; name: string; min: string }[] = [
-  { n: 1, name: 'Learn', min: 'One Majid lesson' },
-  { n: 2, name: 'Memorise', min: 'Due reviews + 5 minutes of verbs' },
-  { n: 3, name: 'Use', min: '1 of today\'s 3 phrases, for real' },
-  { n: 4, name: 'Speak', min: 'A 4-3-2 monologue' },
-  { n: 5, name: 'Converse', min: 'A session with your friend' },
-  { n: 6, name: 'Listen', min: '15 minutes with a transcript' },
-  { n: 7, name: 'Write', min: '3 sentences in the journal' },
-  { n: 8, name: 'Read', min: 'One short story or news paragraph' },
+export interface Habit {
+  n: 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8;
+  name: string;
+  min: string;
+  /** Tools that do this habit, first one built is the "Start" button. */
+  tools: ToolInfo['slug'][];
+  /** An outside link when no tool does it yet (originals only, never copies). */
+  link?: { href: string; label: string };
+}
+
+export const HABITS: Habit[] = [
+  { n: 1, name: 'Learn', min: 'One Majid lesson', tools: ['majid'], link: { href: 'https://www.youtube.com/results?search_query=persian+learning+majid', label: "Open Majid's channel" } },
+  { n: 2, name: 'Memorise', min: 'Due reviews + 5 minutes of verbs', tools: ['phrases', 'verb-ladder'] },
+  { n: 3, name: 'Use', min: "1 of today's 3 phrases, for real", tools: ['use-it'] },
+  { n: 4, name: 'Speak', min: 'A 4-3-2 monologue', tools: ['mirror'] },
+  { n: 5, name: 'Converse', min: 'A chat or call with your friend', tools: ['debrief'] },
+  { n: 6, name: 'Listen', min: '15 minutes with a transcript', tools: ['listening'] },
+  { n: 7, name: 'Write', min: '3 sentences in the journal', tools: ['daftar'] },
+  { n: 8, name: 'Read', min: 'One short story or news paragraph', tools: ['reader'] },
 ];
