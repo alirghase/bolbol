@@ -41,7 +41,7 @@ export async function libraryContent(s: LibraryStory): Promise<ContentRow> {
   const row: ContentRow = {
     id: s.id, kind: 'story', title: `${s.titleFa} · ${s.title}`, level: s.level, register: 'spoken', status: 'new', origin: 'library',
     paragraphs: s.paragraphs.map((p) => ({ spoken: normalise(p.spoken), formal: normalise(p.formal), en: p.en })),
-    questions: s.questions.map((q) => ({ q: normalise(q.q), a: normalise(q.a) })), targets: s.targets.map(normalise), theme: s.theme,
+    questions: s.questions.map((q) => ({ q: normalise(q.q), a: normalise(q.a) })), targets: s.targets.map(normalise), names: s.names.map(normalise), theme: s.theme,
     text: s.paragraphs.map((p) => normalise(p.spoken)).join('\n\n'), formalText: s.paragraphs.map((p) => normalise(p.formal)).join('\n\n'),
   };
   await db.content.put(row);
@@ -151,7 +151,7 @@ export async function generateStory(req: StoryRequest, c: Classifier, settings: 
   const paragraphs = story.paragraphs.map((p) => ({ spoken: normalise(p.spoken), formal: normalise(p.formal), en: p.en }));
   const content: ContentRow = {
     id: ulid(now), kind: 'story', title: `${story.title} · ${story.titleEn}`, level: 'A2', register: 'spoken', status: 'new', origin: 'generated',
-    paragraphs, questions: story.questions.slice(0, 3), targets: allTargets, theme: req.theme, createdAt: now,
+    paragraphs, questions: story.questions.slice(0, 3), targets: allTargets, names: story.names.map(normalise), theme: req.theme, createdAt: now,
     text: paragraphs.map((p) => p.spoken).join('\n\n'), formalText: paragraphs.map((p) => p.formal).join('\n\n'),
     coverage: { at: now, knownShare: cov!.spoken, unknownKeys: cov!.unknown.map(key) },
   };

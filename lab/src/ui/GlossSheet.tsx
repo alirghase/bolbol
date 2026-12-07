@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'preact/hooks';
+import { createPortal } from 'preact/compat';
 import { localGloss, lookupOne, translateSentence, sentenceCard, saveSentenceCard, type Gloss, type ReadWord, type SentenceOut } from '../core/read';
 import { spokenOf, splitWord, type Lex } from '../core/fa';
 import { markKnown } from '../core/srs/vocab';
@@ -80,7 +81,8 @@ export function GlossSheet({ word, ctx, prefetched, onClose, onKnown }: {
     onClose();
   };
 
-  return (
+  // Rendered into <body> so it sits above the nav dock (main's animation makes its own stacking context).
+  return createPortal(
     <>
       <div class="sheet-backdrop" onClick={onClose} />
       <section class="sheet" role="dialog" aria-label={`Meaning of ${word.text}`}>
@@ -137,6 +139,7 @@ export function GlossSheet({ word, ctx, prefetched, onClose, onKnown }: {
           <button class="btn ghost" onClick={known}>I know it</button>
         </div>
       </section>
-    </>
+    </>,
+    document.body,
   );
 }

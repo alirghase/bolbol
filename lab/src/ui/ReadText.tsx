@@ -18,9 +18,8 @@ export function ReadText({ paragraphs, onTap, active, aside, big }: {
       {paragraphs.map((p, i) => (
         <div class="read-para">
           <p class="fa">
-            {p.sentences.map((s, si) => (
+            {p.sentences.map((s) => (
               <span class="read-sentence">
-                {si > 0 && ' '}
                 {s.parts.map((x) => typeof x === 'string' ? x : (
                   <button type="button" class={`w w-${x.state}`} aria-pressed={active === x.id} onClick={() => onTap(x)}>{x.text}</button>
                 ))}

@@ -42,8 +42,10 @@ describe('layout', () => {
     expect(by['پارک']).toBe('seen');
     expect(by['چتر']).toBe('target');
     expect(by['درخت']).toBe('unknown');
-    const rendered = v.paragraphs.map((p) => p.sentences.map((s) => s.parts.map((x) => (typeof x === 'string' ? x : x.text)).join('')).join(' ')).join('\n');
+    const rendered = v.paragraphs.map((p) => p.sentences.map((s) => s.parts.map((x) => (typeof x === 'string' ? x : x.text)).join('')).join('')).join('\n');
     expect(rendered).toBe(text);
+    const q = 'گفت: «یه نون بگیر.» آرش رفت.';
+    expect(layout(q, c).paragraphs[0]!.sentences.map((x) => x.parts.map((y) => (typeof y === 'string' ? y : y.text)).join('')).join('')).toBe(q);
     expect(v.sentences).toHaveLength(2);
   });
   it('counts a formal word as known when its spoken form is', () => {

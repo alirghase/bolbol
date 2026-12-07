@@ -40,6 +40,8 @@ export function splitWord(word: string, known: (k: string) => boolean = () => fa
   if (v && !known(key(clean))) {
     return { parts: [clean], lemma: v.verb.inf, labels: [], verb: { inf: v.verb.inf, en: `to ${v.verb.enBase ?? v.verb.en}` } };
   }
+  // A word the learner's list already has (همیشه) is a word, not stem + endings.
+  if (known(key(clean))) return { parts: [clean], lemma: clean, labels: [] };
   // Peel endings off the end, at most three, keeping the longest known stem.
   const best = peel(clean, known, 0);
   if (best && best.parts.length > 1) return best;

@@ -19,6 +19,7 @@ export type StoryOut = z.infer<typeof StoryOut>;
 export const LibraryStory = z.object({
   id: z.string(), level: z.enum(['A2', 'B1', 'B2']), theme: z.string(), title: z.string(), titleFa: z.string(),
   targets: z.array(z.string()),
+  names: z.array(z.string()).default([]),
   paragraphs: z.array(z.object({ spoken: z.string(), formal: z.string(), en: z.string() })).min(1),
   questions: z.array(z.object({ q: z.string(), a: z.string() })),
 });

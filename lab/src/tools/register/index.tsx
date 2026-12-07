@@ -68,10 +68,8 @@ export function RuleCard({ id, from, to }: { id: RuleId; from?: string; to?: str
         <div class="row" style={{ gap: 8 }}><FaText class="muted">{from}</FaText><span class="faint">→</span><FaText>{to}</FaText></div>
       )}
       <div class="small muted">{r.rule}</div>
-      <div class="small row" style={{ gap: 6 }}>
-        <span class="faint">Spoken</span><FaText>{r.spoken}</FaText>
-        <span class="faint">· Written</span><FaText>{r.formal}</FaText>
-      </div>
+      <div class="small rule-eg"><span class="faint">Spoken</span><FaText>{r.spoken}</FaText></div>
+      <div class="small rule-eg"><span class="faint">Written</span><FaText>{r.formal}</FaText></div>
     </div>
   );
 }
@@ -231,7 +229,7 @@ function Practice() {
       </div>
       <section class="card stack">
         <span class="overline">Say it {dir === 'toFormal' ? 'in writing' : 'like a Tehrani'}</span>
-        <FaText as="p" class="big-fa" >{source}</FaText>
+        <FaText as="p" class="big-fa flat">{source}</FaText>
         <div class="muted">{pair.en}</div>
         <textarea dir="rtl" lang="fa" class="fa" style={{ minBlockSize: 96 }} placeholder={dir === 'toFormal' ? 'به فارسی نوشتاری…' : 'به زبون محاوره…'}
           value={answer} disabled={!!check} onInput={(e) => setAnswer(e.currentTarget.value)} />

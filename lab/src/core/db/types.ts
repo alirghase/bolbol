@@ -120,6 +120,8 @@ export interface ContentRow {
   paragraphs?: { spoken: string; formal: string; en?: string }[];
   questions?: { q: string; a: string }[];
   targets?: string[];
+  /** Names of people and places, which count as known. */
+  names?: string[];
   theme?: string;
   origin?: 'library' | 'generated';
   createdAt?: number;

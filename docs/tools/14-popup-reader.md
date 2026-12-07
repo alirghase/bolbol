@@ -64,3 +64,12 @@ z.object({ words: z.array(z.object({ i: z.number(), gloss: z.string(), vowelled:
 3. Lemma splitting tests cover plural, clitics, ezafe «ی», object «رو/ـو», verb prefixes.
 4. Saved sentences carry both registers and the source URL.
 5. Extension: wraps words only on Persian-heavy pages, never alters page layout until tapped, and passes a basic BBC Persian smoke test.
+
+## Deviations (7 Dec build)
+
+- Reader view only; the browser extension is still to come.
+- Long-press a sentence is a **Whole sentence** button in the sheet instead (long-press fights text selection on iPhone).
+- Glosses are cached in a `glosses` table (schema v3), not in `lexicon`, because a looked-up word isn't a known word (D-27). Ezafe is kept per occurrence in the session.
+- A tapped word counts once per occurrence, so tapping the same word twice isn't two lookups.
+- Offline split of a word into parts (`core/fa/lemma.ts`) is shown before Claude answers; a word already in the learner's list is never split.
+- Hear uses the device's Persian voice until Azure TTS lands.

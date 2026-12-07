@@ -3,7 +3,7 @@ import { db, ulid, type CardRow, type GlossRow, type Settings, type ToolSlug } f
 import { key, normalise, spokenKeys, tokenise, type Lex } from '../fa';
 import { parse } from '../claude/client';
 import { existingKeys, newFsrs } from '../srs/cards';
-import { candidates, isKnown, splitSentences } from '../srs/vocab';
+import { candidates, isKnown } from '../srs/vocab';
 import { loadGlossary } from '../srs/p1000';
 
 /**
@@ -34,10 +34,13 @@ export function wordState(k: string, text: string, c: Classifier): WordState {
 export function layout(text: string, c: Classifier, sentenceBase = 0): { paragraphs: ReadParagraph[]; words: ReadWord[]; sentences: string[] } {
   const words: ReadWord[] = [];
   const sentences: string[] = [];
-  const paragraphs = normalise(text).split(/\n\s*\n|\n/).filter((p) => p.trim()).map((p) => ({
-    sentences: splitSentences(p).map((s) => {
+  const paragraphs = normalise(text).split(/\n\s*\n|\n/).filter((p) => p.trim()).map((p) => {
+    const out: ReadSentence[] = [];
+    // A sentence keeps its end mark and a closing quote («…داریم.»); the space after it stays with it.
+    for (const m of p.trim().matchAll(/[^.!?؟…]+[.!?؟…]*[»"]?\s*/g)) {
+      const s = m[0];
       const si = sentenceBase + sentences.length;
-      sentences.push(s);
+      sentences.push(s.trim());
       const parts: ReadSentence['parts'] = [];
       let last = 0;
       tokenise(s).forEach((t, ti) => {
@@ -50,9 +53,10 @@ export function layout(text: string, c: Classifier, sentenceBase = 0): { paragra
         last = t.end;
       });
       if (last < s.length) parts.push(s.slice(last));
-      return { text: s, parts };
-    }),
-  }));
+      out.push({ text: s.trim(), parts });
+    }
+    return { sentences: out };
+  });
   return { paragraphs, words, sentences };
 }
 

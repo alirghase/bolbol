@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { db, metricSeries, type ContentRow, type SessionRow } from '../../core/db';
 import { estimateUsd } from '../../core/claude/models';
+import { key } from '../../core/fa';
 import { layout, loadClassifier, type Classifier, type ReadWord } from '../../core/read';
 import { settings } from '../../ui/state';
 import { go } from '../../ui/router';
@@ -19,9 +20,15 @@ export function GradedReader({ sub }: { sub?: string }) {
   return sub ? <Story id={sub} /> : <Library />;
 }
 
-function useClassifier(targets?: string[]): Classifier | undefined {
+/** Known words for a story: names of its people and places count as known. */
+function useClassifier(targets?: string[], names?: string[]): Classifier | undefined {
   const [c, setC] = useState<Classifier>();
-  useEffect(() => { loadClassifier(targets).then(setC); }, [targets?.join('|')]);
+  useEffect(() => {
+    loadClassifier(targets).then((cl) => {
+      for (const n of names ?? []) for (const k of [key(n)]) cl.known.add(k);
+      setC(cl);
+    });
+  }, [targets?.join('|'), names?.join('|')]);
   return c;
 }
 
@@ -52,7 +59,7 @@ function Library() {
       {list && list.length > 0 && (
         <section class="card list">
           {list.map((s) => {
-            const cov = c && s.paragraphs ? storyCoverage(s.paragraphs, c, s.targets ?? []) : undefined;
+            const cov = c && s.paragraphs ? storyCoverage(s.paragraphs, c, [...(s.targets ?? []), ...(s.names ?? [])]) : undefined;
             return (
               <a class="tool ready" href={`#/tool/reader/${s.id}`}>
                 <div class="icon"><Icon name={s.status === 'done' ? 'check' : 'reader'} /></div>
@@ -132,7 +139,7 @@ function Story({ id }: { id: string }) {
       if (c) setS(await openStory(c));
     });
   }, [id]);
-  const c = useClassifier(content?.targets);
+  const c = useClassifier(content?.targets, content?.names);
   const paras = content?.paragraphs ?? [];
   const regOf = (i: number) => (flip.has(i) ? (mode === 'spoken' ? 'formal' : 'spoken') : mode);
   const views = useMemo(() => (c ? paras.map((p, i) => layout(p[regOf(i)], c, i * 100)) : undefined), [c, paras, mode, flip]);
@@ -170,9 +177,9 @@ function Story({ id }: { id: string }) {
           <div class="read-para">
             <ReadText paragraphs={[p]} onTap={tap} active={active?.id} big />
             <div class="row para-tools">
-              <button class="chip" onClick={() => toggle(i)} aria-pressed={flip.has(i)}>{regOf(i) === 'spoken' ? 'Show written' : 'Show Tehrani'}</button>
+              <button class="chip" onClick={() => toggle(i)} aria-pressed={flip.has(i)}>{regOf(i) === 'spoken' ? 'Written' : 'Tehrani'}</button>
               <button class="chip" onClick={() => hear(paras[i]![regOf(i)], 0.8)}><Icon name="sound" size={16} /> 0.8×</button>
-              <button class="chip" onClick={() => setKeep(keep === i ? undefined : i)} aria-pressed={keep === i}><Icon name="star" size={16} /> Keep a sentence</button>
+              <button class="chip" onClick={() => setKeep(keep === i ? undefined : i)} aria-pressed={keep === i}><Icon name="star" size={16} /> Keep one</button>
             </div>
             {keep === i && (
               <div class="stack" style={{ gap: 6 }}>
@@ -223,10 +230,10 @@ function After({ content, s, onDone }: { content: ContentRow; s: SessionRow; onD
         <div class="small muted">Answer out loud in Persian, then check.</div>
         {qs.map((q, i) => (
           <div class="stack" style={{ gap: 6 }}>
-            <FaText as="p" class="reg-text">{q.q}</FaText>
+            <FaText as="p" class="reg-text flat">{q.q}</FaText>
             {shown.has(i) ? (
               <>
-                <FaText as="p" class="muted" >{q.a}</FaText>
+                <FaText as="p" class="muted flat">{q.a}</FaText>
                 <div class="row" style={{ gap: 8 }}>
                   <button class="chip" aria-pressed={answers[i] === true} onClick={() => setAnswers(answers.map((a, j) => (j === i ? true : a)))}>I got it</button>
                   <button class="chip" aria-pressed={answers[i] === false} onClick={() => setAnswers(answers.map((a, j) => (j === i ? false : a)))}>I didn't</button>
@@ -240,9 +247,9 @@ function After({ content, s, onDone }: { content: ContentRow; s: SessionRow; onD
         <h3 style={{ margin: 0 }}>How was it?</h3>
         <div class="small muted">This sets how many new words the next story has.</div>
         <div class="row" style={{ gap: 8 }}>
-          <button class="btn ghost grow" disabled={busy} onClick={() => finish('easy')}>Easy</button>
-          <button class="btn grow" disabled={busy} onClick={() => finish('right')}>Just right</button>
-          <button class="btn ghost grow" disabled={busy} onClick={() => finish('hard')}>Hard</button>
+          <button class="btn ghost grow" style={{ paddingInline: 8 }} disabled={busy} onClick={() => finish('easy')}>Easy</button>
+          <button class="btn grow" style={{ paddingInline: 8 }} disabled={busy} onClick={() => finish('right')}>Just right</button>
+          <button class="btn ghost grow" style={{ paddingInline: 8 }} disabled={busy} onClick={() => finish('hard')}>Hard</button>
         </div>
       </section>
     </>
