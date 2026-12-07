@@ -1,4 +1,6 @@
 import type { ErrorType } from '../fa/taxonomy';
+import type { FamilyId } from '../milestones/defs';
+import type { NotifySettings } from '../notify/ntfy';
 
 export type Route = 'correct' | 'generate' | 'converse' | 'extract' | 'gloss';
 
@@ -25,6 +27,10 @@ export interface Settings {
   monthlyBudgetUsd: number;
   creditCycleDay: number;
   timezone: 'Europe/London';
+  /** Milestones: families switched off, and when each step was reached (step id → ms). */
+  milestones?: { off: FamilyId[]; reached: Record<string, number>; seeded?: boolean };
+  /** Phone notifications through ntfy (D-30). */
+  notify?: NotifySettings;
 }
 
 export const DEFAULT_SETTINGS: Settings = {

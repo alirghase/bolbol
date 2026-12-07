@@ -88,6 +88,8 @@ Contrast: body text ≥ 7:1, secondary ≥ 4.5:1 on both `--bg` and `--surface`.
 | Segmented control | `.seg` | `--surface-2` track, selected segment is `--surface` with `--shadow-1`. |
 | Input | `input`, `textarea`, `select` | `--surface-2` fill, no border, radius 14, 16px text (prevents iOS zoom), focus ring 2px `--accent`. |
 | Stat | `.stat` | Caption label, 28px tabular number, unit in `--ink-3`, optional sparkline in accent. |
+| Celebration | `.celebrate` (`ui/Celebrate.tsx`) | A milestone reached: a sheet rising from the bottom on phone (centred on desktop) over a blurred page, radius 28, `--shadow-2`. The bolbol in a 96px accent-soft circle, a one-time burst of ten saffron and firuze sparks, an overline with the family, «آفرین!» large in the accent, the milestone in 24/600, one warm line, an optional pass-mark pill and *Next:*. One primary *Lovely* button (Escape and a tap outside also close it). One at a time. |
+| Milestone row | `.ms-row` (`pages/Milestones.tsx`) | Icon well, family name, "Now … · next: …", an 8px `--success` progress bar, and green check chips for steps reached. |
 | Banner | `.banner` / `.error-box` | Soft status tint, radius 14, 14px text, leading icon. |
 | Section title | `.section-title` | Fraunces 19/600 in `--ink`; an optional `.faint` Inter aside after it. |
 
@@ -95,13 +97,14 @@ Contrast: body text ≥ 7:1, secondary ≥ 4.5:1 on both `--bg` and `--surface`.
 
 Line icons only, from `src/ui/Icon.tsx`: 24px viewBox, `stroke="currentColor"`, stroke width 1.75, round joins and caps, no fills. Icons inherit colour; in rows they sit in a 40px `--accent-soft` well tinted `--accent`. Add a new icon by drawing it on the same grid; don't import icon packs.
 
-- **The bolbol** (`ui/Bird.tsx`): a white-eared bulbul on a branch, flat shapes, colours from `--bird-*` tokens. It appears once, on Today's header. Don't add more illustrations without updating this file.
+- **The bolbol** (`ui/Bird.tsx`): a white-eared bulbul on a branch, flat shapes, colours from `--bird-*` tokens. It appears on Today's header, and in two quiet places: the milestone celebration and the Milestones screen's summary. Don't add more illustrations without updating this file.
 - **Girih pattern** (`--girih`, an inline SVG of two crossed squares and a circle, from Persian tile work): used as a CSS mask so it takes any colour. On the page at 112px in `--pattern` (4.5% brown on cream); on mode tiles at 64px in 10% of the tint, faded by a gradient. Never stronger than this: it should be felt, not seen.
 
 ## 8. Motion
 
 - Easing `cubic-bezier(0.22, 1, 0.36, 1)` (a soft ease-out) everywhere. Durations: 160ms (press), 200–260ms (hover, state), 420ms (screen enter), 600ms (ring, bird perching).
 - Screen enter: content fades up 10px. Mode tiles and tool rows lift on hover; chevrons nudge forward. Tick pops. The bolbol perches in once when Today opens. Opened `<details>` contents fade up.
+- A milestone celebration rises in (520ms) and its sparks burst outward once (900ms). Nothing else celebrates.
 - Nothing loops or moves on its own. `prefers-reduced-motion` turns all of it off.
 
 ## 9. Persian and RTL
