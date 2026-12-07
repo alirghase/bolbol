@@ -16,20 +16,20 @@ export * from './useit-today';
 // ---------- matching ----------
 
 /** Function words that don't make a phrase (kept short on purpose: a false "used" is worse than a miss). */
-const STOP = new Set([
+export const STOP = new Set([
   'که', 'و', 'را', 'رو', 'به', 'از', 'در', 'تو', 'توی', 'با', 'این', 'اون', 'آن', 'یه', 'یک', 'هم', 'من', 'او', 'ما', 'شما', 'اونا',
   'آنها', 'است', 'هست', 'ه', 'ی', 'برای', 'واسه', 'تا', 'اگه', 'اگر', 'ولی', 'اما', 'یا', 'چی', 'چه', 'خیلی', 'دیگه', 'الان', 'آره', 'نه',
 ].map(key));
 
 /** Clitics and suffixes a word may carry and still be the same word (کتابم، دیدمش، خونه‌ای). */
-const CLITICS = [
+export const CLITICS = [
   'م', 'ت', 'ش', 'مون', 'تون', 'شون', 'و', 'رو', 'ه', 'ی', 'ها', 'های', 'هام', 'هات', 'هاش', 'ای', 'ام', 'اش', 'یم', 'ین', 'ن',
   'مو', 'تو', 'شو', 'مونو', 'تونو', 'شونو', 'هامو', 'هاتو', 'هاشو', 'هارو', 'امو', 'اتو', 'اشو',
 ];
 
 let verbMap: Map<string, string> | undefined;
 /** Every single-word verb form → verb id, so «می‌خوام» and «می‌خواست» both mean خواستن. */
-function verbOf(k: string): string | undefined {
+export function verbOf(k: string): string | undefined {
   if (!verbMap) {
     verbMap = new Map();
     for (const v of VERBS) {

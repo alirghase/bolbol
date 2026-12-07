@@ -89,3 +89,13 @@ z.object({
 4. The benchmark chart shows plan pass marks as reference lines and the self-test history with pass/fail per mark.
 5. On `evals/mirror` (10 synthetic monologues), the 3 fixes reference real patterns from the transcript (judged by rubric), and the rewrite contains no formal-register verb forms.
 6. Self-test topic draw is deterministic per date and never repeats the previous test's topic.
+
+## Deviations (7 Dec 2026)
+
+- Built in Phase 1, as the Speaking mode (D-25). Route `#/tool/mirror`.
+- Topics live in `lab/src/tools/mirror/topics.ts` (24 daily topics, the 20 self-test topics), not `public/data/topics.json`: small, typed, and loaded only with the tool.
+- 4-3-2 rounds stop themselves at the limit with a chime (no over-time); stopping early is allowed. The 30-second break starts the next round by itself.
+- The benchmark "chart" is a list of recent benchmarks and self-tests with the current phase's pass mark; a uPlot line chart comes with the Error Dashboard.
+- Self-test: the 3-minute monologue only. The listening, role-play and reading parts come with Clip Miner and the readers.
+- Without a transcriber that gives word times (OpenAI), only a rough words-a-minute is shown; Azure and the bridge give pauses.
+- Screen lock: a wake lock keeps the screen on where the browser allows it; iPhone shows a warning.
