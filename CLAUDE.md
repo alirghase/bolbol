@@ -1,6 +1,6 @@
 # CLAUDE.md — Bolbol
 
-Instructions for Claude Code working in this repository. Read this first, then the spec for whatever you are building.
+Instructions for Claude Code working in this repository. Read this first, then the spec for whatever you are building. For any UI work, also read **`docs/design.md`** (the visual system and design brief) and follow it.
 
 ## What this is
 
@@ -26,7 +26,7 @@ Bolbol is a Persian-only learning PWA for one learner (a heritage speaker in the
 | Language | TypeScript 5.9, `strict: true`, no `any` without a comment saying why |
 | UI | Preact + `@preact/signals`; hash routes in `src/ui/router.ts` (D-13) |
 | Build | Vite, `vite-plugin-pwa` (Workbox) |
-| Styling | Plain CSS with custom properties in `src/ui/theme.css`; CSS logical properties only (`margin-inline-start`, never `margin-left`) |
+| Styling | Plain CSS with custom properties in `src/ui/theme.css`, following `docs/design.md`; line icons from `src/ui/Icon.tsx`, never emoji in chrome; CSS logical properties only (`margin-inline-start`, never `margin-left`) |
 | Storage | Dexie (IndexedDB) for records; OPFS for audio blobs |
 | Scheduling | `ts-fsrs` v6 (D-16) |
 | Validation | `zod` for every external payload: Claude replies, imported JSON, provider responses |
@@ -107,7 +107,7 @@ A tool may import from `core/` and `ui/`, never from another tool. If two tools 
 - Prompt changes need an eval run on the tool's fixtures (`pnpm eval <tool>`). Ask the learner before running evals; they cost money. Record results in `evals/<tool>/RESULTS.md`.
 - Don't add dependencies without a line in `docs/decisions.md`.
 - Never commit API keys, recordings or real transcripts. `evals/` fixtures must be synthetic or explicitly consented.
-- Keep the UI usable one-handed on an iPhone in Safari. Test at 390×844.
+- Keep the UI usable one-handed on an iPhone in Safari. Test at 390×844, light and dark, and run the checklist at the end of `docs/design.md` before calling UI done.
 - Commit messages: imperative, explain why. One logical change per commit.
 
 ## Definition of done for a tool

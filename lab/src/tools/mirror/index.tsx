@@ -79,7 +79,7 @@ function Home() {
         <p class="muted" style={{ margin: 0 }}>{MODES[mode].blurb}</p>
         <div class="card" style={{ background: 'var(--soft)', boxShadow: 'none' }}>
           <div class="small muted" style={{ fontWeight: 700 }}>{mode === 'free' ? 'IDEA, IF YOU WANT ONE' : 'YOUR TOPIC'}</div>
-          <FaText as="p" class="big-fa">{topic.fa}</FaText>
+          <div style={{ fontSize: "1.45rem", fontWeight: 700, marginBlock: "6px", lineHeight: 1.7 }}><FaText as="div">{topic.fa}</FaText></div>
           <div class="muted">{topic.en}</div>
           {mode !== 'self-test' && <button class="btn ghost" style={{ padding: '4px 10px', marginBlockStart: 8 }} onClick={() => setN(n + 1)}>Another topic</button>}
         </div>

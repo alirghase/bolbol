@@ -1,11 +1,13 @@
 import { SECTIONS, TOOLS, type Section, type ToolInfo } from '../tools/registry';
 import { FaText } from '../ui/FaText';
+import { Icon } from '../ui/Icon';
 
-export function ToolCard({ t, compact }: { t: ToolInfo; compact?: boolean }) {
+/** A tool row. `inList` drops the card chrome so several rows share one card (design.md §6). */
+export function ToolCard({ t, compact, inList }: { t: ToolInfo; compact?: boolean; inList?: boolean }) {
   const href = t.href ?? `#/tool/${t.slug}`;
   return (
-    <a class={`card tool ${t.status}${compact ? ' compact' : ''}`} href={href}>
-      <div class="icon" aria-hidden="true">{t.icon}</div>
+    <a class={`${inList ? '' : 'card '}tool ${t.status}${compact ? ' compact' : ''}`} href={href}>
+      <div class="icon"><Icon name={t.slug} /></div>
       <div class="grow">
         <div class="row" style={{ gap: 8 }}>
           <span class="name">{t.name}</span>
@@ -13,7 +15,7 @@ export function ToolCard({ t, compact }: { t: ToolInfo; compact?: boolean }) {
         </div>
         {!compact && <div class="small muted">{t.blurb}</div>}
       </div>
-      {t.status === 'ready' && <span class="go" aria-hidden="true">›</span>}
+      {t.status === 'ready' && <span class="go"><Icon name="chevron" size={20} /></span>}
     </a>
   );
 }
@@ -28,18 +30,19 @@ export function Practice() {
         const ts = ready.filter((t) => t.tab === s.id);
         if (!ts.length) return null;
         return (
-          <section class="stack" key={s.id}>
+          <section class="stack" key={s.id} style={{ gap: 8 }}>
             <h3 class="section-title">{s.title}</h3>
-            {ts.map((t) => <ToolCard key={t.slug} t={t} />)}
+            <div class="card list">{ts.map((t) => <ToolCard key={t.slug} t={t} inList />)}</div>
           </section>
         );
       })}
+      <h3 class="section-title">Coming next</h3>
       <details class="card">
-        <summary><b>Coming next</b> <span class="small muted">({later.length} tools, built one at a time)</span></summary>
-        <div class="stack" style={{ marginBlockStart: 10 }}>
+        <summary><b>{later.length} more tools</b> <span class="small faint">built one at a time</span></summary>
+        <div class="stack" style={{ marginBlockStart: 14, gap: 4 }}>
           {later.map((t) => (
-            <a key={t.slug} class="row small" href={`#/tool/${t.slug}`} style={{ flexWrap: 'nowrap', color: 'inherit', textDecoration: 'none' }}>
-              <span aria-hidden="true">{t.icon}</span>
+            <a key={t.slug} class="row small" href={`#/tool/${t.slug}`} style={{ flexWrap: 'nowrap', color: 'inherit', textDecoration: 'none', minBlockSize: 40 }}>
+              <span class="faint" style={{ display: 'grid' }}><Icon name={t.slug} size={20} /></span>
               <span class="grow">{t.name}</span>
               <span class={`pill ${t.status}`}>{t.status === 'next' ? 'Building now' : t.phase}</span>
             </a>
@@ -51,5 +54,5 @@ export function Practice() {
 }
 
 export function SectionList({ section }: { section: Section }) {
-  return <>{TOOLS.filter((t) => t.tab === section).map((t) => <ToolCard key={t.slug} t={t} />)}</>;
+  return <>{TOOLS.filter((t) => t.tab === section).map((t) => <ToolCard key={t.slug} t={t} inList />)}</>;
 }

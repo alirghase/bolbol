@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import { FaText } from '../../ui/FaText';
 import { Mixed } from '../../ui/Mixed';
 import { MetricTile } from '../../ui/Spark';
+import { Icon } from '../../ui/Icon';
 import { metricSeries, type MetricRow, type ReviewRow } from '../../core/db';
 import { FORM_INFO, PERSON_INFO, accepts, formsOf, verbById, type Form, type Verb } from '../../core/fa/verbs';
 import {
@@ -103,8 +104,8 @@ function Home({ prefs, savePrefs, start, done }: { prefs: Prefs; savePrefs: (p: 
         <p class="small" style={{ margin: 0 }}>
           Each cue asks for one form: <i>We went (yesterday)</i> is <FaText>رفتیم</FaText>. Say it aloud, tap to check, and mark yourself honestly. Answers slower than 2 seconds count as slow. A session is 5 minutes or 30 items.
         </p>
-        <button class="btn" onClick={() => start('today')}>▶ Today's ladder</button>
-        <div class="row">
+        <button class="btn" onClick={() => start('today')}><Icon name="play" size={18} />Today's ladder</button>
+        <div class="grid2">
           <button class="btn ghost" onClick={() => start('mixed')}>Mixed</button>
           <button class="btn ghost" onClick={() => start('contrast')}>Contrast</button>
           <button class="btn ghost" onClick={() => start('errors')} disabled={!errorCount}>Error replay{errorCount ? ` (${errorCount})` : ''}</button>
@@ -113,7 +114,7 @@ function Home({ prefs, savePrefs, start, done }: { prefs: Prefs; savePrefs: (p: 
         {pick && <VerbPicker reviews={reviews} start={(id) => start('ladder', id)} />}
       </section>
 
-      <section class="stack" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
+      <section class="stats">
         <MetricTile label="Median answer time" value={medS.length ? medS.at(-1)! / 1000 : undefined} unit="s" before={medS.length > 1 ? medS.at(-2)! / 1000 : undefined} series={medS.slice(-20).map((x) => x / 1000)} />
         <MetricTile label="Accuracy" value={accS.length ? accS.at(-1)! * 100 : undefined} unit="%" lowerIsBetter={false} before={accS.length > 1 ? accS.at(-2)! * 100 : undefined} series={accS.slice(-20).map((x) => x * 100)} />
       </section>
@@ -121,9 +122,9 @@ function Home({ prefs, savePrefs, start, done }: { prefs: Prefs; savePrefs: (p: 
 
       <section class="card stack">
         <h3 style={{ margin: 0 }}>Settings</h3>
-        <label class="row" style={{ flexWrap: 'nowrap' }}>
-          <span class="grow">Cue style</span>
-          <select style={{ inlineSize: 'auto' }} value={prefs.cue} onChange={(e) => savePrefs({ cue: e.currentTarget.value as CueStyle })}>
+        <label class="field">
+          <span>Cue style</span>
+          <select value={prefs.cue} onChange={(e) => savePrefs({ cue: e.currentTarget.value as CueStyle })}>
             <option value="english">English sentence</option>
             <option value="grid">Grid (person · tense · verb)</option>
           </select>
@@ -200,7 +201,7 @@ function SummaryCard({ summary, answers, reviews }: { summary: Summary; answers:
   const verbs = [...new Set(answers.map((a) => a.id.split(':')[1]!))].map((id) => verbById(id)).filter((v) => !!v);
   const unlocks = verbs.map((v) => ({ v, r: openRungs(v, reviews) })).filter(({ r }) => r.next).slice(0, 4);
   return (
-    <section class="card stack" style={{ borderColor: 'var(--pistachio)' }}>
+    <section class="card stack" style={{ boxShadow: '0 0 0 1.5px var(--success)' }}>
       <h2 style={{ margin: 0 }}>{summary.right}/{summary.n} right, median {sec(summary.medianMs)}</h2>
       {summary.slowOn && <p style={{ margin: 0 }}>Slow or shaky on <b>{FORM_INFO[summary.slowOn].label.toLowerCase()}</b>. Those come back sooner.</p>}
       {unlocks.map(({ v, r }) => (
@@ -285,21 +286,21 @@ function Drill({ ids, prefs, onEnd }: { ids: string[]; prefs: Prefs; onEnd: (ans
   const wrongNow = heard ? !heard.ok : false;
 
   return (
-    <section class="stack" style={{ minBlockSize: '60vh' }}>
+    <section class="stack" style={{ minBlockSize: '60vh', alignContent: 'start' }}>
       <div class="row small muted" style={{ justifyContent: 'space-between' }}>
         <span>{n} done · {queue.current.left} left</span>
         <span>{last ? (last.correct ? '✓' : '✗') + ' ' + sec(last.ms) : ''}</span>
-        <button class="btn ghost small" style={{ padding: '6px 10px' }} onClick={() => onEnd(answers.current)}>Finish</button>
+        <button class="btn ghost sm" onClick={() => onEnd(answers.current)}>Finish</button>
       </div>
 
       <div class="card stack" style={{ textAlign: 'center', paddingBlock: 28 }}>
         {prefs.cue === 'english' ? (
           <>
-            <div style={{ fontSize: '1.5rem', fontWeight: 800 }}>{current.cue}</div>
+            <div style={{ fontSize: '1.5rem', fontWeight: 650, letterSpacing: '-0.01em' }}>{current.cue}</div>
             <div class="small muted"><FaText>{current.verb.inf}</FaText> · {f.label}</div>
           </>
         ) : (
-          <div style={{ fontSize: '1.6rem', fontWeight: 800 }}>
+          <div style={{ fontSize: '1.6rem', fontWeight: 650 }}>
             <FaText>{p.faSpoken} · {f.fa} · {current.verb.inf}</FaText>
             <div class="small muted" style={{ fontWeight: 400 }}>{p.en} · {f.label} · {current.verb.en}</div>
           </div>
@@ -318,17 +319,17 @@ function Drill({ ids, prefs, onEnd }: { ids: string[]; prefs: Prefs; onEnd: (ans
 
       {revealMs === null ? (
         <div class="stack">
-          <button class="btn" style={{ paddingBlock: 18, fontSize: '1.1rem' }} onClick={() => reveal()}>Show answer</button>
+          <button class="btn" style={{ minBlockSize: 60, fontSize: '1.0625rem' }} onClick={() => reveal()}>Show answer</button>
           {prefs.speech && recognitionCtor() && (
-            <button class="btn ghost" onClick={listen} disabled={listening}>{listening ? 'Listening…' : '🎤 Say it'}</button>
+            <button class="btn ghost" onClick={listen} disabled={listening}>{listening ? 'Listening…' : <><Icon name="speak" size={18} />Say it</>}</button>
           )}
         </div>
       ) : (
         <>
           {(wrongNow || heard === null) && <p class="small" style={{ margin: 0 }}><Mixed text={f.rule} /></p>}
           <div class="row" style={{ flexWrap: 'nowrap' }}>
-            <button class="btn grow" style={{ background: 'var(--pomegranate)', boxShadow: '0 4px 0 #9b1c3a', paddingBlock: 16 }} onClick={() => mark(false)}>✗ Missed it</button>
-            <button class="btn grow" style={{ background: 'var(--pistachio-ink)', boxShadow: '0 4px 0 #2d5a1e', paddingBlock: 16 }} onClick={() => mark(true)}>✓ Got it</button>
+            <button class="btn danger grow" onClick={() => mark(false)}>Missed it</button>
+            <button class="btn success grow" onClick={() => mark(true)}><Icon name="check" size={18} />Got it</button>
           </div>
           {heard && <p class="small muted" style={{ margin: 0 }}>Speech check says {heard.ok ? 'right' : 'not quite'}; tap whichever is true.</p>}
         </>

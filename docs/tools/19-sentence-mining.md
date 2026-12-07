@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Habit | 8 Read (one paragraph counts); reviews count towards 2 Memorise |
-| Phase | 1 (added 7 Dec, decisions.md D-23) |
+| Phase | 1 (added 7 Dec, decisions.md D-25) |
 | Route | `#/tool/mine`, review at `#/tool/mine/review` |
 | Effort | 1 evening |
 | Depends on | `core/srs/vocab.ts` (known words), `core/srs/review.ts` (FSRS review), `claude.parse` (`extract`) |
@@ -25,7 +25,7 @@ The best sentence to learn from is one where you know every word but one (i+1). 
 
 ## Logic
 
-- Known words = lexicon (any status) + words of all Bolbol cards + words of Persian 1000 phrases reviewed on this device + Persian 1000's `glossary.json` keys (D-23) + function words + every form of the 41 drilled verbs.
+- Known words = lexicon (any status) + words of all Bolbol cards + words of Persian 1000 phrases reviewed on this device + Persian 1000's `glossary.json` keys (D-25) + function words + every form of the 41 drilled verbs.
 - A word is known under a clitic, plural, `است` or verb prefix (two suffix rounds: دانشجوهاست → دانشجو).
 - Sentences of 3–25 Persian words with 1–3 new words are offered, fewest new first. If fewer than 5 qualify, the least hard of the rest fill up to 5.
 - Cards: `kind: 'sentence'`, `fa` = spoken form, `formal` = the original when it was formal, `note` = target glosses, `tags` = `cloze:<word>`, `source.tool = 'mine'` with the link. Targets go into the lexicon as `seen` with their gloss.

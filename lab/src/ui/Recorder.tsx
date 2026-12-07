@@ -55,7 +55,7 @@ export function Recorder({ onAudio, uploadLabel = 'Upload a recording', markable
             <button class="btn danger" onClick={stop}>■ Stop · {mmss(elapsed)}</button>
             {markable && (
               <button class="btn ghost" onClick={() => { marks.current.push(elapsed); navigator.vibrate?.(30); }} title="Mark a moment you couldn't say something">
-                ✋ Mark{marks.current.length ? ` (${marks.current.length})` : ''}
+                Mark{marks.current.length ? ` (${marks.current.length})` : ''}
               </button>
             )}
           </>

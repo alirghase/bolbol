@@ -92,7 +92,7 @@ z.object({
 
 ## Deviations (7 Dec 2026)
 
-- Built in Phase 1, as the Speaking mode (D-23). Route `#/tool/mirror`.
+- Built in Phase 1, as the Speaking mode (D-25). Route `#/tool/mirror`.
 - Topics live in `lab/src/tools/mirror/topics.ts` (24 daily topics, the 20 self-test topics), not `public/data/topics.json`: small, typed, and loaded only with the tool.
 - 4-3-2 rounds stop themselves at the limit with a chime (no over-time); stopping early is allowed. The 30-second break starts the next round by itself.
 - The benchmark "chart" is a list of recent benchmarks and self-tests with the current phase's pass mark; a uPlot line chart comes with the Error Dashboard.
