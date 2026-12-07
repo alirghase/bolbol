@@ -5,6 +5,7 @@
 - **Bring your own key.** The learner pastes an Anthropic API key in Settings. It is stored on the device only and sent only to `api.anthropic.com`.
 - **Who pays: the Max plan's monthly API credit.** The learner's Claude Max plan includes **US$100 of API credits a month**, linked to their individual Console organisation and renewed on the **26th of each month**. Bolbol's key comes from that organisation, so every live call is paid from this credit. Bolbol budgets itself against $100 per credit cycle (26th → 25th), see "Budget" below.
 - Batch content (verb tables, story library, news) can run either as scheduled Claude Code tasks (on the plan's Claude Code usage) or as API jobs against the same credit; the budget below leaves room for both.
+- **Key setup and Test key** (Settings → Switch on the AI): each key has plain steps to get it and a Test button. The Claude test checks the key can see the `correct` route's model (`models.retrieve`, free) and makes one tiny call on the `extract` route (well under $0.001, logged to `apiLog` as `manual`), so a mistyped key, a missing model or an organisation with no credit is caught before the first Debrief. The result is kept in `settings.keyChecks` and cleared when the key changes. Tools behind a missing key show `<KeyGate>` with a "Set it up" link to `#/settings/<key>`.
 - Later, for a no-setup public version: an optional Cloudflare Worker proxy with per-user rate limits (Phase 5, not before).
 
 ## Client

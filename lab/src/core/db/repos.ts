@@ -58,7 +58,7 @@ export async function exportAll(): Promise<ExportFile> {
   const tables: Record<string, unknown[]> = {};
   for (const t of EXPORT_TABLES) tables[t] = await db.table(t).toArray();
   const s = await loadSettings();
-  tables.settings = [{ key: 'settings', value: { ...s, keys: {} } }]; // never export keys
+  tables.settings = [{ key: 'settings', value: { ...s, keys: {}, keyChecks: undefined } }]; // never export keys
   return { app: 'bolbol', version: 1, exportedAt: Date.now(), tables };
 }
 

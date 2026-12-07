@@ -1,6 +1,6 @@
 import type Anthropic from '@anthropic-ai/sdk';
 import type { z } from 'zod';
-import type { Route, Settings } from '../db/settings';
+import type { KeyCheck, Route, Settings } from '../db/settings';
 import type { ToolSlug } from '../db/types';
 import { db } from '../db/schema';
 import { ulid } from '../db/id';
@@ -119,7 +119,49 @@ function toClaudeError(e: unknown): ClaudeError {
     return new ClaudeError('bad-key', 'Your Anthropic key was refused. Check it in Settings.');
   if (e instanceof Anthropic.RateLimitError) return new ClaudeError('rate-limit', 'Too many requests right now. Wait a minute and try again.');
   if (e instanceof Anthropic.APIConnectionError) return new ClaudeError('offline', "Couldn't reach Claude. Check your connection; your work is saved and you can retry.");
+  if (e instanceof Anthropic.PaymentRequiredError || (e instanceof Anthropic.BadRequestError && /credit balance/i.test(e.message)))
+    return new ClaudeError('budget', "Your Anthropic organisation is out of API credit. In Console, open Billing and check your Max plan's monthly credit.");
   if (e instanceof Anthropic.BadRequestError) return new ClaudeError('other', `Claude rejected the request: ${e.message.slice(0, 160)}`);
   if (e instanceof Anthropic.APIError) return new ClaudeError('other', `Claude had a problem (${e.status ?? 'unknown'}). Try again.`);
   return new ClaudeError('other', e instanceof Error ? e.message : String(e));
+}
+
+/** Keys from console.anthropic.com start like this; anything else is almost certainly a paste mistake. */
+export const ANTHROPIC_KEY_PREFIX = 'sk-ant-';
+
+/**
+ * The Test button in Settings: confirms the key, that it can see the corrections model, and that
+ * the organisation has credit, with one tiny call on the cheap route (well under $0.001, logged).
+ */
+export async function checkAnthropicKey(key: string, s: Pick<Settings, 'models'>): Promise<KeyCheck> {
+  const at = Date.now();
+  const fail = (message: string): KeyCheck => ({ ok: false, at, message });
+  key = key.trim();
+  if (!key) return fail('Paste your key first.');
+  if (!key.startsWith(ANTHROPIC_KEY_PREFIX)) return fail(`That doesn't look like an Anthropic key: they start with ${ANTHROPIC_KEY_PREFIX}. Copy it again from Console, API keys.`);
+  const correct = s.models.correct ?? ROUTES.correct.model;
+  const cheap = s.models.extract ?? ROUTES.extract.model;
+  let step: 'load' | 'model' | 'call' = 'load';
+  try {
+    const c = await client(key);
+    step = 'model';
+    await c.models.retrieve(correct);
+    step = 'call';
+    const res = await c.messages.create({ model: cheap, max_tokens: 16, messages: [{ role: 'user', content: 'Reply with one word: سلام' }] });
+    await log('manual', res.model ?? cheap, res, true, costUsd(res.model ?? cheap, res.usage));
+    return { ok: true, at, message: `Working. Debrief, Daftar and the Speaking fixes can now use Claude (${correct}).` };
+  } catch (e) {
+    if (step === 'call') await log('manual', cheap, undefined, false);
+    if (!sdk) return fail("Couldn't load the Claude client. Check your connection and try again.");
+    const A = sdk.default;
+    if (e instanceof A.AuthenticationError) return fail('Anthropic refused this key. It may have been deleted or mistyped: create a new one in Console, API keys, and paste it again.');
+    if (e instanceof A.PermissionDeniedError) return fail("This key isn't allowed to use Claude's models. In Console, check the key's workspace has model access.");
+    if (e instanceof A.NotFoundError) return fail(`The key works, but it can't see ${correct}. Check the model name in Settings or your Console organisation.`);
+    if (e instanceof A.PaymentRequiredError || (e instanceof A.BadRequestError && /credit|billing|balance/i.test(e.message)))
+      return fail("The key works, but its organisation has no API credit. In Console, open Billing and check your Max plan's monthly credit is on this organisation.");
+    if (e instanceof A.RateLimitError) return fail('The key works, but Anthropic says too many requests right now. Wait a minute and test again.');
+    if (e instanceof A.APIConnectionError) return fail("Couldn't reach Anthropic. Check your connection and try again.");
+    if (e instanceof A.APIError) return fail(`Anthropic had a problem (${e.status ?? 'unknown'}). Try again in a minute.`);
+    return fail(e instanceof Error ? e.message : String(e));
+  }
 }
