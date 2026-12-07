@@ -42,6 +42,9 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .top { background: var(--band); color: #fff; padding: 14px 18px 18px; padding-block-start: calc(14px + env(safe-area-inset-top)); border-end-start-radius: 26px; border-end-end-radius: 26px; }
 .top h1 { margin: 0; font-size: 1.5rem; font-weight: 800; display: flex; align-items: baseline; gap: 10px; }
 .top p { margin: 4px 0 0; opacity: 0.9; }
+.top-links { display: flex; justify-content: space-between; align-items: center; min-block-size: 28px; margin-block-end: 2px; }
+.top-links a { color: #fff; text-decoration: none; font-weight: 800; padding: 4px 2px; font-size: 1rem; }
+.top-links a[href="#/settings"] { font-size: 1.35rem; line-height: 1; }
 .top .fa { font-size: 1.3rem; }
 main { padding: 16px; display: grid; gap: 14px; }
 

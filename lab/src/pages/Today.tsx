@@ -49,7 +49,7 @@ export function Today() {
       <section class="card">
         <h2>Phrases of the day</h2>
         <p class="small muted" style={{ margin: 0 }}>
-          Your 3 phrases will appear here once the Use-It Tracker is built. For now, pick 3 from today's reviews and use each one with your friend, in a text and in your journal, e.g. <FaText>دلم برات تنگ شده</FaText>.
+          Your 3 phrases will appear here once the Use-It Tracker is built. For now, pick 3 from today's reviews and use each one with your friend, in a text and in your journal, e.g. <FaText>دلم برات تنگ شده</FaText> (I miss you).
         </p>
       </section>
       {useIt && <ToolCard t={useIt} />}

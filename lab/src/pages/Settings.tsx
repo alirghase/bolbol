@@ -67,18 +67,12 @@ export function SettingsPage() {
         <Field label="OpenAI (optional)" hint="Used for speech-to-text on short clips.">
           <input type="password" autocomplete="off" value={s.keys.openai ?? ''} placeholder="sk-…" onChange={(e) => setKey('openai', e.currentTarget.value)} />
         </Field>
-        <div class="row">
-          <div class="grow">
-            <Field label="Azure Speech key (optional)" hint="Free tier: 5 hours of speech-to-text and 0.5M characters of voices a month.">
-              <input type="password" autocomplete="off" value={s.keys.azureSpeech?.key ?? ''} onChange={(e) => setAzure({ key: e.currentTarget.value.trim() })} />
-            </Field>
-          </div>
-          <div style={{ inlineSize: 120 }}>
-            <Field label="Region">
-              <input type="text" value={s.keys.azureSpeech?.region ?? 'uksouth'} onChange={(e) => setAzure({ region: e.currentTarget.value.trim() })} />
-            </Field>
-          </div>
-        </div>
+        <Field label="Azure Speech key (optional)" hint="Free tier: 5 hours of speech-to-text and 0.5M characters of voices a month.">
+          <input type="password" autocomplete="off" value={s.keys.azureSpeech?.key ?? ''} onChange={(e) => setAzure({ key: e.currentTarget.value.trim() })} />
+        </Field>
+        <Field label="Azure region" hint="The region of your Speech resource, e.g. uksouth.">
+          <input type="text" value={s.keys.azureSpeech?.region ?? 'uksouth'} onChange={(e) => setAzure({ region: e.currentTarget.value.trim() })} />
+        </Field>
         <button class="btn ghost" onClick={() => updateSettings({ keys: {} })}>Forget all keys</button>
       </section>
 
@@ -137,9 +131,9 @@ export function SettingsPage() {
         <Field label="New cards a day">
           <input type="number" min={0} max={100} value={s.dailyNew} onChange={(e) => updateSettings({ dailyNew: Number(e.currentTarget.value) })} />
         </Field>
-        <label class="row">
+        <label class="row" style={{ flexWrap: 'nowrap' }}>
           <input type="checkbox" checked={s.showFinglish} onChange={(e) => updateSettings({ showFinglish: e.currentTarget.checked })} />
-          Show Finglish (e.g. <i>nemidoonam</i>) under Persian
+          <span>Show Finglish (e.g. <i>nemidoonam</i>) under Persian</span>
         </label>
       </section>
 

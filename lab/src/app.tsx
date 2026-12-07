@@ -22,9 +22,15 @@ function resolve(path: string): { tab: Tab; title: string; fa?: string; body: pr
 
 export function App() {
   const { tab, title, fa, body } = resolve(route.value);
+  const parts = route.value.split('/');
+  const back = parts[1] === 'tool' ? (parts[3] ? `#/tool/${parts[2]}` : `#/${tab}`) : parts[1] === 'settings' ? '#/progress' : undefined;
   return (
     <div class="app">
       <header class="top">
+        <div class="top-links">
+          {back ? <a href={back}>‹ Back</a> : <span />}
+          {route.value !== '/settings' && <a href="#/settings" aria-label="Settings">⚙︎</a>}
+        </div>
         <h1>
           {title} {fa && <FaText>{fa}</FaText>}
         </h1>
