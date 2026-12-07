@@ -10,7 +10,8 @@ import { Icon } from './ui/Icon';
 import { Bird } from './ui/Bird';
 
 function resolve(path: string): { tab: Tab; title: string; fa?: string; body: preact.JSX.Element } {
-  const [, a = 'today', b = '', c = ''] = path.split('/');
+  const [, a = 'today', b = '', ...rest] = path.split('/');
+  const c = rest.join('/'); // a tool's own sub-route, e.g. <id> or <id>/relisten
   if (a === 'tool') {
     const t = toolBySlug(b);
     return { tab: tabOf(t), title: t?.name ?? 'Not found', fa: t?.fa, body: <ToolPage slug={b} sub={c} /> };

@@ -71,3 +71,14 @@ z.object({
 4. Lookups, reading time and words read are recorded; `read.lookupsPer100` is charted.
 5. Mined sentences become `sentence` cards with TTS audio and the story as source.
 6. Shared library stories load offline after first visit.
+
+## Deviations (7 Dec build)
+
+- Built ahead of Phase 3 for formal reading from month 4 (D-28).
+- The shared library starts with 3 original A2 stories written in this session (`public/data/graded/`), not a scheduled batch job yet. They need a native check.
+- The generation schema also returns English per paragraph, the English title and the names used (names count as known).
+- Allowed words: the Persian 1000 deck's words by frequency plus lexicon words, at most 2,500. Targets: the most recent words being learned; Claude picks the rest of the budget.
+- Formal coverage counts a written word as known when the register engine's spoken form of it is known (می‌گوید → می‌گه).
+- "Read aloud" plays the device's Persian voice at 0.8×; recording yourself and TTS audio on mined cards wait for the speech keys.
+- Questions are answered aloud and self-checked (tap to show the answer, then "I got it" or "I didn't").
+- `evals/reader` (AC 1, ≥ 90% of generations pass on the eval set) not run yet: it costs credit, so ask first.

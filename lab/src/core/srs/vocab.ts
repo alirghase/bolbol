@@ -1,5 +1,5 @@
 import { db } from '../db/schema';
-import { key, tokenise } from '../fa';
+import { key, tokenise, type Lex } from '../fa';
 import { loadGlossary, loadP1000, p1000Progress } from './p1000';
 import { CLITICS, STOP, verbOf } from './useit';
 import { wordKeys } from './cards';
@@ -161,4 +161,10 @@ export async function markLearning(words: { form: string; key: string; gloss?: s
       await db.lexicon.put(next);
     }
   });
+}
+
+/** The known set plus Persian 1000's glosses, in the shape the register engine's guards want. */
+export async function knownLex(): Promise<Lex> {
+  const [known, gl] = await Promise.all([knownKeys(), loadGlossary().catch(() => ({} as Record<string, string>))]);
+  return { has: (k) => known.has(k), gloss: (k) => gl[k] };
 }

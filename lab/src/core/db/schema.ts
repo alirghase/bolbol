@@ -1,6 +1,6 @@
 import Dexie, { type EntityTable } from 'dexie';
 import type {
-  ApiLogRow, CardRow, ContentRow, ErrorRow, HabitDayRow, LexiconRow, MetricRow, ReviewRow,
+  ApiLogRow, CardRow, ContentRow, ErrorRow, GlossRow, HabitDayRow, LexiconRow, MetricRow, ReviewRow,
   SessionRow, TranscriptRow, TtsCacheRow, UsageDayRow,
 } from './types';
 import type { Settings } from './settings';
@@ -25,6 +25,7 @@ export class LabDB extends Dexie {
   habits!: EntityTable<HabitDayRow, 'date'>;
   settings!: EntityTable<SettingsRow, 'key'>;
   audio!: EntityTable<AudioRow, 'sessionId'>;
+  glosses!: EntityTable<GlossRow, 'key'>;
 
   constructor(name = 'bolbol') {
     super(name);
@@ -46,6 +47,9 @@ export class LabDB extends Dexie {
     });
     // Version 2: audio blobs in IndexedDB (decisions.md D-18), so a Debrief resumes without re-uploading.
     this.version(2).stores({ audio: 'sessionId, at' });
+    // Version 3: cached word glosses for the readers (docs/tools/14-popup-reader.md). Kept apart from
+    // the lexicon because a looked-up word is not a known word.
+    this.version(3).stores({ glosses: 'key, at' });
   }
 }
 
@@ -53,5 +57,5 @@ export const db = new LabDB();
 
 /** Tables included in Export (everything except settings keys and audio blobs). */
 export const EXPORT_TABLES = [
-  'cards', 'reviews', 'lexicon', 'errors', 'sessions', 'transcripts', 'metrics', 'usage', 'content', 'apiLog', 'habits',
+  'cards', 'reviews', 'lexicon', 'errors', 'sessions', 'transcripts', 'metrics', 'usage', 'content', 'apiLog', 'habits', 'glosses',
 ] as const;
