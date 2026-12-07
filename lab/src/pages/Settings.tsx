@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'preact/hooks';
 import { settings, updateSettings, initSettings } from '../ui/state';
+import { appearance, setAppearance, type Appearance } from '../ui/appearance';
 import { deleteEverything, exportAll, importAll, type ExportFile } from '../core/db';
 import { spendThisCycle, type Spend } from '../core/claude/budget';
 
@@ -56,6 +57,17 @@ export function SettingsPage() {
 
   return (
     <>
+      <section class="card stack">
+        <h2>Appearance</h2>
+        <div class="seg" role="tablist" aria-label="Appearance">
+          {(['light', 'dark', 'auto'] as Appearance[]).map((a) => (
+            <button key={a} role="tab" aria-selected={appearance.value === a} onClick={() => setAppearance(a)}>
+              {a === 'light' ? 'Light' : a === 'dark' ? 'Dark' : 'Auto'}
+            </button>
+          ))}
+        </div>
+      </section>
+
       <section class="card stack">
         <h2>API keys</h2>
         <p class="small muted" style={{ margin: 0 }}>

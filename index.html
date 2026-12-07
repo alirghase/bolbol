@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Persian 1000">
-<meta name="theme-color" content="#0f6e66">
+<meta name="theme-color" content="#f6efe4">
 <meta name="description" content="Learn spoken Tehrani Persian: 1000 everyday phrases, plus 100 new every Sunday chosen from what you have mastered.">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -13,7 +13,8 @@
 <title>Persian 1000</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..700,100&family=Inter:wght@400..700&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("bolbol.appearance")||"light"}catch(e){}</script>
 <style>
 /* VOICE everyday study: bright, friendly, one thing done well
    IDEA a Persian bazaar stall: pomegranate, saffron, pistachio and lapis, on a tiled band
@@ -164,8 +165,13 @@ select{max-width:46vw}
 .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:14px;font-size:15px;font-weight:700;opacity:0;transition:opacity .2s;pointer-events:none;z-index:10;max-width:90vw;text-align:center}
 .toast.on{opacity:1}
 @media(max-width:430px){.logo span{display:none}.figs b{font-size:18px}}
-/* Bolbol design system (docs/design.md): calm, warm, Persian. These overrides retheme the phrase deck to match the portal. */
-:root{--bg:light-dark(#f6f3ee,#111214);--ink:light-dark(#1d1b18,#f1ede6);--mut:light-dark(#5f5a52,#a7a39c);--line:light-dark(#e7e1d7,#2c2e33);--card:light-dark(#ffffff,#1a1b1e);--soft:light-dark(#efebe4,#24262a);--tq:light-dark(#0f6e66,#5bc5b6);--tqd:light-dark(#0b5a53,#79d3c6);--tqt:light-dark(#e1f0ed,#173532);--on:light-dark(#ffffff,#08201d);--band:light-dark(#0f6e66,#163c38);--sf:light-dark(#d9a441,#e8b45a);--saft:light-dark(#f8eedc,#33291a);--sfl:light-dark(#ecd6ae,#4d3d22);--sfk:light-dark(#8a5a14,#f0c983);--red:light-dark(#b23a48,#f08a94);--redl:light-dark(#ebc3c8,#5a2a31);--pink:light-dark(#f7e4e5,#3a1e22);--pis:light-dark(#4e8a33,#8fcb6c);--pist:light-dark(#e9f2e1,#1e2e17);--pil:light-dark(#c9dcb9,#33502a);--pik:light-dark(#3d6e27,#a9d98c);--t1:light-dark(#ebc3c8,#5a2a31);--t2:light-dark(#b9dcd6,#2b5a54);--t3:light-dark(#8fbf72,#4f8f2e)}
+/* Bolbol design system (docs/design.md): cozy, warm, Persian. These overrides retheme the phrase deck to match the portal. */
+:root{color-scheme:light;--bg:light-dark(#f6efe4,#1a1613);--ink:light-dark(#2d241e,#f2e9dc);--mut:light-dark(#6e6055,#bcae9f);--line:light-dark(#ebe0cf,#382f29);--card:light-dark(#fffcf7,#241e1a);--soft:light-dark(#f1e8da,#2f2722);--tq:light-dark(#1d756b,#74c7b8);--tqd:light-dark(#165d55,#8fd6c9);--tqt:light-dark(#e0eee8,#1f3532);--on:light-dark(#ffffff,#10231f);--band:light-dark(#1d756b,#1f3a35);--sf:light-dark(#d9a441,#e6b462);--saft:light-dark(#f7ead3,#33281a);--sfl:light-dark(#ecd6ae,#4d3d22);--sfk:light-dark(#8a5a14,#f0c983);--red:light-dark(#b2453f,#ef958c);--redl:light-dark(#ebc3c8,#5a2a31);--pink:light-dark(#f6e2dc,#3a221f);--pis:light-dark(#4f8a36,#94c977);--pist:light-dark(#e8f0dc,#232d1c);--pil:light-dark(#c9dcb9,#33502a);--pik:light-dark(#3d6e27,#a9d98c);--t1:light-dark(#ebc3c8,#5a2a31);--t2:light-dark(#b9dcd6,#2b5a54);--t3:light-dark(#8fbf72,#4f8f2e)}
+html[data-theme=dark]{color-scheme:dark}html[data-theme=auto]{color-scheme:light dark}
+.card{border-radius:28px;box-shadow:0 0 0 1px light-dark(rgb(110 80 50/.07),rgb(255 240 220/.05)),0 1px 2px light-dark(rgb(110 80 50/.08),rgb(0 0 0/.25)),0 8px 24px -12px light-dark(rgb(110 80 50/.08),rgb(0 0 0/.25))!important}
+.logo b,h2.h,.done h2{font-family:Fraunces,Georgia,serif;font-variation-settings:'SOFT' 100}
+.logo b{font-family:Vazirmatn,sans-serif}
+.show,.grades button,.btn{transition:transform .16s cubic-bezier(.22,1,.36,1),background-color .2s}
 body{font-family:'Inter',Vazirmatn,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 .fa{font-family:Vazirmatn,system-ui,sans-serif}
 :focus-visible{outline:2px solid var(--tq)}

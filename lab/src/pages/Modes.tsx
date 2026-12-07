@@ -33,11 +33,10 @@ export function Modes() {
         return (
           <a key={m.id} class={`mode mode-${m.id}${ready ? '' : ' soon'}`} href={href}>
             <div class="mode-top">
-              <span class="mode-icon"><Icon name={m.icon} size={22} /></span>
-              {!ready && <span class="mode-soon">Soon</span>}
+              <span class="mode-icon"><Icon name={m.icon} size={24} /></span>
+              <FaText as="div" class="mode-fa">{m.fa}</FaText>
             </div>
-            <FaText as="div" class="mode-fa">{m.fa}</FaText>
-            <div class="mode-name">{m.name}</div>
+            <div class="mode-name">{m.name}{!ready && <span class="mode-soon">Soon</span>}</div>
             <div class="mode-line">{m.line}</div>
           </a>
         );
