@@ -9,9 +9,13 @@ import os
 import secrets
 import tempfile
 import time
+import urllib.parse
+import urllib.request
 from pathlib import Path
 
 from fastapi import Depends, FastAPI, File, Form, Header, HTTPException, UploadFile
+from fastapi.responses import FileResponse
+from starlette.background import BackgroundTask
 from fastapi.middleware.cors import CORSMiddleware
 
 MODEL = os.environ.get("BOLBOL_MODEL", "large-v3")
@@ -92,3 +96,31 @@ async def transcribe(audio: UploadFile = File(...), hint: str = Form(default="")
         }
     finally:
         os.unlink(path)
+
+
+MAX_FETCH = 500 * 1024 * 1024
+
+
+@app.get("/fetch", dependencies=[Depends(paired)])
+def fetch(url: str):
+    """Download an audio file for Clip Miner when the browser can't (CORS). Saved nowhere: streamed back and deleted."""
+    if urllib.parse.urlparse(url).scheme not in ("http", "https"):
+        raise HTTPException(400, "Only http and https links")
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Bolbol bridge)"})
+    f = tempfile.NamedTemporaryFile(delete=False)
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r, f:
+            kind = r.headers.get("Content-Type", "audio/mpeg").split(";")[0]
+            size = 0
+            while chunk := r.read(1 << 20):
+                size += len(chunk)
+                if size > MAX_FETCH:
+                    raise HTTPException(413, "File over 500 MB")
+                f.write(chunk)
+    except Exception as e:  # network, 404, timeout, too big
+        os.unlink(f.name)
+        if isinstance(e, HTTPException):
+            raise
+        raise HTTPException(502, f"Couldn't download: {e}") from e
+    path = f.name
+    return FileResponse(path, media_type=kind, background=BackgroundTask(os.unlink, path))
