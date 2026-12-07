@@ -97,7 +97,7 @@ function FamilyRow({ id, m, reached }: { id: FamilyId; m: Measures | null; reach
   );
 }
 
-/** Phone notifications through the free ntfy app (D-30): set up, test, nudge time, turn off. */
+/** Phone notifications through the free ntfy app (D-31): set up, test, nudge time, turn off. */
 function NotifyCard() {
   const n = notifySettings();
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);

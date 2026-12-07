@@ -102,6 +102,76 @@ export async function parse<S extends z.ZodType>(o: ParseOpts<S>): Promise<Parse
   throw new ClaudeError('other', 'Something went wrong. Try again.');
 }
 
+export interface ConverseMessage { role: 'user' | 'assistant'; content: string }
+
+export interface ConverseOpts {
+  tool: ToolSlug;
+  settings: Settings;
+  /** Stable for the whole chat (persona + mode): cached after the Persian pack. */
+  system: string;
+  /** Stable within one chat (today's phrases, scenario, "so far" note); sits below the cache breakpoints. */
+  context?: string;
+  messages: ConverseMessage[];
+  /** Called with each piece of text as it streams in. */
+  onText: (delta: string, soFar: string) => void;
+  signal?: AbortSignal;
+  maxTokens?: number;
+}
+
+export interface ConverseResult { text: string; costUsd: number; model: string; cacheRead: number; stop: string | null }
+
+/**
+ * Streaming multi-turn chat on the `converse` route (Sara Voice). Plain text, no schema, so the
+ * first words arrive fast. Three cache breakpoints: the Persian pack, the persona, and the newest
+ * user turn, so each turn only pays full price for what was said since the last one.
+ */
+export async function converse(o: ConverseOpts): Promise<ConverseResult> {
+  const key = o.settings.keys.anthropic;
+  if (!key) throw new ClaudeError('no-key', 'Add your Anthropic key in Settings to talk to Sara.');
+  if (!isEssential(o.tool)) {
+    const spend = await spendThisCycle(o.settings.monthlyBudgetUsd, o.settings.creditCycleDay);
+    if (spend.level === 'pause') throw new ClaudeError('budget', "You've used 90% of this month's API credit, so extras are paused until the 26th.");
+  }
+  const r = ROUTES.converse;
+  const model = o.settings.models.converse ?? r.model;
+  const last = o.messages.length - 1;
+  const messages = o.messages.map((m, i) =>
+    i === last && m.role === 'user'
+      ? { role: m.role, content: [{ type: 'text' as const, text: m.content, cache_control: { type: 'ephemeral' as const } }] }
+      : { role: m.role, content: m.content },
+  );
+  const system = [
+    { type: 'text' as const, text: PERSIAN_PACK, cache_control: { type: 'ephemeral' as const, ttl: '1h' as const } },
+    { type: 'text' as const, text: o.system, cache_control: { type: 'ephemeral' as const, ttl: '1h' as const } },
+    ...(o.context ? [{ type: 'text' as const, text: o.context }] : []),
+  ];
+  let res;
+  try {
+    const c = await client(key);
+    const stream = c.beta.messages.stream(
+      {
+        model,
+        max_tokens: o.maxTokens ?? r.maxTokens,
+        ...(r.fallbacks && model.startsWith('claude-opus') ? { betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default' as const } : {}),
+        output_config: { effort: r.effort },
+        system,
+        messages,
+      },
+      { signal: o.signal },
+    );
+    stream.on('text', (d, snap) => o.onText(d, snap));
+    res = await stream.finalMessage();
+  } catch (e) {
+    await log(o.tool, model, undefined, false);
+    throw toClaudeError(e);
+  }
+  const cost = costUsd(res.model ?? model, res.usage);
+  await log(o.tool, res.model ?? model, res, true, cost);
+  if (res.stop_reason === 'refusal') throw new ClaudeError('refusal', 'Sara declined to answer that one. Try saying it another way.');
+  const text = res.content.map((b) => (b.type === 'text' ? b.text : '')).join('');
+  return { text, costUsd: cost, model: res.model ?? model, cacheRead: res.usage.cache_read_input_tokens ?? 0, stop: res.stop_reason ?? null };
+}
+
 async function log(tool: ToolSlug, model: string, res: { usage: Parameters<typeof costUsd>[1]; stop_reason?: string | null } | undefined, ok: boolean, cost = 0) {
   await db.apiLog.add({
     id: ulid(), at: Date.now(), tool, provider: 'anthropic', model, ok, costUsd: cost,

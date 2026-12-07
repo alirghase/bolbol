@@ -6,7 +6,7 @@ export type Effort = 'low' | 'medium' | 'high' | 'xhigh' | 'max';
 export const ROUTES: Record<Route, { model: string; effort: Effort; maxTokens: number; fallbacks: boolean }> = {
   correct: { model: 'claude-opus-5-5', effort: 'high', maxTokens: 16_000, fallbacks: true },
   generate: { model: 'claude-opus-5-5', effort: 'medium', maxTokens: 16_000, fallbacks: true },
-  converse: { model: 'claude-opus-5-5', effort: 'low', maxTokens: 1_000, fallbacks: true },
+  converse: { model: 'claude-opus-5-5', effort: 'low', maxTokens: 600, fallbacks: true },
   extract: { model: 'claude-haiku-5-5', effort: 'low', maxTokens: 8_000, fallbacks: false },
   gloss: { model: 'claude-haiku-5-5', effort: 'low', maxTokens: 1_000, fallbacks: false },
 };

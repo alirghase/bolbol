@@ -1,5 +1,5 @@
 /**
- * Phone notifications through ntfy (https://ntfy.sh), decisions.md D-30.
+ * Phone notifications through ntfy (https://ntfy.sh), decisions.md D-31.
  *
  * Bolbol has no server, and an iPhone home-screen app can't schedule a local notification, so the
  * evening nudge is a message *scheduled on ntfy* (`X-Delay`) under a fixed sequence ID. Every time

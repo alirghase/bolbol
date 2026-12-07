@@ -87,7 +87,7 @@ export const FAMILIES: Family[] = [
     ]),
   },
   {
-    id: 'speaking', name: 'Time spent speaking', blurb: 'Minutes recorded in Fluency Mirror and call retellings (later Sara Voice).',
+    id: 'speaking', name: 'Time spent speaking', blurb: 'Minutes in Fluency Mirror, call retellings and Sara Voice chats.',
     steps: steps('speaking', [
       [10, '10 minutes of speaking', 'Ten recorded minutes of your own Persian.'],
       [60, '1 hour of speaking', 'A full hour of talking, recorded and checked.'],
