@@ -53,3 +53,12 @@ export function p1000Progress(): Record<string, [number, number, number]> {
     return {};
   }
 }
+
+let glossCache: Promise<Record<string, string>> | undefined;
+
+/** Persian 1000's glossary: fa.key of a word or phrase → English (keys built with fa.key, CLAUDE.md rule 2). */
+export function loadGlossary(): Promise<Record<string, string>> {
+  glossCache ??= getJson('glossary.json').then((j) => z.record(z.string(), z.string()).parse(j));
+  glossCache.catch(() => (glossCache = undefined));
+  return glossCache;
+}
