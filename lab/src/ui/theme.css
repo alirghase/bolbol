@@ -331,3 +331,18 @@ th, td { padding: 8px 6px; border-block-end: 1px solid var(--hairline); text-ali
 }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
+
+/* Listening (Clip Miner, Graded Listening): a transcript you can tap word by word. */
+.listen-fa { font-size: 1.375rem; line-height: 2; margin: 0; }
+.word { border: 0; background: none; padding: 0 1px; border-radius: 6px; cursor: pointer; font: inherit; color: inherit; }
+.word:hover { background: var(--surface-2); }
+.word[aria-pressed='true'] { background: var(--accent-soft); color: var(--accent); }
+.word:focus-visible { outline: 2px solid var(--accent); }
+.turn { display: grid; gap: 2px; padding-block: 8px; border-block-end: 1px solid var(--hairline); }
+.turn:last-child { border-block-end: 0; }
+.turn .who { font-size: 0.8125rem; font-weight: 600; color: var(--accent); }
+.turn.b .who { color: var(--lapis-tone); }
+.choice { text-align: start; justify-content: flex-start; }
+.choice:disabled { opacity: 1; color: var(--ink-3); }
+.choice.right:disabled { background: var(--success-soft); color: var(--success); box-shadow: inset 0 0 0 1px var(--success); }
+.choice.wrong:disabled { background: var(--danger-soft); color: var(--danger); }
