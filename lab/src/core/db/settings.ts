@@ -23,6 +23,10 @@ export interface Settings {
   weeklyFocus: ErrorType[];
   showFinglish: boolean;
   monthlyBudgetUsd: number;
+  /** Sara Voice's own monthly cap, inside the credit (US$). Sara stops at it; raise it here. */
+  saraCapUsd: number;
+  /** Send a spoken turn to Sara as soon as it's transcribed; off = check the text first. */
+  saraAutoSend: boolean;
   creditCycleDay: number;
   timezone: 'Europe/London';
 }
@@ -39,6 +43,8 @@ export const DEFAULT_SETTINGS: Settings = {
   weeklyFocus: [],
   showFinglish: false,
   monthlyBudgetUsd: 100,
+  saraCapUsd: 20,
+  saraAutoSend: true,
   creditCycleDay: 26,
   timezone: 'Europe/London',
 };
