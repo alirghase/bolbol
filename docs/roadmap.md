@@ -67,6 +67,8 @@ Exit: the learner records a real friend session on 12–14 Dec and gets a useful
 |---|---|
 | P1-14 | Register rules engine v1 (≈ 40 rules, 100-pair corpus) in `core/fa/register.ts` |
 | P1-15 | Daftar + `evals/daftar` |
+
+- [~] P1-15 (7 Dec) Daftar built: local mechanical fixes (not counted), Claude correction with word diff, unexplained-change check, "again" flags, dispute button, spoken/formal rewrites, rewrite from memory with `write.recallScore`, cards and errors with `source.tool = 'daftar'`, credit for corrections used right, habit 7. **Not yet:** `evals/daftar` (needs your OK to spend credit), phrases-of-the-day chips (with Use-It), voice entry, formal-piece mode.
 | P1-16 | Use-It Tracker: selection, `useIt.detect` (wired into Debrief and Daftar), Today card |
 | P1-17 | Minimal error list in Progress (last 50 errors, filters, counts) |
 | P1-18 | Monthly self-test recording flow (record only; metrics fill in once Mirror exists) |

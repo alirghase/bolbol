@@ -1,11 +1,11 @@
 import { db, londonDate, recordMetric, setHabit, ulid, type ErrorRow, type SessionRow, type Settings, type TranscriptRow } from '../../core/db';
-import { key, tokenise, wordCount } from '../../core/fa';
+import { tokenise, wordCount } from '../../core/fa';
 import { parse } from '../../core/claude/client';
 import { clampSeverity, type CardDraft } from '../../core/claude/schemas';
 import { redact } from '../../core/privacy/redact';
 import { availableTranscribers, TranscribeError, type Transcript } from '../../core/speech';
-import { cardFromDraft, dedupeDrafts, existingKeys } from '../../core/srs/cards';
-import { loadP1000, p1000Progress } from '../../core/srs/p1000';
+import { cardForError, cardFromDraft, dedupeDrafts, existingKeys } from '../../core/srs/cards';
+import { knownPhrases } from '../../core/srs/known';
 import { AnalysisOut, CleanupOut } from './schema';
 import { ANALYSE_SYSTEM, CLEANUP_SYSTEM } from './prompts';
 
@@ -229,16 +229,6 @@ export async function setTurns(s: SessionRow, turns: Turn[]): Promise<SessionRow
 
 // ---------- step 3: analyse ----------
 
-/** Up to 300 known phrases most relevant to this conversation, by shared words (keeps tokens down). */
-export async function knownPhrases(text: string, limit = 300): Promise<string[]> {
-  const words = new Set(tokenise(text).flatMap((t) => t.keys));
-  const progress = p1000Progress();
-  const p1000 = (await loadP1000().catch(() => [])).filter((p) => (progress[p.id]?.[0] ?? 0) >= 1).map((p) => p.fa);
-  const lab = (await db.cards.toArray()).map((c) => c.fa);
-  const scored = [...new Set([...lab, ...p1000])].map((fa) => ({ fa, n: tokenise(fa).filter((t) => t.keys.some((k) => words.has(k))).length }));
-  return scored.filter((x) => x.n > 0).sort((a, b) => b.n - a.n).slice(0, limit).map((x) => x.fa);
-}
-
 export async function analyseStep(s: SessionRow, settings: Settings): Promise<SessionRow> {
   const st = await getState(s);
   if (!st.turns?.length) return put(s, { ...st, error: 'There is nothing to analyse yet.' });
@@ -305,13 +295,12 @@ export async function saveStep(s: SessionRow, accepted: CardDraft[]): Promise<Se
   const now = Date.now();
   const source = { tool: 'debrief' as const, sessionId: s.id };
   const cards = accepted.map((d) => cardFromDraft(d, source, now));
-  const byWrong = new Map(cards.filter((c) => c.wrong).map((c) => [key(c.wrong!), c.id]));
   const kind = st.kind ?? 'audio';
   const spoken = kind === 'audio' || !!s.transcriptId;
   const errors: ErrorRow[] = st.result.errors.map((e) => ({
     id: ulid(now), at: now, source: { ...source, at: e.at }, channel: spoken ? 'speech' : 'writing', type: e.type, wrong: e.wrong, right: e.right,
     context: e.context, explanation: e.explanation, severity: clampSeverity(e.severity), selfCorrected: e.selfCorrected,
-    friendCorrected: e.partnerCorrected, cardId: byWrong.get(key(e.wrong)), correctUsesSince: 0,
+    friendCorrected: e.partnerCorrected, cardId: cardForError(cards, e.wrong), correctUsesSince: 0,
   }));
   await db.transaction('rw', [db.cards, db.errors, db.sessions, db.metrics, db.habits], async () => {
     await db.cards.bulkPut(cards);
