@@ -43,45 +43,49 @@ export function Today() {
     <>
       <Modes />
 
-      <h3 class="section-title">Today</h3>
-      <section class="card stack" style={{ gap: 16 }}>
-        <div class="today-head">
-          <Ring value={count} max={8} />
-          <div class="grow">
-            <div class="headline">{count === 8 ? 'All 8 done. Lovely.' : count ? `${count} of 8 habits today` : 'Nothing yet today'}</div>
-            <div class="small muted">
-              {s.days ? <span class="streak"><Icon name="flame" size={16} />{s.days}-day streak</span> : 'Start a streak today'}
-              {s.missedYesterday && s.days > (count ? 1 : 0) ? '. You missed yesterday: never miss twice.' : ''}
-            </div>
-            <div class="week" aria-label="Last 7 days">
-              {week.map((d) => <span key={d} class={daySet.has(d) ? 'on' : d === date ? 'today' : ''} title={d} />)}
+      <div class="today-grid">
+        <div class="col">
+        <h3 class="section-title">Today</h3>
+        <section class="card stack" style={{ gap: 16 }}>
+          <div class="today-head">
+            <Ring value={count} max={8} />
+            <div class="grow">
+              <div class="headline">{count === 8 ? 'All 8 done. Lovely.' : count ? `${count} of 8 habits today` : 'Nothing yet today'}</div>
+              <div class="small muted">
+                {s.days ? <span class="streak"><Icon name="flame" size={16} />{s.days}-day streak</span> : 'Start a streak today'}
+                {s.missedYesterday && s.days > (count ? 1 : 0) ? '. You missed yesterday: never miss twice.' : ''}
+              </div>
+              <div class="week" aria-label="Last 7 days">
+                {week.map((d) => <span key={d} class={daySet.has(d) ? 'on' : d === date ? 'today' : ''} title={d} />)}
+              </div>
             </div>
           </div>
+          {next && <UpNext h={next} onDone={() => toggle(next.n)} />}
+        </section>
+
+        <UseItCard onChange={load} />
         </div>
-        {next && <UpNext h={next} onDone={() => toggle(next.n)} />}
-      </section>
-
-      <UseItCard onChange={load} />
-
-      <h3 class="section-title">Daily habits · the minimum counts</h3>
-      <section class="card list">
-        {HABITS.map((h) => {
-          const t = startOf(h);
-          return (
-            <div class={`habit${done[h.n] ? ' done' : ''}`} key={h.n}>
-              <button class="tick" aria-label={`${h.name}: ${done[h.n] ? 'done' : 'not done'}`} aria-pressed={!!done[h.n]} onClick={() => toggle(h.n)}>
-                {done[h.n] && <Icon name="check" size={16} />}
-              </button>
-              <div class="grow" onClick={() => toggle(h.n)}>
-                <div class="name">{h.name}</div>
-                <div class="small muted">{h.min}</div>
+        <div class="col">
+        <h3 class="section-title">Daily habits <span class="faint">the minimum counts</span></h3>
+        <section class="card list">
+          {HABITS.map((h) => {
+            const t = startOf(h);
+            return (
+              <div class={`habit${done[h.n] ? ' done' : ''}`} key={h.n}>
+                <button class="tick" aria-label={`${h.name}: ${done[h.n] ? 'done' : 'not done'}`} aria-pressed={!!done[h.n]} onClick={() => toggle(h.n)}>
+                  {done[h.n] && <Icon name="check" size={16} />}
+                </button>
+                <div class="grow" onClick={() => toggle(h.n)}>
+                  <div class="name">{h.name}</div>
+                  <div class="small muted">{h.min}</div>
+                </div>
+                {t && <a class="open" href={t.href ?? `#/tool/${t.slug}`} aria-label={`Open ${t.name}`}><Icon name={t.slug} size={20} /></a>}
               </div>
-              {t && <a class="open" href={t.href ?? `#/tool/${t.slug}`} aria-label={`Open ${t.name}`}><Icon name={t.slug} size={20} /></a>}
-            </div>
-          );
-        })}
-      </section>
-
+            );
+          })}
+        </section>
+        </div>
+      </div>
     </>
   );
 }

@@ -3,6 +3,9 @@ import { registerSW } from 'virtual:pwa-register';
 import './ui/theme.css';
 import { App } from './app';
 import { initSettings } from './ui/state';
+import { applyAppearance } from './ui/appearance';
+
+applyAppearance();
 
 initSettings().finally(() => render(<App />, document.getElementById('app')!));
 

@@ -7,6 +7,7 @@ import { SettingsPage } from './pages/Settings';
 import { Progress } from './pages/Progress';
 import { FaText } from './ui/FaText';
 import { Icon } from './ui/Icon';
+import { Bird } from './ui/Bird';
 
 function resolve(path: string): { tab: Tab; title: string; fa?: string; body: preact.JSX.Element } {
   const [, a = 'today', b = '', c = ''] = path.split('/');
@@ -42,6 +43,7 @@ export function App() {
           </div>
         )}
         <div class="title-row">
+          {tab === 'today' && title === 'Bolbol' && !back && <Bird />}
           <h1>
             {title} {fa && <FaText>{fa}</FaText>}
           </h1>
@@ -49,7 +51,7 @@ export function App() {
         </div>
         {tab === 'today' && title === 'Bolbol' && <p>{greeting()}</p>}
       </header>
-      <main key={route.value}>{body}</main>
+      <main key={route.value} class={tab === 'today' && !back ? 'wide' : undefined}>{body}</main>
       <nav class="tabs" aria-label="Main">
         <div class="inner">
           {TABS.map((t) => (
