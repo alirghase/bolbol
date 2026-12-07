@@ -13,6 +13,8 @@ const BUILT: Record<string, () => Promise<ToolComponent>> = {
   'transcribe-test': () => import('../tools/transcribe-test').then((m) => m.TranscribeTest),
   debrief: () => import('../tools/debrief').then((m) => m.Debrief),
   'verb-ladder': () => import('../tools/verb-ladder').then((m) => m.VerbLadder),
+  daftar: () => import('../tools/daftar').then((m) => m.Daftar),
+  'use-it': () => import('../tools/use-it').then((m) => m.UseIt),
 };
 
 function Lazy({ slug, sub }: { slug: string; sub?: string }) {

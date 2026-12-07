@@ -21,8 +21,19 @@ function words(s: string): { k: string; t: string }[] {
  * with the alignment so the UI can show what was missed.
  */
 export function wer(reference: string, hypothesis: string): WerResult {
-  const r = words(reference);
-  const h = words(hypothesis);
+  return align(words(reference), words(hypothesis));
+}
+
+/**
+ * A word diff for display: one item per written word, keeping its spelling (half-spaces
+ * included), compared on fa.key. Used for corrections, where the learner must see the ZWNJ.
+ */
+export function wordDiff(before: string, after: string): AlignOp[] {
+  const w = (s: string) => tokenise(s).map((t) => ({ k: t.key, t: t.text }));
+  return align(w(before), w(after)).align;
+}
+
+function align(r: { k: string; t: string }[], h: { k: string; t: string }[]): WerResult {
   const n = r.length;
   const m = h.length;
   // dp[i][j] = edits to turn r[0..i) into h[0..j)

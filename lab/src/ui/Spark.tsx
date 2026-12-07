@@ -26,7 +26,7 @@ export function MetricTile({ label, value, unit, before, lowerIsBetter = true, s
           <div class="empty">{empty ?? 'No data yet'}</div>
         </>
       ) : (
-        <div class="num">{value.toFixed(value < 10 ? 1 : 0)}{unit && <span class="unit">{unit}</span>}</div>
+        <div class="num">{Number.isInteger(value) ? value : value.toFixed(value < 10 ? 1 : 0)}{unit && <span class="unit">{unit}</span>}</div>
       )}
       {before !== undefined && value !== undefined && (
         <div class="small" style={{ color: better ? 'var(--success)' : worse ? 'var(--danger)' : 'var(--ink-3)' }}>

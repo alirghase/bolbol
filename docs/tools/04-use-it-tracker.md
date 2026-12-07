@@ -61,6 +61,15 @@ z.object({ items: z.array(z.object({ i: z.number(), used: z.boolean(), correct: 
 
 `use.activePhrases` (cumulative) and `use.dailyHits` (0–3). Plan target for Phase 1: a 300-phrase active core by end of Month 2.
 
+## Deviations (7 Dec 2026)
+
+- No lemmatiser yet: detection compares content words with clitics allowed (کتابمو ↔ کتاب) and maps every verb form to its verb with the Verb Ladder engine, so «دلم می‌خواد برم» matches «دلم می‌خواست بریم». 39 of 40 fixtures are decided outside the borderline band, all correctly.
+- Candidates: Bolbol phrase/fix cards plus Persian 1000 phrases you've passed at least twice in its review (read from this browser). On a device with no Persian 1000 progress, the core set's most useful phrases. A picked Persian 1000 phrase gets a card row `p1000-<id>` so its uses can be counted (P1-05 will use the same ids).
+- Score: usefulness (core rank), personal (from Debrief/Daftar/Sara) and recency; the weekday theme fit isn't used yet. Diversity also avoids two phrases sharing a content word.
+- Unused phrases don't roll over yet; each day picks afresh.
+- Sara and Mirror don't exist yet; they will call `detectAndRecord` when they're built.
+- "Same three on every device" holds per device: there's no sync.
+
 ## Acceptance criteria
 
 1. Today's 3 are stable for the day (same three on every device open) and respect the diversity rules.

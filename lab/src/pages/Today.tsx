@@ -2,8 +2,8 @@ import { useEffect, useState } from 'preact/hooks';
 import { db, habitDay, londonDate, setHabit, type HabitNo } from '../core/db';
 import { lastDates, streak } from '../core/metrics/streak';
 import { HABITS, toolBySlug, type Habit, type ToolInfo } from '../tools/registry';
-import { FaText } from '../ui/FaText';
 import { Icon } from '../ui/Icon';
+import { UseItCard } from '../ui/UseItCard';
 
 /** The habit order that fits the time of day (fluency plan: reviews in the morning, journal at night). */
 function order(hour: number): HabitNo[] {
@@ -56,6 +56,8 @@ export function Today() {
         </div>
       </section>
 
+      <UseItCard onChange={load} />
+
       <h3 class="section-title">Daily habits · the minimum counts</h3>
       <section class="card list">
         {HABITS.map((h) => {
@@ -75,14 +77,6 @@ export function Today() {
         })}
       </section>
 
-      <h3 class="section-title">Phrase of the day</h3>
-      <section class="card stack" style={{ gap: 6 }}>
-        <FaText as="div" class="big-fa">دلم برات تنگ شده</FaText>
-        <div class="muted">I miss you</div>
-        <p class="small faint" style={{ margin: '6px 0 0' }}>
-          Use it for real today: with your friend, in a text, or in your journal. The Use-It Tracker will pick 3 a day from your reviews.
-        </p>
-      </section>
     </>
   );
 }

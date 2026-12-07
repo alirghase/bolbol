@@ -413,7 +413,7 @@ function Results({ s, st, all, show, play, onSaved }: {
       <section class="card stack">
         <h2>New cards</h2>
         {st.stage === 'done' ? <p class="small" style={{ margin: 0 }}>Done. Your accepted cards are saved for review, the errors are in your log, and today's Converse habit is ticked.</p> : (
-          <CardReview drafts={r.cards} saving={saving} onSave={async (acc) => { setSaving(true); onSaved(await saveStep(s, acc)); setSaving(false); }} />
+          <CardReview drafts={r.cards} saving={saving} onSave={async (acc) => { setSaving(true); onSaved(await saveStep(s, acc, settings.value)); setSaving(false); }} />
         )}
         <p class="small muted" style={{ margin: 0 }}>This debrief cost about ${st.costUsd.toFixed(2)} of your API credit.</p>
       </section>
