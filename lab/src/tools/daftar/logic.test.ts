@@ -105,3 +105,17 @@ describe('Daftar', () => {
     expect((await db.errors.get(id))?.correctUsesSince).toBe(1);
   });
 });
+
+describe('Use-It from Daftar (Use-It criterion 4)', () => {
+  it('ticks a phrase of the day used in the entry', async () => {
+    const now = Date.now();
+    await db.cards.put({ id: 'p', fa: 'خوش گذشت', en: 'It was fun', kind: 'phrase', words: [], source: { tool: 'debrief' }, tags: [], fsrs: { due: now, stability: 0, difficulty: 0, state: 0, reps: 0, lapses: 0 }, ladder: 'recognised', useCount: 0, suspended: false, createdAt: now, updatedAt: now });
+    await db.usage.put({ date: londonDate(), cardIds: ['p'], uses: [] });
+    let s = await createEntry('دیشب رفتیم بیرون. خیلی خوش گذشت.', 'spoken');
+    s = await checkEntry(s, settings);
+    await saveEntry(s, [], settings);
+    const day = await db.usage.get(londonDate());
+    expect(day?.uses[0]).toMatchObject({ cardId: 'p', where: 'journal', auto: true });
+    expect((await db.cards.get('p'))?.useCount).toBe(1);
+  });
+});

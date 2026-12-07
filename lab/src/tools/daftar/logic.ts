@@ -1,10 +1,11 @@
-import { db, londonDate, recordMetric, setHabit, ulid, type ErrorRow, type SessionRow, type Settings } from '../../core/db';
+import { db, DEFAULT_SETTINGS, londonDate, recordMetric, setHabit, ulid, type ErrorRow, type SessionRow, type Settings } from '../../core/db';
 import { key, mostlyLatin, normalise, repair, wordCount, type Repair } from '../../core/fa';
 import { parse } from '../../core/claude/client';
 import { clampSeverity, type CardDraft, type ErrorItem } from '../../core/claude/schemas';
 import { wer } from '../../core/metrics/wer';
 import { cardForError, cardFromDraft, dedupeDrafts, existingKeys } from '../../core/srs/cards';
 import { knownPhrases } from '../../core/srs/known';
+import { detectAndRecord } from '../../core/srs/useit';
 import { DaftarOut } from './schema';
 import { DAFTAR_SYSTEM } from './prompts';
 
@@ -139,7 +140,7 @@ export function counts(st: DaftarState): { words: number; errors: number; errors
 }
 
 /** Step 4: errors, cards, metrics, habit 7, and credit for corrections used right. */
-export async function saveEntry(s: SessionRow, accepted: CardDraft[]): Promise<SessionRow> {
+export async function saveEntry(s: SessionRow, accepted: CardDraft[], settings?: Settings): Promise<SessionRow> {
   const st = state(s);
   if (!st.result) return s;
   const now = Date.now();
@@ -169,6 +170,8 @@ export async function saveEntry(s: SessionRow, accepted: CardDraft[]): Promise<S
     await setHabit(7, true, londonDate(now));
     await db.sessions.put({ ...s, status: 'done', metrics: c, analysis: { ...st, stage: 'done' }, updatedAt: now });
   });
+  // Use-It: phrases used in the original entry count, even with a small slip (spec, Logic 6).
+  await detectAndRecord(st.original.split(/[.!؟?\n]+/).filter((x) => x.trim()), { where: 'journal', sessionId: s.id, tool: 'daftar', settings: settings ?? DEFAULT_SETTINGS }).catch(() => []);
   return (await db.sessions.get(s.id))!;
 }
 

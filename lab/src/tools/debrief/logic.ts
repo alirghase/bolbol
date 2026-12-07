@@ -1,4 +1,4 @@
-import { db, londonDate, recordMetric, setHabit, ulid, type ErrorRow, type SessionRow, type Settings, type TranscriptRow } from '../../core/db';
+import { db, DEFAULT_SETTINGS, londonDate, recordMetric, setHabit, ulid, type ErrorRow, type SessionRow, type Settings, type TranscriptRow } from '../../core/db';
 import { tokenise, wordCount } from '../../core/fa';
 import { parse } from '../../core/claude/client';
 import { clampSeverity, type CardDraft } from '../../core/claude/schemas';
@@ -6,6 +6,7 @@ import { redact } from '../../core/privacy/redact';
 import { availableTranscribers, TranscribeError, type Transcript } from '../../core/speech';
 import { cardForError, cardFromDraft, dedupeDrafts, existingKeys } from '../../core/srs/cards';
 import { knownPhrases } from '../../core/srs/known';
+import { detectAndRecord } from '../../core/srs/useit';
 import { AnalysisOut, CleanupOut } from './schema';
 import { ANALYSE_SYSTEM, CLEANUP_SYSTEM } from './prompts';
 
@@ -289,7 +290,7 @@ export function computeMetrics(turns: Turn[], result: Pick<AnalysisOut, 'errors'
 
 // ---------- step 4: save ----------
 
-export async function saveStep(s: SessionRow, accepted: CardDraft[]): Promise<SessionRow> {
+export async function saveStep(s: SessionRow, accepted: CardDraft[], settings?: Settings): Promise<SessionRow> {
   const st = await getState(s);
   if (!st.result || !st.metrics) return s;
   const now = Date.now();
@@ -320,6 +321,10 @@ export async function saveStep(s: SessionRow, accepted: CardDraft[]): Promise<Se
     await setHabit(5, true, londonDate(now));
     await db.sessions.put({ ...s, status: 'done', wordCount: m.learnerWords, metrics: { ...m, wpm: m.wpm ?? -1 }, analysis: { ...st, stage: 'done' }, updatedAt: now });
   });
+  // Use-It: today's phrases said or written for real (after the save, so a failure never loses it).
+  const where = kind === 'chat' ? 'text' : kind === 'retell' ? 'monologue' : 'friend';
+  const lines = (st.turns ?? []).filter((t) => t.speaker === 'learner').map((t) => t.clean);
+  await detectAndRecord(lines, { where, sessionId: s.id, tool: 'debrief', settings: settings ?? DEFAULT_SETTINGS }).catch(() => []);
   return (await db.sessions.get(s.id))!;
 }
 

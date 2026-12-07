@@ -71,7 +71,7 @@ export const TOOLS: ToolInfo[] = [
     blurb: 'Spoken ↔ written Persian, every change explained.', metric: 'Register errors', spec: '17-register-switcher.md' },
 
   // Today / progress
-  { slug: 'use-it', name: 'Use-It Tracker', icon: '🎯', tab: 'speak', habit: 3, status: 'next', phase: 'Phase 1',
+  { slug: 'use-it', name: 'Use-It Tracker', icon: '🎯', tab: 'speak', habit: 3, status: 'ready', phase: 'Phase 1',
     blurb: '3 phrases of the day, ticked off when you really use them.', metric: 'Active phrases', spec: '04-use-it-tracker.md' },
   { slug: 'dashboard', name: 'Error Dashboard', icon: '📊', tab: 'progress', status: 'planned', phase: 'Phase 4',
     blurb: 'Errors by type over time and the Sunday review.', metric: 'Errors per 100 words', spec: '13-error-dashboard.md' },

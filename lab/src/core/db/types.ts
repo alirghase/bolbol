@@ -104,6 +104,8 @@ export interface MetricRow {
 export interface UsageDayRow {
   date: string;
   cardIds: string[];
+  /** Phrases swapped out today, so Swap doesn't bring them back. */
+  swapped?: string[];
   uses: { cardId: string; where: 'friend' | 'text' | 'journal' | 'sara' | 'monologue' | 'other';
     at: number; evidence?: string; sessionId?: string; auto: boolean; correct?: boolean }[];
 }

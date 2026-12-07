@@ -123,7 +123,7 @@ function EntryView({ id }: { id: string }) {
           {running && <p class="small muted" style={{ margin: 0 }}>Usually 10 to 15 seconds.</p>}
         </section>
       )}
-      {st.stage !== 'written' && st.result && <Results s={s} st={st} setS={setS} saving={saving} onSave={async (cards) => { setSaving(true); setS(await saveEntry(s, cards)); setSaving(false); scrollTo(0, 0); }} />}
+      {st.stage !== 'written' && st.result && <Results s={s} st={st} setS={setS} saving={saving} onSave={async (cards) => { setSaving(true); setS(await saveEntry(s, cards, settings.value)); setSaving(false); scrollTo(0, 0); }} />}
     </>
   );
 }

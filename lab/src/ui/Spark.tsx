@@ -20,7 +20,7 @@ export function MetricTile({ label, value, unit, before, lowerIsBetter = true, s
   return (
     <div class="card" style={{ padding: 12 }}>
       <div class="small muted">{label}</div>
-      <div style={{ fontSize: '1.6rem', fontWeight: 800 }}>{value === undefined ? '–' : value.toFixed(value < 10 ? 1 : 0)}<span class="small muted"> {unit}</span></div>
+      <div style={{ fontSize: '1.6rem', fontWeight: 800 }}>{value === undefined ? '–' : Number.isInteger(value) ? value : value.toFixed(value < 10 ? 1 : 0)}<span class="small muted"> {unit}</span></div>
       {before !== undefined && (
         <div class="small" style={{ color: better ? 'var(--pistachio-ink)' : worse ? 'var(--pomegranate)' : 'var(--muted)' }}>
           {better ? '▼' : worse ? '▲' : '='} vs {before.toFixed(1)} before
