@@ -121,6 +121,15 @@ export interface ContentRow {
   audio?: AudioRef | { cacheKey: string };
   coverage?: { at: number; knownShare: number; unknownKeys: string[] };
   status: 'new' | 'started' | 'done'; rating?: 1 | 2 | 3 | 4 | 5;
+  /** Graded Reader stories: aligned paragraphs in both registers, questions and target words. */
+  paragraphs?: { spoken: string; formal: string; en?: string }[];
+  questions?: { q: string; a: string }[];
+  targets?: string[];
+  /** Names of people and places, which count as known. */
+  names?: string[];
+  theme?: string;
+  origin?: 'library' | 'generated';
+  createdAt?: number;
   /** Narrow listening: clips from the same host or topic (Clip Miner). */
   series?: string;
   /** When the first pass was finished; the next-day re-listen is due from the next day. */
@@ -139,3 +148,8 @@ export interface TtsCacheRow { key: string; blob: Blob; voice: string; chars: nu
 
 /** One day of habit ticks (habits 1–8). Kept separate from metrics for fast reads on Today. */
 export interface HabitDayRow { date: string; done: Partial<Record<1 | 2 | 3 | 4 | 5 | 6 | 7 | 8, number>> }
+
+/** A word's gloss, cached per written form (fa.key) so a second lookup is instant and offline. */
+export interface GlossRow {
+  key: string; form: string; gloss: string; vowelled: string; tr: string; lemma: string; note?: string; at: number;
+}
