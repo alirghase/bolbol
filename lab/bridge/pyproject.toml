@@ -1,0 +1,6 @@
+[project]
+name = "bolbol-bridge"
+version = "0.1.0"
+description = "Optional local transcription for Bolbol: faster-whisper on your own computer"
+requires-python = ">=3.11"
+dependencies = ["fastapi>=0.115", "uvicorn>=0.32", "python-multipart>=0.0.12", "faster-whisper>=1.1"]

@@ -113,10 +113,15 @@ export function SettingsPage() {
             <option value="bridge">Local bridge on my computer</option>
           </select>
         </Field>
-        {s.transcriber === 'bridge' && (
-          <Field label="Bridge address">
-            <input type="text" value={s.bridgeUrl} onChange={(e) => updateSettings({ bridgeUrl: e.currentTarget.value.trim() })} />
-          </Field>
+        {(
+          <>
+            <Field label="Bridge address" hint="Run lab/bridge on your computer; see its README.">
+              <input type="text" value={s.bridgeUrl} onChange={(e) => updateSettings({ bridgeUrl: e.currentTarget.value.trim() })} />
+            </Field>
+            <Field label="Bridge pairing code" hint="Printed by the bridge when it starts.">
+              <input type="password" autocomplete="off" value={s.bridgeToken ?? ''} onChange={(e) => updateSettings({ bridgeToken: e.currentTarget.value.trim() || undefined })} />
+            </Field>
+          </>
         )}
       </section>
 

@@ -6,6 +6,8 @@ export interface Settings {
   keys: { anthropic?: string; openai?: string; azureSpeech?: { key: string; region: string } };
   transcriber: 'bridge' | 'openai' | 'azure';
   bridgeUrl: string;
+  /** Pairing code the bridge prints when it starts; required so other sites can't use it. */
+  bridgeToken?: string;
   models: Partial<Record<Route, string>>;
   ttsVoice: 'fa-IR-DilaraNeural' | 'fa-IR-FaridNeural' | 'browser';
   redactNames: string[];

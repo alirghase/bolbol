@@ -39,7 +39,8 @@ If time runs short, the first four tools (Debrief, Verb Ladder, Daftar, Use-It) 
 - [x] P1-02 Portal shell: theme, `<FaText>`, self-hosted Nunito + Vazirmatn, 5-tab nav, every tool listed with its status, Settings (keys, transcriber, budget, names to hide, backup). Voices come with P1-07.
 - [x] P1-03 Dexie schema v1 (all tables), repositories, export/import JSON.
 - [~] P1-04 `core/fa`: normalise, key, repair, tokenise, variant map, taxonomy, golden fixtures. Lemmatiser v1 comes with Use-It.
-- [ ] P1-05 … P1-11
+- [x] P1-06 Transcription test: `Transcriber` interface with OpenAI (`gpt-transcribe`), Azure fast transcription (`fa-IR`, API 2025-10-15) and the local bridge (`lab/bridge/`, faster-whisper); WER on `fa.key` tokens with word alignment; results saved per clip and summarised for D-05. **Waiting on real clips** to set the default.
+- [ ] P1-05, P1-07 … P1-11
 
 Exit: the learner records a real friend session on 12–14 Dec and gets a useful Debrief with cards in the deck the next morning.
 
