@@ -17,6 +17,7 @@ const BUILT: Record<string, () => Promise<ToolComponent>> = {
   'use-it': () => import('../tools/use-it').then((m) => m.UseIt),
   mine: () => import('../tools/mine').then((m) => m.Mine),
   mirror: () => import('../tools/mirror').then((m) => m.Mirror),
+  register: () => import('../tools/register').then((m) => m.RegisterSwitcher),
 };
 
 function Lazy({ slug, sub }: { slug: string; sub?: string }) {

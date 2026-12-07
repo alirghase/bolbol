@@ -69,8 +69,8 @@ export const TOOLS: ToolInfo[] = [
     blurb: 'Tap any word for its meaning, vowels and ezafe.', metric: 'Lookups per 100 words', spec: '14-popup-reader.md' },
   { slug: 'news', name: 'News Simplifier', icon: '📰', tab: 'listen', habit: 8, status: 'planned', phase: 'Phase 5',
     blurb: 'Daily news rewritten at A2 and B1, linking to the original.', metric: 'Known-word share of news', spec: '18-news-simplifier.md' },
-  { slug: 'register', name: 'Register Switcher', icon: '🔁', tab: 'listen', habit: 7, status: 'planned', phase: 'Phase 5',
-    blurb: 'Spoken ↔ written Persian, every change explained.', metric: 'Register errors', spec: '17-register-switcher.md' },
+  { slug: 'register', name: 'Register Switcher', fa: 'محاوره و نوشتار', icon: '🔁', tab: 'listen', habit: 7, status: 'ready', phase: 'Phase 5',
+    blurb: 'Spoken Tehrani ⇄ written Persian, every change explained, and a flip-it-yourself drill.', metric: 'Flips right', spec: '17-register-switcher.md' },
 
   // Today / progress
   { slug: 'use-it', name: 'Use-It Tracker', icon: '🎯', tab: 'speak', habit: 3, status: 'ready', phase: 'Phase 1',

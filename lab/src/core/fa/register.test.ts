@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { convert, registerScore, spokenOf, RULES, type RuleId } from './register';
 import { tokenise } from './tokenise';
+import { REGISTER_PAIRS } from './register-corpus';
 
 // Persian 1000's glossary, the same known-word list the app uses.
 const gl = JSON.parse(readFileSync('../glossary.json', 'utf8')) as Record<string, string>;
@@ -93,8 +94,8 @@ describe('output', () => {
   });
 });
 
-describe('100-pair corpus (synthetic, waiting for a native check)', () => {
-  const rows = readFileSync('src/core/fa/__fixtures__/register.corpus.tsv', 'utf8').trim().split('\n').map((l) => l.split('\t') as [string, string, string]);
+describe('sentence-pair corpus (synthetic, waiting for a native check)', () => {
+  const rows = REGISTER_PAIRS.map((p) => [p.spoken, p.formal] as const);
   it('rules engine exact match ≥ 70% each way', () => {
     const toFormal = rows.filter(([s, f]) => same(convert(s, 'toFormal', lex).text, f)).length / rows.length;
     const toSpoken = rows.filter(([s, f]) => same(convert(f, 'toSpoken', lex).text, s)).length / rows.length;
