@@ -8,7 +8,7 @@ This is the visual brief for every screen of Bolbol (the portal in `lab/`) and t
 
 1. **Persian is the hero.** The most beautiful thing on any screen should be Persian text, set large in Vazirmatn with room to breathe. English is the quiet supporting voice.
 2. **One thing per screen.** Each screen has one primary action, styled as the only filled button. Everything else is secondary (tonal) or a plain row.
-3. **Quiet surfaces, one accent.** Warm paper background, white cards, ink text and a single turquoise accent (*firuze*, the colour of Isfahan's tiles). Saffron, pistachio and pomegranate are status colours only, never decoration.
+3. **Quiet surfaces, one accent.** Warm paper background, white cards, ink text and a single turquoise accent (*firuze*, the colour of Isfahan's tiles). Saffron, pistachio and pomegranate are status colours, never decoration; the one exception is the four mode tints (§6).
 4. **Fewer boxes.** Group with space and type, not borders. Lists are rows inside one card, not a stack of cards. No borders thicker than 1px.
 5. **Honest emptiness.** An empty metric says what will fill it ("Do one ladder to see your speed"), never "– s".
 6. **No emoji in chrome.** Icons are the line icons in `src/ui/Icon.tsx` (24px grid, 1.75 stroke, round caps). Emoji may appear inside learner content, never as UI.
@@ -71,6 +71,7 @@ Contrast: body text ≥ 7:1, secondary ≥ 4.5:1 on both `--bg` and `--surface`.
 | Component | Class | Spec |
 |---|---|---|
 | Card | `.card` | `--surface`, radius 20, padding 20, `--shadow-1`. Heading: Title style. |
+| Mode tile | `.mode.mode-<id>` | The four modes on Today (Phrases, Sentence mining, Verbs, Speaking), a 2×2 grid. Each mode owns one tint: firuze, saffron, lapis (`--lapis-tone`), pomegranate. Tile = soft tint fill, 40px icon well in the full tint, the Persian name in the tint at 22px, English name, one-line purpose. A mode with nothing built says *Soon*. Mode tints appear only on their tile and that mode's screens. |
 | Hero card | `.card.hero` | Accent fill, `--on-accent` text, radius 24. One per screen at most (Today's *Up next*). |
 | Primary button | `.btn` | Accent fill, 52 tall, radius 14, 16/600 label. Press: scale 0.98, 120ms. No 3D bottom shadow. |
 | Secondary button | `.btn.ghost` | `--surface-2` fill, ink label. |

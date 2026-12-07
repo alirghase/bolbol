@@ -4,6 +4,7 @@ import { lastDates, streak } from '../core/metrics/streak';
 import { HABITS, toolBySlug, type Habit, type ToolInfo } from '../tools/registry';
 import { Icon } from '../ui/Icon';
 import { UseItCard } from '../ui/UseItCard';
+import { Modes } from './Modes';
 
 /** The habit order that fits the time of day (fluency plan: reviews in the morning, journal at night). */
 function order(hour: number): HabitNo[] {
@@ -40,20 +41,24 @@ export function Today() {
 
   return (
     <>
-      {next && <UpNext h={next} onDone={() => toggle(next.n)} />}
+      <Modes />
 
-      <section class="card today-head">
-        <Ring value={count} max={8} />
-        <div class="grow">
-          <div class="headline">{count === 8 ? 'All 8 done. Lovely.' : count ? `${count} of 8 habits today` : 'Nothing yet today'}</div>
-          <div class="small muted">
-            {s.days ? <span class="streak"><Icon name="flame" size={16} />{s.days}-day streak</span> : 'Start a streak today'}
-            {s.missedYesterday && s.days > (count ? 1 : 0) ? '. You missed yesterday: never miss twice.' : ''}
-          </div>
-          <div class="week" aria-label="Last 7 days">
-            {week.map((d) => <span key={d} class={daySet.has(d) ? 'on' : d === date ? 'today' : ''} title={d} />)}
+      <h3 class="section-title">Today</h3>
+      <section class="card stack" style={{ gap: 16 }}>
+        <div class="today-head">
+          <Ring value={count} max={8} />
+          <div class="grow">
+            <div class="headline">{count === 8 ? 'All 8 done. Lovely.' : count ? `${count} of 8 habits today` : 'Nothing yet today'}</div>
+            <div class="small muted">
+              {s.days ? <span class="streak"><Icon name="flame" size={16} />{s.days}-day streak</span> : 'Start a streak today'}
+              {s.missedYesterday && s.days > (count ? 1 : 0) ? '. You missed yesterday: never miss twice.' : ''}
+            </div>
+            <div class="week" aria-label="Last 7 days">
+              {week.map((d) => <span key={d} class={daySet.has(d) ? 'on' : d === date ? 'today' : ''} title={d} />)}
+            </div>
           </div>
         </div>
+        {next && <UpNext h={next} onDone={() => toggle(next.n)} />}
       </section>
 
       <UseItCard onChange={load} />
@@ -81,27 +86,22 @@ export function Today() {
   );
 }
 
+/** The next habit, as one line with a small Start and Done (the modes above are the big buttons). */
 function UpNext({ h, onDone }: { h: Habit; onDone: () => void }) {
   const t = startOf(h);
   return (
-    <section class="card hero up-next">
-      <div>
+    <div class="up-next">
+      <div class="grow">
         <div class="overline">Up next</div>
-        <div class="title" style={{ marginBlockStart: 6 }}>{h.name}</div>
-        <div class="muted" style={{ marginBlockStart: 2 }}>{h.min}</div>
+        <div class="name">{h.name}</div>
+        <div class="small muted">{h.min}</div>
       </div>
-      {t ? (
-        <div class="row" style={{ flexWrap: 'nowrap' }}>
-          <a class="btn grow" href={t.href ?? `#/tool/${t.slug}`}><Icon name="play" size={18} />{t.name}</a>
-          <button class="btn ghost" onClick={onDone}>Done</button>
-        </div>
-      ) : (
-        <div class="row" style={{ flexWrap: 'nowrap' }}>
-          {h.link && <a class="btn ghost grow" href={h.link.href} target="_blank" rel="noopener">{h.link.label}</a>}
-          <button class={`btn${h.link ? '' : ' grow'}`} onClick={onDone}>I did it</button>
-        </div>
-      )}
-    </section>
+      <div class="row" style={{ flexWrap: 'nowrap', gap: 8 }}>
+        <button class="btn ghost sm" onClick={onDone}>Done</button>
+        {t ? <a class="btn sm" href={t.href ?? `#/tool/${t.slug}`}>Start</a>
+          : h.link ? <a class="btn sm" href={h.link.href} target="_blank" rel="noopener">Open</a> : null}
+      </div>
+    </div>
   );
 }
 

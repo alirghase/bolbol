@@ -21,6 +21,8 @@
   --hero-ink: light-dark(#ffffff, #f1ede6);
   --hero-btn: light-dark(#ffffff, #5bc5b6);
   --hero-btn-ink: light-dark(#0f6e66, #08201d);
+  --lapis-tone: light-dark(#3f56b5, #8ea2f0);
+  --lapis-tone-soft: light-dark(#e6eaf7, #1f2540);
   --success: light-dark(#4e8a33, #8fcb6c);
   --success-soft: light-dark(#e9f2e1, #1e2e17);
   --warning: light-dark(#b7791f, #e8b45a);
@@ -151,8 +153,29 @@ a.card.tool:active { transform: scale(0.99); }
 .week span.on { background: var(--success); }
 .week span.today { background: color-mix(in srgb, var(--success) 35%, var(--surface-2)); }
 .streak { display: inline-flex; align-items: center; gap: 4px; color: var(--warning); font-weight: 600; }
-.up-next { display: grid; gap: 16px; padding: 22px; }
-.up-next .title { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; }
+.up-next { display: flex; align-items: center; gap: 12px; padding-block-start: 16px; border-block-start: 1px solid var(--hairline); }
+.up-next .name { font-weight: 600; }
+
+/* Modes: four game-like tiles on Today, each with its own tint (design.md §6). */
+.modes { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.mode { --tint: var(--accent); --tint-soft: var(--accent-soft);
+  display: grid; align-content: start; gap: 2px; padding: 16px; min-block-size: 168px; border-radius: var(--radius);
+  background: var(--tint-soft); color: var(--ink); text-decoration: none; position: relative; overflow: hidden;
+  transition: transform 120ms var(--ease); }
+.mode:active { transform: scale(0.98); }
+.mode::after { content: ''; position: absolute; inset-inline-end: -28px; inset-block-end: -28px; inline-size: 96px; block-size: 96px;
+  border-radius: 50%; background: var(--tint); opacity: 0.08; }
+.mode-phrases { --tint: var(--accent); --tint-soft: var(--accent-soft); }
+.mode-mining { --tint: var(--warning); --tint-soft: var(--warning-soft); }
+.mode-verbs { --tint: var(--lapis-tone); --tint-soft: var(--lapis-tone-soft); }
+.mode-speaking { --tint: var(--danger); --tint-soft: var(--danger-soft); }
+.mode-top { display: flex; justify-content: space-between; align-items: center; margin-block-end: 10px; }
+.mode-icon { inline-size: 40px; block-size: 40px; border-radius: 12px; display: grid; place-items: center; background: var(--tint); color: light-dark(#fff, #111214); }
+.mode-soon { font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--tint); }
+.mode-fa { font-size: 1.375rem; font-weight: 600; line-height: 1.5; color: var(--tint); text-align: start; }
+.mode-name { font-weight: 650; font-size: 1rem; letter-spacing: -0.01em; }
+.mode-line { font-size: 0.8125rem; line-height: 1.35; color: var(--ink-2); }
+.mode.soon .mode-icon { opacity: 0.55; }
 
 .habit { display: flex; align-items: center; gap: 14px; min-block-size: 64px; padding-block: 10px; cursor: pointer; }
 .habit + .habit { border-block-start: 1px solid var(--hairline); }
