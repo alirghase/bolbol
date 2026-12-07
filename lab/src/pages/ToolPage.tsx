@@ -1,20 +1,35 @@
 import type { ComponentType } from 'preact';
+import { useEffect, useState } from 'preact/hooks';
 import { REPO_URL, toolBySlug } from '../tools/registry';
-import { TranscribeTest } from '../tools/transcribe-test';
-import { Debrief } from '../tools/debrief';
 
-/** Built tools, by slug. A tool is added here in the PR that builds it. */
-const BUILT: Record<string, ComponentType<{ sub?: string }>> = {
-  'transcribe-test': TranscribeTest,
-  debrief: Debrief,
+type ToolComponent = ComponentType<{ sub?: string }>;
+
+/**
+ * Built tools, by slug, loaded on first visit so each tool's code (and data such as the verb
+ * table) stays out of the start-up bundle. A tool is added here in the PR that builds it.
+ */
+const BUILT: Record<string, () => Promise<ToolComponent>> = {
+  'transcribe-test': () => import('../tools/transcribe-test').then((m) => m.TranscribeTest),
+  debrief: () => import('../tools/debrief').then((m) => m.Debrief),
+  'verb-ladder': () => import('../tools/verb-ladder').then((m) => m.VerbLadder),
 };
+
+function Lazy({ slug, sub }: { slug: string; sub?: string }) {
+  const [C, setC] = useState<{ c: ToolComponent } | { error: string } | null>(null);
+  useEffect(() => {
+    setC(null);
+    BUILT[slug]!().then((c) => setC({ c }), (e: unknown) => setC({ error: e instanceof Error ? e.message : String(e) }));
+  }, [slug]);
+  if (!C) return <p class="muted">Loading…</p>;
+  if ('error' in C) return <div class="card error-box">Couldn't load this tool. Check your connection and <a href="" onClick={() => location.reload()}>reload</a>.</div>;
+  return <C.c sub={sub} />;
+}
 
 /** Shown for a brick that isn't built yet: what it will do, the number it moves, and its spec. */
 export function ToolPage({ slug, sub }: { slug: string; sub?: string }) {
   const t = toolBySlug(slug);
   if (!t) return <div class="card">There's no tool called “{slug}”. <a href="#/today">Back to Today</a></div>;
-  const Built = BUILT[slug];
-  if (Built && t.status === 'ready') return <Built sub={sub} />;
+  if (BUILT[slug] && t.status === 'ready') return <Lazy slug={slug} sub={sub} />;
   return (
     <section class="card stack">
       <div class="row">

@@ -99,3 +99,4 @@ nav.tabs a[aria-current='page'] { color: var(--band); }
 .error-box { background: var(--pomegranate-soft); color: var(--pomegranate); border-radius: 14px; padding: 10px 14px; font-weight: 700; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+.big-fa { font-size: 2.1rem; font-weight: 700; line-height: 1.5; }

@@ -1,0 +1,721 @@
+{
+ "note": "Drafted by Claude Code on 7 Dec 2026. Every entry needs a native speaker's check before 'reviewed' is set to true (docs/tools/02-verb-ladder.md).",
+ "verbs": [
+  {
+   "id": "raftan",
+   "inf": "رفتن",
+   "en": "go",
+   "enPast": "went",
+   "enIng": "going",
+   "enPp": "gone",
+   "past": "رفت",
+   "present": "رو",
+   "spokenPresent": "ر",
+   "irregular": {
+    "imperative.spoken.2s": "برو"
+   },
+   "tags": [
+    "core",
+    "motion"
+   ],
+   "rank": 1,
+   "reviewed": false
+  },
+  {
+   "id": "amadan",
+   "inf": "آمدن",
+   "en": "come",
+   "enPast": "came",
+   "enIng": "coming",
+   "enPp": "come",
+   "past": "آمد",
+   "spokenPast": "اومد",
+   "present": "آی",
+   "spokenPresent": "یا",
+   "irregular": {
+    "imperative.formal.2s": "بیا"
+   },
+   "tags": [
+    "core",
+    "motion"
+   ],
+   "rank": 2,
+   "reviewed": false,
+   "spokenPresentAlt": "آ"
+  },
+  {
+   "id": "kardan",
+   "inf": "کردن",
+   "en": "do",
+   "enPast": "did",
+   "enIng": "doing",
+   "enPp": "done",
+   "past": "کرد",
+   "present": "کن",
+   "tags": [
+    "core",
+    "light"
+   ],
+   "rank": 3,
+   "reviewed": false
+  },
+  {
+   "id": "shodan",
+   "inf": "شدن",
+   "en": "become",
+   "enPast": "became",
+   "enIng": "becoming",
+   "enPp": "become",
+   "past": "شد",
+   "present": "شو",
+   "spokenPresent": "ش",
+   "noImperative": true,
+   "tags": [
+    "core",
+    "light"
+   ],
+   "rank": 4,
+   "reviewed": false
+  },
+  {
+   "id": "goftan",
+   "inf": "گفتن",
+   "en": "say",
+   "enPast": "said",
+   "enIng": "saying",
+   "enPp": "said",
+   "past": "گفت",
+   "present": "گوی",
+   "spokenPresent": "گ",
+   "irregular": {
+    "imperative.spoken.2s": "بگو",
+    "imperative.formal.2s": "بگو"
+   },
+   "tags": [
+    "core",
+    "speech"
+   ],
+   "rank": 5,
+   "reviewed": false
+  },
+  {
+   "id": "didan",
+   "inf": "دیدن",
+   "en": "see",
+   "enPast": "saw",
+   "enIng": "seeing",
+   "enPp": "seen",
+   "past": "دید",
+   "present": "بین",
+   "tags": [
+    "core",
+    "senses"
+   ],
+   "rank": 6,
+   "reviewed": false
+  },
+  {
+   "id": "dadan",
+   "inf": "دادن",
+   "en": "give",
+   "enPast": "gave",
+   "enIng": "giving",
+   "enPp": "given",
+   "past": "داد",
+   "present": "ده",
+   "spokenPresent": "د",
+   "irregular": {
+    "imperative.spoken.2s": "بده"
+   },
+   "tags": [
+    "core",
+    "light"
+   ],
+   "rank": 7,
+   "reviewed": false
+  },
+  {
+   "id": "khastan",
+   "inf": "خواستن",
+   "en": "want",
+   "enPast": "wanted",
+   "enIng": "wanting",
+   "enPp": "wanted",
+   "past": "خواست",
+   "present": "خواه",
+   "spokenPresent": "خوا",
+   "noImperative": true,
+   "noProgressive": true,
+   "tags": [
+    "core",
+    "modal"
+   ],
+   "rank": 8,
+   "reviewed": false
+  },
+  {
+   "id": "tavanestan",
+   "inf": "توانستن",
+   "en": "be able to",
+   "enPast": "was able to",
+   "enIng": "being able to",
+   "enPp": "been able to",
+   "past": "توانست",
+   "spokenPast": "تونست",
+   "present": "توان",
+   "spokenPresent": "تون",
+   "noImperative": true,
+   "noProgressive": true,
+   "tags": [
+    "core",
+    "modal"
+   ],
+   "rank": 9,
+   "reviewed": false
+  },
+  {
+   "id": "danestan",
+   "inf": "دانستن",
+   "en": "know",
+   "enPast": "knew",
+   "enIng": "knowing",
+   "enPp": "known",
+   "past": "دانست",
+   "spokenPast": "دونست",
+   "present": "دان",
+   "spokenPresent": "دون",
+   "noImperative": true,
+   "noProgressive": true,
+   "tags": [
+    "core"
+   ],
+   "rank": 10,
+   "reviewed": false
+  },
+  {
+   "id": "khordan",
+   "inf": "خوردن",
+   "en": "eat",
+   "enPast": "ate",
+   "enIng": "eating",
+   "enPp": "eaten",
+   "past": "خورد",
+   "present": "خور",
+   "tags": [
+    "core",
+    "daily"
+   ],
+   "rank": 11,
+   "reviewed": false
+  },
+  {
+   "id": "gereftan",
+   "inf": "گرفتن",
+   "en": "get",
+   "enPast": "got",
+   "enIng": "getting",
+   "enPp": "got",
+   "past": "گرفت",
+   "present": "گیر",
+   "tags": [
+    "core",
+    "light"
+   ],
+   "rank": 12,
+   "reviewed": false
+  },
+  {
+   "id": "zadan",
+   "inf": "زدن",
+   "en": "hit",
+   "enPast": "hit",
+   "enIng": "hitting",
+   "enPp": "hit",
+   "past": "زد",
+   "present": "زن",
+   "tags": [
+    "core",
+    "light"
+   ],
+   "rank": 13,
+   "reviewed": false
+  },
+  {
+   "id": "avardan",
+   "inf": "آوردن",
+   "en": "bring",
+   "enPast": "brought",
+   "enIng": "bringing",
+   "enPp": "brought",
+   "past": "آورد",
+   "present": "آور",
+   "spokenPresent": "یار",
+   "tags": [
+    "core",
+    "motion"
+   ],
+   "rank": 14,
+   "reviewed": false,
+   "spokenPresentAlt": "آر"
+  },
+  {
+   "id": "bordan",
+   "inf": "بردن",
+   "en": "take (away)",
+   "enBase": "take",
+   "enPast": "took",
+   "enIng": "taking",
+   "enPp": "taken",
+   "past": "برد",
+   "present": "بر",
+   "tags": [
+    "core",
+    "motion"
+   ],
+   "rank": 15,
+   "reviewed": false
+  },
+  {
+   "id": "khandan",
+   "inf": "خواندن",
+   "en": "read",
+   "enPast": "read",
+   "enIng": "reading",
+   "enPp": "read",
+   "past": "خواند",
+   "spokenPast": "خوند",
+   "present": "خوان",
+   "spokenPresent": "خون",
+   "tags": [
+    "core",
+    "study"
+   ],
+   "rank": 16,
+   "reviewed": false
+  },
+  {
+   "id": "neveshtan",
+   "inf": "نوشتن",
+   "en": "write",
+   "enPast": "wrote",
+   "enIng": "writing",
+   "enPp": "written",
+   "past": "نوشت",
+   "present": "نویس",
+   "tags": [
+    "core",
+    "study"
+   ],
+   "rank": 17,
+   "reviewed": false
+  },
+  {
+   "id": "gozashtan",
+   "inf": "گذاشتن",
+   "en": "put",
+   "enPast": "put",
+   "enIng": "putting",
+   "enPp": "put",
+   "past": "گذاشت",
+   "spokenPast": "گذاشت",
+   "present": "گذار",
+   "spokenPresent": "ذار",
+   "tags": [
+    "core"
+   ],
+   "rank": 18,
+   "reviewed": false
+  },
+  {
+   "id": "neshastan",
+   "inf": "نشستن",
+   "en": "sit",
+   "enPast": "sat",
+   "enIng": "sitting",
+   "enPp": "sat",
+   "past": "نشست",
+   "present": "نشین",
+   "spokenPresent": "شین",
+   "tags": [
+    "core",
+    "daily"
+   ],
+   "rank": 19,
+   "reviewed": false
+  },
+  {
+   "id": "fahmidan",
+   "inf": "فهمیدن",
+   "en": "understand",
+   "enPast": "understood",
+   "enIng": "understanding",
+   "enPp": "understood",
+   "past": "فهمید",
+   "present": "فهم",
+   "noImperative": true,
+   "tags": [
+    "core"
+   ],
+   "rank": 20,
+   "reviewed": false
+  },
+  {
+   "id": "porsidan",
+   "inf": "پرسیدن",
+   "en": "ask",
+   "enPast": "asked",
+   "enIng": "asking",
+   "enPp": "asked",
+   "past": "پرسید",
+   "present": "پرس",
+   "tags": [
+    "core",
+    "speech"
+   ],
+   "rank": 21,
+   "reviewed": false
+  },
+  {
+   "id": "shenidan",
+   "inf": "شنیدن",
+   "en": "hear",
+   "enPast": "heard",
+   "enIng": "hearing",
+   "enPp": "heard",
+   "past": "شنید",
+   "present": "شنو",
+   "tags": [
+    "core",
+    "senses"
+   ],
+   "rank": 22,
+   "reviewed": false
+  },
+  {
+   "id": "khabidan",
+   "inf": "خوابیدن",
+   "en": "sleep",
+   "enPast": "slept",
+   "enIng": "sleeping",
+   "enPp": "slept",
+   "past": "خوابید",
+   "present": "خواب",
+   "tags": [
+    "core",
+    "daily"
+   ],
+   "rank": 23,
+   "reviewed": false
+  },
+  {
+   "id": "kharidan",
+   "inf": "خریدن",
+   "en": "buy",
+   "enPast": "bought",
+   "enIng": "buying",
+   "enPp": "bought",
+   "past": "خرید",
+   "present": "خر",
+   "tags": [
+    "core",
+    "daily"
+   ],
+   "rank": 24,
+   "reviewed": false
+  },
+  {
+   "id": "residan",
+   "inf": "رسیدن",
+   "en": "arrive",
+   "enPast": "arrived",
+   "enIng": "arriving",
+   "enPp": "arrived",
+   "past": "رسید",
+   "present": "رس",
+   "noImperative": true,
+   "tags": [
+    "core",
+    "motion"
+   ],
+   "rank": 25,
+   "reviewed": false
+  },
+  {
+   "id": "mandan",
+   "inf": "ماندن",
+   "en": "stay",
+   "enPast": "stayed",
+   "enIng": "staying",
+   "enPp": "stayed",
+   "past": "ماند",
+   "spokenPast": "موند",
+   "present": "مان",
+   "spokenPresent": "مون",
+   "tags": [
+    "core"
+   ],
+   "rank": 26,
+   "reviewed": false
+  },
+  {
+   "id": "pooshidan",
+   "inf": "پوشیدن",
+   "en": "wear",
+   "enPast": "wore",
+   "enIng": "wearing",
+   "enPp": "worn",
+   "past": "پوشید",
+   "present": "پوش",
+   "tags": [
+    "daily"
+   ],
+   "rank": 27,
+   "reviewed": false
+  },
+  {
+   "id": "shenakhtan",
+   "inf": "شناختن",
+   "en": "know (someone)",
+   "enBase": "know",
+   "enPast": "knew",
+   "enIng": "knowing",
+   "enPp": "known",
+   "past": "شناخت",
+   "present": "شناس",
+   "noImperative": true,
+   "noProgressive": true,
+   "tags": [
+    "core"
+   ],
+   "rank": 28,
+   "reviewed": false
+  },
+  {
+   "id": "bastan",
+   "inf": "بستن",
+   "en": "close",
+   "enPast": "closed",
+   "enIng": "closing",
+   "enPp": "closed",
+   "past": "بست",
+   "present": "بند",
+   "tags": [
+    "daily"
+   ],
+   "rank": 29,
+   "reviewed": false
+  },
+  {
+   "id": "pokhtan",
+   "inf": "پختن",
+   "en": "cook",
+   "enPast": "cooked",
+   "enIng": "cooking",
+   "enPp": "cooked",
+   "past": "پخت",
+   "present": "پز",
+   "tags": [
+    "daily"
+   ],
+   "rank": 30,
+   "reviewed": false
+  },
+  {
+   "id": "kaar-kardan",
+   "inf": "کار کردن",
+   "en": "work",
+   "enPast": "worked",
+   "enIng": "working",
+   "enPp": "worked",
+   "compound": {
+    "nonVerbal": "کار",
+    "light": "kardan"
+   },
+   "tags": [
+    "core",
+    "compound"
+   ],
+   "rank": 31,
+   "reviewed": false
+  },
+  {
+   "id": "harf-zadan",
+   "inf": "حرف زدن",
+   "en": "talk",
+   "enPast": "talked",
+   "enIng": "talking",
+   "enPp": "talked",
+   "compound": {
+    "nonVerbal": "حرف",
+    "light": "zadan"
+   },
+   "tags": [
+    "core",
+    "compound",
+    "speech"
+   ],
+   "rank": 32,
+   "reviewed": false
+  },
+  {
+   "id": "zang-zadan",
+   "inf": "زنگ زدن",
+   "en": "call (phone)",
+   "enBase": "call",
+   "enPast": "called",
+   "enIng": "calling",
+   "enPp": "called",
+   "compound": {
+    "nonVerbal": "زنگ",
+    "light": "zadan"
+   },
+   "tags": [
+    "core",
+    "compound"
+   ],
+   "rank": 33,
+   "reviewed": false
+  },
+  {
+   "id": "fekr-kardan",
+   "inf": "فکر کردن",
+   "en": "think",
+   "enPast": "thought",
+   "enIng": "thinking",
+   "enPp": "thought",
+   "compound": {
+    "nonVerbal": "فکر",
+    "light": "kardan"
+   },
+   "tags": [
+    "core",
+    "compound"
+   ],
+   "rank": 34,
+   "reviewed": false
+  },
+  {
+   "id": "komak-kardan",
+   "inf": "کمک کردن",
+   "en": "help",
+   "enPast": "helped",
+   "enIng": "helping",
+   "enPp": "helped",
+   "compound": {
+    "nonVerbal": "کمک",
+    "light": "kardan"
+   },
+   "tags": [
+    "core",
+    "compound"
+   ],
+   "rank": 35,
+   "reviewed": false
+  },
+  {
+   "id": "yad-gereftan",
+   "inf": "یاد گرفتن",
+   "en": "learn",
+   "enPast": "learned",
+   "enIng": "learning",
+   "enPp": "learned",
+   "compound": {
+    "nonVerbal": "یاد",
+    "light": "gereftan"
+   },
+   "tags": [
+    "core",
+    "compound",
+    "study"
+   ],
+   "rank": 36,
+   "reviewed": false
+  },
+  {
+   "id": "gush-dadan",
+   "inf": "گوش دادن",
+   "en": "listen",
+   "enPast": "listened",
+   "enIng": "listening",
+   "enPp": "listened",
+   "compound": {
+    "nonVerbal": "گوش",
+    "light": "dadan"
+   },
+   "tags": [
+    "core",
+    "compound",
+    "senses"
+   ],
+   "rank": 37,
+   "reviewed": false
+  },
+  {
+   "id": "bazi-kardan",
+   "inf": "بازی کردن",
+   "en": "play",
+   "enPast": "played",
+   "enIng": "playing",
+   "enPp": "played",
+   "compound": {
+    "nonVerbal": "بازی",
+    "light": "kardan"
+   },
+   "tags": [
+    "compound"
+   ],
+   "rank": 38,
+   "reviewed": false
+  },
+  {
+   "id": "tamum-shodan",
+   "inf": "تموم شدن",
+   "en": "finish (itself)",
+   "enBase": "finish",
+   "enPast": "finished",
+   "enIng": "finishing",
+   "enPp": "finished",
+   "compound": {
+    "nonVerbal": "تموم",
+    "light": "shodan"
+   },
+   "tags": [
+    "compound"
+   ],
+   "rank": 39,
+   "reviewed": false
+  },
+  {
+   "id": "dashtan",
+   "inf": "داشتن",
+   "en": "have",
+   "enPast": "had",
+   "enIng": "having",
+   "enPp": "had",
+   "past": "داشت",
+   "present": "دار",
+   "special": "dashtan",
+   "tags": [
+    "core"
+   ],
+   "rank": 40,
+   "reviewed": false
+  },
+  {
+   "id": "budan",
+   "inf": "بودن",
+   "en": "be",
+   "enPast": "was",
+   "enIng": "being",
+   "enPp": "been",
+   "past": "بود",
+   "present": "باش",
+   "special": "budan",
+   "tags": [
+    "core"
+   ],
+   "rank": 41,
+   "reviewed": false
+  }
+ ]
+}

@@ -1,0 +1,2428 @@
+raftan	present	1s	می‌رم	می‌روم	
+raftan	present	2s	می‌ری	می‌روی	
+raftan	present	3s	می‌ره	می‌رود	
+raftan	present	1p	می‌ریم	می‌رویم	
+raftan	present	2p	می‌رین	می‌روید	
+raftan	present	3p	می‌رن	می‌روند	
+raftan	past	1s	رفتم	رفتم	
+raftan	past	2s	رفتی	رفتی	
+raftan	past	3s	رفت	رفت	
+raftan	past	1p	رفتیم	رفتیم	
+raftan	past	2p	رفتین	رفتید	
+raftan	past	3p	رفتن	رفتند	
+raftan	subjunctive	1s	برم	بروم	
+raftan	subjunctive	2s	بری	بروی	
+raftan	subjunctive	3s	بره	برود	
+raftan	subjunctive	1p	بریم	برویم	
+raftan	subjunctive	2p	برین	بروید	
+raftan	subjunctive	3p	برن	بروند	
+raftan	presProg	1s	دارم می‌رم	دارم می‌روم	
+raftan	presProg	2s	داری می‌ری	داری می‌روی	
+raftan	presProg	3s	داره می‌ره	دارد می‌رود	
+raftan	presProg	1p	داریم می‌ریم	داریم می‌رویم	
+raftan	presProg	2p	دارین می‌رین	دارید می‌روید	
+raftan	presProg	3p	دارن می‌رن	دارند می‌روند	
+raftan	presPerfect	1s	رفته‌م	رفته‌ام	رفتم
+raftan	presPerfect	2s	رفته‌ی	رفته‌ای	رفتی
+raftan	presPerfect	3s	رفته	رفته است	
+raftan	presPerfect	1p	رفته‌یم	رفته‌ایم	رفتیم
+raftan	presPerfect	2p	رفته‌ین	رفته‌اید	رفتین
+raftan	presPerfect	3p	رفته‌ن	رفته‌اند	رفتن
+raftan	imperfect	1s	می‌رفتم	می‌رفتم	
+raftan	imperfect	2s	می‌رفتی	می‌رفتی	
+raftan	imperfect	3s	می‌رفت	می‌رفت	
+raftan	imperfect	1p	می‌رفتیم	می‌رفتیم	
+raftan	imperfect	2p	می‌رفتین	می‌رفتید	
+raftan	imperfect	3p	می‌رفتن	می‌رفتند	
+raftan	pastProg	1s	داشتم می‌رفتم	داشتم می‌رفتم	
+raftan	pastProg	2s	داشتی می‌رفتی	داشتی می‌رفتی	
+raftan	pastProg	3s	داشت می‌رفت	داشت می‌رفت	
+raftan	pastProg	1p	داشتیم می‌رفتیم	داشتیم می‌رفتیم	
+raftan	pastProg	2p	داشتین می‌رفتین	داشتید می‌رفتید	
+raftan	pastProg	3p	داشتن می‌رفتن	داشتند می‌رفتند	
+raftan	pastPerfect	1s	رفته بودم	رفته بودم	
+raftan	pastPerfect	2s	رفته بودی	رفته بودی	
+raftan	pastPerfect	3s	رفته بود	رفته بود	
+raftan	pastPerfect	1p	رفته بودیم	رفته بودیم	
+raftan	pastPerfect	2p	رفته بودین	رفته بودید	
+raftan	pastPerfect	3p	رفته بودن	رفته بودند	
+raftan	imperative	2s	برو	برو	
+raftan	imperative	2p	برین	بروید	
+raftan	negPresent	1s	نمی‌رم	نمی‌روم	
+raftan	negPresent	2s	نمی‌ری	نمی‌روی	
+raftan	negPresent	3s	نمی‌ره	نمی‌رود	
+raftan	negPresent	1p	نمی‌ریم	نمی‌رویم	
+raftan	negPresent	2p	نمی‌رین	نمی‌روید	
+raftan	negPresent	3p	نمی‌رن	نمی‌روند	
+raftan	negPast	1s	نرفتم	نرفتم	
+raftan	negPast	2s	نرفتی	نرفتی	
+raftan	negPast	3s	نرفت	نرفت	
+raftan	negPast	1p	نرفتیم	نرفتیم	
+raftan	negPast	2p	نرفتین	نرفتید	
+raftan	negPast	3p	نرفتن	نرفتند	
+amadan	present	1s	میام	می‌آیم	می‌آم
+amadan	present	2s	میای	می‌آیی	می‌آی
+amadan	present	3s	میاد	می‌آید	می‌آد
+amadan	present	1p	میایم	می‌آییم	
+amadan	present	2p	میاین	می‌آیید	می‌آین
+amadan	present	3p	میان	می‌آیند	می‌آن
+amadan	past	1s	اومدم	آمدم	
+amadan	past	2s	اومدی	آمدی	
+amadan	past	3s	اومد	آمد	
+amadan	past	1p	اومدیم	آمدیم	
+amadan	past	2p	اومدین	آمدید	
+amadan	past	3p	اومدن	آمدند	
+amadan	subjunctive	1s	بیام	بیایم	
+amadan	subjunctive	2s	بیای	بیایی	
+amadan	subjunctive	3s	بیاد	بیاید	
+amadan	subjunctive	1p	بیایم	بیاییم	
+amadan	subjunctive	2p	بیاین	بیایید	
+amadan	subjunctive	3p	بیان	بیایند	
+amadan	presProg	1s	دارم میام	دارم می‌آیم	دارم می‌آم
+amadan	presProg	2s	داری میای	داری می‌آیی	داری می‌آی
+amadan	presProg	3s	داره میاد	دارد می‌آید	داره می‌آد
+amadan	presProg	1p	داریم میایم	داریم می‌آییم	داریم می‌آیم
+amadan	presProg	2p	دارین میاین	دارید می‌آیید	دارین می‌آین
+amadan	presProg	3p	دارن میان	دارند می‌آیند	دارن می‌آن
+amadan	presPerfect	1s	اومده‌م	آمده‌ام	اومدم
+amadan	presPerfect	2s	اومده‌ی	آمده‌ای	اومدی
+amadan	presPerfect	3s	اومده	آمده است	
+amadan	presPerfect	1p	اومده‌یم	آمده‌ایم	اومدیم
+amadan	presPerfect	2p	اومده‌ین	آمده‌اید	اومدین
+amadan	presPerfect	3p	اومده‌ن	آمده‌اند	اومدن
+amadan	imperfect	1s	میومدم	می‌آمدم	
+amadan	imperfect	2s	میومدی	می‌آمدی	
+amadan	imperfect	3s	میومد	می‌آمد	
+amadan	imperfect	1p	میومدیم	می‌آمدیم	
+amadan	imperfect	2p	میومدین	می‌آمدید	
+amadan	imperfect	3p	میومدن	می‌آمدند	
+amadan	pastProg	1s	داشتم میومدم	داشتم می‌آمدم	
+amadan	pastProg	2s	داشتی میومدی	داشتی می‌آمدی	
+amadan	pastProg	3s	داشت میومد	داشت می‌آمد	
+amadan	pastProg	1p	داشتیم میومدیم	داشتیم می‌آمدیم	
+amadan	pastProg	2p	داشتین میومدین	داشتید می‌آمدید	
+amadan	pastProg	3p	داشتن میومدن	داشتند می‌آمدند	
+amadan	pastPerfect	1s	اومده بودم	آمده بودم	
+amadan	pastPerfect	2s	اومده بودی	آمده بودی	
+amadan	pastPerfect	3s	اومده بود	آمده بود	
+amadan	pastPerfect	1p	اومده بودیم	آمده بودیم	
+amadan	pastPerfect	2p	اومده بودین	آمده بودید	
+amadan	pastPerfect	3p	اومده بودن	آمده بودند	
+amadan	imperative	2s	بیا	بیا	
+amadan	imperative	2p	بیاین	بیایید	
+amadan	negPresent	1s	نمیام	نمی‌آیم	نمی‌آم
+amadan	negPresent	2s	نمیای	نمی‌آیی	نمی‌آی
+amadan	negPresent	3s	نمیاد	نمی‌آید	نمی‌آد
+amadan	negPresent	1p	نمیایم	نمی‌آییم	
+amadan	negPresent	2p	نمیاین	نمی‌آیید	نمی‌آین
+amadan	negPresent	3p	نمیان	نمی‌آیند	نمی‌آن
+amadan	negPast	1s	نیومدم	نیامدم	
+amadan	negPast	2s	نیومدی	نیامدی	
+amadan	negPast	3s	نیومد	نیامد	
+amadan	negPast	1p	نیومدیم	نیامدیم	
+amadan	negPast	2p	نیومدین	نیامدید	
+amadan	negPast	3p	نیومدن	نیامدند	
+kardan	present	1s	می‌کنم	می‌کنم	
+kardan	present	2s	می‌کنی	می‌کنی	
+kardan	present	3s	می‌کنه	می‌کند	
+kardan	present	1p	می‌کنیم	می‌کنیم	
+kardan	present	2p	می‌کنین	می‌کنید	
+kardan	present	3p	می‌کنن	می‌کنند	
+kardan	past	1s	کردم	کردم	
+kardan	past	2s	کردی	کردی	
+kardan	past	3s	کرد	کرد	
+kardan	past	1p	کردیم	کردیم	
+kardan	past	2p	کردین	کردید	
+kardan	past	3p	کردن	کردند	
+kardan	subjunctive	1s	بکنم	بکنم	
+kardan	subjunctive	2s	بکنی	بکنی	
+kardan	subjunctive	3s	بکنه	بکند	
+kardan	subjunctive	1p	بکنیم	بکنیم	
+kardan	subjunctive	2p	بکنین	بکنید	
+kardan	subjunctive	3p	بکنن	بکنند	
+kardan	presProg	1s	دارم می‌کنم	دارم می‌کنم	
+kardan	presProg	2s	داری می‌کنی	داری می‌کنی	
+kardan	presProg	3s	داره می‌کنه	دارد می‌کند	
+kardan	presProg	1p	داریم می‌کنیم	داریم می‌کنیم	
+kardan	presProg	2p	دارین می‌کنین	دارید می‌کنید	
+kardan	presProg	3p	دارن می‌کنن	دارند می‌کنند	
+kardan	presPerfect	1s	کرده‌م	کرده‌ام	کردم
+kardan	presPerfect	2s	کرده‌ی	کرده‌ای	کردی
+kardan	presPerfect	3s	کرده	کرده است	
+kardan	presPerfect	1p	کرده‌یم	کرده‌ایم	کردیم
+kardan	presPerfect	2p	کرده‌ین	کرده‌اید	کردین
+kardan	presPerfect	3p	کرده‌ن	کرده‌اند	کردن
+kardan	imperfect	1s	می‌کردم	می‌کردم	
+kardan	imperfect	2s	می‌کردی	می‌کردی	
+kardan	imperfect	3s	می‌کرد	می‌کرد	
+kardan	imperfect	1p	می‌کردیم	می‌کردیم	
+kardan	imperfect	2p	می‌کردین	می‌کردید	
+kardan	imperfect	3p	می‌کردن	می‌کردند	
+kardan	pastProg	1s	داشتم می‌کردم	داشتم می‌کردم	
+kardan	pastProg	2s	داشتی می‌کردی	داشتی می‌کردی	
+kardan	pastProg	3s	داشت می‌کرد	داشت می‌کرد	
+kardan	pastProg	1p	داشتیم می‌کردیم	داشتیم می‌کردیم	
+kardan	pastProg	2p	داشتین می‌کردین	داشتید می‌کردید	
+kardan	pastProg	3p	داشتن می‌کردن	داشتند می‌کردند	
+kardan	pastPerfect	1s	کرده بودم	کرده بودم	
+kardan	pastPerfect	2s	کرده بودی	کرده بودی	
+kardan	pastPerfect	3s	کرده بود	کرده بود	
+kardan	pastPerfect	1p	کرده بودیم	کرده بودیم	
+kardan	pastPerfect	2p	کرده بودین	کرده بودید	
+kardan	pastPerfect	3p	کرده بودن	کرده بودند	
+kardan	imperative	2s	بکن	بکن	
+kardan	imperative	2p	بکنین	بکنید	
+kardan	negPresent	1s	نمی‌کنم	نمی‌کنم	
+kardan	negPresent	2s	نمی‌کنی	نمی‌کنی	
+kardan	negPresent	3s	نمی‌کنه	نمی‌کند	
+kardan	negPresent	1p	نمی‌کنیم	نمی‌کنیم	
+kardan	negPresent	2p	نمی‌کنین	نمی‌کنید	
+kardan	negPresent	3p	نمی‌کنن	نمی‌کنند	
+kardan	negPast	1s	نکردم	نکردم	
+kardan	negPast	2s	نکردی	نکردی	
+kardan	negPast	3s	نکرد	نکرد	
+kardan	negPast	1p	نکردیم	نکردیم	
+kardan	negPast	2p	نکردین	نکردید	
+kardan	negPast	3p	نکردن	نکردند	
+shodan	present	1s	می‌شم	می‌شوم	
+shodan	present	2s	می‌شی	می‌شوی	
+shodan	present	3s	می‌شه	می‌شود	
+shodan	present	1p	می‌شیم	می‌شویم	
+shodan	present	2p	می‌شین	می‌شوید	
+shodan	present	3p	می‌شن	می‌شوند	
+shodan	past	1s	شدم	شدم	
+shodan	past	2s	شدی	شدی	
+shodan	past	3s	شد	شد	
+shodan	past	1p	شدیم	شدیم	
+shodan	past	2p	شدین	شدید	
+shodan	past	3p	شدن	شدند	
+shodan	subjunctive	1s	بشم	بشوم	
+shodan	subjunctive	2s	بشی	بشوی	
+shodan	subjunctive	3s	بشه	بشود	
+shodan	subjunctive	1p	بشیم	بشویم	
+shodan	subjunctive	2p	بشین	بشوید	
+shodan	subjunctive	3p	بشن	بشوند	
+shodan	presProg	1s	دارم می‌شم	دارم می‌شوم	
+shodan	presProg	2s	داری می‌شی	داری می‌شوی	
+shodan	presProg	3s	داره می‌شه	دارد می‌شود	
+shodan	presProg	1p	داریم می‌شیم	داریم می‌شویم	
+shodan	presProg	2p	دارین می‌شین	دارید می‌شوید	
+shodan	presProg	3p	دارن می‌شن	دارند می‌شوند	
+shodan	presPerfect	1s	شده‌م	شده‌ام	شدم
+shodan	presPerfect	2s	شده‌ی	شده‌ای	شدی
+shodan	presPerfect	3s	شده	شده است	
+shodan	presPerfect	1p	شده‌یم	شده‌ایم	شدیم
+shodan	presPerfect	2p	شده‌ین	شده‌اید	شدین
+shodan	presPerfect	3p	شده‌ن	شده‌اند	شدن
+shodan	imperfect	1s	می‌شدم	می‌شدم	
+shodan	imperfect	2s	می‌شدی	می‌شدی	
+shodan	imperfect	3s	می‌شد	می‌شد	
+shodan	imperfect	1p	می‌شدیم	می‌شدیم	
+shodan	imperfect	2p	می‌شدین	می‌شدید	
+shodan	imperfect	3p	می‌شدن	می‌شدند	
+shodan	pastProg	1s	داشتم می‌شدم	داشتم می‌شدم	
+shodan	pastProg	2s	داشتی می‌شدی	داشتی می‌شدی	
+shodan	pastProg	3s	داشت می‌شد	داشت می‌شد	
+shodan	pastProg	1p	داشتیم می‌شدیم	داشتیم می‌شدیم	
+shodan	pastProg	2p	داشتین می‌شدین	داشتید می‌شدید	
+shodan	pastProg	3p	داشتن می‌شدن	داشتند می‌شدند	
+shodan	pastPerfect	1s	شده بودم	شده بودم	
+shodan	pastPerfect	2s	شده بودی	شده بودی	
+shodan	pastPerfect	3s	شده بود	شده بود	
+shodan	pastPerfect	1p	شده بودیم	شده بودیم	
+shodan	pastPerfect	2p	شده بودین	شده بودید	
+shodan	pastPerfect	3p	شده بودن	شده بودند	
+shodan	negPresent	1s	نمی‌شم	نمی‌شوم	
+shodan	negPresent	2s	نمی‌شی	نمی‌شوی	
+shodan	negPresent	3s	نمی‌شه	نمی‌شود	
+shodan	negPresent	1p	نمی‌شیم	نمی‌شویم	
+shodan	negPresent	2p	نمی‌شین	نمی‌شوید	
+shodan	negPresent	3p	نمی‌شن	نمی‌شوند	
+shodan	negPast	1s	نشدم	نشدم	
+shodan	negPast	2s	نشدی	نشدی	
+shodan	negPast	3s	نشد	نشد	
+shodan	negPast	1p	نشدیم	نشدیم	
+shodan	negPast	2p	نشدین	نشدید	
+shodan	negPast	3p	نشدن	نشدند	
+goftan	present	1s	می‌گم	می‌گویم	
+goftan	present	2s	می‌گی	می‌گویی	
+goftan	present	3s	می‌گه	می‌گوید	
+goftan	present	1p	می‌گیم	می‌گوییم	
+goftan	present	2p	می‌گین	می‌گویید	
+goftan	present	3p	می‌گن	می‌گویند	
+goftan	past	1s	گفتم	گفتم	
+goftan	past	2s	گفتی	گفتی	
+goftan	past	3s	گفت	گفت	
+goftan	past	1p	گفتیم	گفتیم	
+goftan	past	2p	گفتین	گفتید	
+goftan	past	3p	گفتن	گفتند	
+goftan	subjunctive	1s	بگم	بگویم	
+goftan	subjunctive	2s	بگی	بگویی	
+goftan	subjunctive	3s	بگه	بگوید	
+goftan	subjunctive	1p	بگیم	بگوییم	
+goftan	subjunctive	2p	بگین	بگویید	
+goftan	subjunctive	3p	بگن	بگویند	
+goftan	presProg	1s	دارم می‌گم	دارم می‌گویم	
+goftan	presProg	2s	داری می‌گی	داری می‌گویی	
+goftan	presProg	3s	داره می‌گه	دارد می‌گوید	
+goftan	presProg	1p	داریم می‌گیم	داریم می‌گوییم	
+goftan	presProg	2p	دارین می‌گین	دارید می‌گویید	
+goftan	presProg	3p	دارن می‌گن	دارند می‌گویند	
+goftan	presPerfect	1s	گفته‌م	گفته‌ام	گفتم
+goftan	presPerfect	2s	گفته‌ی	گفته‌ای	گفتی
+goftan	presPerfect	3s	گفته	گفته است	
+goftan	presPerfect	1p	گفته‌یم	گفته‌ایم	گفتیم
+goftan	presPerfect	2p	گفته‌ین	گفته‌اید	گفتین
+goftan	presPerfect	3p	گفته‌ن	گفته‌اند	گفتن
+goftan	imperfect	1s	می‌گفتم	می‌گفتم	
+goftan	imperfect	2s	می‌گفتی	می‌گفتی	
+goftan	imperfect	3s	می‌گفت	می‌گفت	
+goftan	imperfect	1p	می‌گفتیم	می‌گفتیم	
+goftan	imperfect	2p	می‌گفتین	می‌گفتید	
+goftan	imperfect	3p	می‌گفتن	می‌گفتند	
+goftan	pastProg	1s	داشتم می‌گفتم	داشتم می‌گفتم	
+goftan	pastProg	2s	داشتی می‌گفتی	داشتی می‌گفتی	
+goftan	pastProg	3s	داشت می‌گفت	داشت می‌گفت	
+goftan	pastProg	1p	داشتیم می‌گفتیم	داشتیم می‌گفتیم	
+goftan	pastProg	2p	داشتین می‌گفتین	داشتید می‌گفتید	
+goftan	pastProg	3p	داشتن می‌گفتن	داشتند می‌گفتند	
+goftan	pastPerfect	1s	گفته بودم	گفته بودم	
+goftan	pastPerfect	2s	گفته بودی	گفته بودی	
+goftan	pastPerfect	3s	گفته بود	گفته بود	
+goftan	pastPerfect	1p	گفته بودیم	گفته بودیم	
+goftan	pastPerfect	2p	گفته بودین	گفته بودید	
+goftan	pastPerfect	3p	گفته بودن	گفته بودند	
+goftan	imperative	2s	بگو	بگو	
+goftan	imperative	2p	بگین	بگویید	
+goftan	negPresent	1s	نمی‌گم	نمی‌گویم	
+goftan	negPresent	2s	نمی‌گی	نمی‌گویی	
+goftan	negPresent	3s	نمی‌گه	نمی‌گوید	
+goftan	negPresent	1p	نمی‌گیم	نمی‌گوییم	
+goftan	negPresent	2p	نمی‌گین	نمی‌گویید	
+goftan	negPresent	3p	نمی‌گن	نمی‌گویند	
+goftan	negPast	1s	نگفتم	نگفتم	
+goftan	negPast	2s	نگفتی	نگفتی	
+goftan	negPast	3s	نگفت	نگفت	
+goftan	negPast	1p	نگفتیم	نگفتیم	
+goftan	negPast	2p	نگفتین	نگفتید	
+goftan	negPast	3p	نگفتن	نگفتند	
+didan	present	1s	می‌بینم	می‌بینم	
+didan	present	2s	می‌بینی	می‌بینی	
+didan	present	3s	می‌بینه	می‌بیند	
+didan	present	1p	می‌بینیم	می‌بینیم	
+didan	present	2p	می‌بینین	می‌بینید	
+didan	present	3p	می‌بینن	می‌بینند	
+didan	past	1s	دیدم	دیدم	
+didan	past	2s	دیدی	دیدی	
+didan	past	3s	دید	دید	
+didan	past	1p	دیدیم	دیدیم	
+didan	past	2p	دیدین	دیدید	
+didan	past	3p	دیدن	دیدند	
+didan	subjunctive	1s	ببینم	ببینم	
+didan	subjunctive	2s	ببینی	ببینی	
+didan	subjunctive	3s	ببینه	ببیند	
+didan	subjunctive	1p	ببینیم	ببینیم	
+didan	subjunctive	2p	ببینین	ببینید	
+didan	subjunctive	3p	ببینن	ببینند	
+didan	presProg	1s	دارم می‌بینم	دارم می‌بینم	
+didan	presProg	2s	داری می‌بینی	داری می‌بینی	
+didan	presProg	3s	داره می‌بینه	دارد می‌بیند	
+didan	presProg	1p	داریم می‌بینیم	داریم می‌بینیم	
+didan	presProg	2p	دارین می‌بینین	دارید می‌بینید	
+didan	presProg	3p	دارن می‌بینن	دارند می‌بینند	
+didan	presPerfect	1s	دیده‌م	دیده‌ام	دیدم
+didan	presPerfect	2s	دیده‌ی	دیده‌ای	دیدی
+didan	presPerfect	3s	دیده	دیده است	
+didan	presPerfect	1p	دیده‌یم	دیده‌ایم	دیدیم
+didan	presPerfect	2p	دیده‌ین	دیده‌اید	دیدین
+didan	presPerfect	3p	دیده‌ن	دیده‌اند	دیدن
+didan	imperfect	1s	می‌دیدم	می‌دیدم	
+didan	imperfect	2s	می‌دیدی	می‌دیدی	
+didan	imperfect	3s	می‌دید	می‌دید	
+didan	imperfect	1p	می‌دیدیم	می‌دیدیم	
+didan	imperfect	2p	می‌دیدین	می‌دیدید	
+didan	imperfect	3p	می‌دیدن	می‌دیدند	
+didan	pastProg	1s	داشتم می‌دیدم	داشتم می‌دیدم	
+didan	pastProg	2s	داشتی می‌دیدی	داشتی می‌دیدی	
+didan	pastProg	3s	داشت می‌دید	داشت می‌دید	
+didan	pastProg	1p	داشتیم می‌دیدیم	داشتیم می‌دیدیم	
+didan	pastProg	2p	داشتین می‌دیدین	داشتید می‌دیدید	
+didan	pastProg	3p	داشتن می‌دیدن	داشتند می‌دیدند	
+didan	pastPerfect	1s	دیده بودم	دیده بودم	
+didan	pastPerfect	2s	دیده بودی	دیده بودی	
+didan	pastPerfect	3s	دیده بود	دیده بود	
+didan	pastPerfect	1p	دیده بودیم	دیده بودیم	
+didan	pastPerfect	2p	دیده بودین	دیده بودید	
+didan	pastPerfect	3p	دیده بودن	دیده بودند	
+didan	imperative	2s	ببین	ببین	
+didan	imperative	2p	ببینین	ببینید	
+didan	negPresent	1s	نمی‌بینم	نمی‌بینم	
+didan	negPresent	2s	نمی‌بینی	نمی‌بینی	
+didan	negPresent	3s	نمی‌بینه	نمی‌بیند	
+didan	negPresent	1p	نمی‌بینیم	نمی‌بینیم	
+didan	negPresent	2p	نمی‌بینین	نمی‌بینید	
+didan	negPresent	3p	نمی‌بینن	نمی‌بینند	
+didan	negPast	1s	ندیدم	ندیدم	
+didan	negPast	2s	ندیدی	ندیدی	
+didan	negPast	3s	ندید	ندید	
+didan	negPast	1p	ندیدیم	ندیدیم	
+didan	negPast	2p	ندیدین	ندیدید	
+didan	negPast	3p	ندیدن	ندیدند	
+dadan	present	1s	می‌دم	می‌دهم	
+dadan	present	2s	می‌دی	می‌دهی	
+dadan	present	3s	می‌ده	می‌دهد	
+dadan	present	1p	می‌دیم	می‌دهیم	
+dadan	present	2p	می‌دین	می‌دهید	
+dadan	present	3p	می‌دن	می‌دهند	
+dadan	past	1s	دادم	دادم	
+dadan	past	2s	دادی	دادی	
+dadan	past	3s	داد	داد	
+dadan	past	1p	دادیم	دادیم	
+dadan	past	2p	دادین	دادید	
+dadan	past	3p	دادن	دادند	
+dadan	subjunctive	1s	بدم	بدهم	
+dadan	subjunctive	2s	بدی	بدهی	
+dadan	subjunctive	3s	بده	بدهد	
+dadan	subjunctive	1p	بدیم	بدهیم	
+dadan	subjunctive	2p	بدین	بدهید	
+dadan	subjunctive	3p	بدن	بدهند	
+dadan	presProg	1s	دارم می‌دم	دارم می‌دهم	
+dadan	presProg	2s	داری می‌دی	داری می‌دهی	
+dadan	presProg	3s	داره می‌ده	دارد می‌دهد	
+dadan	presProg	1p	داریم می‌دیم	داریم می‌دهیم	
+dadan	presProg	2p	دارین می‌دین	دارید می‌دهید	
+dadan	presProg	3p	دارن می‌دن	دارند می‌دهند	
+dadan	presPerfect	1s	داده‌م	داده‌ام	دادم
+dadan	presPerfect	2s	داده‌ی	داده‌ای	دادی
+dadan	presPerfect	3s	داده	داده است	
+dadan	presPerfect	1p	داده‌یم	داده‌ایم	دادیم
+dadan	presPerfect	2p	داده‌ین	داده‌اید	دادین
+dadan	presPerfect	3p	داده‌ن	داده‌اند	دادن
+dadan	imperfect	1s	می‌دادم	می‌دادم	
+dadan	imperfect	2s	می‌دادی	می‌دادی	
+dadan	imperfect	3s	می‌داد	می‌داد	
+dadan	imperfect	1p	می‌دادیم	می‌دادیم	
+dadan	imperfect	2p	می‌دادین	می‌دادید	
+dadan	imperfect	3p	می‌دادن	می‌دادند	
+dadan	pastProg	1s	داشتم می‌دادم	داشتم می‌دادم	
+dadan	pastProg	2s	داشتی می‌دادی	داشتی می‌دادی	
+dadan	pastProg	3s	داشت می‌داد	داشت می‌داد	
+dadan	pastProg	1p	داشتیم می‌دادیم	داشتیم می‌دادیم	
+dadan	pastProg	2p	داشتین می‌دادین	داشتید می‌دادید	
+dadan	pastProg	3p	داشتن می‌دادن	داشتند می‌دادند	
+dadan	pastPerfect	1s	داده بودم	داده بودم	
+dadan	pastPerfect	2s	داده بودی	داده بودی	
+dadan	pastPerfect	3s	داده بود	داده بود	
+dadan	pastPerfect	1p	داده بودیم	داده بودیم	
+dadan	pastPerfect	2p	داده بودین	داده بودید	
+dadan	pastPerfect	3p	داده بودن	داده بودند	
+dadan	imperative	2s	بده	بده	
+dadan	imperative	2p	بدین	بدهید	
+dadan	negPresent	1s	نمی‌دم	نمی‌دهم	
+dadan	negPresent	2s	نمی‌دی	نمی‌دهی	
+dadan	negPresent	3s	نمی‌ده	نمی‌دهد	
+dadan	negPresent	1p	نمی‌دیم	نمی‌دهیم	
+dadan	negPresent	2p	نمی‌دین	نمی‌دهید	
+dadan	negPresent	3p	نمی‌دن	نمی‌دهند	
+dadan	negPast	1s	ندادم	ندادم	
+dadan	negPast	2s	ندادی	ندادی	
+dadan	negPast	3s	نداد	نداد	
+dadan	negPast	1p	ندادیم	ندادیم	
+dadan	negPast	2p	ندادین	ندادید	
+dadan	negPast	3p	ندادن	ندادند	
+khastan	present	1s	می‌خوام	می‌خواهم	
+khastan	present	2s	می‌خوای	می‌خواهی	
+khastan	present	3s	می‌خواد	می‌خواهد	
+khastan	present	1p	می‌خوایم	می‌خواهیم	
+khastan	present	2p	می‌خواین	می‌خواهید	
+khastan	present	3p	می‌خوان	می‌خواهند	
+khastan	past	1s	خواستم	خواستم	
+khastan	past	2s	خواستی	خواستی	
+khastan	past	3s	خواست	خواست	
+khastan	past	1p	خواستیم	خواستیم	
+khastan	past	2p	خواستین	خواستید	
+khastan	past	3p	خواستن	خواستند	
+khastan	subjunctive	1s	بخوام	بخواهم	
+khastan	subjunctive	2s	بخوای	بخواهی	
+khastan	subjunctive	3s	بخواد	بخواهد	
+khastan	subjunctive	1p	بخوایم	بخواهیم	
+khastan	subjunctive	2p	بخواین	بخواهید	
+khastan	subjunctive	3p	بخوان	بخواهند	
+khastan	presPerfect	1s	خواسته‌م	خواسته‌ام	خواستم
+khastan	presPerfect	2s	خواسته‌ی	خواسته‌ای	خواستی
+khastan	presPerfect	3s	خواسته	خواسته است	
+khastan	presPerfect	1p	خواسته‌یم	خواسته‌ایم	خواستیم
+khastan	presPerfect	2p	خواسته‌ین	خواسته‌اید	خواستین
+khastan	presPerfect	3p	خواسته‌ن	خواسته‌اند	خواستن
+khastan	imperfect	1s	می‌خواستم	می‌خواستم	
+khastan	imperfect	2s	می‌خواستی	می‌خواستی	
+khastan	imperfect	3s	می‌خواست	می‌خواست	
+khastan	imperfect	1p	می‌خواستیم	می‌خواستیم	
+khastan	imperfect	2p	می‌خواستین	می‌خواستید	
+khastan	imperfect	3p	می‌خواستن	می‌خواستند	
+khastan	pastPerfect	1s	خواسته بودم	خواسته بودم	
+khastan	pastPerfect	2s	خواسته بودی	خواسته بودی	
+khastan	pastPerfect	3s	خواسته بود	خواسته بود	
+khastan	pastPerfect	1p	خواسته بودیم	خواسته بودیم	
+khastan	pastPerfect	2p	خواسته بودین	خواسته بودید	
+khastan	pastPerfect	3p	خواسته بودن	خواسته بودند	
+khastan	negPresent	1s	نمی‌خوام	نمی‌خواهم	
+khastan	negPresent	2s	نمی‌خوای	نمی‌خواهی	
+khastan	negPresent	3s	نمی‌خواد	نمی‌خواهد	
+khastan	negPresent	1p	نمی‌خوایم	نمی‌خواهیم	
+khastan	negPresent	2p	نمی‌خواین	نمی‌خواهید	
+khastan	negPresent	3p	نمی‌خوان	نمی‌خواهند	
+khastan	negPast	1s	نخواستم	نخواستم	
+khastan	negPast	2s	نخواستی	نخواستی	
+khastan	negPast	3s	نخواست	نخواست	
+khastan	negPast	1p	نخواستیم	نخواستیم	
+khastan	negPast	2p	نخواستین	نخواستید	
+khastan	negPast	3p	نخواستن	نخواستند	
+tavanestan	present	1s	می‌تونم	می‌توانم	
+tavanestan	present	2s	می‌تونی	می‌توانی	
+tavanestan	present	3s	می‌تونه	می‌تواند	
+tavanestan	present	1p	می‌تونیم	می‌توانیم	
+tavanestan	present	2p	می‌تونین	می‌توانید	
+tavanestan	present	3p	می‌تونن	می‌توانند	
+tavanestan	past	1s	تونستم	توانستم	
+tavanestan	past	2s	تونستی	توانستی	
+tavanestan	past	3s	تونست	توانست	
+tavanestan	past	1p	تونستیم	توانستیم	
+tavanestan	past	2p	تونستین	توانستید	
+tavanestan	past	3p	تونستن	توانستند	
+tavanestan	subjunctive	1s	بتونم	بتوانم	
+tavanestan	subjunctive	2s	بتونی	بتوانی	
+tavanestan	subjunctive	3s	بتونه	بتواند	
+tavanestan	subjunctive	1p	بتونیم	بتوانیم	
+tavanestan	subjunctive	2p	بتونین	بتوانید	
+tavanestan	subjunctive	3p	بتونن	بتوانند	
+tavanestan	presPerfect	1s	تونسته‌م	توانسته‌ام	تونستم
+tavanestan	presPerfect	2s	تونسته‌ی	توانسته‌ای	تونستی
+tavanestan	presPerfect	3s	تونسته	توانسته است	
+tavanestan	presPerfect	1p	تونسته‌یم	توانسته‌ایم	تونستیم
+tavanestan	presPerfect	2p	تونسته‌ین	توانسته‌اید	تونستین
+tavanestan	presPerfect	3p	تونسته‌ن	توانسته‌اند	تونستن
+tavanestan	imperfect	1s	می‌تونستم	می‌توانستم	
+tavanestan	imperfect	2s	می‌تونستی	می‌توانستی	
+tavanestan	imperfect	3s	می‌تونست	می‌توانست	
+tavanestan	imperfect	1p	می‌تونستیم	می‌توانستیم	
+tavanestan	imperfect	2p	می‌تونستین	می‌توانستید	
+tavanestan	imperfect	3p	می‌تونستن	می‌توانستند	
+tavanestan	pastPerfect	1s	تونسته بودم	توانسته بودم	
+tavanestan	pastPerfect	2s	تونسته بودی	توانسته بودی	
+tavanestan	pastPerfect	3s	تونسته بود	توانسته بود	
+tavanestan	pastPerfect	1p	تونسته بودیم	توانسته بودیم	
+tavanestan	pastPerfect	2p	تونسته بودین	توانسته بودید	
+tavanestan	pastPerfect	3p	تونسته بودن	توانسته بودند	
+tavanestan	negPresent	1s	نمی‌تونم	نمی‌توانم	
+tavanestan	negPresent	2s	نمی‌تونی	نمی‌توانی	
+tavanestan	negPresent	3s	نمی‌تونه	نمی‌تواند	
+tavanestan	negPresent	1p	نمی‌تونیم	نمی‌توانیم	
+tavanestan	negPresent	2p	نمی‌تونین	نمی‌توانید	
+tavanestan	negPresent	3p	نمی‌تونن	نمی‌توانند	
+tavanestan	negPast	1s	نتونستم	نتوانستم	
+tavanestan	negPast	2s	نتونستی	نتوانستی	
+tavanestan	negPast	3s	نتونست	نتوانست	
+tavanestan	negPast	1p	نتونستیم	نتوانستیم	
+tavanestan	negPast	2p	نتونستین	نتوانستید	
+tavanestan	negPast	3p	نتونستن	نتوانستند	
+danestan	present	1s	می‌دونم	می‌دانم	
+danestan	present	2s	می‌دونی	می‌دانی	
+danestan	present	3s	می‌دونه	می‌داند	
+danestan	present	1p	می‌دونیم	می‌دانیم	
+danestan	present	2p	می‌دونین	می‌دانید	
+danestan	present	3p	می‌دونن	می‌دانند	
+danestan	past	1s	دونستم	دانستم	
+danestan	past	2s	دونستی	دانستی	
+danestan	past	3s	دونست	دانست	
+danestan	past	1p	دونستیم	دانستیم	
+danestan	past	2p	دونستین	دانستید	
+danestan	past	3p	دونستن	دانستند	
+danestan	subjunctive	1s	بدونم	بدانم	
+danestan	subjunctive	2s	بدونی	بدانی	
+danestan	subjunctive	3s	بدونه	بداند	
+danestan	subjunctive	1p	بدونیم	بدانیم	
+danestan	subjunctive	2p	بدونین	بدانید	
+danestan	subjunctive	3p	بدونن	بدانند	
+danestan	presPerfect	1s	دونسته‌م	دانسته‌ام	دونستم
+danestan	presPerfect	2s	دونسته‌ی	دانسته‌ای	دونستی
+danestan	presPerfect	3s	دونسته	دانسته است	
+danestan	presPerfect	1p	دونسته‌یم	دانسته‌ایم	دونستیم
+danestan	presPerfect	2p	دونسته‌ین	دانسته‌اید	دونستین
+danestan	presPerfect	3p	دونسته‌ن	دانسته‌اند	دونستن
+danestan	imperfect	1s	می‌دونستم	می‌دانستم	
+danestan	imperfect	2s	می‌دونستی	می‌دانستی	
+danestan	imperfect	3s	می‌دونست	می‌دانست	
+danestan	imperfect	1p	می‌دونستیم	می‌دانستیم	
+danestan	imperfect	2p	می‌دونستین	می‌دانستید	
+danestan	imperfect	3p	می‌دونستن	می‌دانستند	
+danestan	pastPerfect	1s	دونسته بودم	دانسته بودم	
+danestan	pastPerfect	2s	دونسته بودی	دانسته بودی	
+danestan	pastPerfect	3s	دونسته بود	دانسته بود	
+danestan	pastPerfect	1p	دونسته بودیم	دانسته بودیم	
+danestan	pastPerfect	2p	دونسته بودین	دانسته بودید	
+danestan	pastPerfect	3p	دونسته بودن	دانسته بودند	
+danestan	negPresent	1s	نمی‌دونم	نمی‌دانم	
+danestan	negPresent	2s	نمی‌دونی	نمی‌دانی	
+danestan	negPresent	3s	نمی‌دونه	نمی‌داند	
+danestan	negPresent	1p	نمی‌دونیم	نمی‌دانیم	
+danestan	negPresent	2p	نمی‌دونین	نمی‌دانید	
+danestan	negPresent	3p	نمی‌دونن	نمی‌دانند	
+danestan	negPast	1s	ندونستم	ندانستم	
+danestan	negPast	2s	ندونستی	ندانستی	
+danestan	negPast	3s	ندونست	ندانست	
+danestan	negPast	1p	ندونستیم	ندانستیم	
+danestan	negPast	2p	ندونستین	ندانستید	
+danestan	negPast	3p	ندونستن	ندانستند	
+khordan	present	1s	می‌خورم	می‌خورم	
+khordan	present	2s	می‌خوری	می‌خوری	
+khordan	present	3s	می‌خوره	می‌خورد	
+khordan	present	1p	می‌خوریم	می‌خوریم	
+khordan	present	2p	می‌خورین	می‌خورید	
+khordan	present	3p	می‌خورن	می‌خورند	
+khordan	past	1s	خوردم	خوردم	
+khordan	past	2s	خوردی	خوردی	
+khordan	past	3s	خورد	خورد	
+khordan	past	1p	خوردیم	خوردیم	
+khordan	past	2p	خوردین	خوردید	
+khordan	past	3p	خوردن	خوردند	
+khordan	subjunctive	1s	بخورم	بخورم	
+khordan	subjunctive	2s	بخوری	بخوری	
+khordan	subjunctive	3s	بخوره	بخورد	
+khordan	subjunctive	1p	بخوریم	بخوریم	
+khordan	subjunctive	2p	بخورین	بخورید	
+khordan	subjunctive	3p	بخورن	بخورند	
+khordan	presProg	1s	دارم می‌خورم	دارم می‌خورم	
+khordan	presProg	2s	داری می‌خوری	داری می‌خوری	
+khordan	presProg	3s	داره می‌خوره	دارد می‌خورد	
+khordan	presProg	1p	داریم می‌خوریم	داریم می‌خوریم	
+khordan	presProg	2p	دارین می‌خورین	دارید می‌خورید	
+khordan	presProg	3p	دارن می‌خورن	دارند می‌خورند	
+khordan	presPerfect	1s	خورده‌م	خورده‌ام	خوردم
+khordan	presPerfect	2s	خورده‌ی	خورده‌ای	خوردی
+khordan	presPerfect	3s	خورده	خورده است	
+khordan	presPerfect	1p	خورده‌یم	خورده‌ایم	خوردیم
+khordan	presPerfect	2p	خورده‌ین	خورده‌اید	خوردین
+khordan	presPerfect	3p	خورده‌ن	خورده‌اند	خوردن
+khordan	imperfect	1s	می‌خوردم	می‌خوردم	
+khordan	imperfect	2s	می‌خوردی	می‌خوردی	
+khordan	imperfect	3s	می‌خورد	می‌خورد	
+khordan	imperfect	1p	می‌خوردیم	می‌خوردیم	
+khordan	imperfect	2p	می‌خوردین	می‌خوردید	
+khordan	imperfect	3p	می‌خوردن	می‌خوردند	
+khordan	pastProg	1s	داشتم می‌خوردم	داشتم می‌خوردم	
+khordan	pastProg	2s	داشتی می‌خوردی	داشتی می‌خوردی	
+khordan	pastProg	3s	داشت می‌خورد	داشت می‌خورد	
+khordan	pastProg	1p	داشتیم می‌خوردیم	داشتیم می‌خوردیم	
+khordan	pastProg	2p	داشتین می‌خوردین	داشتید می‌خوردید	
+khordan	pastProg	3p	داشتن می‌خوردن	داشتند می‌خوردند	
+khordan	pastPerfect	1s	خورده بودم	خورده بودم	
+khordan	pastPerfect	2s	خورده بودی	خورده بودی	
+khordan	pastPerfect	3s	خورده بود	خورده بود	
+khordan	pastPerfect	1p	خورده بودیم	خورده بودیم	
+khordan	pastPerfect	2p	خورده بودین	خورده بودید	
+khordan	pastPerfect	3p	خورده بودن	خورده بودند	
+khordan	imperative	2s	بخور	بخور	
+khordan	imperative	2p	بخورین	بخورید	
+khordan	negPresent	1s	نمی‌خورم	نمی‌خورم	
+khordan	negPresent	2s	نمی‌خوری	نمی‌خوری	
+khordan	negPresent	3s	نمی‌خوره	نمی‌خورد	
+khordan	negPresent	1p	نمی‌خوریم	نمی‌خوریم	
+khordan	negPresent	2p	نمی‌خورین	نمی‌خورید	
+khordan	negPresent	3p	نمی‌خورن	نمی‌خورند	
+khordan	negPast	1s	نخوردم	نخوردم	
+khordan	negPast	2s	نخوردی	نخوردی	
+khordan	negPast	3s	نخورد	نخورد	
+khordan	negPast	1p	نخوردیم	نخوردیم	
+khordan	negPast	2p	نخوردین	نخوردید	
+khordan	negPast	3p	نخوردن	نخوردند	
+gereftan	present	1s	می‌گیرم	می‌گیرم	
+gereftan	present	2s	می‌گیری	می‌گیری	
+gereftan	present	3s	می‌گیره	می‌گیرد	
+gereftan	present	1p	می‌گیریم	می‌گیریم	
+gereftan	present	2p	می‌گیرین	می‌گیرید	
+gereftan	present	3p	می‌گیرن	می‌گیرند	
+gereftan	past	1s	گرفتم	گرفتم	
+gereftan	past	2s	گرفتی	گرفتی	
+gereftan	past	3s	گرفت	گرفت	
+gereftan	past	1p	گرفتیم	گرفتیم	
+gereftan	past	2p	گرفتین	گرفتید	
+gereftan	past	3p	گرفتن	گرفتند	
+gereftan	subjunctive	1s	بگیرم	بگیرم	
+gereftan	subjunctive	2s	بگیری	بگیری	
+gereftan	subjunctive	3s	بگیره	بگیرد	
+gereftan	subjunctive	1p	بگیریم	بگیریم	
+gereftan	subjunctive	2p	بگیرین	بگیرید	
+gereftan	subjunctive	3p	بگیرن	بگیرند	
+gereftan	presProg	1s	دارم می‌گیرم	دارم می‌گیرم	
+gereftan	presProg	2s	داری می‌گیری	داری می‌گیری	
+gereftan	presProg	3s	داره می‌گیره	دارد می‌گیرد	
+gereftan	presProg	1p	داریم می‌گیریم	داریم می‌گیریم	
+gereftan	presProg	2p	دارین می‌گیرین	دارید می‌گیرید	
+gereftan	presProg	3p	دارن می‌گیرن	دارند می‌گیرند	
+gereftan	presPerfect	1s	گرفته‌م	گرفته‌ام	گرفتم
+gereftan	presPerfect	2s	گرفته‌ی	گرفته‌ای	گرفتی
+gereftan	presPerfect	3s	گرفته	گرفته است	
+gereftan	presPerfect	1p	گرفته‌یم	گرفته‌ایم	گرفتیم
+gereftan	presPerfect	2p	گرفته‌ین	گرفته‌اید	گرفتین
+gereftan	presPerfect	3p	گرفته‌ن	گرفته‌اند	گرفتن
+gereftan	imperfect	1s	می‌گرفتم	می‌گرفتم	
+gereftan	imperfect	2s	می‌گرفتی	می‌گرفتی	
+gereftan	imperfect	3s	می‌گرفت	می‌گرفت	
+gereftan	imperfect	1p	می‌گرفتیم	می‌گرفتیم	
+gereftan	imperfect	2p	می‌گرفتین	می‌گرفتید	
+gereftan	imperfect	3p	می‌گرفتن	می‌گرفتند	
+gereftan	pastProg	1s	داشتم می‌گرفتم	داشتم می‌گرفتم	
+gereftan	pastProg	2s	داشتی می‌گرفتی	داشتی می‌گرفتی	
+gereftan	pastProg	3s	داشت می‌گرفت	داشت می‌گرفت	
+gereftan	pastProg	1p	داشتیم می‌گرفتیم	داشتیم می‌گرفتیم	
+gereftan	pastProg	2p	داشتین می‌گرفتین	داشتید می‌گرفتید	
+gereftan	pastProg	3p	داشتن می‌گرفتن	داشتند می‌گرفتند	
+gereftan	pastPerfect	1s	گرفته بودم	گرفته بودم	
+gereftan	pastPerfect	2s	گرفته بودی	گرفته بودی	
+gereftan	pastPerfect	3s	گرفته بود	گرفته بود	
+gereftan	pastPerfect	1p	گرفته بودیم	گرفته بودیم	
+gereftan	pastPerfect	2p	گرفته بودین	گرفته بودید	
+gereftan	pastPerfect	3p	گرفته بودن	گرفته بودند	
+gereftan	imperative	2s	بگیر	بگیر	
+gereftan	imperative	2p	بگیرین	بگیرید	
+gereftan	negPresent	1s	نمی‌گیرم	نمی‌گیرم	
+gereftan	negPresent	2s	نمی‌گیری	نمی‌گیری	
+gereftan	negPresent	3s	نمی‌گیره	نمی‌گیرد	
+gereftan	negPresent	1p	نمی‌گیریم	نمی‌گیریم	
+gereftan	negPresent	2p	نمی‌گیرین	نمی‌گیرید	
+gereftan	negPresent	3p	نمی‌گیرن	نمی‌گیرند	
+gereftan	negPast	1s	نگرفتم	نگرفتم	
+gereftan	negPast	2s	نگرفتی	نگرفتی	
+gereftan	negPast	3s	نگرفت	نگرفت	
+gereftan	negPast	1p	نگرفتیم	نگرفتیم	
+gereftan	negPast	2p	نگرفتین	نگرفتید	
+gereftan	negPast	3p	نگرفتن	نگرفتند	
+zadan	present	1s	می‌زنم	می‌زنم	
+zadan	present	2s	می‌زنی	می‌زنی	
+zadan	present	3s	می‌زنه	می‌زند	
+zadan	present	1p	می‌زنیم	می‌زنیم	
+zadan	present	2p	می‌زنین	می‌زنید	
+zadan	present	3p	می‌زنن	می‌زنند	
+zadan	past	1s	زدم	زدم	
+zadan	past	2s	زدی	زدی	
+zadan	past	3s	زد	زد	
+zadan	past	1p	زدیم	زدیم	
+zadan	past	2p	زدین	زدید	
+zadan	past	3p	زدن	زدند	
+zadan	subjunctive	1s	بزنم	بزنم	
+zadan	subjunctive	2s	بزنی	بزنی	
+zadan	subjunctive	3s	بزنه	بزند	
+zadan	subjunctive	1p	بزنیم	بزنیم	
+zadan	subjunctive	2p	بزنین	بزنید	
+zadan	subjunctive	3p	بزنن	بزنند	
+zadan	presProg	1s	دارم می‌زنم	دارم می‌زنم	
+zadan	presProg	2s	داری می‌زنی	داری می‌زنی	
+zadan	presProg	3s	داره می‌زنه	دارد می‌زند	
+zadan	presProg	1p	داریم می‌زنیم	داریم می‌زنیم	
+zadan	presProg	2p	دارین می‌زنین	دارید می‌زنید	
+zadan	presProg	3p	دارن می‌زنن	دارند می‌زنند	
+zadan	presPerfect	1s	زده‌م	زده‌ام	زدم
+zadan	presPerfect	2s	زده‌ی	زده‌ای	زدی
+zadan	presPerfect	3s	زده	زده است	
+zadan	presPerfect	1p	زده‌یم	زده‌ایم	زدیم
+zadan	presPerfect	2p	زده‌ین	زده‌اید	زدین
+zadan	presPerfect	3p	زده‌ن	زده‌اند	زدن
+zadan	imperfect	1s	می‌زدم	می‌زدم	
+zadan	imperfect	2s	می‌زدی	می‌زدی	
+zadan	imperfect	3s	می‌زد	می‌زد	
+zadan	imperfect	1p	می‌زدیم	می‌زدیم	
+zadan	imperfect	2p	می‌زدین	می‌زدید	
+zadan	imperfect	3p	می‌زدن	می‌زدند	
+zadan	pastProg	1s	داشتم می‌زدم	داشتم می‌زدم	
+zadan	pastProg	2s	داشتی می‌زدی	داشتی می‌زدی	
+zadan	pastProg	3s	داشت می‌زد	داشت می‌زد	
+zadan	pastProg	1p	داشتیم می‌زدیم	داشتیم می‌زدیم	
+zadan	pastProg	2p	داشتین می‌زدین	داشتید می‌زدید	
+zadan	pastProg	3p	داشتن می‌زدن	داشتند می‌زدند	
+zadan	pastPerfect	1s	زده بودم	زده بودم	
+zadan	pastPerfect	2s	زده بودی	زده بودی	
+zadan	pastPerfect	3s	زده بود	زده بود	
+zadan	pastPerfect	1p	زده بودیم	زده بودیم	
+zadan	pastPerfect	2p	زده بودین	زده بودید	
+zadan	pastPerfect	3p	زده بودن	زده بودند	
+zadan	imperative	2s	بزن	بزن	
+zadan	imperative	2p	بزنین	بزنید	
+zadan	negPresent	1s	نمی‌زنم	نمی‌زنم	
+zadan	negPresent	2s	نمی‌زنی	نمی‌زنی	
+zadan	negPresent	3s	نمی‌زنه	نمی‌زند	
+zadan	negPresent	1p	نمی‌زنیم	نمی‌زنیم	
+zadan	negPresent	2p	نمی‌زنین	نمی‌زنید	
+zadan	negPresent	3p	نمی‌زنن	نمی‌زنند	
+zadan	negPast	1s	نزدم	نزدم	
+zadan	negPast	2s	نزدی	نزدی	
+zadan	negPast	3s	نزد	نزد	
+zadan	negPast	1p	نزدیم	نزدیم	
+zadan	negPast	2p	نزدین	نزدید	
+zadan	negPast	3p	نزدن	نزدند	
+avardan	present	1s	میارم	می‌آورم	می‌آرم
+avardan	present	2s	میاری	می‌آوری	می‌آری
+avardan	present	3s	میاره	می‌آورد	می‌آره
+avardan	present	1p	میاریم	می‌آوریم	می‌آریم
+avardan	present	2p	میارین	می‌آورید	می‌آرین
+avardan	present	3p	میارن	می‌آورند	می‌آرن
+avardan	past	1s	آوردم	آوردم	
+avardan	past	2s	آوردی	آوردی	
+avardan	past	3s	آورد	آورد	
+avardan	past	1p	آوردیم	آوردیم	
+avardan	past	2p	آوردین	آوردید	
+avardan	past	3p	آوردن	آوردند	
+avardan	subjunctive	1s	بیارم	بیاورم	
+avardan	subjunctive	2s	بیاری	بیاوری	
+avardan	subjunctive	3s	بیاره	بیاورد	
+avardan	subjunctive	1p	بیاریم	بیاوریم	
+avardan	subjunctive	2p	بیارین	بیاورید	
+avardan	subjunctive	3p	بیارن	بیاورند	
+avardan	presProg	1s	دارم میارم	دارم می‌آورم	دارم می‌آرم
+avardan	presProg	2s	داری میاری	داری می‌آوری	داری می‌آری
+avardan	presProg	3s	داره میاره	دارد می‌آورد	داره می‌آره
+avardan	presProg	1p	داریم میاریم	داریم می‌آوریم	داریم می‌آریم
+avardan	presProg	2p	دارین میارین	دارید می‌آورید	دارین می‌آرین
+avardan	presProg	3p	دارن میارن	دارند می‌آورند	دارن می‌آرن
+avardan	presPerfect	1s	آورده‌م	آورده‌ام	آوردم
+avardan	presPerfect	2s	آورده‌ی	آورده‌ای	آوردی
+avardan	presPerfect	3s	آورده	آورده است	
+avardan	presPerfect	1p	آورده‌یم	آورده‌ایم	آوردیم
+avardan	presPerfect	2p	آورده‌ین	آورده‌اید	آوردین
+avardan	presPerfect	3p	آورده‌ن	آورده‌اند	آوردن
+avardan	imperfect	1s	می‌آوردم	می‌آوردم	
+avardan	imperfect	2s	می‌آوردی	می‌آوردی	
+avardan	imperfect	3s	می‌آورد	می‌آورد	
+avardan	imperfect	1p	می‌آوردیم	می‌آوردیم	
+avardan	imperfect	2p	می‌آوردین	می‌آوردید	
+avardan	imperfect	3p	می‌آوردن	می‌آوردند	
+avardan	pastProg	1s	داشتم می‌آوردم	داشتم می‌آوردم	
+avardan	pastProg	2s	داشتی می‌آوردی	داشتی می‌آوردی	
+avardan	pastProg	3s	داشت می‌آورد	داشت می‌آورد	
+avardan	pastProg	1p	داشتیم می‌آوردیم	داشتیم می‌آوردیم	
+avardan	pastProg	2p	داشتین می‌آوردین	داشتید می‌آوردید	
+avardan	pastProg	3p	داشتن می‌آوردن	داشتند می‌آوردند	
+avardan	pastPerfect	1s	آورده بودم	آورده بودم	
+avardan	pastPerfect	2s	آورده بودی	آورده بودی	
+avardan	pastPerfect	3s	آورده بود	آورده بود	
+avardan	pastPerfect	1p	آورده بودیم	آورده بودیم	
+avardan	pastPerfect	2p	آورده بودین	آورده بودید	
+avardan	pastPerfect	3p	آورده بودن	آورده بودند	
+avardan	imperative	2s	بیار	بیاور	
+avardan	imperative	2p	بیارین	بیاورید	
+avardan	negPresent	1s	نمیارم	نمی‌آورم	نمی‌آرم
+avardan	negPresent	2s	نمیاری	نمی‌آوری	نمی‌آری
+avardan	negPresent	3s	نمیاره	نمی‌آورد	نمی‌آره
+avardan	negPresent	1p	نمیاریم	نمی‌آوریم	نمی‌آریم
+avardan	negPresent	2p	نمیارین	نمی‌آورید	نمی‌آرین
+avardan	negPresent	3p	نمیارن	نمی‌آورند	نمی‌آرن
+avardan	negPast	1s	نیاوردم	نیاوردم	
+avardan	negPast	2s	نیاوردی	نیاوردی	
+avardan	negPast	3s	نیاورد	نیاورد	
+avardan	negPast	1p	نیاوردیم	نیاوردیم	
+avardan	negPast	2p	نیاوردین	نیاوردید	
+avardan	negPast	3p	نیاوردن	نیاوردند	
+bordan	present	1s	می‌برم	می‌برم	
+bordan	present	2s	می‌بری	می‌بری	
+bordan	present	3s	می‌بره	می‌برد	
+bordan	present	1p	می‌بریم	می‌بریم	
+bordan	present	2p	می‌برین	می‌برید	
+bordan	present	3p	می‌برن	می‌برند	
+bordan	past	1s	بردم	بردم	
+bordan	past	2s	بردی	بردی	
+bordan	past	3s	برد	برد	
+bordan	past	1p	بردیم	بردیم	
+bordan	past	2p	بردین	بردید	
+bordan	past	3p	بردن	بردند	
+bordan	subjunctive	1s	ببرم	ببرم	
+bordan	subjunctive	2s	ببری	ببری	
+bordan	subjunctive	3s	ببره	ببرد	
+bordan	subjunctive	1p	ببریم	ببریم	
+bordan	subjunctive	2p	ببرین	ببرید	
+bordan	subjunctive	3p	ببرن	ببرند	
+bordan	presProg	1s	دارم می‌برم	دارم می‌برم	
+bordan	presProg	2s	داری می‌بری	داری می‌بری	
+bordan	presProg	3s	داره می‌بره	دارد می‌برد	
+bordan	presProg	1p	داریم می‌بریم	داریم می‌بریم	
+bordan	presProg	2p	دارین می‌برین	دارید می‌برید	
+bordan	presProg	3p	دارن می‌برن	دارند می‌برند	
+bordan	presPerfect	1s	برده‌م	برده‌ام	بردم
+bordan	presPerfect	2s	برده‌ی	برده‌ای	بردی
+bordan	presPerfect	3s	برده	برده است	
+bordan	presPerfect	1p	برده‌یم	برده‌ایم	بردیم
+bordan	presPerfect	2p	برده‌ین	برده‌اید	بردین
+bordan	presPerfect	3p	برده‌ن	برده‌اند	بردن
+bordan	imperfect	1s	می‌بردم	می‌بردم	
+bordan	imperfect	2s	می‌بردی	می‌بردی	
+bordan	imperfect	3s	می‌برد	می‌برد	
+bordan	imperfect	1p	می‌بردیم	می‌بردیم	
+bordan	imperfect	2p	می‌بردین	می‌بردید	
+bordan	imperfect	3p	می‌بردن	می‌بردند	
+bordan	pastProg	1s	داشتم می‌بردم	داشتم می‌بردم	
+bordan	pastProg	2s	داشتی می‌بردی	داشتی می‌بردی	
+bordan	pastProg	3s	داشت می‌برد	داشت می‌برد	
+bordan	pastProg	1p	داشتیم می‌بردیم	داشتیم می‌بردیم	
+bordan	pastProg	2p	داشتین می‌بردین	داشتید می‌بردید	
+bordan	pastProg	3p	داشتن می‌بردن	داشتند می‌بردند	
+bordan	pastPerfect	1s	برده بودم	برده بودم	
+bordan	pastPerfect	2s	برده بودی	برده بودی	
+bordan	pastPerfect	3s	برده بود	برده بود	
+bordan	pastPerfect	1p	برده بودیم	برده بودیم	
+bordan	pastPerfect	2p	برده بودین	برده بودید	
+bordan	pastPerfect	3p	برده بودن	برده بودند	
+bordan	imperative	2s	ببر	ببر	
+bordan	imperative	2p	ببرین	ببرید	
+bordan	negPresent	1s	نمی‌برم	نمی‌برم	
+bordan	negPresent	2s	نمی‌بری	نمی‌بری	
+bordan	negPresent	3s	نمی‌بره	نمی‌برد	
+bordan	negPresent	1p	نمی‌بریم	نمی‌بریم	
+bordan	negPresent	2p	نمی‌برین	نمی‌برید	
+bordan	negPresent	3p	نمی‌برن	نمی‌برند	
+bordan	negPast	1s	نبردم	نبردم	
+bordan	negPast	2s	نبردی	نبردی	
+bordan	negPast	3s	نبرد	نبرد	
+bordan	negPast	1p	نبردیم	نبردیم	
+bordan	negPast	2p	نبردین	نبردید	
+bordan	negPast	3p	نبردن	نبردند	
+khandan	present	1s	می‌خونم	می‌خوانم	
+khandan	present	2s	می‌خونی	می‌خوانی	
+khandan	present	3s	می‌خونه	می‌خواند	
+khandan	present	1p	می‌خونیم	می‌خوانیم	
+khandan	present	2p	می‌خونین	می‌خوانید	
+khandan	present	3p	می‌خونن	می‌خوانند	
+khandan	past	1s	خوندم	خواندم	
+khandan	past	2s	خوندی	خواندی	
+khandan	past	3s	خوند	خواند	
+khandan	past	1p	خوندیم	خواندیم	
+khandan	past	2p	خوندین	خواندید	
+khandan	past	3p	خوندن	خواندند	
+khandan	subjunctive	1s	بخونم	بخوانم	
+khandan	subjunctive	2s	بخونی	بخوانی	
+khandan	subjunctive	3s	بخونه	بخواند	
+khandan	subjunctive	1p	بخونیم	بخوانیم	
+khandan	subjunctive	2p	بخونین	بخوانید	
+khandan	subjunctive	3p	بخونن	بخوانند	
+khandan	presProg	1s	دارم می‌خونم	دارم می‌خوانم	
+khandan	presProg	2s	داری می‌خونی	داری می‌خوانی	
+khandan	presProg	3s	داره می‌خونه	دارد می‌خواند	
+khandan	presProg	1p	داریم می‌خونیم	داریم می‌خوانیم	
+khandan	presProg	2p	دارین می‌خونین	دارید می‌خوانید	
+khandan	presProg	3p	دارن می‌خونن	دارند می‌خوانند	
+khandan	presPerfect	1s	خونده‌م	خوانده‌ام	خوندم
+khandan	presPerfect	2s	خونده‌ی	خوانده‌ای	خوندی
+khandan	presPerfect	3s	خونده	خوانده است	
+khandan	presPerfect	1p	خونده‌یم	خوانده‌ایم	خوندیم
+khandan	presPerfect	2p	خونده‌ین	خوانده‌اید	خوندین
+khandan	presPerfect	3p	خونده‌ن	خوانده‌اند	خوندن
+khandan	imperfect	1s	می‌خوندم	می‌خواندم	
+khandan	imperfect	2s	می‌خوندی	می‌خواندی	
+khandan	imperfect	3s	می‌خوند	می‌خواند	
+khandan	imperfect	1p	می‌خوندیم	می‌خواندیم	
+khandan	imperfect	2p	می‌خوندین	می‌خواندید	
+khandan	imperfect	3p	می‌خوندن	می‌خواندند	
+khandan	pastProg	1s	داشتم می‌خوندم	داشتم می‌خواندم	
+khandan	pastProg	2s	داشتی می‌خوندی	داشتی می‌خواندی	
+khandan	pastProg	3s	داشت می‌خوند	داشت می‌خواند	
+khandan	pastProg	1p	داشتیم می‌خوندیم	داشتیم می‌خواندیم	
+khandan	pastProg	2p	داشتین می‌خوندین	داشتید می‌خواندید	
+khandan	pastProg	3p	داشتن می‌خوندن	داشتند می‌خواندند	
+khandan	pastPerfect	1s	خونده بودم	خوانده بودم	
+khandan	pastPerfect	2s	خونده بودی	خوانده بودی	
+khandan	pastPerfect	3s	خونده بود	خوانده بود	
+khandan	pastPerfect	1p	خونده بودیم	خوانده بودیم	
+khandan	pastPerfect	2p	خونده بودین	خوانده بودید	
+khandan	pastPerfect	3p	خونده بودن	خوانده بودند	
+khandan	imperative	2s	بخون	بخوان	
+khandan	imperative	2p	بخونین	بخوانید	
+khandan	negPresent	1s	نمی‌خونم	نمی‌خوانم	
+khandan	negPresent	2s	نمی‌خونی	نمی‌خوانی	
+khandan	negPresent	3s	نمی‌خونه	نمی‌خواند	
+khandan	negPresent	1p	نمی‌خونیم	نمی‌خوانیم	
+khandan	negPresent	2p	نمی‌خونین	نمی‌خوانید	
+khandan	negPresent	3p	نمی‌خونن	نمی‌خوانند	
+khandan	negPast	1s	نخوندم	نخواندم	
+khandan	negPast	2s	نخوندی	نخواندی	
+khandan	negPast	3s	نخوند	نخواند	
+khandan	negPast	1p	نخوندیم	نخواندیم	
+khandan	negPast	2p	نخوندین	نخواندید	
+khandan	negPast	3p	نخوندن	نخواندند	
+neveshtan	present	1s	می‌نویسم	می‌نویسم	
+neveshtan	present	2s	می‌نویسی	می‌نویسی	
+neveshtan	present	3s	می‌نویسه	می‌نویسد	
+neveshtan	present	1p	می‌نویسیم	می‌نویسیم	
+neveshtan	present	2p	می‌نویسین	می‌نویسید	
+neveshtan	present	3p	می‌نویسن	می‌نویسند	
+neveshtan	past	1s	نوشتم	نوشتم	
+neveshtan	past	2s	نوشتی	نوشتی	
+neveshtan	past	3s	نوشت	نوشت	
+neveshtan	past	1p	نوشتیم	نوشتیم	
+neveshtan	past	2p	نوشتین	نوشتید	
+neveshtan	past	3p	نوشتن	نوشتند	
+neveshtan	subjunctive	1s	بنویسم	بنویسم	
+neveshtan	subjunctive	2s	بنویسی	بنویسی	
+neveshtan	subjunctive	3s	بنویسه	بنویسد	
+neveshtan	subjunctive	1p	بنویسیم	بنویسیم	
+neveshtan	subjunctive	2p	بنویسین	بنویسید	
+neveshtan	subjunctive	3p	بنویسن	بنویسند	
+neveshtan	presProg	1s	دارم می‌نویسم	دارم می‌نویسم	
+neveshtan	presProg	2s	داری می‌نویسی	داری می‌نویسی	
+neveshtan	presProg	3s	داره می‌نویسه	دارد می‌نویسد	
+neveshtan	presProg	1p	داریم می‌نویسیم	داریم می‌نویسیم	
+neveshtan	presProg	2p	دارین می‌نویسین	دارید می‌نویسید	
+neveshtan	presProg	3p	دارن می‌نویسن	دارند می‌نویسند	
+neveshtan	presPerfect	1s	نوشته‌م	نوشته‌ام	نوشتم
+neveshtan	presPerfect	2s	نوشته‌ی	نوشته‌ای	نوشتی
+neveshtan	presPerfect	3s	نوشته	نوشته است	
+neveshtan	presPerfect	1p	نوشته‌یم	نوشته‌ایم	نوشتیم
+neveshtan	presPerfect	2p	نوشته‌ین	نوشته‌اید	نوشتین
+neveshtan	presPerfect	3p	نوشته‌ن	نوشته‌اند	نوشتن
+neveshtan	imperfect	1s	می‌نوشتم	می‌نوشتم	
+neveshtan	imperfect	2s	می‌نوشتی	می‌نوشتی	
+neveshtan	imperfect	3s	می‌نوشت	می‌نوشت	
+neveshtan	imperfect	1p	می‌نوشتیم	می‌نوشتیم	
+neveshtan	imperfect	2p	می‌نوشتین	می‌نوشتید	
+neveshtan	imperfect	3p	می‌نوشتن	می‌نوشتند	
+neveshtan	pastProg	1s	داشتم می‌نوشتم	داشتم می‌نوشتم	
+neveshtan	pastProg	2s	داشتی می‌نوشتی	داشتی می‌نوشتی	
+neveshtan	pastProg	3s	داشت می‌نوشت	داشت می‌نوشت	
+neveshtan	pastProg	1p	داشتیم می‌نوشتیم	داشتیم می‌نوشتیم	
+neveshtan	pastProg	2p	داشتین می‌نوشتین	داشتید می‌نوشتید	
+neveshtan	pastProg	3p	داشتن می‌نوشتن	داشتند می‌نوشتند	
+neveshtan	pastPerfect	1s	نوشته بودم	نوشته بودم	
+neveshtan	pastPerfect	2s	نوشته بودی	نوشته بودی	
+neveshtan	pastPerfect	3s	نوشته بود	نوشته بود	
+neveshtan	pastPerfect	1p	نوشته بودیم	نوشته بودیم	
+neveshtan	pastPerfect	2p	نوشته بودین	نوشته بودید	
+neveshtan	pastPerfect	3p	نوشته بودن	نوشته بودند	
+neveshtan	imperative	2s	بنویس	بنویس	
+neveshtan	imperative	2p	بنویسین	بنویسید	
+neveshtan	negPresent	1s	نمی‌نویسم	نمی‌نویسم	
+neveshtan	negPresent	2s	نمی‌نویسی	نمی‌نویسی	
+neveshtan	negPresent	3s	نمی‌نویسه	نمی‌نویسد	
+neveshtan	negPresent	1p	نمی‌نویسیم	نمی‌نویسیم	
+neveshtan	negPresent	2p	نمی‌نویسین	نمی‌نویسید	
+neveshtan	negPresent	3p	نمی‌نویسن	نمی‌نویسند	
+neveshtan	negPast	1s	ننوشتم	ننوشتم	
+neveshtan	negPast	2s	ننوشتی	ننوشتی	
+neveshtan	negPast	3s	ننوشت	ننوشت	
+neveshtan	negPast	1p	ننوشتیم	ننوشتیم	
+neveshtan	negPast	2p	ننوشتین	ننوشتید	
+neveshtan	negPast	3p	ننوشتن	ننوشتند	
+gozashtan	present	1s	می‌ذارم	می‌گذارم	
+gozashtan	present	2s	می‌ذاری	می‌گذاری	
+gozashtan	present	3s	می‌ذاره	می‌گذارد	
+gozashtan	present	1p	می‌ذاریم	می‌گذاریم	
+gozashtan	present	2p	می‌ذارین	می‌گذارید	
+gozashtan	present	3p	می‌ذارن	می‌گذارند	
+gozashtan	past	1s	گذاشتم	گذاشتم	
+gozashtan	past	2s	گذاشتی	گذاشتی	
+gozashtan	past	3s	گذاشت	گذاشت	
+gozashtan	past	1p	گذاشتیم	گذاشتیم	
+gozashtan	past	2p	گذاشتین	گذاشتید	
+gozashtan	past	3p	گذاشتن	گذاشتند	
+gozashtan	subjunctive	1s	بذارم	بگذارم	
+gozashtan	subjunctive	2s	بذاری	بگذاری	
+gozashtan	subjunctive	3s	بذاره	بگذارد	
+gozashtan	subjunctive	1p	بذاریم	بگذاریم	
+gozashtan	subjunctive	2p	بذارین	بگذارید	
+gozashtan	subjunctive	3p	بذارن	بگذارند	
+gozashtan	presProg	1s	دارم می‌ذارم	دارم می‌گذارم	
+gozashtan	presProg	2s	داری می‌ذاری	داری می‌گذاری	
+gozashtan	presProg	3s	داره می‌ذاره	دارد می‌گذارد	
+gozashtan	presProg	1p	داریم می‌ذاریم	داریم می‌گذاریم	
+gozashtan	presProg	2p	دارین می‌ذارین	دارید می‌گذارید	
+gozashtan	presProg	3p	دارن می‌ذارن	دارند می‌گذارند	
+gozashtan	presPerfect	1s	گذاشته‌م	گذاشته‌ام	گذاشتم
+gozashtan	presPerfect	2s	گذاشته‌ی	گذاشته‌ای	گذاشتی
+gozashtan	presPerfect	3s	گذاشته	گذاشته است	
+gozashtan	presPerfect	1p	گذاشته‌یم	گذاشته‌ایم	گذاشتیم
+gozashtan	presPerfect	2p	گذاشته‌ین	گذاشته‌اید	گذاشتین
+gozashtan	presPerfect	3p	گذاشته‌ن	گذاشته‌اند	گذاشتن
+gozashtan	imperfect	1s	می‌گذاشتم	می‌گذاشتم	
+gozashtan	imperfect	2s	می‌گذاشتی	می‌گذاشتی	
+gozashtan	imperfect	3s	می‌گذاشت	می‌گذاشت	
+gozashtan	imperfect	1p	می‌گذاشتیم	می‌گذاشتیم	
+gozashtan	imperfect	2p	می‌گذاشتین	می‌گذاشتید	
+gozashtan	imperfect	3p	می‌گذاشتن	می‌گذاشتند	
+gozashtan	pastProg	1s	داشتم می‌گذاشتم	داشتم می‌گذاشتم	
+gozashtan	pastProg	2s	داشتی می‌گذاشتی	داشتی می‌گذاشتی	
+gozashtan	pastProg	3s	داشت می‌گذاشت	داشت می‌گذاشت	
+gozashtan	pastProg	1p	داشتیم می‌گذاشتیم	داشتیم می‌گذاشتیم	
+gozashtan	pastProg	2p	داشتین می‌گذاشتین	داشتید می‌گذاشتید	
+gozashtan	pastProg	3p	داشتن می‌گذاشتن	داشتند می‌گذاشتند	
+gozashtan	pastPerfect	1s	گذاشته بودم	گذاشته بودم	
+gozashtan	pastPerfect	2s	گذاشته بودی	گذاشته بودی	
+gozashtan	pastPerfect	3s	گذاشته بود	گذاشته بود	
+gozashtan	pastPerfect	1p	گذاشته بودیم	گذاشته بودیم	
+gozashtan	pastPerfect	2p	گذاشته بودین	گذاشته بودید	
+gozashtan	pastPerfect	3p	گذاشته بودن	گذاشته بودند	
+gozashtan	imperative	2s	بذار	بگذار	
+gozashtan	imperative	2p	بذارین	بگذارید	
+gozashtan	negPresent	1s	نمی‌ذارم	نمی‌گذارم	
+gozashtan	negPresent	2s	نمی‌ذاری	نمی‌گذاری	
+gozashtan	negPresent	3s	نمی‌ذاره	نمی‌گذارد	
+gozashtan	negPresent	1p	نمی‌ذاریم	نمی‌گذاریم	
+gozashtan	negPresent	2p	نمی‌ذارین	نمی‌گذارید	
+gozashtan	negPresent	3p	نمی‌ذارن	نمی‌گذارند	
+gozashtan	negPast	1s	نگذاشتم	نگذاشتم	
+gozashtan	negPast	2s	نگذاشتی	نگذاشتی	
+gozashtan	negPast	3s	نگذاشت	نگذاشت	
+gozashtan	negPast	1p	نگذاشتیم	نگذاشتیم	
+gozashtan	negPast	2p	نگذاشتین	نگذاشتید	
+gozashtan	negPast	3p	نگذاشتن	نگذاشتند	
+neshastan	present	1s	می‌شینم	می‌نشینم	
+neshastan	present	2s	می‌شینی	می‌نشینی	
+neshastan	present	3s	می‌شینه	می‌نشیند	
+neshastan	present	1p	می‌شینیم	می‌نشینیم	
+neshastan	present	2p	می‌شینین	می‌نشینید	
+neshastan	present	3p	می‌شینن	می‌نشینند	
+neshastan	past	1s	نشستم	نشستم	
+neshastan	past	2s	نشستی	نشستی	
+neshastan	past	3s	نشست	نشست	
+neshastan	past	1p	نشستیم	نشستیم	
+neshastan	past	2p	نشستین	نشستید	
+neshastan	past	3p	نشستن	نشستند	
+neshastan	subjunctive	1s	بشینم	بنشینم	
+neshastan	subjunctive	2s	بشینی	بنشینی	
+neshastan	subjunctive	3s	بشینه	بنشیند	
+neshastan	subjunctive	1p	بشینیم	بنشینیم	
+neshastan	subjunctive	2p	بشینین	بنشینید	
+neshastan	subjunctive	3p	بشینن	بنشینند	
+neshastan	presProg	1s	دارم می‌شینم	دارم می‌نشینم	
+neshastan	presProg	2s	داری می‌شینی	داری می‌نشینی	
+neshastan	presProg	3s	داره می‌شینه	دارد می‌نشیند	
+neshastan	presProg	1p	داریم می‌شینیم	داریم می‌نشینیم	
+neshastan	presProg	2p	دارین می‌شینین	دارید می‌نشینید	
+neshastan	presProg	3p	دارن می‌شینن	دارند می‌نشینند	
+neshastan	presPerfect	1s	نشسته‌م	نشسته‌ام	نشستم
+neshastan	presPerfect	2s	نشسته‌ی	نشسته‌ای	نشستی
+neshastan	presPerfect	3s	نشسته	نشسته است	
+neshastan	presPerfect	1p	نشسته‌یم	نشسته‌ایم	نشستیم
+neshastan	presPerfect	2p	نشسته‌ین	نشسته‌اید	نشستین
+neshastan	presPerfect	3p	نشسته‌ن	نشسته‌اند	نشستن
+neshastan	imperfect	1s	می‌نشستم	می‌نشستم	
+neshastan	imperfect	2s	می‌نشستی	می‌نشستی	
+neshastan	imperfect	3s	می‌نشست	می‌نشست	
+neshastan	imperfect	1p	می‌نشستیم	می‌نشستیم	
+neshastan	imperfect	2p	می‌نشستین	می‌نشستید	
+neshastan	imperfect	3p	می‌نشستن	می‌نشستند	
+neshastan	pastProg	1s	داشتم می‌نشستم	داشتم می‌نشستم	
+neshastan	pastProg	2s	داشتی می‌نشستی	داشتی می‌نشستی	
+neshastan	pastProg	3s	داشت می‌نشست	داشت می‌نشست	
+neshastan	pastProg	1p	داشتیم می‌نشستیم	داشتیم می‌نشستیم	
+neshastan	pastProg	2p	داشتین می‌نشستین	داشتید می‌نشستید	
+neshastan	pastProg	3p	داشتن می‌نشستن	داشتند می‌نشستند	
+neshastan	pastPerfect	1s	نشسته بودم	نشسته بودم	
+neshastan	pastPerfect	2s	نشسته بودی	نشسته بودی	
+neshastan	pastPerfect	3s	نشسته بود	نشسته بود	
+neshastan	pastPerfect	1p	نشسته بودیم	نشسته بودیم	
+neshastan	pastPerfect	2p	نشسته بودین	نشسته بودید	
+neshastan	pastPerfect	3p	نشسته بودن	نشسته بودند	
+neshastan	imperative	2s	بشین	بنشین	
+neshastan	imperative	2p	بشینین	بنشینید	
+neshastan	negPresent	1s	نمی‌شینم	نمی‌نشینم	
+neshastan	negPresent	2s	نمی‌شینی	نمی‌نشینی	
+neshastan	negPresent	3s	نمی‌شینه	نمی‌نشیند	
+neshastan	negPresent	1p	نمی‌شینیم	نمی‌نشینیم	
+neshastan	negPresent	2p	نمی‌شینین	نمی‌نشینید	
+neshastan	negPresent	3p	نمی‌شینن	نمی‌نشینند	
+neshastan	negPast	1s	ننشستم	ننشستم	
+neshastan	negPast	2s	ننشستی	ننشستی	
+neshastan	negPast	3s	ننشست	ننشست	
+neshastan	negPast	1p	ننشستیم	ننشستیم	
+neshastan	negPast	2p	ننشستین	ننشستید	
+neshastan	negPast	3p	ننشستن	ننشستند	
+fahmidan	present	1s	می‌فهمم	می‌فهمم	
+fahmidan	present	2s	می‌فهمی	می‌فهمی	
+fahmidan	present	3s	می‌فهمه	می‌فهمد	
+fahmidan	present	1p	می‌فهمیم	می‌فهمیم	
+fahmidan	present	2p	می‌فهمین	می‌فهمید	
+fahmidan	present	3p	می‌فهمن	می‌فهمند	
+fahmidan	past	1s	فهمیدم	فهمیدم	
+fahmidan	past	2s	فهمیدی	فهمیدی	
+fahmidan	past	3s	فهمید	فهمید	
+fahmidan	past	1p	فهمیدیم	فهمیدیم	
+fahmidan	past	2p	فهمیدین	فهمیدید	
+fahmidan	past	3p	فهمیدن	فهمیدند	
+fahmidan	subjunctive	1s	بفهمم	بفهمم	
+fahmidan	subjunctive	2s	بفهمی	بفهمی	
+fahmidan	subjunctive	3s	بفهمه	بفهمد	
+fahmidan	subjunctive	1p	بفهمیم	بفهمیم	
+fahmidan	subjunctive	2p	بفهمین	بفهمید	
+fahmidan	subjunctive	3p	بفهمن	بفهمند	
+fahmidan	presProg	1s	دارم می‌فهمم	دارم می‌فهمم	
+fahmidan	presProg	2s	داری می‌فهمی	داری می‌فهمی	
+fahmidan	presProg	3s	داره می‌فهمه	دارد می‌فهمد	
+fahmidan	presProg	1p	داریم می‌فهمیم	داریم می‌فهمیم	
+fahmidan	presProg	2p	دارین می‌فهمین	دارید می‌فهمید	
+fahmidan	presProg	3p	دارن می‌فهمن	دارند می‌فهمند	
+fahmidan	presPerfect	1s	فهمیده‌م	فهمیده‌ام	فهمیدم
+fahmidan	presPerfect	2s	فهمیده‌ی	فهمیده‌ای	فهمیدی
+fahmidan	presPerfect	3s	فهمیده	فهمیده است	
+fahmidan	presPerfect	1p	فهمیده‌یم	فهمیده‌ایم	فهمیدیم
+fahmidan	presPerfect	2p	فهمیده‌ین	فهمیده‌اید	فهمیدین
+fahmidan	presPerfect	3p	فهمیده‌ن	فهمیده‌اند	فهمیدن
+fahmidan	imperfect	1s	می‌فهمیدم	می‌فهمیدم	
+fahmidan	imperfect	2s	می‌فهمیدی	می‌فهمیدی	
+fahmidan	imperfect	3s	می‌فهمید	می‌فهمید	
+fahmidan	imperfect	1p	می‌فهمیدیم	می‌فهمیدیم	
+fahmidan	imperfect	2p	می‌فهمیدین	می‌فهمیدید	
+fahmidan	imperfect	3p	می‌فهمیدن	می‌فهمیدند	
+fahmidan	pastProg	1s	داشتم می‌فهمیدم	داشتم می‌فهمیدم	
+fahmidan	pastProg	2s	داشتی می‌فهمیدی	داشتی می‌فهمیدی	
+fahmidan	pastProg	3s	داشت می‌فهمید	داشت می‌فهمید	
+fahmidan	pastProg	1p	داشتیم می‌فهمیدیم	داشتیم می‌فهمیدیم	
+fahmidan	pastProg	2p	داشتین می‌فهمیدین	داشتید می‌فهمیدید	
+fahmidan	pastProg	3p	داشتن می‌فهمیدن	داشتند می‌فهمیدند	
+fahmidan	pastPerfect	1s	فهمیده بودم	فهمیده بودم	
+fahmidan	pastPerfect	2s	فهمیده بودی	فهمیده بودی	
+fahmidan	pastPerfect	3s	فهمیده بود	فهمیده بود	
+fahmidan	pastPerfect	1p	فهمیده بودیم	فهمیده بودیم	
+fahmidan	pastPerfect	2p	فهمیده بودین	فهمیده بودید	
+fahmidan	pastPerfect	3p	فهمیده بودن	فهمیده بودند	
+fahmidan	negPresent	1s	نمی‌فهمم	نمی‌فهمم	
+fahmidan	negPresent	2s	نمی‌فهمی	نمی‌فهمی	
+fahmidan	negPresent	3s	نمی‌فهمه	نمی‌فهمد	
+fahmidan	negPresent	1p	نمی‌فهمیم	نمی‌فهمیم	
+fahmidan	negPresent	2p	نمی‌فهمین	نمی‌فهمید	
+fahmidan	negPresent	3p	نمی‌فهمن	نمی‌فهمند	
+fahmidan	negPast	1s	نفهمیدم	نفهمیدم	
+fahmidan	negPast	2s	نفهمیدی	نفهمیدی	
+fahmidan	negPast	3s	نفهمید	نفهمید	
+fahmidan	negPast	1p	نفهمیدیم	نفهمیدیم	
+fahmidan	negPast	2p	نفهمیدین	نفهمیدید	
+fahmidan	negPast	3p	نفهمیدن	نفهمیدند	
+porsidan	present	1s	می‌پرسم	می‌پرسم	
+porsidan	present	2s	می‌پرسی	می‌پرسی	
+porsidan	present	3s	می‌پرسه	می‌پرسد	
+porsidan	present	1p	می‌پرسیم	می‌پرسیم	
+porsidan	present	2p	می‌پرسین	می‌پرسید	
+porsidan	present	3p	می‌پرسن	می‌پرسند	
+porsidan	past	1s	پرسیدم	پرسیدم	
+porsidan	past	2s	پرسیدی	پرسیدی	
+porsidan	past	3s	پرسید	پرسید	
+porsidan	past	1p	پرسیدیم	پرسیدیم	
+porsidan	past	2p	پرسیدین	پرسیدید	
+porsidan	past	3p	پرسیدن	پرسیدند	
+porsidan	subjunctive	1s	بپرسم	بپرسم	
+porsidan	subjunctive	2s	بپرسی	بپرسی	
+porsidan	subjunctive	3s	بپرسه	بپرسد	
+porsidan	subjunctive	1p	بپرسیم	بپرسیم	
+porsidan	subjunctive	2p	بپرسین	بپرسید	
+porsidan	subjunctive	3p	بپرسن	بپرسند	
+porsidan	presProg	1s	دارم می‌پرسم	دارم می‌پرسم	
+porsidan	presProg	2s	داری می‌پرسی	داری می‌پرسی	
+porsidan	presProg	3s	داره می‌پرسه	دارد می‌پرسد	
+porsidan	presProg	1p	داریم می‌پرسیم	داریم می‌پرسیم	
+porsidan	presProg	2p	دارین می‌پرسین	دارید می‌پرسید	
+porsidan	presProg	3p	دارن می‌پرسن	دارند می‌پرسند	
+porsidan	presPerfect	1s	پرسیده‌م	پرسیده‌ام	پرسیدم
+porsidan	presPerfect	2s	پرسیده‌ی	پرسیده‌ای	پرسیدی
+porsidan	presPerfect	3s	پرسیده	پرسیده است	
+porsidan	presPerfect	1p	پرسیده‌یم	پرسیده‌ایم	پرسیدیم
+porsidan	presPerfect	2p	پرسیده‌ین	پرسیده‌اید	پرسیدین
+porsidan	presPerfect	3p	پرسیده‌ن	پرسیده‌اند	پرسیدن
+porsidan	imperfect	1s	می‌پرسیدم	می‌پرسیدم	
+porsidan	imperfect	2s	می‌پرسیدی	می‌پرسیدی	
+porsidan	imperfect	3s	می‌پرسید	می‌پرسید	
+porsidan	imperfect	1p	می‌پرسیدیم	می‌پرسیدیم	
+porsidan	imperfect	2p	می‌پرسیدین	می‌پرسیدید	
+porsidan	imperfect	3p	می‌پرسیدن	می‌پرسیدند	
+porsidan	pastProg	1s	داشتم می‌پرسیدم	داشتم می‌پرسیدم	
+porsidan	pastProg	2s	داشتی می‌پرسیدی	داشتی می‌پرسیدی	
+porsidan	pastProg	3s	داشت می‌پرسید	داشت می‌پرسید	
+porsidan	pastProg	1p	داشتیم می‌پرسیدیم	داشتیم می‌پرسیدیم	
+porsidan	pastProg	2p	داشتین می‌پرسیدین	داشتید می‌پرسیدید	
+porsidan	pastProg	3p	داشتن می‌پرسیدن	داشتند می‌پرسیدند	
+porsidan	pastPerfect	1s	پرسیده بودم	پرسیده بودم	
+porsidan	pastPerfect	2s	پرسیده بودی	پرسیده بودی	
+porsidan	pastPerfect	3s	پرسیده بود	پرسیده بود	
+porsidan	pastPerfect	1p	پرسیده بودیم	پرسیده بودیم	
+porsidan	pastPerfect	2p	پرسیده بودین	پرسیده بودید	
+porsidan	pastPerfect	3p	پرسیده بودن	پرسیده بودند	
+porsidan	imperative	2s	بپرس	بپرس	
+porsidan	imperative	2p	بپرسین	بپرسید	
+porsidan	negPresent	1s	نمی‌پرسم	نمی‌پرسم	
+porsidan	negPresent	2s	نمی‌پرسی	نمی‌پرسی	
+porsidan	negPresent	3s	نمی‌پرسه	نمی‌پرسد	
+porsidan	negPresent	1p	نمی‌پرسیم	نمی‌پرسیم	
+porsidan	negPresent	2p	نمی‌پرسین	نمی‌پرسید	
+porsidan	negPresent	3p	نمی‌پرسن	نمی‌پرسند	
+porsidan	negPast	1s	نپرسیدم	نپرسیدم	
+porsidan	negPast	2s	نپرسیدی	نپرسیدی	
+porsidan	negPast	3s	نپرسید	نپرسید	
+porsidan	negPast	1p	نپرسیدیم	نپرسیدیم	
+porsidan	negPast	2p	نپرسیدین	نپرسیدید	
+porsidan	negPast	3p	نپرسیدن	نپرسیدند	
+shenidan	present	1s	می‌شنوم	می‌شنوم	
+shenidan	present	2s	می‌شنوی	می‌شنوی	
+shenidan	present	3s	می‌شنوه	می‌شنود	
+shenidan	present	1p	می‌شنویم	می‌شنویم	
+shenidan	present	2p	می‌شنوین	می‌شنوید	
+shenidan	present	3p	می‌شنون	می‌شنوند	
+shenidan	past	1s	شنیدم	شنیدم	
+shenidan	past	2s	شنیدی	شنیدی	
+shenidan	past	3s	شنید	شنید	
+shenidan	past	1p	شنیدیم	شنیدیم	
+shenidan	past	2p	شنیدین	شنیدید	
+shenidan	past	3p	شنیدن	شنیدند	
+shenidan	subjunctive	1s	بشنوم	بشنوم	
+shenidan	subjunctive	2s	بشنوی	بشنوی	
+shenidan	subjunctive	3s	بشنوه	بشنود	
+shenidan	subjunctive	1p	بشنویم	بشنویم	
+shenidan	subjunctive	2p	بشنوین	بشنوید	
+shenidan	subjunctive	3p	بشنون	بشنوند	
+shenidan	presProg	1s	دارم می‌شنوم	دارم می‌شنوم	
+shenidan	presProg	2s	داری می‌شنوی	داری می‌شنوی	
+shenidan	presProg	3s	داره می‌شنوه	دارد می‌شنود	
+shenidan	presProg	1p	داریم می‌شنویم	داریم می‌شنویم	
+shenidan	presProg	2p	دارین می‌شنوین	دارید می‌شنوید	
+shenidan	presProg	3p	دارن می‌شنون	دارند می‌شنوند	
+shenidan	presPerfect	1s	شنیده‌م	شنیده‌ام	شنیدم
+shenidan	presPerfect	2s	شنیده‌ی	شنیده‌ای	شنیدی
+shenidan	presPerfect	3s	شنیده	شنیده است	
+shenidan	presPerfect	1p	شنیده‌یم	شنیده‌ایم	شنیدیم
+shenidan	presPerfect	2p	شنیده‌ین	شنیده‌اید	شنیدین
+shenidan	presPerfect	3p	شنیده‌ن	شنیده‌اند	شنیدن
+shenidan	imperfect	1s	می‌شنیدم	می‌شنیدم	
+shenidan	imperfect	2s	می‌شنیدی	می‌شنیدی	
+shenidan	imperfect	3s	می‌شنید	می‌شنید	
+shenidan	imperfect	1p	می‌شنیدیم	می‌شنیدیم	
+shenidan	imperfect	2p	می‌شنیدین	می‌شنیدید	
+shenidan	imperfect	3p	می‌شنیدن	می‌شنیدند	
+shenidan	pastProg	1s	داشتم می‌شنیدم	داشتم می‌شنیدم	
+shenidan	pastProg	2s	داشتی می‌شنیدی	داشتی می‌شنیدی	
+shenidan	pastProg	3s	داشت می‌شنید	داشت می‌شنید	
+shenidan	pastProg	1p	داشتیم می‌شنیدیم	داشتیم می‌شنیدیم	
+shenidan	pastProg	2p	داشتین می‌شنیدین	داشتید می‌شنیدید	
+shenidan	pastProg	3p	داشتن می‌شنیدن	داشتند می‌شنیدند	
+shenidan	pastPerfect	1s	شنیده بودم	شنیده بودم	
+shenidan	pastPerfect	2s	شنیده بودی	شنیده بودی	
+shenidan	pastPerfect	3s	شنیده بود	شنیده بود	
+shenidan	pastPerfect	1p	شنیده بودیم	شنیده بودیم	
+shenidan	pastPerfect	2p	شنیده بودین	شنیده بودید	
+shenidan	pastPerfect	3p	شنیده بودن	شنیده بودند	
+shenidan	imperative	2s	بشنو	بشنو	
+shenidan	imperative	2p	بشنوین	بشنوید	
+shenidan	negPresent	1s	نمی‌شنوم	نمی‌شنوم	
+shenidan	negPresent	2s	نمی‌شنوی	نمی‌شنوی	
+shenidan	negPresent	3s	نمی‌شنوه	نمی‌شنود	
+shenidan	negPresent	1p	نمی‌شنویم	نمی‌شنویم	
+shenidan	negPresent	2p	نمی‌شنوین	نمی‌شنوید	
+shenidan	negPresent	3p	نمی‌شنون	نمی‌شنوند	
+shenidan	negPast	1s	نشنیدم	نشنیدم	
+shenidan	negPast	2s	نشنیدی	نشنیدی	
+shenidan	negPast	3s	نشنید	نشنید	
+shenidan	negPast	1p	نشنیدیم	نشنیدیم	
+shenidan	negPast	2p	نشنیدین	نشنیدید	
+shenidan	negPast	3p	نشنیدن	نشنیدند	
+khabidan	present	1s	می‌خوابم	می‌خوابم	
+khabidan	present	2s	می‌خوابی	می‌خوابی	
+khabidan	present	3s	می‌خوابه	می‌خوابد	
+khabidan	present	1p	می‌خوابیم	می‌خوابیم	
+khabidan	present	2p	می‌خوابین	می‌خوابید	
+khabidan	present	3p	می‌خوابن	می‌خوابند	
+khabidan	past	1s	خوابیدم	خوابیدم	
+khabidan	past	2s	خوابیدی	خوابیدی	
+khabidan	past	3s	خوابید	خوابید	
+khabidan	past	1p	خوابیدیم	خوابیدیم	
+khabidan	past	2p	خوابیدین	خوابیدید	
+khabidan	past	3p	خوابیدن	خوابیدند	
+khabidan	subjunctive	1s	بخوابم	بخوابم	
+khabidan	subjunctive	2s	بخوابی	بخوابی	
+khabidan	subjunctive	3s	بخوابه	بخوابد	
+khabidan	subjunctive	1p	بخوابیم	بخوابیم	
+khabidan	subjunctive	2p	بخوابین	بخوابید	
+khabidan	subjunctive	3p	بخوابن	بخوابند	
+khabidan	presProg	1s	دارم می‌خوابم	دارم می‌خوابم	
+khabidan	presProg	2s	داری می‌خوابی	داری می‌خوابی	
+khabidan	presProg	3s	داره می‌خوابه	دارد می‌خوابد	
+khabidan	presProg	1p	داریم می‌خوابیم	داریم می‌خوابیم	
+khabidan	presProg	2p	دارین می‌خوابین	دارید می‌خوابید	
+khabidan	presProg	3p	دارن می‌خوابن	دارند می‌خوابند	
+khabidan	presPerfect	1s	خوابیده‌م	خوابیده‌ام	خوابیدم
+khabidan	presPerfect	2s	خوابیده‌ی	خوابیده‌ای	خوابیدی
+khabidan	presPerfect	3s	خوابیده	خوابیده است	
+khabidan	presPerfect	1p	خوابیده‌یم	خوابیده‌ایم	خوابیدیم
+khabidan	presPerfect	2p	خوابیده‌ین	خوابیده‌اید	خوابیدین
+khabidan	presPerfect	3p	خوابیده‌ن	خوابیده‌اند	خوابیدن
+khabidan	imperfect	1s	می‌خوابیدم	می‌خوابیدم	
+khabidan	imperfect	2s	می‌خوابیدی	می‌خوابیدی	
+khabidan	imperfect	3s	می‌خوابید	می‌خوابید	
+khabidan	imperfect	1p	می‌خوابیدیم	می‌خوابیدیم	
+khabidan	imperfect	2p	می‌خوابیدین	می‌خوابیدید	
+khabidan	imperfect	3p	می‌خوابیدن	می‌خوابیدند	
+khabidan	pastProg	1s	داشتم می‌خوابیدم	داشتم می‌خوابیدم	
+khabidan	pastProg	2s	داشتی می‌خوابیدی	داشتی می‌خوابیدی	
+khabidan	pastProg	3s	داشت می‌خوابید	داشت می‌خوابید	
+khabidan	pastProg	1p	داشتیم می‌خوابیدیم	داشتیم می‌خوابیدیم	
+khabidan	pastProg	2p	داشتین می‌خوابیدین	داشتید می‌خوابیدید	
+khabidan	pastProg	3p	داشتن می‌خوابیدن	داشتند می‌خوابیدند	
+khabidan	pastPerfect	1s	خوابیده بودم	خوابیده بودم	
+khabidan	pastPerfect	2s	خوابیده بودی	خوابیده بودی	
+khabidan	pastPerfect	3s	خوابیده بود	خوابیده بود	
+khabidan	pastPerfect	1p	خوابیده بودیم	خوابیده بودیم	
+khabidan	pastPerfect	2p	خوابیده بودین	خوابیده بودید	
+khabidan	pastPerfect	3p	خوابیده بودن	خوابیده بودند	
+khabidan	imperative	2s	بخواب	بخواب	
+khabidan	imperative	2p	بخوابین	بخوابید	
+khabidan	negPresent	1s	نمی‌خوابم	نمی‌خوابم	
+khabidan	negPresent	2s	نمی‌خوابی	نمی‌خوابی	
+khabidan	negPresent	3s	نمی‌خوابه	نمی‌خوابد	
+khabidan	negPresent	1p	نمی‌خوابیم	نمی‌خوابیم	
+khabidan	negPresent	2p	نمی‌خوابین	نمی‌خوابید	
+khabidan	negPresent	3p	نمی‌خوابن	نمی‌خوابند	
+khabidan	negPast	1s	نخوابیدم	نخوابیدم	
+khabidan	negPast	2s	نخوابیدی	نخوابیدی	
+khabidan	negPast	3s	نخوابید	نخوابید	
+khabidan	negPast	1p	نخوابیدیم	نخوابیدیم	
+khabidan	negPast	2p	نخوابیدین	نخوابیدید	
+khabidan	negPast	3p	نخوابیدن	نخوابیدند	
+kharidan	present	1s	می‌خرم	می‌خرم	
+kharidan	present	2s	می‌خری	می‌خری	
+kharidan	present	3s	می‌خره	می‌خرد	
+kharidan	present	1p	می‌خریم	می‌خریم	
+kharidan	present	2p	می‌خرین	می‌خرید	
+kharidan	present	3p	می‌خرن	می‌خرند	
+kharidan	past	1s	خریدم	خریدم	
+kharidan	past	2s	خریدی	خریدی	
+kharidan	past	3s	خرید	خرید	
+kharidan	past	1p	خریدیم	خریدیم	
+kharidan	past	2p	خریدین	خریدید	
+kharidan	past	3p	خریدن	خریدند	
+kharidan	subjunctive	1s	بخرم	بخرم	
+kharidan	subjunctive	2s	بخری	بخری	
+kharidan	subjunctive	3s	بخره	بخرد	
+kharidan	subjunctive	1p	بخریم	بخریم	
+kharidan	subjunctive	2p	بخرین	بخرید	
+kharidan	subjunctive	3p	بخرن	بخرند	
+kharidan	presProg	1s	دارم می‌خرم	دارم می‌خرم	
+kharidan	presProg	2s	داری می‌خری	داری می‌خری	
+kharidan	presProg	3s	داره می‌خره	دارد می‌خرد	
+kharidan	presProg	1p	داریم می‌خریم	داریم می‌خریم	
+kharidan	presProg	2p	دارین می‌خرین	دارید می‌خرید	
+kharidan	presProg	3p	دارن می‌خرن	دارند می‌خرند	
+kharidan	presPerfect	1s	خریده‌م	خریده‌ام	خریدم
+kharidan	presPerfect	2s	خریده‌ی	خریده‌ای	خریدی
+kharidan	presPerfect	3s	خریده	خریده است	
+kharidan	presPerfect	1p	خریده‌یم	خریده‌ایم	خریدیم
+kharidan	presPerfect	2p	خریده‌ین	خریده‌اید	خریدین
+kharidan	presPerfect	3p	خریده‌ن	خریده‌اند	خریدن
+kharidan	imperfect	1s	می‌خریدم	می‌خریدم	
+kharidan	imperfect	2s	می‌خریدی	می‌خریدی	
+kharidan	imperfect	3s	می‌خرید	می‌خرید	
+kharidan	imperfect	1p	می‌خریدیم	می‌خریدیم	
+kharidan	imperfect	2p	می‌خریدین	می‌خریدید	
+kharidan	imperfect	3p	می‌خریدن	می‌خریدند	
+kharidan	pastProg	1s	داشتم می‌خریدم	داشتم می‌خریدم	
+kharidan	pastProg	2s	داشتی می‌خریدی	داشتی می‌خریدی	
+kharidan	pastProg	3s	داشت می‌خرید	داشت می‌خرید	
+kharidan	pastProg	1p	داشتیم می‌خریدیم	داشتیم می‌خریدیم	
+kharidan	pastProg	2p	داشتین می‌خریدین	داشتید می‌خریدید	
+kharidan	pastProg	3p	داشتن می‌خریدن	داشتند می‌خریدند	
+kharidan	pastPerfect	1s	خریده بودم	خریده بودم	
+kharidan	pastPerfect	2s	خریده بودی	خریده بودی	
+kharidan	pastPerfect	3s	خریده بود	خریده بود	
+kharidan	pastPerfect	1p	خریده بودیم	خریده بودیم	
+kharidan	pastPerfect	2p	خریده بودین	خریده بودید	
+kharidan	pastPerfect	3p	خریده بودن	خریده بودند	
+kharidan	imperative	2s	بخر	بخر	
+kharidan	imperative	2p	بخرین	بخرید	
+kharidan	negPresent	1s	نمی‌خرم	نمی‌خرم	
+kharidan	negPresent	2s	نمی‌خری	نمی‌خری	
+kharidan	negPresent	3s	نمی‌خره	نمی‌خرد	
+kharidan	negPresent	1p	نمی‌خریم	نمی‌خریم	
+kharidan	negPresent	2p	نمی‌خرین	نمی‌خرید	
+kharidan	negPresent	3p	نمی‌خرن	نمی‌خرند	
+kharidan	negPast	1s	نخریدم	نخریدم	
+kharidan	negPast	2s	نخریدی	نخریدی	
+kharidan	negPast	3s	نخرید	نخرید	
+kharidan	negPast	1p	نخریدیم	نخریدیم	
+kharidan	negPast	2p	نخریدین	نخریدید	
+kharidan	negPast	3p	نخریدن	نخریدند	
+residan	present	1s	می‌رسم	می‌رسم	
+residan	present	2s	می‌رسی	می‌رسی	
+residan	present	3s	می‌رسه	می‌رسد	
+residan	present	1p	می‌رسیم	می‌رسیم	
+residan	present	2p	می‌رسین	می‌رسید	
+residan	present	3p	می‌رسن	می‌رسند	
+residan	past	1s	رسیدم	رسیدم	
+residan	past	2s	رسیدی	رسیدی	
+residan	past	3s	رسید	رسید	
+residan	past	1p	رسیدیم	رسیدیم	
+residan	past	2p	رسیدین	رسیدید	
+residan	past	3p	رسیدن	رسیدند	
+residan	subjunctive	1s	برسم	برسم	
+residan	subjunctive	2s	برسی	برسی	
+residan	subjunctive	3s	برسه	برسد	
+residan	subjunctive	1p	برسیم	برسیم	
+residan	subjunctive	2p	برسین	برسید	
+residan	subjunctive	3p	برسن	برسند	
+residan	presProg	1s	دارم می‌رسم	دارم می‌رسم	
+residan	presProg	2s	داری می‌رسی	داری می‌رسی	
+residan	presProg	3s	داره می‌رسه	دارد می‌رسد	
+residan	presProg	1p	داریم می‌رسیم	داریم می‌رسیم	
+residan	presProg	2p	دارین می‌رسین	دارید می‌رسید	
+residan	presProg	3p	دارن می‌رسن	دارند می‌رسند	
+residan	presPerfect	1s	رسیده‌م	رسیده‌ام	رسیدم
+residan	presPerfect	2s	رسیده‌ی	رسیده‌ای	رسیدی
+residan	presPerfect	3s	رسیده	رسیده است	
+residan	presPerfect	1p	رسیده‌یم	رسیده‌ایم	رسیدیم
+residan	presPerfect	2p	رسیده‌ین	رسیده‌اید	رسیدین
+residan	presPerfect	3p	رسیده‌ن	رسیده‌اند	رسیدن
+residan	imperfect	1s	می‌رسیدم	می‌رسیدم	
+residan	imperfect	2s	می‌رسیدی	می‌رسیدی	
+residan	imperfect	3s	می‌رسید	می‌رسید	
+residan	imperfect	1p	می‌رسیدیم	می‌رسیدیم	
+residan	imperfect	2p	می‌رسیدین	می‌رسیدید	
+residan	imperfect	3p	می‌رسیدن	می‌رسیدند	
+residan	pastProg	1s	داشتم می‌رسیدم	داشتم می‌رسیدم	
+residan	pastProg	2s	داشتی می‌رسیدی	داشتی می‌رسیدی	
+residan	pastProg	3s	داشت می‌رسید	داشت می‌رسید	
+residan	pastProg	1p	داشتیم می‌رسیدیم	داشتیم می‌رسیدیم	
+residan	pastProg	2p	داشتین می‌رسیدین	داشتید می‌رسیدید	
+residan	pastProg	3p	داشتن می‌رسیدن	داشتند می‌رسیدند	
+residan	pastPerfect	1s	رسیده بودم	رسیده بودم	
+residan	pastPerfect	2s	رسیده بودی	رسیده بودی	
+residan	pastPerfect	3s	رسیده بود	رسیده بود	
+residan	pastPerfect	1p	رسیده بودیم	رسیده بودیم	
+residan	pastPerfect	2p	رسیده بودین	رسیده بودید	
+residan	pastPerfect	3p	رسیده بودن	رسیده بودند	
+residan	negPresent	1s	نمی‌رسم	نمی‌رسم	
+residan	negPresent	2s	نمی‌رسی	نمی‌رسی	
+residan	negPresent	3s	نمی‌رسه	نمی‌رسد	
+residan	negPresent	1p	نمی‌رسیم	نمی‌رسیم	
+residan	negPresent	2p	نمی‌رسین	نمی‌رسید	
+residan	negPresent	3p	نمی‌رسن	نمی‌رسند	
+residan	negPast	1s	نرسیدم	نرسیدم	
+residan	negPast	2s	نرسیدی	نرسیدی	
+residan	negPast	3s	نرسید	نرسید	
+residan	negPast	1p	نرسیدیم	نرسیدیم	
+residan	negPast	2p	نرسیدین	نرسیدید	
+residan	negPast	3p	نرسیدن	نرسیدند	
+mandan	present	1s	می‌مونم	می‌مانم	
+mandan	present	2s	می‌مونی	می‌مانی	
+mandan	present	3s	می‌مونه	می‌ماند	
+mandan	present	1p	می‌مونیم	می‌مانیم	
+mandan	present	2p	می‌مونین	می‌مانید	
+mandan	present	3p	می‌مونن	می‌مانند	
+mandan	past	1s	موندم	ماندم	
+mandan	past	2s	موندی	ماندی	
+mandan	past	3s	موند	ماند	
+mandan	past	1p	موندیم	ماندیم	
+mandan	past	2p	موندین	ماندید	
+mandan	past	3p	موندن	ماندند	
+mandan	subjunctive	1s	بمونم	بمانم	
+mandan	subjunctive	2s	بمونی	بمانی	
+mandan	subjunctive	3s	بمونه	بماند	
+mandan	subjunctive	1p	بمونیم	بمانیم	
+mandan	subjunctive	2p	بمونین	بمانید	
+mandan	subjunctive	3p	بمونن	بمانند	
+mandan	presProg	1s	دارم می‌مونم	دارم می‌مانم	
+mandan	presProg	2s	داری می‌مونی	داری می‌مانی	
+mandan	presProg	3s	داره می‌مونه	دارد می‌ماند	
+mandan	presProg	1p	داریم می‌مونیم	داریم می‌مانیم	
+mandan	presProg	2p	دارین می‌مونین	دارید می‌مانید	
+mandan	presProg	3p	دارن می‌مونن	دارند می‌مانند	
+mandan	presPerfect	1s	مونده‌م	مانده‌ام	موندم
+mandan	presPerfect	2s	مونده‌ی	مانده‌ای	موندی
+mandan	presPerfect	3s	مونده	مانده است	
+mandan	presPerfect	1p	مونده‌یم	مانده‌ایم	موندیم
+mandan	presPerfect	2p	مونده‌ین	مانده‌اید	موندین
+mandan	presPerfect	3p	مونده‌ن	مانده‌اند	موندن
+mandan	imperfect	1s	می‌موندم	می‌ماندم	
+mandan	imperfect	2s	می‌موندی	می‌ماندی	
+mandan	imperfect	3s	می‌موند	می‌ماند	
+mandan	imperfect	1p	می‌موندیم	می‌ماندیم	
+mandan	imperfect	2p	می‌موندین	می‌ماندید	
+mandan	imperfect	3p	می‌موندن	می‌ماندند	
+mandan	pastProg	1s	داشتم می‌موندم	داشتم می‌ماندم	
+mandan	pastProg	2s	داشتی می‌موندی	داشتی می‌ماندی	
+mandan	pastProg	3s	داشت می‌موند	داشت می‌ماند	
+mandan	pastProg	1p	داشتیم می‌موندیم	داشتیم می‌ماندیم	
+mandan	pastProg	2p	داشتین می‌موندین	داشتید می‌ماندید	
+mandan	pastProg	3p	داشتن می‌موندن	داشتند می‌ماندند	
+mandan	pastPerfect	1s	مونده بودم	مانده بودم	
+mandan	pastPerfect	2s	مونده بودی	مانده بودی	
+mandan	pastPerfect	3s	مونده بود	مانده بود	
+mandan	pastPerfect	1p	مونده بودیم	مانده بودیم	
+mandan	pastPerfect	2p	مونده بودین	مانده بودید	
+mandan	pastPerfect	3p	مونده بودن	مانده بودند	
+mandan	imperative	2s	بمون	بمان	
+mandan	imperative	2p	بمونین	بمانید	
+mandan	negPresent	1s	نمی‌مونم	نمی‌مانم	
+mandan	negPresent	2s	نمی‌مونی	نمی‌مانی	
+mandan	negPresent	3s	نمی‌مونه	نمی‌ماند	
+mandan	negPresent	1p	نمی‌مونیم	نمی‌مانیم	
+mandan	negPresent	2p	نمی‌مونین	نمی‌مانید	
+mandan	negPresent	3p	نمی‌مونن	نمی‌مانند	
+mandan	negPast	1s	نموندم	نماندم	
+mandan	negPast	2s	نموندی	نماندی	
+mandan	negPast	3s	نموند	نماند	
+mandan	negPast	1p	نموندیم	نماندیم	
+mandan	negPast	2p	نموندین	نماندید	
+mandan	negPast	3p	نموندن	نماندند	
+pooshidan	present	1s	می‌پوشم	می‌پوشم	
+pooshidan	present	2s	می‌پوشی	می‌پوشی	
+pooshidan	present	3s	می‌پوشه	می‌پوشد	
+pooshidan	present	1p	می‌پوشیم	می‌پوشیم	
+pooshidan	present	2p	می‌پوشین	می‌پوشید	
+pooshidan	present	3p	می‌پوشن	می‌پوشند	
+pooshidan	past	1s	پوشیدم	پوشیدم	
+pooshidan	past	2s	پوشیدی	پوشیدی	
+pooshidan	past	3s	پوشید	پوشید	
+pooshidan	past	1p	پوشیدیم	پوشیدیم	
+pooshidan	past	2p	پوشیدین	پوشیدید	
+pooshidan	past	3p	پوشیدن	پوشیدند	
+pooshidan	subjunctive	1s	بپوشم	بپوشم	
+pooshidan	subjunctive	2s	بپوشی	بپوشی	
+pooshidan	subjunctive	3s	بپوشه	بپوشد	
+pooshidan	subjunctive	1p	بپوشیم	بپوشیم	
+pooshidan	subjunctive	2p	بپوشین	بپوشید	
+pooshidan	subjunctive	3p	بپوشن	بپوشند	
+pooshidan	presProg	1s	دارم می‌پوشم	دارم می‌پوشم	
+pooshidan	presProg	2s	داری می‌پوشی	داری می‌پوشی	
+pooshidan	presProg	3s	داره می‌پوشه	دارد می‌پوشد	
+pooshidan	presProg	1p	داریم می‌پوشیم	داریم می‌پوشیم	
+pooshidan	presProg	2p	دارین می‌پوشین	دارید می‌پوشید	
+pooshidan	presProg	3p	دارن می‌پوشن	دارند می‌پوشند	
+pooshidan	presPerfect	1s	پوشیده‌م	پوشیده‌ام	پوشیدم
+pooshidan	presPerfect	2s	پوشیده‌ی	پوشیده‌ای	پوشیدی
+pooshidan	presPerfect	3s	پوشیده	پوشیده است	
+pooshidan	presPerfect	1p	پوشیده‌یم	پوشیده‌ایم	پوشیدیم
+pooshidan	presPerfect	2p	پوشیده‌ین	پوشیده‌اید	پوشیدین
+pooshidan	presPerfect	3p	پوشیده‌ن	پوشیده‌اند	پوشیدن
+pooshidan	imperfect	1s	می‌پوشیدم	می‌پوشیدم	
+pooshidan	imperfect	2s	می‌پوشیدی	می‌پوشیدی	
+pooshidan	imperfect	3s	می‌پوشید	می‌پوشید	
+pooshidan	imperfect	1p	می‌پوشیدیم	می‌پوشیدیم	
+pooshidan	imperfect	2p	می‌پوشیدین	می‌پوشیدید	
+pooshidan	imperfect	3p	می‌پوشیدن	می‌پوشیدند	
+pooshidan	pastProg	1s	داشتم می‌پوشیدم	داشتم می‌پوشیدم	
+pooshidan	pastProg	2s	داشتی می‌پوشیدی	داشتی می‌پوشیدی	
+pooshidan	pastProg	3s	داشت می‌پوشید	داشت می‌پوشید	
+pooshidan	pastProg	1p	داشتیم می‌پوشیدیم	داشتیم می‌پوشیدیم	
+pooshidan	pastProg	2p	داشتین می‌پوشیدین	داشتید می‌پوشیدید	
+pooshidan	pastProg	3p	داشتن می‌پوشیدن	داشتند می‌پوشیدند	
+pooshidan	pastPerfect	1s	پوشیده بودم	پوشیده بودم	
+pooshidan	pastPerfect	2s	پوشیده بودی	پوشیده بودی	
+pooshidan	pastPerfect	3s	پوشیده بود	پوشیده بود	
+pooshidan	pastPerfect	1p	پوشیده بودیم	پوشیده بودیم	
+pooshidan	pastPerfect	2p	پوشیده بودین	پوشیده بودید	
+pooshidan	pastPerfect	3p	پوشیده بودن	پوشیده بودند	
+pooshidan	imperative	2s	بپوش	بپوش	
+pooshidan	imperative	2p	بپوشین	بپوشید	
+pooshidan	negPresent	1s	نمی‌پوشم	نمی‌پوشم	
+pooshidan	negPresent	2s	نمی‌پوشی	نمی‌پوشی	
+pooshidan	negPresent	3s	نمی‌پوشه	نمی‌پوشد	
+pooshidan	negPresent	1p	نمی‌پوشیم	نمی‌پوشیم	
+pooshidan	negPresent	2p	نمی‌پوشین	نمی‌پوشید	
+pooshidan	negPresent	3p	نمی‌پوشن	نمی‌پوشند	
+pooshidan	negPast	1s	نپوشیدم	نپوشیدم	
+pooshidan	negPast	2s	نپوشیدی	نپوشیدی	
+pooshidan	negPast	3s	نپوشید	نپوشید	
+pooshidan	negPast	1p	نپوشیدیم	نپوشیدیم	
+pooshidan	negPast	2p	نپوشیدین	نپوشیدید	
+pooshidan	negPast	3p	نپوشیدن	نپوشیدند	
+shenakhtan	present	1s	می‌شناسم	می‌شناسم	
+shenakhtan	present	2s	می‌شناسی	می‌شناسی	
+shenakhtan	present	3s	می‌شناسه	می‌شناسد	
+shenakhtan	present	1p	می‌شناسیم	می‌شناسیم	
+shenakhtan	present	2p	می‌شناسین	می‌شناسید	
+shenakhtan	present	3p	می‌شناسن	می‌شناسند	
+shenakhtan	past	1s	شناختم	شناختم	
+shenakhtan	past	2s	شناختی	شناختی	
+shenakhtan	past	3s	شناخت	شناخت	
+shenakhtan	past	1p	شناختیم	شناختیم	
+shenakhtan	past	2p	شناختین	شناختید	
+shenakhtan	past	3p	شناختن	شناختند	
+shenakhtan	subjunctive	1s	بشناسم	بشناسم	
+shenakhtan	subjunctive	2s	بشناسی	بشناسی	
+shenakhtan	subjunctive	3s	بشناسه	بشناسد	
+shenakhtan	subjunctive	1p	بشناسیم	بشناسیم	
+shenakhtan	subjunctive	2p	بشناسین	بشناسید	
+shenakhtan	subjunctive	3p	بشناسن	بشناسند	
+shenakhtan	presPerfect	1s	شناخته‌م	شناخته‌ام	شناختم
+shenakhtan	presPerfect	2s	شناخته‌ی	شناخته‌ای	شناختی
+shenakhtan	presPerfect	3s	شناخته	شناخته است	
+shenakhtan	presPerfect	1p	شناخته‌یم	شناخته‌ایم	شناختیم
+shenakhtan	presPerfect	2p	شناخته‌ین	شناخته‌اید	شناختین
+shenakhtan	presPerfect	3p	شناخته‌ن	شناخته‌اند	شناختن
+shenakhtan	imperfect	1s	می‌شناختم	می‌شناختم	
+shenakhtan	imperfect	2s	می‌شناختی	می‌شناختی	
+shenakhtan	imperfect	3s	می‌شناخت	می‌شناخت	
+shenakhtan	imperfect	1p	می‌شناختیم	می‌شناختیم	
+shenakhtan	imperfect	2p	می‌شناختین	می‌شناختید	
+shenakhtan	imperfect	3p	می‌شناختن	می‌شناختند	
+shenakhtan	pastPerfect	1s	شناخته بودم	شناخته بودم	
+shenakhtan	pastPerfect	2s	شناخته بودی	شناخته بودی	
+shenakhtan	pastPerfect	3s	شناخته بود	شناخته بود	
+shenakhtan	pastPerfect	1p	شناخته بودیم	شناخته بودیم	
+shenakhtan	pastPerfect	2p	شناخته بودین	شناخته بودید	
+shenakhtan	pastPerfect	3p	شناخته بودن	شناخته بودند	
+shenakhtan	negPresent	1s	نمی‌شناسم	نمی‌شناسم	
+shenakhtan	negPresent	2s	نمی‌شناسی	نمی‌شناسی	
+shenakhtan	negPresent	3s	نمی‌شناسه	نمی‌شناسد	
+shenakhtan	negPresent	1p	نمی‌شناسیم	نمی‌شناسیم	
+shenakhtan	negPresent	2p	نمی‌شناسین	نمی‌شناسید	
+shenakhtan	negPresent	3p	نمی‌شناسن	نمی‌شناسند	
+shenakhtan	negPast	1s	نشناختم	نشناختم	
+shenakhtan	negPast	2s	نشناختی	نشناختی	
+shenakhtan	negPast	3s	نشناخت	نشناخت	
+shenakhtan	negPast	1p	نشناختیم	نشناختیم	
+shenakhtan	negPast	2p	نشناختین	نشناختید	
+shenakhtan	negPast	3p	نشناختن	نشناختند	
+bastan	present	1s	می‌بندم	می‌بندم	
+bastan	present	2s	می‌بندی	می‌بندی	
+bastan	present	3s	می‌بنده	می‌بندد	
+bastan	present	1p	می‌بندیم	می‌بندیم	
+bastan	present	2p	می‌بندین	می‌بندید	
+bastan	present	3p	می‌بندن	می‌بندند	
+bastan	past	1s	بستم	بستم	
+bastan	past	2s	بستی	بستی	
+bastan	past	3s	بست	بست	
+bastan	past	1p	بستیم	بستیم	
+bastan	past	2p	بستین	بستید	
+bastan	past	3p	بستن	بستند	
+bastan	subjunctive	1s	ببندم	ببندم	
+bastan	subjunctive	2s	ببندی	ببندی	
+bastan	subjunctive	3s	ببنده	ببندد	
+bastan	subjunctive	1p	ببندیم	ببندیم	
+bastan	subjunctive	2p	ببندین	ببندید	
+bastan	subjunctive	3p	ببندن	ببندند	
+bastan	presProg	1s	دارم می‌بندم	دارم می‌بندم	
+bastan	presProg	2s	داری می‌بندی	داری می‌بندی	
+bastan	presProg	3s	داره می‌بنده	دارد می‌بندد	
+bastan	presProg	1p	داریم می‌بندیم	داریم می‌بندیم	
+bastan	presProg	2p	دارین می‌بندین	دارید می‌بندید	
+bastan	presProg	3p	دارن می‌بندن	دارند می‌بندند	
+bastan	presPerfect	1s	بسته‌م	بسته‌ام	بستم
+bastan	presPerfect	2s	بسته‌ی	بسته‌ای	بستی
+bastan	presPerfect	3s	بسته	بسته است	
+bastan	presPerfect	1p	بسته‌یم	بسته‌ایم	بستیم
+bastan	presPerfect	2p	بسته‌ین	بسته‌اید	بستین
+bastan	presPerfect	3p	بسته‌ن	بسته‌اند	بستن
+bastan	imperfect	1s	می‌بستم	می‌بستم	
+bastan	imperfect	2s	می‌بستی	می‌بستی	
+bastan	imperfect	3s	می‌بست	می‌بست	
+bastan	imperfect	1p	می‌بستیم	می‌بستیم	
+bastan	imperfect	2p	می‌بستین	می‌بستید	
+bastan	imperfect	3p	می‌بستن	می‌بستند	
+bastan	pastProg	1s	داشتم می‌بستم	داشتم می‌بستم	
+bastan	pastProg	2s	داشتی می‌بستی	داشتی می‌بستی	
+bastan	pastProg	3s	داشت می‌بست	داشت می‌بست	
+bastan	pastProg	1p	داشتیم می‌بستیم	داشتیم می‌بستیم	
+bastan	pastProg	2p	داشتین می‌بستین	داشتید می‌بستید	
+bastan	pastProg	3p	داشتن می‌بستن	داشتند می‌بستند	
+bastan	pastPerfect	1s	بسته بودم	بسته بودم	
+bastan	pastPerfect	2s	بسته بودی	بسته بودی	
+bastan	pastPerfect	3s	بسته بود	بسته بود	
+bastan	pastPerfect	1p	بسته بودیم	بسته بودیم	
+bastan	pastPerfect	2p	بسته بودین	بسته بودید	
+bastan	pastPerfect	3p	بسته بودن	بسته بودند	
+bastan	imperative	2s	ببند	ببند	
+bastan	imperative	2p	ببندین	ببندید	
+bastan	negPresent	1s	نمی‌بندم	نمی‌بندم	
+bastan	negPresent	2s	نمی‌بندی	نمی‌بندی	
+bastan	negPresent	3s	نمی‌بنده	نمی‌بندد	
+bastan	negPresent	1p	نمی‌بندیم	نمی‌بندیم	
+bastan	negPresent	2p	نمی‌بندین	نمی‌بندید	
+bastan	negPresent	3p	نمی‌بندن	نمی‌بندند	
+bastan	negPast	1s	نبستم	نبستم	
+bastan	negPast	2s	نبستی	نبستی	
+bastan	negPast	3s	نبست	نبست	
+bastan	negPast	1p	نبستیم	نبستیم	
+bastan	negPast	2p	نبستین	نبستید	
+bastan	negPast	3p	نبستن	نبستند	
+pokhtan	present	1s	می‌پزم	می‌پزم	
+pokhtan	present	2s	می‌پزی	می‌پزی	
+pokhtan	present	3s	می‌پزه	می‌پزد	
+pokhtan	present	1p	می‌پزیم	می‌پزیم	
+pokhtan	present	2p	می‌پزین	می‌پزید	
+pokhtan	present	3p	می‌پزن	می‌پزند	
+pokhtan	past	1s	پختم	پختم	
+pokhtan	past	2s	پختی	پختی	
+pokhtan	past	3s	پخت	پخت	
+pokhtan	past	1p	پختیم	پختیم	
+pokhtan	past	2p	پختین	پختید	
+pokhtan	past	3p	پختن	پختند	
+pokhtan	subjunctive	1s	بپزم	بپزم	
+pokhtan	subjunctive	2s	بپزی	بپزی	
+pokhtan	subjunctive	3s	بپزه	بپزد	
+pokhtan	subjunctive	1p	بپزیم	بپزیم	
+pokhtan	subjunctive	2p	بپزین	بپزید	
+pokhtan	subjunctive	3p	بپزن	بپزند	
+pokhtan	presProg	1s	دارم می‌پزم	دارم می‌پزم	
+pokhtan	presProg	2s	داری می‌پزی	داری می‌پزی	
+pokhtan	presProg	3s	داره می‌پزه	دارد می‌پزد	
+pokhtan	presProg	1p	داریم می‌پزیم	داریم می‌پزیم	
+pokhtan	presProg	2p	دارین می‌پزین	دارید می‌پزید	
+pokhtan	presProg	3p	دارن می‌پزن	دارند می‌پزند	
+pokhtan	presPerfect	1s	پخته‌م	پخته‌ام	پختم
+pokhtan	presPerfect	2s	پخته‌ی	پخته‌ای	پختی
+pokhtan	presPerfect	3s	پخته	پخته است	
+pokhtan	presPerfect	1p	پخته‌یم	پخته‌ایم	پختیم
+pokhtan	presPerfect	2p	پخته‌ین	پخته‌اید	پختین
+pokhtan	presPerfect	3p	پخته‌ن	پخته‌اند	پختن
+pokhtan	imperfect	1s	می‌پختم	می‌پختم	
+pokhtan	imperfect	2s	می‌پختی	می‌پختی	
+pokhtan	imperfect	3s	می‌پخت	می‌پخت	
+pokhtan	imperfect	1p	می‌پختیم	می‌پختیم	
+pokhtan	imperfect	2p	می‌پختین	می‌پختید	
+pokhtan	imperfect	3p	می‌پختن	می‌پختند	
+pokhtan	pastProg	1s	داشتم می‌پختم	داشتم می‌پختم	
+pokhtan	pastProg	2s	داشتی می‌پختی	داشتی می‌پختی	
+pokhtan	pastProg	3s	داشت می‌پخت	داشت می‌پخت	
+pokhtan	pastProg	1p	داشتیم می‌پختیم	داشتیم می‌پختیم	
+pokhtan	pastProg	2p	داشتین می‌پختین	داشتید می‌پختید	
+pokhtan	pastProg	3p	داشتن می‌پختن	داشتند می‌پختند	
+pokhtan	pastPerfect	1s	پخته بودم	پخته بودم	
+pokhtan	pastPerfect	2s	پخته بودی	پخته بودی	
+pokhtan	pastPerfect	3s	پخته بود	پخته بود	
+pokhtan	pastPerfect	1p	پخته بودیم	پخته بودیم	
+pokhtan	pastPerfect	2p	پخته بودین	پخته بودید	
+pokhtan	pastPerfect	3p	پخته بودن	پخته بودند	
+pokhtan	imperative	2s	بپز	بپز	
+pokhtan	imperative	2p	بپزین	بپزید	
+pokhtan	negPresent	1s	نمی‌پزم	نمی‌پزم	
+pokhtan	negPresent	2s	نمی‌پزی	نمی‌پزی	
+pokhtan	negPresent	3s	نمی‌پزه	نمی‌پزد	
+pokhtan	negPresent	1p	نمی‌پزیم	نمی‌پزیم	
+pokhtan	negPresent	2p	نمی‌پزین	نمی‌پزید	
+pokhtan	negPresent	3p	نمی‌پزن	نمی‌پزند	
+pokhtan	negPast	1s	نپختم	نپختم	
+pokhtan	negPast	2s	نپختی	نپختی	
+pokhtan	negPast	3s	نپخت	نپخت	
+pokhtan	negPast	1p	نپختیم	نپختیم	
+pokhtan	negPast	2p	نپختین	نپختید	
+pokhtan	negPast	3p	نپختن	نپختند	
+kaar-kardan	present	1s	کار می‌کنم	کار می‌کنم	
+kaar-kardan	present	2s	کار می‌کنی	کار می‌کنی	
+kaar-kardan	present	3s	کار می‌کنه	کار می‌کند	
+kaar-kardan	present	1p	کار می‌کنیم	کار می‌کنیم	
+kaar-kardan	present	2p	کار می‌کنین	کار می‌کنید	
+kaar-kardan	present	3p	کار می‌کنن	کار می‌کنند	
+kaar-kardan	past	1s	کار کردم	کار کردم	
+kaar-kardan	past	2s	کار کردی	کار کردی	
+kaar-kardan	past	3s	کار کرد	کار کرد	
+kaar-kardan	past	1p	کار کردیم	کار کردیم	
+kaar-kardan	past	2p	کار کردین	کار کردید	
+kaar-kardan	past	3p	کار کردن	کار کردند	
+kaar-kardan	subjunctive	1s	کار کنم	کار کنم	
+kaar-kardan	subjunctive	2s	کار کنی	کار کنی	
+kaar-kardan	subjunctive	3s	کار کنه	کار کند	
+kaar-kardan	subjunctive	1p	کار کنیم	کار کنیم	
+kaar-kardan	subjunctive	2p	کار کنین	کار کنید	
+kaar-kardan	subjunctive	3p	کار کنن	کار کنند	
+kaar-kardan	presProg	1s	دارم کار می‌کنم	دارم کار می‌کنم	
+kaar-kardan	presProg	2s	داری کار می‌کنی	داری کار می‌کنی	
+kaar-kardan	presProg	3s	داره کار می‌کنه	دارد کار می‌کند	
+kaar-kardan	presProg	1p	داریم کار می‌کنیم	داریم کار می‌کنیم	
+kaar-kardan	presProg	2p	دارین کار می‌کنین	دارید کار می‌کنید	
+kaar-kardan	presProg	3p	دارن کار می‌کنن	دارند کار می‌کنند	
+kaar-kardan	presPerfect	1s	کار کرده‌م	کار کرده‌ام	کار کردم
+kaar-kardan	presPerfect	2s	کار کرده‌ی	کار کرده‌ای	کار کردی
+kaar-kardan	presPerfect	3s	کار کرده	کار کرده است	
+kaar-kardan	presPerfect	1p	کار کرده‌یم	کار کرده‌ایم	کار کردیم
+kaar-kardan	presPerfect	2p	کار کرده‌ین	کار کرده‌اید	کار کردین
+kaar-kardan	presPerfect	3p	کار کرده‌ن	کار کرده‌اند	کار کردن
+kaar-kardan	imperfect	1s	کار می‌کردم	کار می‌کردم	
+kaar-kardan	imperfect	2s	کار می‌کردی	کار می‌کردی	
+kaar-kardan	imperfect	3s	کار می‌کرد	کار می‌کرد	
+kaar-kardan	imperfect	1p	کار می‌کردیم	کار می‌کردیم	
+kaar-kardan	imperfect	2p	کار می‌کردین	کار می‌کردید	
+kaar-kardan	imperfect	3p	کار می‌کردن	کار می‌کردند	
+kaar-kardan	pastProg	1s	داشتم کار می‌کردم	داشتم کار می‌کردم	
+kaar-kardan	pastProg	2s	داشتی کار می‌کردی	داشتی کار می‌کردی	
+kaar-kardan	pastProg	3s	داشت کار می‌کرد	داشت کار می‌کرد	
+kaar-kardan	pastProg	1p	داشتیم کار می‌کردیم	داشتیم کار می‌کردیم	
+kaar-kardan	pastProg	2p	داشتین کار می‌کردین	داشتید کار می‌کردید	
+kaar-kardan	pastProg	3p	داشتن کار می‌کردن	داشتند کار می‌کردند	
+kaar-kardan	pastPerfect	1s	کار کرده بودم	کار کرده بودم	
+kaar-kardan	pastPerfect	2s	کار کرده بودی	کار کرده بودی	
+kaar-kardan	pastPerfect	3s	کار کرده بود	کار کرده بود	
+kaar-kardan	pastPerfect	1p	کار کرده بودیم	کار کرده بودیم	
+kaar-kardan	pastPerfect	2p	کار کرده بودین	کار کرده بودید	
+kaar-kardan	pastPerfect	3p	کار کرده بودن	کار کرده بودند	
+kaar-kardan	imperative	2s	کار کن	کار کن	
+kaar-kardan	imperative	2p	کار کنین	کار کنید	
+kaar-kardan	negPresent	1s	کار نمی‌کنم	کار نمی‌کنم	
+kaar-kardan	negPresent	2s	کار نمی‌کنی	کار نمی‌کنی	
+kaar-kardan	negPresent	3s	کار نمی‌کنه	کار نمی‌کند	
+kaar-kardan	negPresent	1p	کار نمی‌کنیم	کار نمی‌کنیم	
+kaar-kardan	negPresent	2p	کار نمی‌کنین	کار نمی‌کنید	
+kaar-kardan	negPresent	3p	کار نمی‌کنن	کار نمی‌کنند	
+kaar-kardan	negPast	1s	کار نکردم	کار نکردم	
+kaar-kardan	negPast	2s	کار نکردی	کار نکردی	
+kaar-kardan	negPast	3s	کار نکرد	کار نکرد	
+kaar-kardan	negPast	1p	کار نکردیم	کار نکردیم	
+kaar-kardan	negPast	2p	کار نکردین	کار نکردید	
+kaar-kardan	negPast	3p	کار نکردن	کار نکردند	
+harf-zadan	present	1s	حرف می‌زنم	حرف می‌زنم	
+harf-zadan	present	2s	حرف می‌زنی	حرف می‌زنی	
+harf-zadan	present	3s	حرف می‌زنه	حرف می‌زند	
+harf-zadan	present	1p	حرف می‌زنیم	حرف می‌زنیم	
+harf-zadan	present	2p	حرف می‌زنین	حرف می‌زنید	
+harf-zadan	present	3p	حرف می‌زنن	حرف می‌زنند	
+harf-zadan	past	1s	حرف زدم	حرف زدم	
+harf-zadan	past	2s	حرف زدی	حرف زدی	
+harf-zadan	past	3s	حرف زد	حرف زد	
+harf-zadan	past	1p	حرف زدیم	حرف زدیم	
+harf-zadan	past	2p	حرف زدین	حرف زدید	
+harf-zadan	past	3p	حرف زدن	حرف زدند	
+harf-zadan	subjunctive	1s	حرف بزنم	حرف بزنم	
+harf-zadan	subjunctive	2s	حرف بزنی	حرف بزنی	
+harf-zadan	subjunctive	3s	حرف بزنه	حرف بزند	
+harf-zadan	subjunctive	1p	حرف بزنیم	حرف بزنیم	
+harf-zadan	subjunctive	2p	حرف بزنین	حرف بزنید	
+harf-zadan	subjunctive	3p	حرف بزنن	حرف بزنند	
+harf-zadan	presProg	1s	دارم حرف می‌زنم	دارم حرف می‌زنم	
+harf-zadan	presProg	2s	داری حرف می‌زنی	داری حرف می‌زنی	
+harf-zadan	presProg	3s	داره حرف می‌زنه	دارد حرف می‌زند	
+harf-zadan	presProg	1p	داریم حرف می‌زنیم	داریم حرف می‌زنیم	
+harf-zadan	presProg	2p	دارین حرف می‌زنین	دارید حرف می‌زنید	
+harf-zadan	presProg	3p	دارن حرف می‌زنن	دارند حرف می‌زنند	
+harf-zadan	presPerfect	1s	حرف زده‌م	حرف زده‌ام	حرف زدم
+harf-zadan	presPerfect	2s	حرف زده‌ی	حرف زده‌ای	حرف زدی
+harf-zadan	presPerfect	3s	حرف زده	حرف زده است	
+harf-zadan	presPerfect	1p	حرف زده‌یم	حرف زده‌ایم	حرف زدیم
+harf-zadan	presPerfect	2p	حرف زده‌ین	حرف زده‌اید	حرف زدین
+harf-zadan	presPerfect	3p	حرف زده‌ن	حرف زده‌اند	حرف زدن
+harf-zadan	imperfect	1s	حرف می‌زدم	حرف می‌زدم	
+harf-zadan	imperfect	2s	حرف می‌زدی	حرف می‌زدی	
+harf-zadan	imperfect	3s	حرف می‌زد	حرف می‌زد	
+harf-zadan	imperfect	1p	حرف می‌زدیم	حرف می‌زدیم	
+harf-zadan	imperfect	2p	حرف می‌زدین	حرف می‌زدید	
+harf-zadan	imperfect	3p	حرف می‌زدن	حرف می‌زدند	
+harf-zadan	pastProg	1s	داشتم حرف می‌زدم	داشتم حرف می‌زدم	
+harf-zadan	pastProg	2s	داشتی حرف می‌زدی	داشتی حرف می‌زدی	
+harf-zadan	pastProg	3s	داشت حرف می‌زد	داشت حرف می‌زد	
+harf-zadan	pastProg	1p	داشتیم حرف می‌زدیم	داشتیم حرف می‌زدیم	
+harf-zadan	pastProg	2p	داشتین حرف می‌زدین	داشتید حرف می‌زدید	
+harf-zadan	pastProg	3p	داشتن حرف می‌زدن	داشتند حرف می‌زدند	
+harf-zadan	pastPerfect	1s	حرف زده بودم	حرف زده بودم	
+harf-zadan	pastPerfect	2s	حرف زده بودی	حرف زده بودی	
+harf-zadan	pastPerfect	3s	حرف زده بود	حرف زده بود	
+harf-zadan	pastPerfect	1p	حرف زده بودیم	حرف زده بودیم	
+harf-zadan	pastPerfect	2p	حرف زده بودین	حرف زده بودید	
+harf-zadan	pastPerfect	3p	حرف زده بودن	حرف زده بودند	
+harf-zadan	imperative	2s	حرف بزن	حرف بزن	
+harf-zadan	imperative	2p	حرف بزنین	حرف بزنید	
+harf-zadan	negPresent	1s	حرف نمی‌زنم	حرف نمی‌زنم	
+harf-zadan	negPresent	2s	حرف نمی‌زنی	حرف نمی‌زنی	
+harf-zadan	negPresent	3s	حرف نمی‌زنه	حرف نمی‌زند	
+harf-zadan	negPresent	1p	حرف نمی‌زنیم	حرف نمی‌زنیم	
+harf-zadan	negPresent	2p	حرف نمی‌زنین	حرف نمی‌زنید	
+harf-zadan	negPresent	3p	حرف نمی‌زنن	حرف نمی‌زنند	
+harf-zadan	negPast	1s	حرف نزدم	حرف نزدم	
+harf-zadan	negPast	2s	حرف نزدی	حرف نزدی	
+harf-zadan	negPast	3s	حرف نزد	حرف نزد	
+harf-zadan	negPast	1p	حرف نزدیم	حرف نزدیم	
+harf-zadan	negPast	2p	حرف نزدین	حرف نزدید	
+harf-zadan	negPast	3p	حرف نزدن	حرف نزدند	
+zang-zadan	present	1s	زنگ می‌زنم	زنگ می‌زنم	
+zang-zadan	present	2s	زنگ می‌زنی	زنگ می‌زنی	
+zang-zadan	present	3s	زنگ می‌زنه	زنگ می‌زند	
+zang-zadan	present	1p	زنگ می‌زنیم	زنگ می‌زنیم	
+zang-zadan	present	2p	زنگ می‌زنین	زنگ می‌زنید	
+zang-zadan	present	3p	زنگ می‌زنن	زنگ می‌زنند	
+zang-zadan	past	1s	زنگ زدم	زنگ زدم	
+zang-zadan	past	2s	زنگ زدی	زنگ زدی	
+zang-zadan	past	3s	زنگ زد	زنگ زد	
+zang-zadan	past	1p	زنگ زدیم	زنگ زدیم	
+zang-zadan	past	2p	زنگ زدین	زنگ زدید	
+zang-zadan	past	3p	زنگ زدن	زنگ زدند	
+zang-zadan	subjunctive	1s	زنگ بزنم	زنگ بزنم	
+zang-zadan	subjunctive	2s	زنگ بزنی	زنگ بزنی	
+zang-zadan	subjunctive	3s	زنگ بزنه	زنگ بزند	
+zang-zadan	subjunctive	1p	زنگ بزنیم	زنگ بزنیم	
+zang-zadan	subjunctive	2p	زنگ بزنین	زنگ بزنید	
+zang-zadan	subjunctive	3p	زنگ بزنن	زنگ بزنند	
+zang-zadan	presProg	1s	دارم زنگ می‌زنم	دارم زنگ می‌زنم	
+zang-zadan	presProg	2s	داری زنگ می‌زنی	داری زنگ می‌زنی	
+zang-zadan	presProg	3s	داره زنگ می‌زنه	دارد زنگ می‌زند	
+zang-zadan	presProg	1p	داریم زنگ می‌زنیم	داریم زنگ می‌زنیم	
+zang-zadan	presProg	2p	دارین زنگ می‌زنین	دارید زنگ می‌زنید	
+zang-zadan	presProg	3p	دارن زنگ می‌زنن	دارند زنگ می‌زنند	
+zang-zadan	presPerfect	1s	زنگ زده‌م	زنگ زده‌ام	زنگ زدم
+zang-zadan	presPerfect	2s	زنگ زده‌ی	زنگ زده‌ای	زنگ زدی
+zang-zadan	presPerfect	3s	زنگ زده	زنگ زده است	
+zang-zadan	presPerfect	1p	زنگ زده‌یم	زنگ زده‌ایم	زنگ زدیم
+zang-zadan	presPerfect	2p	زنگ زده‌ین	زنگ زده‌اید	زنگ زدین
+zang-zadan	presPerfect	3p	زنگ زده‌ن	زنگ زده‌اند	زنگ زدن
+zang-zadan	imperfect	1s	زنگ می‌زدم	زنگ می‌زدم	
+zang-zadan	imperfect	2s	زنگ می‌زدی	زنگ می‌زدی	
+zang-zadan	imperfect	3s	زنگ می‌زد	زنگ می‌زد	
+zang-zadan	imperfect	1p	زنگ می‌زدیم	زنگ می‌زدیم	
+zang-zadan	imperfect	2p	زنگ می‌زدین	زنگ می‌زدید	
+zang-zadan	imperfect	3p	زنگ می‌زدن	زنگ می‌زدند	
+zang-zadan	pastProg	1s	داشتم زنگ می‌زدم	داشتم زنگ می‌زدم	
+zang-zadan	pastProg	2s	داشتی زنگ می‌زدی	داشتی زنگ می‌زدی	
+zang-zadan	pastProg	3s	داشت زنگ می‌زد	داشت زنگ می‌زد	
+zang-zadan	pastProg	1p	داشتیم زنگ می‌زدیم	داشتیم زنگ می‌زدیم	
+zang-zadan	pastProg	2p	داشتین زنگ می‌زدین	داشتید زنگ می‌زدید	
+zang-zadan	pastProg	3p	داشتن زنگ می‌زدن	داشتند زنگ می‌زدند	
+zang-zadan	pastPerfect	1s	زنگ زده بودم	زنگ زده بودم	
+zang-zadan	pastPerfect	2s	زنگ زده بودی	زنگ زده بودی	
+zang-zadan	pastPerfect	3s	زنگ زده بود	زنگ زده بود	
+zang-zadan	pastPerfect	1p	زنگ زده بودیم	زنگ زده بودیم	
+zang-zadan	pastPerfect	2p	زنگ زده بودین	زنگ زده بودید	
+zang-zadan	pastPerfect	3p	زنگ زده بودن	زنگ زده بودند	
+zang-zadan	imperative	2s	زنگ بزن	زنگ بزن	
+zang-zadan	imperative	2p	زنگ بزنین	زنگ بزنید	
+zang-zadan	negPresent	1s	زنگ نمی‌زنم	زنگ نمی‌زنم	
+zang-zadan	negPresent	2s	زنگ نمی‌زنی	زنگ نمی‌زنی	
+zang-zadan	negPresent	3s	زنگ نمی‌زنه	زنگ نمی‌زند	
+zang-zadan	negPresent	1p	زنگ نمی‌زنیم	زنگ نمی‌زنیم	
+zang-zadan	negPresent	2p	زنگ نمی‌زنین	زنگ نمی‌زنید	
+zang-zadan	negPresent	3p	زنگ نمی‌زنن	زنگ نمی‌زنند	
+zang-zadan	negPast	1s	زنگ نزدم	زنگ نزدم	
+zang-zadan	negPast	2s	زنگ نزدی	زنگ نزدی	
+zang-zadan	negPast	3s	زنگ نزد	زنگ نزد	
+zang-zadan	negPast	1p	زنگ نزدیم	زنگ نزدیم	
+zang-zadan	negPast	2p	زنگ نزدین	زنگ نزدید	
+zang-zadan	negPast	3p	زنگ نزدن	زنگ نزدند	
+fekr-kardan	present	1s	فکر می‌کنم	فکر می‌کنم	
+fekr-kardan	present	2s	فکر می‌کنی	فکر می‌کنی	
+fekr-kardan	present	3s	فکر می‌کنه	فکر می‌کند	
+fekr-kardan	present	1p	فکر می‌کنیم	فکر می‌کنیم	
+fekr-kardan	present	2p	فکر می‌کنین	فکر می‌کنید	
+fekr-kardan	present	3p	فکر می‌کنن	فکر می‌کنند	
+fekr-kardan	past	1s	فکر کردم	فکر کردم	
+fekr-kardan	past	2s	فکر کردی	فکر کردی	
+fekr-kardan	past	3s	فکر کرد	فکر کرد	
+fekr-kardan	past	1p	فکر کردیم	فکر کردیم	
+fekr-kardan	past	2p	فکر کردین	فکر کردید	
+fekr-kardan	past	3p	فکر کردن	فکر کردند	
+fekr-kardan	subjunctive	1s	فکر کنم	فکر کنم	
+fekr-kardan	subjunctive	2s	فکر کنی	فکر کنی	
+fekr-kardan	subjunctive	3s	فکر کنه	فکر کند	
+fekr-kardan	subjunctive	1p	فکر کنیم	فکر کنیم	
+fekr-kardan	subjunctive	2p	فکر کنین	فکر کنید	
+fekr-kardan	subjunctive	3p	فکر کنن	فکر کنند	
+fekr-kardan	presProg	1s	دارم فکر می‌کنم	دارم فکر می‌کنم	
+fekr-kardan	presProg	2s	داری فکر می‌کنی	داری فکر می‌کنی	
+fekr-kardan	presProg	3s	داره فکر می‌کنه	دارد فکر می‌کند	
+fekr-kardan	presProg	1p	داریم فکر می‌کنیم	داریم فکر می‌کنیم	
+fekr-kardan	presProg	2p	دارین فکر می‌کنین	دارید فکر می‌کنید	
+fekr-kardan	presProg	3p	دارن فکر می‌کنن	دارند فکر می‌کنند	
+fekr-kardan	presPerfect	1s	فکر کرده‌م	فکر کرده‌ام	فکر کردم
+fekr-kardan	presPerfect	2s	فکر کرده‌ی	فکر کرده‌ای	فکر کردی
+fekr-kardan	presPerfect	3s	فکر کرده	فکر کرده است	
+fekr-kardan	presPerfect	1p	فکر کرده‌یم	فکر کرده‌ایم	فکر کردیم
+fekr-kardan	presPerfect	2p	فکر کرده‌ین	فکر کرده‌اید	فکر کردین
+fekr-kardan	presPerfect	3p	فکر کرده‌ن	فکر کرده‌اند	فکر کردن
+fekr-kardan	imperfect	1s	فکر می‌کردم	فکر می‌کردم	
+fekr-kardan	imperfect	2s	فکر می‌کردی	فکر می‌کردی	
+fekr-kardan	imperfect	3s	فکر می‌کرد	فکر می‌کرد	
+fekr-kardan	imperfect	1p	فکر می‌کردیم	فکر می‌کردیم	
+fekr-kardan	imperfect	2p	فکر می‌کردین	فکر می‌کردید	
+fekr-kardan	imperfect	3p	فکر می‌کردن	فکر می‌کردند	
+fekr-kardan	pastProg	1s	داشتم فکر می‌کردم	داشتم فکر می‌کردم	
+fekr-kardan	pastProg	2s	داشتی فکر می‌کردی	داشتی فکر می‌کردی	
+fekr-kardan	pastProg	3s	داشت فکر می‌کرد	داشت فکر می‌کرد	
+fekr-kardan	pastProg	1p	داشتیم فکر می‌کردیم	داشتیم فکر می‌کردیم	
+fekr-kardan	pastProg	2p	داشتین فکر می‌کردین	داشتید فکر می‌کردید	
+fekr-kardan	pastProg	3p	داشتن فکر می‌کردن	داشتند فکر می‌کردند	
+fekr-kardan	pastPerfect	1s	فکر کرده بودم	فکر کرده بودم	
+fekr-kardan	pastPerfect	2s	فکر کرده بودی	فکر کرده بودی	
+fekr-kardan	pastPerfect	3s	فکر کرده بود	فکر کرده بود	
+fekr-kardan	pastPerfect	1p	فکر کرده بودیم	فکر کرده بودیم	
+fekr-kardan	pastPerfect	2p	فکر کرده بودین	فکر کرده بودید	
+fekr-kardan	pastPerfect	3p	فکر کرده بودن	فکر کرده بودند	
+fekr-kardan	imperative	2s	فکر کن	فکر کن	
+fekr-kardan	imperative	2p	فکر کنین	فکر کنید	
+fekr-kardan	negPresent	1s	فکر نمی‌کنم	فکر نمی‌کنم	
+fekr-kardan	negPresent	2s	فکر نمی‌کنی	فکر نمی‌کنی	
+fekr-kardan	negPresent	3s	فکر نمی‌کنه	فکر نمی‌کند	
+fekr-kardan	negPresent	1p	فکر نمی‌کنیم	فکر نمی‌کنیم	
+fekr-kardan	negPresent	2p	فکر نمی‌کنین	فکر نمی‌کنید	
+fekr-kardan	negPresent	3p	فکر نمی‌کنن	فکر نمی‌کنند	
+fekr-kardan	negPast	1s	فکر نکردم	فکر نکردم	
+fekr-kardan	negPast	2s	فکر نکردی	فکر نکردی	
+fekr-kardan	negPast	3s	فکر نکرد	فکر نکرد	
+fekr-kardan	negPast	1p	فکر نکردیم	فکر نکردیم	
+fekr-kardan	negPast	2p	فکر نکردین	فکر نکردید	
+fekr-kardan	negPast	3p	فکر نکردن	فکر نکردند	
+komak-kardan	present	1s	کمک می‌کنم	کمک می‌کنم	
+komak-kardan	present	2s	کمک می‌کنی	کمک می‌کنی	
+komak-kardan	present	3s	کمک می‌کنه	کمک می‌کند	
+komak-kardan	present	1p	کمک می‌کنیم	کمک می‌کنیم	
+komak-kardan	present	2p	کمک می‌کنین	کمک می‌کنید	
+komak-kardan	present	3p	کمک می‌کنن	کمک می‌کنند	
+komak-kardan	past	1s	کمک کردم	کمک کردم	
+komak-kardan	past	2s	کمک کردی	کمک کردی	
+komak-kardan	past	3s	کمک کرد	کمک کرد	
+komak-kardan	past	1p	کمک کردیم	کمک کردیم	
+komak-kardan	past	2p	کمک کردین	کمک کردید	
+komak-kardan	past	3p	کمک کردن	کمک کردند	
+komak-kardan	subjunctive	1s	کمک کنم	کمک کنم	
+komak-kardan	subjunctive	2s	کمک کنی	کمک کنی	
+komak-kardan	subjunctive	3s	کمک کنه	کمک کند	
+komak-kardan	subjunctive	1p	کمک کنیم	کمک کنیم	
+komak-kardan	subjunctive	2p	کمک کنین	کمک کنید	
+komak-kardan	subjunctive	3p	کمک کنن	کمک کنند	
+komak-kardan	presProg	1s	دارم کمک می‌کنم	دارم کمک می‌کنم	
+komak-kardan	presProg	2s	داری کمک می‌کنی	داری کمک می‌کنی	
+komak-kardan	presProg	3s	داره کمک می‌کنه	دارد کمک می‌کند	
+komak-kardan	presProg	1p	داریم کمک می‌کنیم	داریم کمک می‌کنیم	
+komak-kardan	presProg	2p	دارین کمک می‌کنین	دارید کمک می‌کنید	
+komak-kardan	presProg	3p	دارن کمک می‌کنن	دارند کمک می‌کنند	
+komak-kardan	presPerfect	1s	کمک کرده‌م	کمک کرده‌ام	کمک کردم
+komak-kardan	presPerfect	2s	کمک کرده‌ی	کمک کرده‌ای	کمک کردی
+komak-kardan	presPerfect	3s	کمک کرده	کمک کرده است	
+komak-kardan	presPerfect	1p	کمک کرده‌یم	کمک کرده‌ایم	کمک کردیم
+komak-kardan	presPerfect	2p	کمک کرده‌ین	کمک کرده‌اید	کمک کردین
+komak-kardan	presPerfect	3p	کمک کرده‌ن	کمک کرده‌اند	کمک کردن
+komak-kardan	imperfect	1s	کمک می‌کردم	کمک می‌کردم	
+komak-kardan	imperfect	2s	کمک می‌کردی	کمک می‌کردی	
+komak-kardan	imperfect	3s	کمک می‌کرد	کمک می‌کرد	
+komak-kardan	imperfect	1p	کمک می‌کردیم	کمک می‌کردیم	
+komak-kardan	imperfect	2p	کمک می‌کردین	کمک می‌کردید	
+komak-kardan	imperfect	3p	کمک می‌کردن	کمک می‌کردند	
+komak-kardan	pastProg	1s	داشتم کمک می‌کردم	داشتم کمک می‌کردم	
+komak-kardan	pastProg	2s	داشتی کمک می‌کردی	داشتی کمک می‌کردی	
+komak-kardan	pastProg	3s	داشت کمک می‌کرد	داشت کمک می‌کرد	
+komak-kardan	pastProg	1p	داشتیم کمک می‌کردیم	داشتیم کمک می‌کردیم	
+komak-kardan	pastProg	2p	داشتین کمک می‌کردین	داشتید کمک می‌کردید	
+komak-kardan	pastProg	3p	داشتن کمک می‌کردن	داشتند کمک می‌کردند	
+komak-kardan	pastPerfect	1s	کمک کرده بودم	کمک کرده بودم	
+komak-kardan	pastPerfect	2s	کمک کرده بودی	کمک کرده بودی	
+komak-kardan	pastPerfect	3s	کمک کرده بود	کمک کرده بود	
+komak-kardan	pastPerfect	1p	کمک کرده بودیم	کمک کرده بودیم	
+komak-kardan	pastPerfect	2p	کمک کرده بودین	کمک کرده بودید	
+komak-kardan	pastPerfect	3p	کمک کرده بودن	کمک کرده بودند	
+komak-kardan	imperative	2s	کمک کن	کمک کن	
+komak-kardan	imperative	2p	کمک کنین	کمک کنید	
+komak-kardan	negPresent	1s	کمک نمی‌کنم	کمک نمی‌کنم	
+komak-kardan	negPresent	2s	کمک نمی‌کنی	کمک نمی‌کنی	
+komak-kardan	negPresent	3s	کمک نمی‌کنه	کمک نمی‌کند	
+komak-kardan	negPresent	1p	کمک نمی‌کنیم	کمک نمی‌کنیم	
+komak-kardan	negPresent	2p	کمک نمی‌کنین	کمک نمی‌کنید	
+komak-kardan	negPresent	3p	کمک نمی‌کنن	کمک نمی‌کنند	
+komak-kardan	negPast	1s	کمک نکردم	کمک نکردم	
+komak-kardan	negPast	2s	کمک نکردی	کمک نکردی	
+komak-kardan	negPast	3s	کمک نکرد	کمک نکرد	
+komak-kardan	negPast	1p	کمک نکردیم	کمک نکردیم	
+komak-kardan	negPast	2p	کمک نکردین	کمک نکردید	
+komak-kardan	negPast	3p	کمک نکردن	کمک نکردند	
+yad-gereftan	present	1s	یاد می‌گیرم	یاد می‌گیرم	
+yad-gereftan	present	2s	یاد می‌گیری	یاد می‌گیری	
+yad-gereftan	present	3s	یاد می‌گیره	یاد می‌گیرد	
+yad-gereftan	present	1p	یاد می‌گیریم	یاد می‌گیریم	
+yad-gereftan	present	2p	یاد می‌گیرین	یاد می‌گیرید	
+yad-gereftan	present	3p	یاد می‌گیرن	یاد می‌گیرند	
+yad-gereftan	past	1s	یاد گرفتم	یاد گرفتم	
+yad-gereftan	past	2s	یاد گرفتی	یاد گرفتی	
+yad-gereftan	past	3s	یاد گرفت	یاد گرفت	
+yad-gereftan	past	1p	یاد گرفتیم	یاد گرفتیم	
+yad-gereftan	past	2p	یاد گرفتین	یاد گرفتید	
+yad-gereftan	past	3p	یاد گرفتن	یاد گرفتند	
+yad-gereftan	subjunctive	1s	یاد بگیرم	یاد بگیرم	
+yad-gereftan	subjunctive	2s	یاد بگیری	یاد بگیری	
+yad-gereftan	subjunctive	3s	یاد بگیره	یاد بگیرد	
+yad-gereftan	subjunctive	1p	یاد بگیریم	یاد بگیریم	
+yad-gereftan	subjunctive	2p	یاد بگیرین	یاد بگیرید	
+yad-gereftan	subjunctive	3p	یاد بگیرن	یاد بگیرند	
+yad-gereftan	presProg	1s	دارم یاد می‌گیرم	دارم یاد می‌گیرم	
+yad-gereftan	presProg	2s	داری یاد می‌گیری	داری یاد می‌گیری	
+yad-gereftan	presProg	3s	داره یاد می‌گیره	دارد یاد می‌گیرد	
+yad-gereftan	presProg	1p	داریم یاد می‌گیریم	داریم یاد می‌گیریم	
+yad-gereftan	presProg	2p	دارین یاد می‌گیرین	دارید یاد می‌گیرید	
+yad-gereftan	presProg	3p	دارن یاد می‌گیرن	دارند یاد می‌گیرند	
+yad-gereftan	presPerfect	1s	یاد گرفته‌م	یاد گرفته‌ام	یاد گرفتم
+yad-gereftan	presPerfect	2s	یاد گرفته‌ی	یاد گرفته‌ای	یاد گرفتی
+yad-gereftan	presPerfect	3s	یاد گرفته	یاد گرفته است	
+yad-gereftan	presPerfect	1p	یاد گرفته‌یم	یاد گرفته‌ایم	یاد گرفتیم
+yad-gereftan	presPerfect	2p	یاد گرفته‌ین	یاد گرفته‌اید	یاد گرفتین
+yad-gereftan	presPerfect	3p	یاد گرفته‌ن	یاد گرفته‌اند	یاد گرفتن
+yad-gereftan	imperfect	1s	یاد می‌گرفتم	یاد می‌گرفتم	
+yad-gereftan	imperfect	2s	یاد می‌گرفتی	یاد می‌گرفتی	
+yad-gereftan	imperfect	3s	یاد می‌گرفت	یاد می‌گرفت	
+yad-gereftan	imperfect	1p	یاد می‌گرفتیم	یاد می‌گرفتیم	
+yad-gereftan	imperfect	2p	یاد می‌گرفتین	یاد می‌گرفتید	
+yad-gereftan	imperfect	3p	یاد می‌گرفتن	یاد می‌گرفتند	
+yad-gereftan	pastProg	1s	داشتم یاد می‌گرفتم	داشتم یاد می‌گرفتم	
+yad-gereftan	pastProg	2s	داشتی یاد می‌گرفتی	داشتی یاد می‌گرفتی	
+yad-gereftan	pastProg	3s	داشت یاد می‌گرفت	داشت یاد می‌گرفت	
+yad-gereftan	pastProg	1p	داشتیم یاد می‌گرفتیم	داشتیم یاد می‌گرفتیم	
+yad-gereftan	pastProg	2p	داشتین یاد می‌گرفتین	داشتید یاد می‌گرفتید	
+yad-gereftan	pastProg	3p	داشتن یاد می‌گرفتن	داشتند یاد می‌گرفتند	
+yad-gereftan	pastPerfect	1s	یاد گرفته بودم	یاد گرفته بودم	
+yad-gereftan	pastPerfect	2s	یاد گرفته بودی	یاد گرفته بودی	
+yad-gereftan	pastPerfect	3s	یاد گرفته بود	یاد گرفته بود	
+yad-gereftan	pastPerfect	1p	یاد گرفته بودیم	یاد گرفته بودیم	
+yad-gereftan	pastPerfect	2p	یاد گرفته بودین	یاد گرفته بودید	
+yad-gereftan	pastPerfect	3p	یاد گرفته بودن	یاد گرفته بودند	
+yad-gereftan	imperative	2s	یاد بگیر	یاد بگیر	
+yad-gereftan	imperative	2p	یاد بگیرین	یاد بگیرید	
+yad-gereftan	negPresent	1s	یاد نمی‌گیرم	یاد نمی‌گیرم	
+yad-gereftan	negPresent	2s	یاد نمی‌گیری	یاد نمی‌گیری	
+yad-gereftan	negPresent	3s	یاد نمی‌گیره	یاد نمی‌گیرد	
+yad-gereftan	negPresent	1p	یاد نمی‌گیریم	یاد نمی‌گیریم	
+yad-gereftan	negPresent	2p	یاد نمی‌گیرین	یاد نمی‌گیرید	
+yad-gereftan	negPresent	3p	یاد نمی‌گیرن	یاد نمی‌گیرند	
+yad-gereftan	negPast	1s	یاد نگرفتم	یاد نگرفتم	
+yad-gereftan	negPast	2s	یاد نگرفتی	یاد نگرفتی	
+yad-gereftan	negPast	3s	یاد نگرفت	یاد نگرفت	
+yad-gereftan	negPast	1p	یاد نگرفتیم	یاد نگرفتیم	
+yad-gereftan	negPast	2p	یاد نگرفتین	یاد نگرفتید	
+yad-gereftan	negPast	3p	یاد نگرفتن	یاد نگرفتند	
+gush-dadan	present	1s	گوش می‌دم	گوش می‌دهم	
+gush-dadan	present	2s	گوش می‌دی	گوش می‌دهی	
+gush-dadan	present	3s	گوش می‌ده	گوش می‌دهد	
+gush-dadan	present	1p	گوش می‌دیم	گوش می‌دهیم	
+gush-dadan	present	2p	گوش می‌دین	گوش می‌دهید	
+gush-dadan	present	3p	گوش می‌دن	گوش می‌دهند	
+gush-dadan	past	1s	گوش دادم	گوش دادم	
+gush-dadan	past	2s	گوش دادی	گوش دادی	
+gush-dadan	past	3s	گوش داد	گوش داد	
+gush-dadan	past	1p	گوش دادیم	گوش دادیم	
+gush-dadan	past	2p	گوش دادین	گوش دادید	
+gush-dadan	past	3p	گوش دادن	گوش دادند	
+gush-dadan	subjunctive	1s	گوش بدم	گوش بدهم	
+gush-dadan	subjunctive	2s	گوش بدی	گوش بدهی	
+gush-dadan	subjunctive	3s	گوش بده	گوش بدهد	
+gush-dadan	subjunctive	1p	گوش بدیم	گوش بدهیم	
+gush-dadan	subjunctive	2p	گوش بدین	گوش بدهید	
+gush-dadan	subjunctive	3p	گوش بدن	گوش بدهند	
+gush-dadan	presProg	1s	دارم گوش می‌دم	دارم گوش می‌دهم	
+gush-dadan	presProg	2s	داری گوش می‌دی	داری گوش می‌دهی	
+gush-dadan	presProg	3s	داره گوش می‌ده	دارد گوش می‌دهد	
+gush-dadan	presProg	1p	داریم گوش می‌دیم	داریم گوش می‌دهیم	
+gush-dadan	presProg	2p	دارین گوش می‌دین	دارید گوش می‌دهید	
+gush-dadan	presProg	3p	دارن گوش می‌دن	دارند گوش می‌دهند	
+gush-dadan	presPerfect	1s	گوش داده‌م	گوش داده‌ام	گوش دادم
+gush-dadan	presPerfect	2s	گوش داده‌ی	گوش داده‌ای	گوش دادی
+gush-dadan	presPerfect	3s	گوش داده	گوش داده است	
+gush-dadan	presPerfect	1p	گوش داده‌یم	گوش داده‌ایم	گوش دادیم
+gush-dadan	presPerfect	2p	گوش داده‌ین	گوش داده‌اید	گوش دادین
+gush-dadan	presPerfect	3p	گوش داده‌ن	گوش داده‌اند	گوش دادن
+gush-dadan	imperfect	1s	گوش می‌دادم	گوش می‌دادم	
+gush-dadan	imperfect	2s	گوش می‌دادی	گوش می‌دادی	
+gush-dadan	imperfect	3s	گوش می‌داد	گوش می‌داد	
+gush-dadan	imperfect	1p	گوش می‌دادیم	گوش می‌دادیم	
+gush-dadan	imperfect	2p	گوش می‌دادین	گوش می‌دادید	
+gush-dadan	imperfect	3p	گوش می‌دادن	گوش می‌دادند	
+gush-dadan	pastProg	1s	داشتم گوش می‌دادم	داشتم گوش می‌دادم	
+gush-dadan	pastProg	2s	داشتی گوش می‌دادی	داشتی گوش می‌دادی	
+gush-dadan	pastProg	3s	داشت گوش می‌داد	داشت گوش می‌داد	
+gush-dadan	pastProg	1p	داشتیم گوش می‌دادیم	داشتیم گوش می‌دادیم	
+gush-dadan	pastProg	2p	داشتین گوش می‌دادین	داشتید گوش می‌دادید	
+gush-dadan	pastProg	3p	داشتن گوش می‌دادن	داشتند گوش می‌دادند	
+gush-dadan	pastPerfect	1s	گوش داده بودم	گوش داده بودم	
+gush-dadan	pastPerfect	2s	گوش داده بودی	گوش داده بودی	
+gush-dadan	pastPerfect	3s	گوش داده بود	گوش داده بود	
+gush-dadan	pastPerfect	1p	گوش داده بودیم	گوش داده بودیم	
+gush-dadan	pastPerfect	2p	گوش داده بودین	گوش داده بودید	
+gush-dadan	pastPerfect	3p	گوش داده بودن	گوش داده بودند	
+gush-dadan	imperative	2s	گوش بده	گوش بده	
+gush-dadan	imperative	2p	گوش بدین	گوش بدهید	
+gush-dadan	negPresent	1s	گوش نمی‌دم	گوش نمی‌دهم	
+gush-dadan	negPresent	2s	گوش نمی‌دی	گوش نمی‌دهی	
+gush-dadan	negPresent	3s	گوش نمی‌ده	گوش نمی‌دهد	
+gush-dadan	negPresent	1p	گوش نمی‌دیم	گوش نمی‌دهیم	
+gush-dadan	negPresent	2p	گوش نمی‌دین	گوش نمی‌دهید	
+gush-dadan	negPresent	3p	گوش نمی‌دن	گوش نمی‌دهند	
+gush-dadan	negPast	1s	گوش ندادم	گوش ندادم	
+gush-dadan	negPast	2s	گوش ندادی	گوش ندادی	
+gush-dadan	negPast	3s	گوش نداد	گوش نداد	
+gush-dadan	negPast	1p	گوش ندادیم	گوش ندادیم	
+gush-dadan	negPast	2p	گوش ندادین	گوش ندادید	
+gush-dadan	negPast	3p	گوش ندادن	گوش ندادند	
+bazi-kardan	present	1s	بازی می‌کنم	بازی می‌کنم	
+bazi-kardan	present	2s	بازی می‌کنی	بازی می‌کنی	
+bazi-kardan	present	3s	بازی می‌کنه	بازی می‌کند	
+bazi-kardan	present	1p	بازی می‌کنیم	بازی می‌کنیم	
+bazi-kardan	present	2p	بازی می‌کنین	بازی می‌کنید	
+bazi-kardan	present	3p	بازی می‌کنن	بازی می‌کنند	
+bazi-kardan	past	1s	بازی کردم	بازی کردم	
+bazi-kardan	past	2s	بازی کردی	بازی کردی	
+bazi-kardan	past	3s	بازی کرد	بازی کرد	
+bazi-kardan	past	1p	بازی کردیم	بازی کردیم	
+bazi-kardan	past	2p	بازی کردین	بازی کردید	
+bazi-kardan	past	3p	بازی کردن	بازی کردند	
+bazi-kardan	subjunctive	1s	بازی کنم	بازی کنم	
+bazi-kardan	subjunctive	2s	بازی کنی	بازی کنی	
+bazi-kardan	subjunctive	3s	بازی کنه	بازی کند	
+bazi-kardan	subjunctive	1p	بازی کنیم	بازی کنیم	
+bazi-kardan	subjunctive	2p	بازی کنین	بازی کنید	
+bazi-kardan	subjunctive	3p	بازی کنن	بازی کنند	
+bazi-kardan	presProg	1s	دارم بازی می‌کنم	دارم بازی می‌کنم	
+bazi-kardan	presProg	2s	داری بازی می‌کنی	داری بازی می‌کنی	
+bazi-kardan	presProg	3s	داره بازی می‌کنه	دارد بازی می‌کند	
+bazi-kardan	presProg	1p	داریم بازی می‌کنیم	داریم بازی می‌کنیم	
+bazi-kardan	presProg	2p	دارین بازی می‌کنین	دارید بازی می‌کنید	
+bazi-kardan	presProg	3p	دارن بازی می‌کنن	دارند بازی می‌کنند	
+bazi-kardan	presPerfect	1s	بازی کرده‌م	بازی کرده‌ام	بازی کردم
+bazi-kardan	presPerfect	2s	بازی کرده‌ی	بازی کرده‌ای	بازی کردی
+bazi-kardan	presPerfect	3s	بازی کرده	بازی کرده است	
+bazi-kardan	presPerfect	1p	بازی کرده‌یم	بازی کرده‌ایم	بازی کردیم
+bazi-kardan	presPerfect	2p	بازی کرده‌ین	بازی کرده‌اید	بازی کردین
+bazi-kardan	presPerfect	3p	بازی کرده‌ن	بازی کرده‌اند	بازی کردن
+bazi-kardan	imperfect	1s	بازی می‌کردم	بازی می‌کردم	
+bazi-kardan	imperfect	2s	بازی می‌کردی	بازی می‌کردی	
+bazi-kardan	imperfect	3s	بازی می‌کرد	بازی می‌کرد	
+bazi-kardan	imperfect	1p	بازی می‌کردیم	بازی می‌کردیم	
+bazi-kardan	imperfect	2p	بازی می‌کردین	بازی می‌کردید	
+bazi-kardan	imperfect	3p	بازی می‌کردن	بازی می‌کردند	
+bazi-kardan	pastProg	1s	داشتم بازی می‌کردم	داشتم بازی می‌کردم	
+bazi-kardan	pastProg	2s	داشتی بازی می‌کردی	داشتی بازی می‌کردی	
+bazi-kardan	pastProg	3s	داشت بازی می‌کرد	داشت بازی می‌کرد	
+bazi-kardan	pastProg	1p	داشتیم بازی می‌کردیم	داشتیم بازی می‌کردیم	
+bazi-kardan	pastProg	2p	داشتین بازی می‌کردین	داشتید بازی می‌کردید	
+bazi-kardan	pastProg	3p	داشتن بازی می‌کردن	داشتند بازی می‌کردند	
+bazi-kardan	pastPerfect	1s	بازی کرده بودم	بازی کرده بودم	
+bazi-kardan	pastPerfect	2s	بازی کرده بودی	بازی کرده بودی	
+bazi-kardan	pastPerfect	3s	بازی کرده بود	بازی کرده بود	
+bazi-kardan	pastPerfect	1p	بازی کرده بودیم	بازی کرده بودیم	
+bazi-kardan	pastPerfect	2p	بازی کرده بودین	بازی کرده بودید	
+bazi-kardan	pastPerfect	3p	بازی کرده بودن	بازی کرده بودند	
+bazi-kardan	imperative	2s	بازی کن	بازی کن	
+bazi-kardan	imperative	2p	بازی کنین	بازی کنید	
+bazi-kardan	negPresent	1s	بازی نمی‌کنم	بازی نمی‌کنم	
+bazi-kardan	negPresent	2s	بازی نمی‌کنی	بازی نمی‌کنی	
+bazi-kardan	negPresent	3s	بازی نمی‌کنه	بازی نمی‌کند	
+bazi-kardan	negPresent	1p	بازی نمی‌کنیم	بازی نمی‌کنیم	
+bazi-kardan	negPresent	2p	بازی نمی‌کنین	بازی نمی‌کنید	
+bazi-kardan	negPresent	3p	بازی نمی‌کنن	بازی نمی‌کنند	
+bazi-kardan	negPast	1s	بازی نکردم	بازی نکردم	
+bazi-kardan	negPast	2s	بازی نکردی	بازی نکردی	
+bazi-kardan	negPast	3s	بازی نکرد	بازی نکرد	
+bazi-kardan	negPast	1p	بازی نکردیم	بازی نکردیم	
+bazi-kardan	negPast	2p	بازی نکردین	بازی نکردید	
+bazi-kardan	negPast	3p	بازی نکردن	بازی نکردند	
+tamum-shodan	present	1s	تموم می‌شم	تموم می‌شوم	
+tamum-shodan	present	2s	تموم می‌شی	تموم می‌شوی	
+tamum-shodan	present	3s	تموم می‌شه	تموم می‌شود	
+tamum-shodan	present	1p	تموم می‌شیم	تموم می‌شویم	
+tamum-shodan	present	2p	تموم می‌شین	تموم می‌شوید	
+tamum-shodan	present	3p	تموم می‌شن	تموم می‌شوند	
+tamum-shodan	past	1s	تموم شدم	تموم شدم	
+tamum-shodan	past	2s	تموم شدی	تموم شدی	
+tamum-shodan	past	3s	تموم شد	تموم شد	
+tamum-shodan	past	1p	تموم شدیم	تموم شدیم	
+tamum-shodan	past	2p	تموم شدین	تموم شدید	
+tamum-shodan	past	3p	تموم شدن	تموم شدند	
+tamum-shodan	subjunctive	1s	تموم بشم	تموم بشوم	تموم شم
+tamum-shodan	subjunctive	2s	تموم بشی	تموم بشوی	تموم شی
+tamum-shodan	subjunctive	3s	تموم بشه	تموم بشود	تموم شه
+tamum-shodan	subjunctive	1p	تموم بشیم	تموم بشویم	تموم شیم
+tamum-shodan	subjunctive	2p	تموم بشین	تموم بشوید	تموم شین
+tamum-shodan	subjunctive	3p	تموم بشن	تموم بشوند	تموم شن
+tamum-shodan	presProg	1s	دارم تموم می‌شم	دارم تموم می‌شوم	
+tamum-shodan	presProg	2s	داری تموم می‌شی	داری تموم می‌شوی	
+tamum-shodan	presProg	3s	داره تموم می‌شه	دارد تموم می‌شود	
+tamum-shodan	presProg	1p	داریم تموم می‌شیم	داریم تموم می‌شویم	
+tamum-shodan	presProg	2p	دارین تموم می‌شین	دارید تموم می‌شوید	
+tamum-shodan	presProg	3p	دارن تموم می‌شن	دارند تموم می‌شوند	
+tamum-shodan	presPerfect	1s	تموم شده‌م	تموم شده‌ام	تموم شدم
+tamum-shodan	presPerfect	2s	تموم شده‌ی	تموم شده‌ای	تموم شدی
+tamum-shodan	presPerfect	3s	تموم شده	تموم شده است	
+tamum-shodan	presPerfect	1p	تموم شده‌یم	تموم شده‌ایم	تموم شدیم
+tamum-shodan	presPerfect	2p	تموم شده‌ین	تموم شده‌اید	تموم شدین
+tamum-shodan	presPerfect	3p	تموم شده‌ن	تموم شده‌اند	تموم شدن
+tamum-shodan	imperfect	1s	تموم می‌شدم	تموم می‌شدم	
+tamum-shodan	imperfect	2s	تموم می‌شدی	تموم می‌شدی	
+tamum-shodan	imperfect	3s	تموم می‌شد	تموم می‌شد	
+tamum-shodan	imperfect	1p	تموم می‌شدیم	تموم می‌شدیم	
+tamum-shodan	imperfect	2p	تموم می‌شدین	تموم می‌شدید	
+tamum-shodan	imperfect	3p	تموم می‌شدن	تموم می‌شدند	
+tamum-shodan	pastProg	1s	داشتم تموم می‌شدم	داشتم تموم می‌شدم	
+tamum-shodan	pastProg	2s	داشتی تموم می‌شدی	داشتی تموم می‌شدی	
+tamum-shodan	pastProg	3s	داشت تموم می‌شد	داشت تموم می‌شد	
+tamum-shodan	pastProg	1p	داشتیم تموم می‌شدیم	داشتیم تموم می‌شدیم	
+tamum-shodan	pastProg	2p	داشتین تموم می‌شدین	داشتید تموم می‌شدید	
+tamum-shodan	pastProg	3p	داشتن تموم می‌شدن	داشتند تموم می‌شدند	
+tamum-shodan	pastPerfect	1s	تموم شده بودم	تموم شده بودم	
+tamum-shodan	pastPerfect	2s	تموم شده بودی	تموم شده بودی	
+tamum-shodan	pastPerfect	3s	تموم شده بود	تموم شده بود	
+tamum-shodan	pastPerfect	1p	تموم شده بودیم	تموم شده بودیم	
+tamum-shodan	pastPerfect	2p	تموم شده بودین	تموم شده بودید	
+tamum-shodan	pastPerfect	3p	تموم شده بودن	تموم شده بودند	
+tamum-shodan	negPresent	1s	تموم نمی‌شم	تموم نمی‌شوم	
+tamum-shodan	negPresent	2s	تموم نمی‌شی	تموم نمی‌شوی	
+tamum-shodan	negPresent	3s	تموم نمی‌شه	تموم نمی‌شود	
+tamum-shodan	negPresent	1p	تموم نمی‌شیم	تموم نمی‌شویم	
+tamum-shodan	negPresent	2p	تموم نمی‌شین	تموم نمی‌شوید	
+tamum-shodan	negPresent	3p	تموم نمی‌شن	تموم نمی‌شوند	
+tamum-shodan	negPast	1s	تموم نشدم	تموم نشدم	
+tamum-shodan	negPast	2s	تموم نشدی	تموم نشدی	
+tamum-shodan	negPast	3s	تموم نشد	تموم نشد	
+tamum-shodan	negPast	1p	تموم نشدیم	تموم نشدیم	
+tamum-shodan	negPast	2p	تموم نشدین	تموم نشدید	
+tamum-shodan	negPast	3p	تموم نشدن	تموم نشدند	
+dashtan	present	1s	دارم	دارم	
+dashtan	present	2s	داری	داری	
+dashtan	present	3s	داره	دارد	
+dashtan	present	1p	داریم	داریم	
+dashtan	present	2p	دارین	دارید	
+dashtan	present	3p	دارن	دارند	
+dashtan	past	1s	داشتم	داشتم	
+dashtan	past	2s	داشتی	داشتی	
+dashtan	past	3s	داشت	داشت	
+dashtan	past	1p	داشتیم	داشتیم	
+dashtan	past	2p	داشتین	داشتید	
+dashtan	past	3p	داشتن	داشتند	
+dashtan	subjunctive	1s	داشته باشم	داشته باشم	
+dashtan	subjunctive	2s	داشته باشی	داشته باشی	
+dashtan	subjunctive	3s	داشته باشه	داشته باشد	
+dashtan	subjunctive	1p	داشته باشیم	داشته باشیم	
+dashtan	subjunctive	2p	داشته باشین	داشته باشید	
+dashtan	subjunctive	3p	داشته باشن	داشته باشند	
+dashtan	presPerfect	1s	داشته‌م	داشته‌ام	داشتم
+dashtan	presPerfect	2s	داشته‌ی	داشته‌ای	داشتی
+dashtan	presPerfect	3s	داشته	داشته است	
+dashtan	presPerfect	1p	داشته‌یم	داشته‌ایم	داشتیم
+dashtan	presPerfect	2p	داشته‌ین	داشته‌اید	داشتین
+dashtan	presPerfect	3p	داشته‌ن	داشته‌اند	داشتن
+dashtan	pastPerfect	1s	داشته بودم	داشته بودم	
+dashtan	pastPerfect	2s	داشته بودی	داشته بودی	
+dashtan	pastPerfect	3s	داشته بود	داشته بود	
+dashtan	pastPerfect	1p	داشته بودیم	داشته بودیم	
+dashtan	pastPerfect	2p	داشته بودین	داشته بودید	
+dashtan	pastPerfect	3p	داشته بودن	داشته بودند	
+dashtan	negPresent	1s	ندارم	ندارم	
+dashtan	negPresent	2s	نداری	نداری	
+dashtan	negPresent	3s	نداره	ندارد	
+dashtan	negPresent	1p	نداریم	نداریم	
+dashtan	negPresent	2p	ندارین	ندارید	
+dashtan	negPresent	3p	ندارن	ندارند	
+dashtan	negPast	1s	نداشتم	نداشتم	
+dashtan	negPast	2s	نداشتی	نداشتی	
+dashtan	negPast	3s	نداشت	نداشت	
+dashtan	negPast	1p	نداشتیم	نداشتیم	
+dashtan	negPast	2p	نداشتین	نداشتید	
+dashtan	negPast	3p	نداشتن	نداشتند	
+budan	present	1s	هستم	هستم	
+budan	present	2s	هستی	هستی	
+budan	present	3s	هست	است	
+budan	present	1p	هستیم	هستیم	
+budan	present	2p	هستین	هستید	
+budan	present	3p	هستن	هستند	
+budan	past	1s	بودم	بودم	
+budan	past	2s	بودی	بودی	
+budan	past	3s	بود	بود	
+budan	past	1p	بودیم	بودیم	
+budan	past	2p	بودین	بودید	
+budan	past	3p	بودن	بودند	
+budan	subjunctive	1s	باشم	باشم	
+budan	subjunctive	2s	باشی	باشی	
+budan	subjunctive	3s	باشه	باشد	
+budan	subjunctive	1p	باشیم	باشیم	
+budan	subjunctive	2p	باشین	باشید	
+budan	subjunctive	3p	باشن	باشند	
+budan	imperative	2s	باش	باش	
+budan	imperative	2p	باشین	باشید	
+budan	negPresent	1s	نیستم	نیستم	
+budan	negPresent	2s	نیستی	نیستی	
+budan	negPresent	3s	نیست	نیست	
+budan	negPresent	1p	نیستیم	نیستیم	
+budan	negPresent	2p	نیستین	نیستید	
+budan	negPresent	3p	نیستن	نیستند	
+budan	negPast	1s	نبودم	نبودم	
+budan	negPast	2s	نبودی	نبودی	
+budan	negPast	3s	نبود	نبود	
+budan	negPast	1p	نبودیم	نبودیم	
+budan	negPast	2p	نبودین	نبودید	
+budan	negPast	3p	نبودن	نبودند	
