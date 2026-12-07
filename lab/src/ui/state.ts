@@ -8,6 +8,12 @@ export async function initSettings(): Promise<void> {
   settings.value = await loadSettings();
 }
 
+let saving: Promise<unknown> = Promise.resolve();
+
+/** Update the signal at once (so quick successive edits build on each other), then persist in order. */
 export async function updateSettings(patch: Partial<Settings>): Promise<void> {
-  settings.value = await saveSettings(patch);
+  settings.value = { ...settings.value, ...patch };
+  const snapshot = settings.value;
+  saving = saving.then(() => saveSettings(snapshot));
+  await saving;
 }

@@ -5,6 +5,9 @@ import type {
 } from './types';
 import type { Settings } from './settings';
 
+/** Recorded or uploaded audio, kept on this device only (privacy rule 1). */
+export interface AudioRow { sessionId: string; blob: Blob; mime: string; at: number; marks: number[] }
+
 export interface SettingsRow { key: 'settings'; value: Settings }
 
 export class LabDB extends Dexie {
@@ -21,6 +24,7 @@ export class LabDB extends Dexie {
   ttsCache!: EntityTable<TtsCacheRow, 'key'>;
   habits!: EntityTable<HabitDayRow, 'date'>;
   settings!: EntityTable<SettingsRow, 'key'>;
+  audio!: EntityTable<AudioRow, 'sessionId'>;
 
   constructor(name = 'bolbol') {
     super(name);
@@ -40,6 +44,8 @@ export class LabDB extends Dexie {
       habits: 'date',
       settings: 'key',
     });
+    // Version 2: audio blobs in IndexedDB (decisions.md D-18), so a Debrief resumes without re-uploading.
+    this.version(2).stores({ audio: 'sessionId, at' });
   }
 }
 

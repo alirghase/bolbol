@@ -8,7 +8,10 @@ function mmss(sec: number): string {
 }
 
 /** Record in the app or upload a file. On iPhone, long calls are best recorded elsewhere and uploaded. */
-export function Recorder({ onAudio, uploadLabel = 'Upload a recording' }: { onAudio: (b: Blob) => void; uploadLabel?: string }) {
+export function Recorder({ onAudio, uploadLabel = 'Upload a recording', markable = false }: {
+  onAudio: (b: Blob, marks: number[]) => void; uploadLabel?: string; markable?: boolean;
+}) {
+  const marks = useRef<number[]>([]);
   const rec = useRef<Recording | null>(null);
   const [elapsed, setElapsed] = useState(0);
   const [level, setLevel] = useState(0);
@@ -30,6 +33,7 @@ export function Recorder({ onAudio, uploadLabel = 'Upload a recording' }: { onAu
     setErr('');
     try {
       rec.current = await startRecording();
+      marks.current = [];
       setElapsed(0);
       setRecording(true);
     } catch {
@@ -40,14 +44,21 @@ export function Recorder({ onAudio, uploadLabel = 'Upload a recording' }: { onAu
     const r = rec.current;
     rec.current = null;
     setRecording(false);
-    if (r) onAudio(await r.stop());
+    if (r) onAudio(await r.stop(), marks.current);
   };
 
   return (
     <div class="stack">
       <div class="row">
         {recording ? (
-          <button class="btn danger" onClick={stop}>■ Stop · {mmss(elapsed)}</button>
+          <>
+            <button class="btn danger" onClick={stop}>■ Stop · {mmss(elapsed)}</button>
+            {markable && (
+              <button class="btn ghost" onClick={() => { marks.current.push(elapsed); navigator.vibrate?.(30); }} title="Mark a moment you couldn't say something">
+                ✋ Mark{marks.current.length ? ` (${marks.current.length})` : ''}
+              </button>
+            )}
+          </>
         ) : (
           <button class="btn danger" onClick={start}>● Record</button>
         )}
@@ -55,7 +66,7 @@ export function Recorder({ onAudio, uploadLabel = 'Upload a recording' }: { onAu
           {uploadLabel}
           <input type="file" accept={ACCEPT} hidden onChange={(e) => {
             const f = e.currentTarget.files?.[0];
-            if (f) onAudio(f);
+            if (f) onAudio(f, []);
             e.currentTarget.value = '';
           }} />
         </label>

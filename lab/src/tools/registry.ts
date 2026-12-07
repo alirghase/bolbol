@@ -38,7 +38,7 @@ export const TOOLS: ToolInfo[] = [
     blurb: 'Try each speech-to-text service on your own recordings and pick the one that hears colloquial Persian best.' },
   { slug: 'prep', name: 'Session Prep', icon: '📝', tab: 'speak', habit: 5, status: 'planned', phase: 'Phase 2',
     blurb: 'A 5-minute prep card before every friend session.', metric: 'Planned items used', spec: '06-session-prep.md' },
-  { slug: 'debrief', name: 'Conversation Debrief', icon: '🗣️', tab: 'speak', habit: 5, status: 'next', phase: 'Phase 1',
+  { slug: 'debrief', name: 'Conversation Debrief', icon: '🗣️', tab: 'speak', habit: 5, status: 'ready', phase: 'Phase 1',
     blurb: 'Upload a friend session: your errors, English fallbacks and the friend\'s best phrases, turned into cards.', metric: 'Errors per 100 words', spec: '01-conversation-debrief.md' },
   { slug: 'daftar', name: 'Daftar', fa: 'دفتر', icon: '📓', tab: 'speak', habit: 7, status: 'next', phase: 'Phase 1',
     blurb: 'Bedtime journal: mechanical fixes, Claude corrections, spoken and formal rewrites, then rewrite from memory.', metric: 'Written errors per 100 words', spec: '03-daftar.md' },

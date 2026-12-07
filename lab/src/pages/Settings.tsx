@@ -21,11 +21,11 @@ export function SettingsPage() {
     spendThisCycle(s.monthlyBudgetUsd, s.creditCycleDay).then(setSpend);
   }, [s.monthlyBudgetUsd, s.creditCycleDay]);
 
-  const setKey = (k: 'anthropic' | 'openai', v: string) => updateSettings({ keys: { ...s.keys, [k]: v.trim() || undefined } });
+  const setKey = (k: 'anthropic' | 'openai', v: string) => updateSettings({ keys: { ...settings.value.keys, [k]: v.trim() || undefined } });
   const setAzure = (patch: { key?: string; region?: string }) => {
-    const cur = s.keys.azureSpeech ?? { key: '', region: 'uksouth' };
+    const cur = settings.value.keys.azureSpeech ?? { key: '', region: 'uksouth' };
     const next = { ...cur, ...patch };
-    updateSettings({ keys: { ...s.keys, azureSpeech: next.key ? next : undefined } });
+    updateSettings({ keys: { ...settings.value.keys, azureSpeech: next.key ? next : undefined } });
   };
 
   const doExport = async () => {

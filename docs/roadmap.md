@@ -40,7 +40,10 @@ If time runs short, the first four tools (Debrief, Verb Ladder, Daftar, Use-It) 
 - [x] P1-03 Dexie schema v1 (all tables), repositories, export/import JSON.
 - [~] P1-04 `core/fa`: normalise, key, repair, tokenise, variant map, taxonomy, golden fixtures. Lemmatiser v1 comes with Use-It.
 - [x] P1-06 Transcription test: `Transcriber` interface with OpenAI (`gpt-transcribe`), Azure fast transcription (`fa-IR`, API 2025-10-15) and the local bridge (`lab/bridge/`, faster-whisper); WER on `fa.key` tokens with word alignment; results saved per clip and summarised for D-05. **Waiting on real clips** to set the default.
-- [ ] P1-05, P1-07 … P1-11
+- [x] P1-08 `core/claude`: client (lazy-loaded SDK, structured outputs, cached Persian pack, Opus refusal fallbacks, typed errors, cost log, 90% pause for non-essential tools), routes, Persian pack v1; `core/privacy/redact` with tests.
+- [x] P1-09 Debrief pipeline (capture → transcribe → redact → clean → speaker check → analyse → review → store), resumable per step. Lives in `tools/debrief/logic.ts` for now; moves to `core/pipeline.ts` when Mirror needs it.
+- [~] P1-10 Conversation Debrief: upload or record (with marked moments), consent note, per-session partner toggle, speaker pick/check, results (numbers vs last 7, top 3 fixes, errors by type, self-corrections, English fallbacks, friend's phrases, marked moments, card review), transcript tab with tap-to-play, delete session. **Not yet:** `evals/debrief` (needs your OK to spend credit), Use-It detection (comes with Use-It), fix-card retirement counts.
+- [ ] P1-05, P1-07, P1-11
 
 Exit: the learner records a real friend session on 12–14 Dec and gets a useful Debrief with cards in the deck the next morning.
 

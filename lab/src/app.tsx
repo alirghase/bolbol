@@ -8,10 +8,10 @@ import { Progress } from './pages/Progress';
 import { FaText } from './ui/FaText';
 
 function resolve(path: string): { tab: Tab; title: string; fa?: string; body: preact.JSX.Element } {
-  const [, a = 'today', b = ''] = path.split('/');
+  const [, a = 'today', b = '', c = ''] = path.split('/');
   if (a === 'tool') {
     const t = toolBySlug(b);
-    return { tab: t?.tab ?? 'today', title: t?.name ?? 'Not found', fa: t?.fa, body: <ToolPage slug={b} /> };
+    return { tab: t?.tab ?? 'today', title: t?.name ?? 'Not found', fa: t?.fa, body: <ToolPage slug={b} sub={c} /> };
   }
   if (a === 'settings') return { tab: 'progress', title: 'Settings', fa: 'تنظیمات', body: <SettingsPage /> };
   const tab = (TABS.find((t) => t.id === a)?.id ?? 'today') as Tab;

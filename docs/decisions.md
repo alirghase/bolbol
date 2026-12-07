@@ -23,6 +23,9 @@ Add a row whenever a dependency, provider, model default or data format changes.
 | D-15 | **TypeScript 5.9**, not 7. | TS 7 (the new native compiler) is newer than the Vite and Vitest type tooling used here; 5.9 type-checks cleanly. Revisit in Phase 3. | TS 7.0. |
 | D-16 | **ts-fsrs v6** (installed 6.0.1). Its `DefaultScheduler()` is async and defaults to the FSRS-7 model; the scheduler brick will pin the model version explicitly and record it here. | The spec assumed FSRS-6 with the v5-style API. | ts-fsrs 5.x. |
 | D-17 | **Name: Bolbol (بلبل, nightingale)** for the repo and the portal. | Chosen by the learner, 7 Dec 2026. | `farsi-lab`, `persian-learning`. |
+| D-18 | **Audio blobs in IndexedDB** (Dexie v2 `audio` table) instead of OPFS chunks for now. | One storage API, works in Safari and in tests; a 30-minute call is ~7 MB. OPFS chunking comes back if in-app recording of long calls needs crash safety. | OPFS from day one. |
+| D-19 | **Inline SVG sparklines** instead of uPlot for tool screens. | A few lines of code, no dependency; uPlot stays planned for the Error Dashboard's full charts. | uPlot everywhere. |
+| D-20 | **`@anthropic-ai/sdk` 1.17** loaded on first use (separate chunk), `client.beta.messages.parse` + `betaZodOutputFormat`; Opus routes send `fallbacks: 'default'` with the `server-side-fallback-2026-07-01` beta. | Keeps the initial bundle small; fallbacks retry rare false-positive refusals on another model inside the same call. | Plain `messages.parse` without fallbacks. |
 
 ## Dependencies
 
