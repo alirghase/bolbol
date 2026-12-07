@@ -76,3 +76,11 @@ z.object({
 5. Mined segments play back exactly their time range from the card review screen.
 6. Next-day re-listen appears in Today and records a clarity rating.
 7. No audio leaves the device except to the configured transcriber.
+
+## As built (7 Dec, D-27)
+
+- Segments are cut on the device from the word times (`core/listen/segment.ts`), not by Claude: Claude gets numbered segments and returns one clean line and translation per number, so acceptance 3 holds by construction.
+- Words to gloss are picked on the device (anything not in the known set) and listed in the prompt, instead of sending the whole known-word list.
+- The chosen window is cut on the device into a 16 kHz mono WAV and kept next to the original; drills and cards play from it. mp3 files are sliced by bytes first so a 30-minute episode is never decoded whole; other formats up to 80 MB are decoded whole.
+- With OpenAI (no word times) the times are spread by length and the drill says segments are approximate.
+- Window choice is a slider, not a waveform yet. Series are saved; Coverage Meter's "next clip in the series" waits for that tool.

@@ -13,3 +13,5 @@ uv run uvicorn bridge.main:app --port 8765
 - On an Apple Silicon Mac, large-v3 runs at roughly real time on the CPU, so a 25-minute session takes 10 to 25 minutes.
 
 If your browser refuses to let the website call `http://localhost`, use Chrome or Edge on the computer for bridge tests.
+
+**Clip Miner links.** Paste a podcast episode's audio link into Clip Miner; if the podcast host blocks browsers from downloading it, Bolbol asks the bridge (`GET /fetch?url=…`), which downloads it and hands it straight back. Nothing is kept on the computer; the file is stored only in the browser on your device.

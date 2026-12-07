@@ -3,6 +3,7 @@ import { settings, updateSettings, initSettings } from '../ui/state';
 import { appearance, setAppearance, type Appearance } from '../ui/appearance';
 import { deleteEverything, exportAll, importAll, type ExportFile } from '../core/db';
 import { spendThisCycle, type Spend } from '../core/claude/budget';
+import { KeySetup } from './KeySetup';
 
 function Field({ label, hint, children }: { label: string; hint?: string; children: preact.ComponentChildren }) {
   return (
@@ -14,20 +15,18 @@ function Field({ label, hint, children }: { label: string; hint?: string; childr
   );
 }
 
-export function SettingsPage() {
+export function SettingsPage({ focus }: { focus?: string }) {
   const s = settings.value;
+  // #/settings/anthropic (from a tool's "Set it up") scrolls to that key's card.
+  useEffect(() => {
+    if (focus) requestAnimationFrame(() => document.getElementById(`key-${focus}`)?.scrollIntoView({ block: 'start', behavior: 'smooth' }));
+  }, [focus]);
   const [spend, setSpend] = useState<Spend | null>(null);
   const [msg, setMsg] = useState('');
   useEffect(() => {
     spendThisCycle(s.monthlyBudgetUsd, s.creditCycleDay).then(setSpend);
   }, [s.monthlyBudgetUsd, s.creditCycleDay]);
 
-  const setKey = (k: 'anthropic' | 'openai', v: string) => updateSettings({ keys: { ...settings.value.keys, [k]: v.trim() || undefined } });
-  const setAzure = (patch: { key?: string; region?: string }) => {
-    const cur = settings.value.keys.azureSpeech ?? { key: '', region: 'uksouth' };
-    const next = { ...cur, ...patch };
-    updateSettings({ keys: { ...settings.value.keys, azureSpeech: next.key ? next : undefined } });
-  };
 
   const doExport = async () => {
     const file = await exportAll();
@@ -57,6 +56,8 @@ export function SettingsPage() {
 
   return (
     <>
+      <KeySetup focus={focus} />
+
       <section class="card stack">
         <h2>Appearance</h2>
         <div class="seg" role="tablist" aria-label="Appearance">
@@ -66,26 +67,6 @@ export function SettingsPage() {
             </button>
           ))}
         </div>
-      </section>
-
-      <section class="card stack">
-        <h2>API keys</h2>
-        <p class="small muted" style={{ margin: 0 }}>
-          Keys stay on this device, in the browser's storage, and are only sent to their own provider. Anyone with access to this browser profile could read them.
-        </p>
-        <Field label="Anthropic (Claude)" hint="From console.anthropic.com, in the organisation your Max plan's $100 monthly API credit funds.">
-          <input type="password" autocomplete="off" value={s.keys.anthropic ?? ''} placeholder="sk-ant-…" onChange={(e) => setKey('anthropic', e.currentTarget.value)} />
-        </Field>
-        <Field label="OpenAI (optional)" hint="Used for speech-to-text on short clips.">
-          <input type="password" autocomplete="off" value={s.keys.openai ?? ''} placeholder="sk-…" onChange={(e) => setKey('openai', e.currentTarget.value)} />
-        </Field>
-        <Field label="Azure Speech key (optional)" hint="Free tier: 5 hours of speech-to-text and 0.5M characters of voices a month.">
-          <input type="password" autocomplete="off" value={s.keys.azureSpeech?.key ?? ''} onChange={(e) => setAzure({ key: e.currentTarget.value.trim() })} />
-        </Field>
-        <Field label="Azure region" hint="The region of your Speech resource, e.g. uksouth.">
-          <input type="text" value={s.keys.azureSpeech?.region ?? 'uksouth'} onChange={(e) => setAzure({ region: e.currentTarget.value.trim() })} />
-        </Field>
-        <button class="btn ghost" onClick={() => updateSettings({ keys: {} })}>Forget all keys</button>
       </section>
 
       <section class="card stack">

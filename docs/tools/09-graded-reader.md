@@ -74,7 +74,7 @@ z.object({
 
 ## Deviations (7 Dec build)
 
-- Built ahead of Phase 3 for formal reading from month 4 (D-27).
+- Built ahead of Phase 3 for formal reading from month 4 (D-28).
 - The shared library starts with 3 original A2 stories written in this session (`public/data/graded/`), not a scheduled batch job yet. They need a native check.
 - The generation schema also returns English per paragraph, the English title and the names used (names count as known).
 - Allowed words: the Persian 1000 deck's words by frequency plus lexicon words, at most 2,500. Targets: the most recent words being learned; Claude picks the rest of the budget.

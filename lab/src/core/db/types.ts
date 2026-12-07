@@ -20,6 +20,9 @@ export interface SourceRef {
 
 export interface AudioRef { opfsPath: string; mime: string; durationSec: number; bytes: number }
 
+/** Where a listening card's audio lives: a file in OPFS (clips) or a TTS cache row (dialogue turns). Seconds. */
+export interface ClipRef { src: 'opfs' | 'tts'; path: string; start?: number; end?: number }
+
 /**
  * FSRS state as stored. Filled in by core/srs (ts-fsrs v6) in the scheduling brick;
  * kept structural here so the schema doesn't depend on the scheduler library.
@@ -56,6 +59,8 @@ export interface CardRow {
   lastUsedAt?: number;
   suspended: boolean;
   audio?: { voice: string; cacheKey: string };
+  /** A slice of listening audio this card plays (Clip Miner, Graded Listening): the player seeks, files are never cut. */
+  clip?: ClipRef;
   createdAt: number;
   updatedAt: number;
 }
@@ -125,6 +130,12 @@ export interface ContentRow {
   theme?: string;
   origin?: 'library' | 'generated';
   createdAt?: number;
+  /** Narrow listening: clips from the same host or topic (Clip Miner). */
+  series?: string;
+  /** When the first pass was finished; the next-day re-listen is due from the next day. */
+  doneAt?: number;
+  /** The next-day re-listen: full speed, no text, how clear it was 1–5. */
+  relisten?: { at: number; clarity: 1 | 2 | 3 | 4 | 5 };
 }
 
 export interface ApiLogRow {

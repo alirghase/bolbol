@@ -18,7 +18,7 @@ import {
 const DRAFT = 'bolbol-daftar-draft';
 
 export function Daftar({ sub }: { sub?: string }) {
-  return <KeyGate need={['anthropic']}>{sub ? <EntryView id={sub} /> : <Home />}</KeyGate>;
+  return <KeyGate need={['anthropic']} why="Claude corrects tonight's entry and rewrites it in spoken and formal Persian.">{sub ? <EntryView id={sub} /> : <Home />}</KeyGate>;
 }
 
 function Home() {

@@ -20,6 +20,8 @@ const BUILT: Record<string, () => Promise<ToolComponent>> = {
   reader: () => import('../tools/reader').then((m) => m.GradedReader),
   'popup-reader': () => import('../tools/popup-reader').then((m) => m.PopupReader),
   register: () => import('../tools/register').then((m) => m.RegisterSwitcher),
+  'clip-miner': () => import('../tools/clip-miner').then((m) => m.ClipMiner),
+  listening: () => import('../tools/listening').then((m) => m.Listening),
 };
 
 function Lazy({ slug, sub }: { slug: string; sub?: string }) {

@@ -165,6 +165,7 @@ main { padding: 18px 20px; display: grid; gap: 14px; animation: enter 420ms var(
 .pill.ready { background: var(--success-soft); color: var(--success); }
 .pill.next { background: var(--accent-soft); color: var(--accent); }
 .pill.planned { background: var(--surface-2); color: var(--ink-2); }
+.pill.bad { background: var(--danger-soft); color: var(--danger); }
 
 /* ---------- Rows: tools ---------- */
 .list { padding: 6px 0; }
@@ -305,6 +306,12 @@ nav.tabs a[aria-current='page'] { color: var(--accent); background: var(--accent
 
 /* ---------- Status ---------- */
 .banner { background: var(--warning-soft); color: light-dark(#7a5014, #f0c983); border-radius: var(--radius-sm); padding: 12px 16px; font-size: 0.9375rem; font-weight: 500; }
+.ok-box { background: var(--success-soft); color: var(--success); border-radius: var(--radius-sm); padding: 12px 16px; font-size: 0.9375rem; font-weight: 500; }
+.steps { margin: 0; padding-inline-start: 1.3em; display: grid; gap: 8px; color: var(--ink-2); font-size: 0.9375rem; line-height: 1.5; }
+.steps b { color: var(--ink); font-weight: 600; }
+.key-row { display: flex; gap: 14px; align-items: center; padding-block: 10px; }
+.key-row .name { font-weight: 600; }
+.key-row + .key-row { border-block-start: 1px solid var(--hairline); }
 .error-box { background: var(--danger-soft); color: var(--danger); border-radius: var(--radius-sm); padding: 12px 16px; font-size: 0.9375rem; font-weight: 500; }
 
 .seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; background: var(--surface-2); border-radius: 999px; padding: 4px; gap: 4px; }
@@ -377,3 +384,17 @@ a.card.hero:hover { transform: translateY(-2px); }
 .rule-eg { display: flex; gap: 10px; align-items: baseline; }
 .rule-eg .faint { flex: none; inline-size: 52px; }
 .flat { margin: 0; }
+/* Listening (Clip Miner, Graded Listening): a transcript you can tap word by word. */
+.listen-fa { font-size: 1.375rem; line-height: 2; margin: 0; }
+.word { border: 0; background: none; padding: 0 1px; border-radius: 6px; cursor: pointer; font: inherit; color: inherit; }
+.word:hover { background: var(--surface-2); }
+.word[aria-pressed='true'] { background: var(--accent-soft); color: var(--accent); }
+.word:focus-visible { outline: 2px solid var(--accent); }
+.turn { display: grid; gap: 2px; padding-block: 8px; border-block-end: 1px solid var(--hairline); }
+.turn:last-child { border-block-end: 0; }
+.turn .who { font-size: 0.8125rem; font-weight: 600; color: var(--accent); }
+.turn.b .who { color: var(--lapis-tone); }
+.choice { text-align: start; justify-content: flex-start; }
+.choice:disabled { opacity: 1; color: var(--ink-3); }
+.choice.right:disabled { background: var(--success-soft); color: var(--success); box-shadow: inset 0 0 0 1px var(--success); }
+.choice.wrong:disabled { background: var(--danger-soft); color: var(--danger); }
