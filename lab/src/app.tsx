@@ -1,7 +1,7 @@
 import { route } from './ui/router';
-import { TABS, toolBySlug, type Tab } from './tools/registry';
+import { TABS, tabOf, toolBySlug, type Tab } from './tools/registry';
 import { Today } from './pages/Today';
-import { TabPage } from './pages/TabPage';
+import { Practice } from './pages/ToolList';
 import { ToolPage } from './pages/ToolPage';
 import { SettingsPage } from './pages/Settings';
 import { Progress } from './pages/Progress';
@@ -11,19 +11,21 @@ function resolve(path: string): { tab: Tab; title: string; fa?: string; body: pr
   const [, a = 'today', b = '', c = ''] = path.split('/');
   if (a === 'tool') {
     const t = toolBySlug(b);
-    return { tab: t?.tab ?? 'today', title: t?.name ?? 'Not found', fa: t?.fa, body: <ToolPage slug={b} sub={c} /> };
+    return { tab: tabOf(t), title: t?.name ?? 'Not found', fa: t?.fa, body: <ToolPage slug={b} sub={c} /> };
   }
-  if (a === 'settings') return { tab: 'progress', title: 'Settings', fa: 'تنظیمات', body: <SettingsPage /> };
-  const tab = (TABS.find((t) => t.id === a)?.id ?? 'today') as Tab;
+  if (a === 'settings') return { tab: 'me', title: 'Settings', fa: 'تنظیمات', body: <SettingsPage /> };
+  // Old links (#/study, #/speak, #/listen, #/progress) still land somewhere sensible.
+  const alias: Record<string, Tab> = { study: 'practice', speak: 'practice', listen: 'practice', progress: 'me' };
+  const tab = (TABS.find((t) => t.id === a)?.id ?? alias[a] ?? 'today') as Tab;
   const info = TABS.find((t) => t.id === tab)!;
-  const body = tab === 'today' ? <Today /> : tab === 'progress' ? <Progress /> : <TabPage tab={tab} />;
+  const body = tab === 'today' ? <Today /> : tab === 'me' ? <Progress /> : <Practice />;
   return { tab, title: tab === 'today' ? 'Bolbol' : info.title, fa: tab === 'today' ? 'بلبل' : info.fa, body };
 }
 
 export function App() {
   const { tab, title, fa, body } = resolve(route.value);
   const parts = route.value.split('/');
-  const back = parts[1] === 'tool' ? (parts[3] ? `#/tool/${parts[2]}` : `#/${tab}`) : parts[1] === 'settings' ? '#/progress' : undefined;
+  const back = parts[1] === 'tool' ? (parts[3] ? `#/tool/${parts[2]}` : `#/${tab}`) : parts[1] === 'settings' ? '#/me' : undefined;
   return (
     <div class="app">
       <header class="top">

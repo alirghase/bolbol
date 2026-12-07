@@ -1,16 +1,70 @@
-import { ToolList } from './ToolList';
+import { useEffect, useState } from 'preact/hooks';
+import { db, londonDate, metricSeries, type HabitDayRow } from '../core/db';
+import { spendThisCycle, type Spend } from '../core/claude/budget';
+import { lastDates, streak } from '../core/metrics/streak';
+import { HABITS } from '../tools/registry';
+import { settings } from '../ui/state';
+import { MetricTile } from '../ui/Spark';
+import { SectionList } from './ToolList';
 
+/** Me: the few numbers that matter, the habit grid, and settings. */
 export function Progress() {
+  const [habits, setHabits] = useState<HabitDayRow[]>([]);
+  const [series, setSeries] = useState<Record<string, number[]>>({});
+  const [spend, setSpend] = useState<Spend | null>(null);
+  useEffect(() => {
+    db.habits.toArray().then(setHabits);
+    const names = ['verbs.medianMs', 'verbs.accuracy', 'speech.errorsPer100', 'speech.englishPerMin'];
+    Promise.all(names.map((n) => metricSeries(n))).then((rs) =>
+      setSeries(Object.fromEntries(rs.map((r, i) => [names[i]!, r.filter((x) => !x.tags?.form).map((x) => x.value)]))));
+    spendThisCycle(settings.value.monthlyBudgetUsd, settings.value.creditCycleDay).then(setSpend);
+  }, []);
+
+  const today = londonDate();
+  const dates = lastDates(today, 14);
+  const byDate = new Map(habits.map((h) => [h.date, h.done]));
+  const s = streak(habits.filter((h) => Object.keys(h.done).length).map((h) => h.date), today);
+  const last = (n: string) => series[n]?.at(-1);
+  const prev = (n: string) => series[n]?.at(-2);
+
   return (
     <>
+      <section class="card stack">
+        <div class="row" style={{ justifyContent: 'space-between' }}>
+          <h3 style={{ margin: 0 }}>Last 2 weeks</h3>
+          <span class="small muted">{s.days ? `🔥 ${s.days} day${s.days === 1 ? '' : 's'}` : ''}</span>
+        </div>
+        <div class="habit-grid" role="table" aria-label="Habits over the last 14 days">
+          {HABITS.map((h) => (
+            <div class="hg-row" role="row" key={h.n}>
+              <span class="hg-name small" role="rowheader">{h.name}</span>
+              {dates.map((d) => <span key={d} role="cell" class={byDate.get(d)?.[h.n] ? 'on' : ''} title={`${d} ${h.name}`} />)}
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
+        <MetricTile label="Verb answer time" value={last('verbs.medianMs') === undefined ? undefined : last('verbs.medianMs')! / 1000} unit="s"
+          before={prev('verbs.medianMs') === undefined ? undefined : prev('verbs.medianMs')! / 1000} series={series['verbs.medianMs']?.slice(-20).map((x) => x / 1000)} />
+        <MetricTile label="Verb accuracy" value={last('verbs.accuracy') === undefined ? undefined : last('verbs.accuracy')! * 100} unit="%" lowerIsBetter={false}
+          series={series['verbs.accuracy']?.slice(-20).map((x) => x * 100)} />
+        <MetricTile label="Errors per 100 words" value={last('speech.errorsPer100')} before={prev('speech.errorsPer100')} series={series['speech.errorsPer100']?.slice(-20)} />
+        <MetricTile label="English words a minute" value={last('speech.englishPerMin')} before={prev('speech.englishPerMin')} series={series['speech.englishPerMin']?.slice(-20)} />
+      </section>
+
       <a class="card tool ready" href="#/settings">
         <div class="icon" aria-hidden="true">⚙️</div>
         <div class="grow">
           <div class="name">Settings</div>
-          <div class="small muted">API keys, budget, speech service, names to hide, backup.</div>
+          <div class="small muted">
+            Keys, speech service, names to hide, backup.
+            {spend && ` API credit: $${spend.usd.toFixed(2)} of $${settings.value.monthlyBudgetUsd} this month.`}
+          </div>
         </div>
+        <span class="go" aria-hidden="true">›</span>
       </a>
-      <ToolList tab="progress" />
+      <SectionList section="progress" />
     </>
   );
 }
