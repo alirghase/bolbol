@@ -17,6 +17,11 @@ const BUILT: Record<string, () => Promise<ToolComponent>> = {
   'use-it': () => import('../tools/use-it').then((m) => m.UseIt),
   mine: () => import('../tools/mine').then((m) => m.Mine),
   mirror: () => import('../tools/mirror').then((m) => m.Mirror),
+  reader: () => import('../tools/reader').then((m) => m.GradedReader),
+  'popup-reader': () => import('../tools/popup-reader').then((m) => m.PopupReader),
+  register: () => import('../tools/register').then((m) => m.RegisterSwitcher),
+  'clip-miner': () => import('../tools/clip-miner').then((m) => m.ClipMiner),
+  listening: () => import('../tools/listening').then((m) => m.Listening),
   sara: () => import('../tools/sara').then((m) => m.Sara),
 };
 

@@ -79,6 +79,8 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch}
 .grades .g1{background:var(--saft);border-color:var(--sfl);--ledge:var(--sfl);color:var(--sfk)}
 .grades .g2{background:var(--tq);border-color:var(--tqd);--ledge:var(--tqd);color:var(--on)}
 .grades .g3{background:var(--pist);border-color:var(--pil);--ledge:var(--pil);color:var(--pik)}
+.left{display:flex;justify-content:center;gap:14px;font-size:13px;font-weight:800;margin:0 0 8px;font-variant-numeric:tabular-nums}.left .n{color:var(--tq)}.left .l{color:var(--red)}.left .r{color:var(--pik)}
+.small-mut{color:var(--mut);font-size:13px;margin:12px 0 0!important}
 .done{text-align:center;padding:26px 8px}
 .done h2{font-size:26px;line-height:1.1;margin:0 0 8px;font-weight:900;letter-spacing:-.02em}
 .done p{color:var(--mut);margin:0 0 18px}
@@ -263,6 +265,7 @@ h2.h,.done h2,.vocab b{font-weight:700}
 </main>
 <div class="dlg" id="dlg"><form id="rep"><h3>Report this phrase</h3><p class="fa" id="repFa" style="margin:0;font-size:20px"></p><input id="repWhy" placeholder="What's wrong? (optional)" autocomplete="off"><div class="row2" style="justify-content:flex-end"><button type="button" class="btn" id="repNo">Cancel</button><button class="btn solid">Send report</button></div><small style="color:var(--mut)">The Sunday update fixes or replaces reported phrases.</small></form></div>
 <div class="toast" id="toast" role="status"></div>
+<script src="vendor/ts-fsrs.min.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -277,50 +280,128 @@ const KEY='p1000-progress',REPO='https://github.com/alirghase/bolbol';
 let P=[],byId=new Map(),latest=null;
 let S={cards:{},settings:{newPerDay:20,dir:'en-fa',auto:true,goal:30},days:{},intro:{}};
 let db=null,uid=null,tts=null,faVoice=null,canWrite=false;
-let queue=[],cur=null,revealed=false,extraNew=0,practice=false,today=dayNum(),combo=0,view='review';
+let queue=[],learn=[],cur=null,revealed=false,extraNew=0,practice=false,today=dayNum(),combo=0,view='review',outs=null;
 let base=null,dbDocs=[],fileDocs=[],fixes={},fileFixes={},graded=false;
 
 const toastEl=$('#toast');let toastT;
 function toast(t){toastEl.textContent=t;toastEl.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>toastEl.classList.remove('on'),2600)}
 
-/* ---------- scheduling ---------- */
+/* ---------- scheduling ----------
+   FSRS-6 through ts-fsrs (vendor/ts-fsrs.min.js), the same scheduler and settings as Bolbol (decisions.md, D-16, D-27).
+   S.cards[id] = [box, dueDay, lapses, f]. box (0-7) and dueDay stay so the Sunday job, Bolbol and old copies of
+   this page keep reading the same shape; box is derived from FSRS stability. f is the FSRS state:
+   {s stability, d difficulty, t state 0 new 1 learning 2 review 3 relearning, r reps, l lapses, ls learning step,
+    sd scheduled days, due ms, last ms, g last grade 1-4}. Cards from the old Leitner boxes get an f on first use. */
+const DAY=864e5,AHEAD=20*60e3;
+let FS=null;
+async function initFsrs(){
+  try{if(window.FSRS&&!FS)FS=await FSRS.DefaultScheduler({version:'FSRS-6',desiredRetention:0.9,enableShortTerm:true,learningSteps:['1m','10m'],relearningSteps:['10m'],enableFuzz:true,maximumInterval:365})}catch(e){FS=null}
+}
+/* Old Leitner step: only used if ts-fsrs failed to load (first visit offline). */
 function next(c,g){
   const t=dayNum();let box=c?c[0]:0;
   if(g===0)return[0,t];
   if(g===1){box=Math.max(1,box);return[box,t+(box<=1?1:Math.ceil(INT[box]/2))]}
   box=Math.min(7,box+(g===3?2:1));return[box,t+INT[box]];
 }
+const dayStart=n=>{const u=new Date(n*DAY);return new Date(u.getUTCFullYear(),u.getUTCMonth(),u.getUTCDate()).getTime()};
+const endOfToday=()=>dayStart(dayNum()+1);
+/* FSRS state of a card, seeding one from its Leitner box if it has none yet. */
+function fsOf(c){
+  if(!c)return null;if(c[3])return c[3];
+  const box=c[0]|0,due=dayStart(c[1]),l=c[2]|0;
+  if(box<=0)return{s:0.5,d:7,t:3,r:1,l:Math.max(1,l),ls:0,sd:0,due,last:due-DAY};
+  return{s:INT[box],d:Math.min(9,5+l),t:2,r:box,l,ls:0,sd:INT[box],due,last:due-INT[box]*DAY};
+}
+const dueMs=id=>{const c=S.cards[id];if(!c)return 0;return c[3]?c[3].due:dayStart(c[1])};
+const learning=id=>{const f=fsOf(S.cards[id]);return!!f&&(f.t===1||f.t===3)};
+function boxOf(f){
+  if(f.t===0)return 0;if(f.t===1||f.t===3)return f.g===1?0:1;
+  let b=1;for(let i=1;i<INT.length;i++)if(f.s>=INT[i])b=i;return b;
+}
+const ST=['new','learning','review','learning']; // ts-fsrs keeps relearning cards in the 'learning' status
+function toCard(id,f,now){
+  if(!f){const c=FS.newCard({now:new Date(now)});c.cardId=id;return c}
+  return{stability:f.s,difficulty:f.d,state:f.t,scheduleStatus:ST[f.t],dueAt:new Date(f.due),lastReviewAt:f.last?new Date(f.last):null,cardId:id,reps:f.r,lapses:f.l,scheduledDays:f.sd,learningStep:f.ls};
+}
+const r4=x=>Math.round(x*1e4)/1e4;
+/* The four outcomes (Again, Hard, Good, Easy) for a card, as stored states. */
+function outcomes(id,now=Date.now()){
+  if(!FS)return null;
+  const card=toCard(id,fsOf(S.cards[id]),now);
+  return[1,2,3,4].map(g=>{const k=FS.review({card,grade:g,now:new Date(now)}).card;
+    return{s:r4(k.stability),d:r4(k.difficulty),t:Number(k.state),r:k.reps,l:k.lapses,ls:k.learningStep|0,sd:k.scheduledDays|0,due:k.dueAt.getTime(),last:now,g}});
+}
 const fmtGap=d=>d<=0?'soon':d===1?'1 day':d<30?d+' days':d<60?'1 month':Math.round(d/30)+' months';
+const fmtIv=ms=>{const m=Math.round(ms/60e3);if(m<60)return Math.max(1,m)+' min';if(m<1440)return Math.round(m/60)+' h';return fmtGap(Math.round(ms/DAY))};
 const fmtDue=d=>{const n=d-dayNum();return n<=0?'today':n===1?'tomorrow':'in '+fmtGap(n)};
 /* tiers: 0 not started, 1 learning (box 0-1), 2 getting there (2-3), 3 known (4-5), 4 mastered (6-7) */
 const tier=id=>{const c=S.cards[id];if(!c)return 0;const b=c[0];return b<=1?1:b<=3?2:b<=5?3:4};
 const known=id=>{const c=S.cards[id];return!!c&&c[0]>=4};
 function dirOf(p){const d=S.settings.dir;if(d!=='mix')return d;let h=0;for(const ch of p.id)h=h*31+ch.charCodeAt(0)|0;return h&1?'fa-en':'en-fa'}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a}
 
+/* New phrases in deck order: the base/weekly batches and the core set taken in turn. */
+function unstarted(){
+  const un=P.filter(p=>!S.cards[p.id]),core=un.filter(p=>p.id.startsWith('c-')),rest=un.filter(p=>!p.id.startsWith('c-')),out=[];
+  while(core.length||rest.length){if(rest.length)out.push(rest.shift());if(core.length)out.push(core.shift())}
+  return out;
+}
+/* n new phrases picked at random from the next 3n in deck order, so themes mix but easy ones still come first. */
+const pickNew=(n,skip=new Set())=>n>0?shuffle(unstarted().filter(p=>!skip.has(p.id)).slice(0,n*3)).slice(0,n):[];
+
+/* Anki-style session: today's due reviews and new phrases shuffled together; cards in their learning
+   steps (1 min, 10 min) come back within the session as soon as they are due. */
 function buildQueue(){
   today=dayNum();practice=false;
-  const due=P.filter(p=>{const c=S.cards[p.id];return c&&c[1]<=today}).sort((a,b)=>S.cards[a.id][1]-S.cards[b.id][1]||S.cards[a.id][0]-S.cards[b.id][0]);
+  const end=endOfToday(),now=Date.now();
+  const started=P.filter(p=>S.cards[p.id]&&dueMs(p.id)<end);
+  learn=started.filter(p=>learning(p.id)&&dueMs(p.id)>now);
+  const due=started.filter(p=>!learn.includes(p));
   const room=Math.max(0,S.settings.newPerDay+extraNew-(S.intro[today]||0));
-  const un=P.filter(p=>!S.cards[p.id]),core=un.filter(p=>p.id.startsWith('c-')),rest=un.filter(p=>!p.id.startsWith('c-')),fresh=[];
-  while(fresh.length<room&&(core.length||rest.length)){if(rest.length)fresh.push(rest.shift());if(fresh.length<room&&core.length)fresh.push(core.shift())}
-  queue=[];let i=0,j=0;
-  while(i<due.length||j<fresh.length){for(let k=0;k<3&&i<due.length;k++)queue.push(due[i++]);if(j<fresh.length)queue.push(fresh[j++])}
-  cur=queue.shift()||null;revealed=false;
+  queue=shuffle([...due,...pickNew(room)]);
+  cur=null;pickNext();
+}
+/* Next card: a learning card that is due, else the shuffled queue, else a learning card up to 20 min early. */
+function pickNext(last){
+  const now=Date.now();
+  learn.sort((a,b)=>dueMs(a.id)-dueMs(b.id));
+  let i=learn.findIndex(p=>dueMs(p.id)<=now&&p!==last);
+  if(i<0&&!queue.length)i=learn.findIndex(p=>dueMs(p.id)<=now+AHEAD&&p!==last);
+  if(i<0&&!queue.length&&learn.length&&dueMs(learn[0].id)<=now+AHEAD)i=0;
+  if(i>=0)cur=learn.splice(i,1)[0];
+  else cur=queue.shift()||null;
+  revealed=false;outs=cur?outcomes(cur.id):null;
+}
+/* Past today's cards: more new phrases plus the reviews due soonest, graded for real (FSRS handles early reviews). */
+function keepGoing(newN,aheadN){
+  const now=Date.now(),inQ=new Set([...queue,...learn].map(p=>p.id));
+  const fresh=pickNew(newN,inQ);
+  extraNew+=fresh.length;
+  const ahead=P.filter(p=>S.cards[p.id]&&!inQ.has(p.id)&&dueMs(p.id)>now).sort((a,b)=>dueMs(a.id)-dueMs(b.id)).slice(0,aheadN);
+  queue=shuffle([...queue,...fresh,...ahead]);
+  if(!cur)pickNext();
+  return fresh.length+ahead.length;
 }
 function grade(g){
   if(!cur)return;const p=cur;graded=true;
-  if(!practice){
-    const t=dayNum();let c=S.cards[p.id];
-    if(!c){S.intro[t]=(S.intro[t]||0)+1}
-    const [box,due]=next(c,g);
-    S.cards[p.id]=[box,due,(c?c[2]:0)+(g===0&&c?1:0)];
-    const k=dayStr(t);S.days[k]=(S.days[k]||0)+1;
-    save();
-  }
+  const t=dayNum();let c=S.cards[p.id];
+  if(!c){S.intro[t]=(S.intro[t]||0)+1}
+  const o=FS?outcomes(p.id)[g]:null; // fresh 'now', in case the card sat open a while
+  if(o)S.cards[p.id]=[boxOf(o),dayNum(new Date(o.due)),o.l,o];
+  else{const [box,due]=next(c,g);S.cards[p.id]=[box,due,(c?c[2]:0)+(g===0&&c?1:0)]}
+  const k=dayStr(t);S.days[k]=(S.days[k]||0)+1;
+  save();
   combo=g>=2?combo+1:0;
-  if(g===0)queue.splice(Math.min(3,queue.length),0,p);
-  cur=queue.shift()||null;revealed=false;
+  if(o?o.due<endOfToday()&&(o.t===1||o.t===3):g===0)learn.push(p);
+  pickNext(p);
   renderStudy(true);renderFigs();
+}
+/* Counts left in this session, Anki-style: new, learning, to review. */
+function counts(){
+  const all=[...queue,...learn,...(cur?[cur]:[])];let n=0,l=0,r=0;
+  for(const p of all){const c=S.cards[p.id];if(!c)n++;else if(learning(p.id))l++;else r++}
+  return{n,l,r,all:all.length};
 }
 
 /* ---------- words: how phrases connect ---------- */
@@ -449,7 +530,7 @@ function renderFigs(){
   const t=dayNum(),n=S.days[dayStr(t)]||0,goal=S.settings.goal||30;
   $('#fToday').textContent=n;$('#fGoal').textContent=Math.min(n,goal)+'/'+goal;
   const arc=$('#ringArc');arc.setAttribute('stroke-dasharray',Math.min(100,n/goal*100)+' 100');arc.style.opacity=n?1:0;
-  $('#fDue').textContent=cur&&!practice?queue.length+1:0;
+  $('#fDue').textContent=counts().all;
   $('#fStreak').textContent=streak();
 }
 function renderNews(){
@@ -465,13 +546,14 @@ function renderStudy(anim){
   if(!cur){
     const left=P.filter(p=>!S.cards[p.id]).length,n=S.days[dayStr(dayNum())]||0,goal=S.settings.goal||30,wd=new Date().getDay();
     const ask=!canWrite&&(wd===6||wd===0)&&n>0?`<p style="margin:18px 0 0">It’s the weekend: <a href="${esc(feedbackIssueUrl())}" target="_blank" rel="noopener" style="color:var(--tq);font-weight:800">send your progress</a> so Sunday’s 100 phrases build on what you know.</p>`:'';
-    el.innerHTML=`<div class="done"><div class="cele">${'<i></i>'.repeat(Math.min(n,60))}</div><h2>${practice?'Practice round done':n>=goal?'Goal reached. Great work!':'Today’s reviews are done'}</h2><p>${n} cards today${n<goal?', '+(goal-n)+' more to reach your goal':''}.${left?' Keep going with new phrases, or practise ones you’ve started.':''}</p><div class="row2">${left?'<button class="btn solid" id="moreNew">Learn 10 more</button>':''}<button class="btn" id="prac">Practise 20</button></div>${ask}</div>`;
+    el.innerHTML=`<div class="done"><div class="cele">${'<i></i>'.repeat(Math.min(n,60))}</div><h2>${n>=goal?'Goal reached. Great work!':'Today’s cards are done'}</h2><p>${n} cards today${n<goal?', '+(goal-n)+' more to reach your goal':''}. Want more? Keep going and they count for real.</p><div class="row2"><button class="btn solid" id="keepGo">Keep going</button>${left?'<button class="btn" id="moreNew">Just 10 new</button>':''}</div><p class="small-mut">Keep going adds 10 new phrases and the 10 reviews due soonest, shuffled.</p>${ask}</div>`;
     return;
   }
   const p=cur,c=S.cards[p.id],d=dirOf(p),fe=d==='en-fa',t=dayNum();
   const boxes=c?`<span class="boxes" aria-label="Level ${c[0]} of 7">${[1,2,3,4,5,6,7].map(i=>`<i class="${i<=c[0]?'f':''}"></i>`).join('')}</span>`:'<span class="pill">New</span>';
-  const gl=['Again','Hard','Good','Easy'].map((n,g)=>`<button class="g${g}" data-g="${g}">${n}<small>${practice?'&nbsp;':fmtGap(next(c,g)[1]-t)}</small></button>`).join('');
-  el.innerHTML=`<div class="card${anim?' in':''}"><div class="meta"><span>${esc(catName(p.cat))}${practice?' · practice':''}${combo>=3?` · <span class="combo">Combo ${combo}</span>`:''}</span>${boxes}</div>
+  const gl=['Again','Hard','Good','Easy'].map((n,g)=>`<button class="g${g}" data-g="${g}">${n}<small>${outs?fmtIv(outs[g].due-Date.now()):fmtGap(next(c,g)[1]-t)}</small></button>`).join('');
+  const k=counts(),left=`<div class="left" aria-label="Left in this session"><span class="n" title="New">${k.n} new</span><span class="l" title="Learning">${k.l} learning</span><span class="r" title="To review">${k.r} to review</span></div>`;
+  el.innerHTML=`${left}<div class="card${anim?' in':''}"><div class="meta"><span>${esc(catName(p.cat))}${combo>=3?` · <span class="combo">Combo ${combo}</span>`:''}</span>${boxes}</div>
   <div class="front" id="front">${fe?`<div class="q">${esc(p.en)}</div>`:`<div class="q fa" lang="fa">${esc(p.fa)}</div>`}${revealed?'':`<div class="hint">${fe?'Say it out loud in Persian, then tap to check.':'Read it aloud. What does it mean? Tap to check.'}</div>`}</div>
   ${revealed?`<div class="ans">${fe?`<div class="fa big" lang="fa">${esc(p.fa)}</div>`:`<div class="en">${esc(p.en)}</div>`}<div class="say">${canSpeak()?'Now say it again, copying the voice.':'Now say it again out loud.'}</div>${wmapHtml(p)}${extraHtml(p)}${toolsHtml(p)}</div>`:''}</div>
   <div class="act">${revealed?`<div class="grades">${gl}</div>`:'<button class="show" id="showBtn">Show answer</button>'}</div>`;
@@ -580,11 +662,11 @@ document.addEventListener('click',e=>{
   if(b.dataset.web){location.hash='#web-'+encodeURIComponent(b.dataset.web);return}
   if(b.dataset.word){$('#q').value=b.dataset.word;$('#cat').value='';location.hash='#explore';setTimeout(()=>{renderBrowse(true);$('#phrasesH').scrollIntoView({block:'start'})},0);return}
   if(b.dataset.tcat!==undefined){const sel=$('#cat');sel.value=sel.value===b.dataset.tcat?'':b.dataset.tcat;$('#q').value='';renderExplore();renderBrowse(true);if(sel.value)$('#phrasesH').scrollIntoView({block:'start',behavior:'smooth'});return}
-  if(b.id==='moreNew'){extraNew+=10;buildQueue();renderStudy(true);renderFigs();return}
-  if(b.id==='prac'){const pool=P.filter(p=>S.cards[p.id]).sort(()=>Math.random()-.5).slice(0,20);if(!pool.length){toast('Learn a few phrases first.');return}queue=pool;cur=queue.shift();practice=true;revealed=false;renderStudy(true);return}
+  if(b.id==='moreNew'){if(!keepGoing(10,0))toast('You’ve started every phrase.');renderStudy(true);renderFigs();return}
+  if(b.id==='keepGo'){if(!keepGoing(10,10))toast('Nothing more to review yet.');renderStudy(true);renderFigs();return}
   if(b.dataset.open){const li=b.parentElement,ex=li.querySelector('.bd');if(ex){ex.remove();return}const p=byId.get(b.dataset.open);if(!p)return;const d=document.createElement('div');d.className='bd';d.innerHTML=`<div class="formal">${esc(catName(p.cat))}${S.cards[p.id]?' · next review '+esc(fmtDue(S.cards[p.id][1])):''}</div>`+extraHtml(p)+toolsHtml(p);li.appendChild(d);return}
   if(b.id==='moreBtn'){shown+=40;renderBrowse();return}
-  if(b.id==='reset'){if(b.dataset.sure){S={cards:{},settings:S.settings,days:{},intro:{}};save();buildQueue();renderAll();renderSettings();toast('Progress reset.');delete b.dataset.sure;b.textContent='Reset progress'}else{b.dataset.sure=1;b.textContent='Tap again to confirm';setTimeout(()=>{delete b.dataset.sure;b.textContent='Reset progress'},4000)}}
+  if(b.id==='reset'){if(b.dataset.sure){S={cards:{},settings:S.settings,days:{},intro:{}};extraNew=0;save();buildQueue();renderAll();renderSettings();toast('Progress reset.');delete b.dataset.sure;b.textContent='Reset progress'}else{b.dataset.sure=1;b.textContent='Tap again to confirm';setTimeout(()=>{delete b.dataset.sure;b.textContent='Reset progress'},4000)}}
 });
 let qT;$('#q').addEventListener('input',()=>{clearTimeout(qT);qT=setTimeout(()=>renderBrowse(true),150)});
 $('#cat').addEventListener('change',()=>{renderExplore();renderBrowse(true)});
@@ -620,7 +702,7 @@ function merge(r){if(r&&r.cards)S={cards:r.cards||{},settings:Object.assign({},S
 function refresh(rebuildQueue){
   rebuild();
   if(!P.length){$('#study').innerHTML='<p class="msg">Loading phrases…</p>';return}
-  if(rebuildQueue||(!cur&&!practice))buildQueue();
+  if(rebuildQueue||!cur)buildQueue();else outs=cur?outcomes(cur.id):null;
   renderAll();
 }
 async function loadWeeks(){
@@ -643,10 +725,11 @@ async function startDb(){
 async function boot(){
   route();
   merge(loadLocal());
-  const dbP=startDb(),wkP=loadWeeks();
+  const dbP=startDb(),wkP=loadWeeks(),fsP=initFsrs();
   try{if('serviceWorker' in navigator&&window.top===window&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
   try{const r=await fetch('base.json');if(!r.ok)throw 0;base=await r.json()}
   catch(e){$('#study').innerHTML='<p class="msg">Couldn’t load the phrases. Check your connection and reopen the page.</p>'}
+  await fsP;
   await Promise.race([Promise.all([dbP,wkP]),new Promise(r=>setTimeout(r,4000))]);
   refresh(true);
   sendFeedback();

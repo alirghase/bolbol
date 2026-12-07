@@ -20,6 +20,9 @@ export interface SourceRef {
 
 export interface AudioRef { opfsPath: string; mime: string; durationSec: number; bytes: number }
 
+/** Where a listening card's audio lives: a file in OPFS (clips) or a TTS cache row (dialogue turns). Seconds. */
+export interface ClipRef { src: 'opfs' | 'tts'; path: string; start?: number; end?: number }
+
 /**
  * FSRS state as stored. Filled in by core/srs (ts-fsrs v6) in the scheduling brick;
  * kept structural here so the schema doesn't depend on the scheduler library.
@@ -56,6 +59,8 @@ export interface CardRow {
   lastUsedAt?: number;
   suspended: boolean;
   audio?: { voice: string; cacheKey: string };
+  /** A slice of listening audio this card plays (Clip Miner, Graded Listening): the player seeks, files are never cut. */
+  clip?: ClipRef;
   createdAt: number;
   updatedAt: number;
 }
@@ -116,6 +121,21 @@ export interface ContentRow {
   audio?: AudioRef | { cacheKey: string };
   coverage?: { at: number; knownShare: number; unknownKeys: string[] };
   status: 'new' | 'started' | 'done'; rating?: 1 | 2 | 3 | 4 | 5;
+  /** Graded Reader stories: aligned paragraphs in both registers, questions and target words. */
+  paragraphs?: { spoken: string; formal: string; en?: string }[];
+  questions?: { q: string; a: string }[];
+  targets?: string[];
+  /** Names of people and places, which count as known. */
+  names?: string[];
+  theme?: string;
+  origin?: 'library' | 'generated';
+  createdAt?: number;
+  /** Narrow listening: clips from the same host or topic (Clip Miner). */
+  series?: string;
+  /** When the first pass was finished; the next-day re-listen is due from the next day. */
+  doneAt?: number;
+  /** The next-day re-listen: full speed, no text, how clear it was 1–5. */
+  relisten?: { at: number; clarity: 1 | 2 | 3 | 4 | 5 };
 }
 
 export interface ApiLogRow {
@@ -128,3 +148,8 @@ export interface TtsCacheRow { key: string; blob: Blob; voice: string; chars: nu
 
 /** One day of habit ticks (habits 1–8). Kept separate from metrics for fast reads on Today. */
 export interface HabitDayRow { date: string; done: Partial<Record<1 | 2 | 3 | 4 | 5 | 6 | 7 | 8, number>> }
+
+/** A word's gloss, cached per written form (fa.key) so a second lookup is instant and offline. */
+export interface GlossRow {
+  key: string; form: string; gloss: string; vowelled: string; tr: string; lemma: string; note?: string; at: number;
+}
