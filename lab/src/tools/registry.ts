@@ -1,0 +1,99 @@
+import type { ToolSlug } from '../core/db/types';
+
+/**
+ * Every brick of Bolbol, built or not. The portal shows them all so you can see what's coming;
+ * a tool flips to 'ready' in the PR that builds it (privacy-and-sharing.md, feature flags).
+ */
+export type Tab = 'today' | 'study' | 'speak' | 'listen' | 'progress';
+export type Status = 'ready' | 'next' | 'planned';
+
+export interface ToolInfo {
+  slug: ToolSlug | 'phrases';
+  name: string;
+  fa?: string;
+  icon: string;
+  tab: Tab;
+  habit?: number;
+  status: Status;
+  phase: string;
+  blurb: string;
+  metric?: string;
+  spec?: string; // path under docs/tools/
+  href?: string; // external route (Persian 1000 lives at the site root)
+}
+
+export const REPO_URL = 'https://github.com/alirghase/bolbol';
+
+export const TOOLS: ToolInfo[] = [
+  // Study
+  { slug: 'phrases', name: 'Phrase deck', fa: 'هزار جمله', icon: '🃏', tab: 'study', habit: 2, status: 'ready', phase: 'Live',
+    blurb: 'Persian 1000: say each phrase out loud, then grade yourself. Over 2,000 everyday phrases, plus 100 new every Sunday.', href: '../' },
+  { slug: 'verb-ladder', name: 'Verb Ladder', fa: 'نردبان فعل', icon: '🪜', tab: 'study', habit: 2, status: 'next', phase: 'Phase 1',
+    blurb: 'Fast spoken conjugation drills in Tehrani forms, until the right ending comes out in under a second.', metric: 'Median answer time', spec: '02-verb-ladder.md' },
+  { slug: 'dictation', name: 'Dictation Trainer', icon: '⌨️', tab: 'study', habit: 7, status: 'planned', phase: 'Phase 3',
+    blurb: 'Hear it, type it, see a character diff.', metric: 'Character error rate', spec: '10-dictation-trainer.md' },
+
+  // Speak & write
+  { slug: 'transcribe-test', name: 'Transcription test', icon: '🎙️', tab: 'speak', status: 'ready', phase: 'Phase 1',
+    blurb: 'Try each speech-to-text service on your own recordings and pick the one that hears colloquial Persian best.' },
+  { slug: 'prep', name: 'Session Prep', icon: '📝', tab: 'speak', habit: 5, status: 'planned', phase: 'Phase 2',
+    blurb: 'A 5-minute prep card before every friend session.', metric: 'Planned items used', spec: '06-session-prep.md' },
+  { slug: 'debrief', name: 'Conversation Debrief', icon: '🗣️', tab: 'speak', habit: 5, status: 'ready', phase: 'Phase 1',
+    blurb: 'Upload a friend session: your errors, English fallbacks and the friend\'s best phrases, turned into cards.', metric: 'Errors per 100 words', spec: '01-conversation-debrief.md' },
+  { slug: 'daftar', name: 'Daftar', fa: 'دفتر', icon: '📓', tab: 'speak', habit: 7, status: 'next', phase: 'Phase 1',
+    blurb: 'Bedtime journal: mechanical fixes, Claude corrections, spoken and formal rewrites, then rewrite from memory.', metric: 'Written errors per 100 words', spec: '03-daftar.md' },
+  { slug: 'sara', name: 'Sara Voice', icon: '💬', tab: 'speak', habit: 5, status: 'planned', phase: 'Phase 4',
+    blurb: 'A spoken chat partner for days your friend is busy.', metric: 'Minutes spoken', spec: '11-sara-voice.md' },
+  { slug: 'mirror', name: 'Fluency Mirror', icon: '🪞', tab: 'speak', habit: 4, status: 'planned', phase: 'Phase 2',
+    blurb: 'Monologue and 4-3-2 recorder with words per minute, pauses and 3 fixes.', metric: 'Words per minute', spec: '05-fluency-mirror.md' },
+  { slug: 'shadow', name: 'Shadow Coach', icon: '👥', tab: 'speak', habit: 4, status: 'planned', phase: 'Phase 4',
+    blurb: 'Loop a clip, shadow it, see skipped or wrong words.', metric: 'Shadow accuracy', spec: '12-shadow-coach.md' },
+
+  // Listen & read
+  { slug: 'majid', name: 'Majid Companion', icon: '📺', tab: 'listen', habit: 1, status: 'planned', phase: 'Phase 5',
+    blurb: 'Watch a lesson and mine a line at a timestamp.', metric: 'Sentences mined per video', spec: '16-majid-companion.md' },
+  { slug: 'clip-miner', name: 'Clip Miner', icon: '⛏️', tab: 'listen', habit: 6, status: 'planned', phase: 'Phase 2',
+    blurb: 'Audio to a clean colloquial transcript and segment dictation drills.', metric: 'Listening word error rate', spec: '07-clip-miner.md' },
+  { slug: 'coverage', name: 'Coverage Meter', icon: '📏', tab: 'listen', habit: 6, status: 'planned', phase: 'Phase 2',
+    blurb: 'How much of a transcript you already know; finds audio in the 95–98% band.', metric: 'Time in band', spec: '08-coverage-meter.md' },
+  { slug: 'listening', name: 'Graded Listening', icon: '🎧', tab: 'listen', habit: 6, status: 'planned', phase: 'Phase 5',
+    blurb: 'Generated Tehrani dialogues at your level.', metric: 'Comprehension', spec: '15-graded-listening.md' },
+  { slug: 'reader', name: 'Graded Reader', icon: '📖', tab: 'listen', habit: 8, status: 'planned', phase: 'Phase 3',
+    blurb: 'Stories at 95%+ known words, Tehrani and formal.', metric: 'Lookups per 100 words', spec: '09-graded-reader.md' },
+  { slug: 'popup-reader', name: 'Popup Reader', icon: '🔎', tab: 'listen', habit: 8, status: 'planned', phase: 'Phase 5',
+    blurb: 'Tap any word for its meaning, vowels and ezafe.', metric: 'Lookups per 100 words', spec: '14-popup-reader.md' },
+  { slug: 'news', name: 'News Simplifier', icon: '📰', tab: 'listen', habit: 8, status: 'planned', phase: 'Phase 5',
+    blurb: 'Daily news rewritten at A2 and B1, linking to the original.', metric: 'Known-word share of news', spec: '18-news-simplifier.md' },
+  { slug: 'register', name: 'Register Switcher', icon: '🔁', tab: 'listen', habit: 7, status: 'planned', phase: 'Phase 5',
+    blurb: 'Spoken ↔ written Persian, every change explained.', metric: 'Register errors', spec: '17-register-switcher.md' },
+
+  // Today / progress
+  { slug: 'use-it', name: 'Use-It Tracker', icon: '🎯', tab: 'today', habit: 3, status: 'next', phase: 'Phase 1',
+    blurb: '3 phrases of the day, ticked off when you really use them.', metric: 'Active phrases', spec: '04-use-it-tracker.md' },
+  { slug: 'dashboard', name: 'Error Dashboard', icon: '📊', tab: 'progress', status: 'planned', phase: 'Phase 4',
+    blurb: 'Errors by type over time and the Sunday review.', metric: 'Errors per 100 words', spec: '13-error-dashboard.md' },
+];
+
+export const TABS: { id: Tab; label: string; icon: string; title: string; fa: string }[] = [
+  { id: 'today', label: 'Today', icon: '☀️', title: 'Today', fa: 'امروز' },
+  { id: 'study', label: 'Study', icon: '🃏', title: 'Study', fa: 'تمرین' },
+  { id: 'speak', label: 'Speak', icon: '🗣️', title: 'Speak & write', fa: 'حرف بزن' },
+  { id: 'listen', label: 'Listen', icon: '🎧', title: 'Listen & read', fa: 'گوش کن' },
+  { id: 'progress', label: 'Progress', icon: '📈', title: 'Progress', fa: 'پیشرفت' },
+];
+
+export function toolBySlug(slug: string): ToolInfo | undefined {
+  return TOOLS.find((t) => t.slug === slug);
+}
+
+/** The 8 daily habits from the fluency plan, with the minimum that counts on a bad day. */
+export const HABITS: { n: 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8; name: string; min: string }[] = [
+  { n: 1, name: 'Learn', min: 'One Majid lesson' },
+  { n: 2, name: 'Memorise', min: 'Due reviews + 5 minutes of verbs' },
+  { n: 3, name: 'Use', min: '1 of today\'s 3 phrases, for real' },
+  { n: 4, name: 'Speak', min: 'A 4-3-2 monologue' },
+  { n: 5, name: 'Converse', min: 'A session with your friend' },
+  { n: 6, name: 'Listen', min: '15 minutes with a transcript' },
+  { n: 7, name: 'Write', min: '3 sentences in the journal' },
+  { n: 8, name: 'Read', min: 'One short story or news paragraph' },
+];

@@ -1,0 +1,101 @@
+/* Bolbol design tokens: Persian 1000's pomegranate, saffron, pistachio and lapis. */
+@import '@fontsource/nunito/latin-400.css';
+@import '@fontsource/nunito/latin-700.css';
+@import '@fontsource/nunito/latin-800.css';
+@import '@fontsource/vazirmatn/arabic-400.css';
+@import '@fontsource/vazirmatn/arabic-700.css';
+
+:root {
+  color-scheme: light dark;
+  --pomegranate: light-dark(#d62845, #ff6b81);
+  --pomegranate-soft: light-dark(#ffe9ed, #3a1d26);
+  --saffron: light-dark(#ffb703, #ffc43d);
+  --saffron-ink: light-dark(#9a5f00, #ffcf5c);
+  --saffron-soft: light-dark(#fff4d6, #3a2e17);
+  --pistachio: light-dark(#74c044, #8fd05f);
+  --pistachio-ink: light-dark(#2f7a12, #a8e07e);
+  --pistachio-soft: light-dark(#ebf7e1, #1f3318);
+  --lapis: light-dark(#4361ee, #7d93ff);
+  --lapis-deep: light-dark(#2c45c9, #4d63d6);
+  --lapis-soft: light-dark(#eaeeff, #2a2c52);
+  --band: light-dark(#e63950, #c92d47);
+  --ink: light-dark(#2a1b2b, #f5edf3);
+  --muted: light-dark(#7b6878, #b6a3b3);
+  --paper: light-dark(#ffffff, #1b1320);
+  --card: light-dark(#ffffff, #241a2a);
+  --soft: light-dark(#faf3f6, #2c2032);
+  --line: light-dark(#eee3e9, #3a2a3e);
+  --on: light-dark(#ffffff, #0e1338);
+  --radius: 18px;
+  --nav-h: 68px;
+  --font: Nunito, system-ui, -apple-system, sans-serif;
+  --font-fa: Vazirmatn, Tahoma, system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font); }
+body { -webkit-tap-highlight-color: transparent; }
+a { color: var(--lapis); }
+button, input, textarea, select { font: inherit; color: inherit; }
+
+.app { max-inline-size: 640px; margin-inline: auto; min-block-size: 100dvh; padding-block-end: calc(var(--nav-h) + env(safe-area-inset-bottom) + 16px); }
+.top { background: var(--band); color: #fff; padding: 14px 18px 18px; padding-block-start: calc(14px + env(safe-area-inset-top)); border-end-start-radius: 26px; border-end-end-radius: 26px; }
+.top h1 { margin: 0; font-size: 1.5rem; font-weight: 800; display: flex; align-items: baseline; gap: 10px; }
+.top p { margin: 4px 0 0; opacity: 0.9; }
+.top-links { display: flex; justify-content: space-between; align-items: center; min-block-size: 28px; margin-block-end: 2px; }
+.top-links a { color: #fff; text-decoration: none; font-weight: 800; padding: 4px 2px; font-size: 1rem; }
+.top-links a[href="#/settings"] { font-size: 1.35rem; line-height: 1; }
+.top .fa { font-size: 1.3rem; }
+main { padding: 16px; display: grid; gap: 14px; }
+
+.card { background: var(--card); border: 2px solid var(--line); border-radius: var(--radius); padding: 16px; }
+.card h2 { margin: 0 0 8px; font-size: 1.1rem; font-weight: 800; }
+.card h3 { margin: 0 0 6px; font-size: 1rem; }
+.muted { color: var(--muted); }
+.small { font-size: 0.85rem; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.grow { flex: 1; }
+.stack { display: grid; gap: 10px; }
+
+.btn { border: 0; border-radius: 14px; padding: 12px 18px; font-weight: 800; background: var(--lapis); color: #fff; cursor: pointer; box-shadow: 0 4px 0 var(--lapis-deep); text-decoration: none; display: inline-block; text-align: center; }
+.btn:active { transform: translateY(2px); box-shadow: 0 2px 0 var(--lapis-deep); }
+.btn.ghost { background: var(--soft); color: var(--ink); box-shadow: 0 4px 0 var(--line); }
+.btn.danger { background: var(--pomegranate); box-shadow: 0 4px 0 #8f1a2e; }
+.btn:disabled { opacity: 0.5; cursor: default; }
+
+.pill { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 800; }
+.pill.ready { background: var(--pistachio-soft); color: var(--pistachio-ink); }
+.pill.next { background: var(--saffron-soft); color: var(--saffron-ink); }
+.pill.planned { background: var(--soft); color: var(--muted); }
+
+.tool { display: flex; gap: 12px; align-items: flex-start; text-decoration: none; color: inherit; }
+.tool .icon { font-size: 1.6rem; inline-size: 44px; block-size: 44px; display: grid; place-items: center; border-radius: 14px; background: var(--soft); flex: none; }
+.tool.ready .icon { background: var(--lapis-soft); }
+.tool .name { font-weight: 800; }
+
+.habit { display: flex; align-items: center; gap: 12px; padding: 10px 4px; border-block-end: 1px solid var(--line); cursor: pointer; }
+.habit:last-child { border-block-end: 0; }
+.habit .tick { inline-size: 30px; block-size: 30px; border-radius: 10px; border: 2px solid var(--line); display: grid; place-items: center; font-weight: 800; flex: none; }
+.habit.done .tick { background: var(--pistachio); border-color: var(--pistachio); color: #fff; }
+
+label.field { display: grid; gap: 4px; font-weight: 700; }
+label.field span.hint { font-weight: 400; }
+input[type='text'], input[type='password'], input[type='number'], textarea, select {
+  inline-size: 100%; padding: 10px 12px; border-radius: 12px; border: 2px solid var(--line); background: var(--paper);
+}
+textarea { min-block-size: 120px; resize: vertical; }
+
+nav.tabs { position: fixed; inset-inline: 0; inset-block-end: 0; background: var(--card); border-block-start: 2px solid var(--line);
+  display: flex; justify-content: center; padding-block-end: env(safe-area-inset-bottom); z-index: 10; }
+nav.tabs .inner { display: flex; inline-size: 100%; max-inline-size: 640px; }
+nav.tabs a { flex: 1; display: grid; justify-items: center; gap: 2px; padding: 8px 2px; text-decoration: none; color: var(--muted); font-size: 0.72rem; font-weight: 800; block-size: var(--nav-h); align-content: center; }
+nav.tabs a .i { font-size: 1.35rem; line-height: 1; }
+nav.tabs a[aria-current='page'] { color: var(--band); }
+
+/* Persian text: RTL, Vazirmatn, larger, taller lines. */
+.fa { font-family: var(--font-fa); direction: rtl; unicode-bidi: isolate; font-size: 1.15em; line-height: 1.9; }
+
+.banner { background: var(--saffron-soft); color: var(--saffron-ink); border-radius: 14px; padding: 10px 14px; font-weight: 700; }
+.error-box { background: var(--pomegranate-soft); color: var(--pomegranate); border-radius: 14px; padding: 10px 14px; font-weight: 700; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

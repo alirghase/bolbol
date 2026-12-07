@@ -1,0 +1,18 @@
+[
+  ["Arabic yeh", "علي", "علی"],
+  ["alef maksura", "موسى", "موسی"],
+  ["Arabic kaf", "كتاب", "کتاب"],
+  ["teh marbuta", "مدرسة", "مدرسه"],
+  ["hamza alef", "إسلام أمروز", "اسلام امروز"],
+  ["keeps آ", "آره", "آره"],
+  ["heh with yeh above", "خانۀ من", "خانهٔ من"],
+  ["tatweel", "خـــوب", "خوب"],
+  ["Persian digits", "۱۲۳", "123"],
+  ["Arabic digits", "٤٥", "45"],
+  ["ZWJ, LRM, RLM, BOM", "﻿سلام‎‏‍", "سلام"],
+  ["spaces around ZWNJ", "می ‌ رم", "می‌رم"],
+  ["double ZWNJ", "می‌‌رم", "می‌رم"],
+  ["ZWNJ at start and end of text", "‌سلام خوبی‌", "سلام خوبی"],
+  ["keeps ZWNJ in a word", "کتاب‌ها", "کتاب‌ها"],
+  ["Latin untouched", "I mean یعنی", "I mean یعنی"]
+]
