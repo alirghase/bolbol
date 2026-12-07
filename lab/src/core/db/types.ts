@@ -128,3 +128,8 @@ export interface TtsCacheRow { key: string; blob: Blob; voice: string; chars: nu
 
 /** One day of habit ticks (habits 1–8). Kept separate from metrics for fast reads on Today. */
 export interface HabitDayRow { date: string; done: Partial<Record<1 | 2 | 3 | 4 | 5 | 6 | 7 | 8, number>> }
+
+/** A word's gloss, cached per written form (fa.key) so a second lookup is instant and offline. */
+export interface GlossRow {
+  key: string; form: string; gloss: string; vowelled: string; tr: string; lemma: string; note?: string; at: number;
+}

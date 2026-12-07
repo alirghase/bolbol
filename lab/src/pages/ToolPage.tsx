@@ -17,6 +17,7 @@ const BUILT: Record<string, () => Promise<ToolComponent>> = {
   'use-it': () => import('../tools/use-it').then((m) => m.UseIt),
   mine: () => import('../tools/mine').then((m) => m.Mine),
   mirror: () => import('../tools/mirror').then((m) => m.Mirror),
+  'popup-reader': () => import('../tools/popup-reader').then((m) => m.PopupReader),
   register: () => import('../tools/register').then((m) => m.RegisterSwitcher),
 };
 
