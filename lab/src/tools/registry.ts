@@ -47,7 +47,7 @@ export const TOOLS: ToolInfo[] = [
     blurb: 'Bedtime journal: mechanical fixes, Claude corrections, spoken and formal rewrites, then rewrite from memory.', metric: 'Written errors per 100 words', spec: '03-daftar.md' },
   { slug: 'sara', name: 'Sara Voice', icon: '💬', tab: 'speak', habit: 5, status: 'planned', phase: 'Phase 4',
     blurb: 'A spoken chat partner for days your friend is busy.', metric: 'Minutes spoken', spec: '11-sara-voice.md' },
-  { slug: 'mirror', name: 'Fluency Mirror', icon: '🪞', tab: 'speak', habit: 4, status: 'planned', phase: 'Phase 2',
+  { slug: 'mirror', name: 'Fluency Mirror', icon: '🪞', tab: 'speak', habit: 4, status: 'ready', phase: 'Phase 1',
     blurb: 'Monologue and 4-3-2 recorder with words per minute, pauses and 3 fixes.', metric: 'Words per minute', spec: '05-fluency-mirror.md' },
   { slug: 'shadow', name: 'Shadow Coach', icon: '👥', tab: 'speak', habit: 4, status: 'planned', phase: 'Phase 4',
     blurb: 'Loop a clip, shadow it, see skipped or wrong words.', metric: 'Shadow accuracy', spec: '12-shadow-coach.md' },

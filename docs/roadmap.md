@@ -77,6 +77,8 @@ Exit: the learner records a real friend session on 12–14 Dec and gets a useful
 
 - [x] P1-19 (7 Dec) Sentence mining (D-23, `docs/tools/19-sentence-mining.md`): paste text, one-new-word sentences first, tap the words you don't know (the rest become known), up to 10 per haul, one Haiku call for translations and glosses, cloze cards with spoken and written forms, FSRS review of mined sentences, `mine.*` metrics, habits 8 and 2. **Not yet:** `evals/mine` (needs your OK to spend credit), audio for mined sentences (comes with Clip Miner).
 
+- [x] P2-01 + P2-02, brought forward (7 Dec) for the Speaking mode (D-23): fluency metrics on the phone from word timestamps (`core/metrics/fluency.ts`, unit-tested on synthetic timings) and Fluency Mirror with 4-3-2 (auto-chime, 30 s break, next round starts by itself), free talk, Saturday benchmark and the monthly self-test (topic fixed per date, never the last test's). One Opus call gives the 3 fixes, rewrite, errors and up to 6 cards. Per-round `speech.*` metrics, habit 4, Use-It detection. **Not yet:** `evals/mirror` (needs your OK to spend credit), a line chart for the benchmark (a list with pass marks for now), the listening and reading parts of the self-test.
+
 **Phase 1 exit criteria**
 - Daily use of reviews, Verb Ladder, Daftar and Debrief for the last week of December.
 - Metrics recorded: `speech.errorsPer100`, `speech.englishPerMin`, `write.errorsPer100`, `verbs.medianMs`, `use.dailyHits`.
