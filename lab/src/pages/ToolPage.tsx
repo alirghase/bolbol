@@ -1,5 +1,6 @@
 import type { ComponentType } from 'preact';
 import { useEffect, useState } from 'preact/hooks';
+import { Icon } from '../ui/Icon';
 import { REPO_URL, toolBySlug } from '../tools/registry';
 
 type ToolComponent = ComponentType<{ sub?: string }>;
@@ -33,7 +34,7 @@ export function ToolPage({ slug, sub }: { slug: string; sub?: string }) {
   return (
     <section class="card stack">
       <div class="row">
-        <span style={{ fontSize: '2rem' }} aria-hidden="true">{t.icon}</span>
+        <div class="icon"><Icon name={t.slug} /></div>
         <div class="grow">
           <h2 style={{ margin: 0 }}>{t.name}</h2>
           {t.fa && <div class="fa muted">{t.fa}</div>}

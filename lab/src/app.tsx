@@ -6,6 +6,7 @@ import { ToolPage } from './pages/ToolPage';
 import { SettingsPage } from './pages/Settings';
 import { Progress } from './pages/Progress';
 import { FaText } from './ui/FaText';
+import { Icon } from './ui/Icon';
 
 function resolve(path: string): { tab: Tab; title: string; fa?: string; body: preact.JSX.Element } {
   const [, a = 'today', b = '', c = ''] = path.split('/');
@@ -22,28 +23,38 @@ function resolve(path: string): { tab: Tab; title: string; fa?: string; body: pr
   return { tab, title: tab === 'today' ? 'Bolbol' : info.title, fa: tab === 'today' ? 'بلبل' : info.fa, body };
 }
 
+/** A quiet line under the title: the London date and a nudge toward June 2027. */
+function greeting(): string {
+  const d = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', weekday: 'long', day: 'numeric', month: 'long' }).format(new Date());
+  return `${d} · fluent by June 2027`;
+}
+
 export function App() {
   const { tab, title, fa, body } = resolve(route.value);
   const parts = route.value.split('/');
   const back = parts[1] === 'tool' ? (parts[3] ? `#/tool/${parts[2]}` : `#/${tab}`) : parts[1] === 'settings' ? '#/me' : undefined;
   return (
     <div class="app">
-      <header class="top">
-        <div class="top-links">
-          {back ? <a href={back}>‹ Back</a> : <span />}
-          {route.value !== '/settings' && <a href="#/settings" aria-label="Settings">⚙︎</a>}
+      <header class={`top${back ? ' sub' : ''}`}>
+        {back && (
+          <div class="top-links">
+            <a class="back" href={back}><Icon name="back" size={22} />Back</a>
+          </div>
+        )}
+        <div class="title-row">
+          <h1>
+            {title} {fa && <FaText>{fa}</FaText>}
+          </h1>
+          {route.value !== '/settings' && <a class="icon-btn" href="#/settings" aria-label="Settings"><Icon name="settings" size={20} /></a>}
         </div>
-        <h1>
-          {title} {fa && <FaText>{fa}</FaText>}
-        </h1>
-        {tab === 'today' && title === 'Bolbol' && <p>Your Farsi, every day, until June 2027.</p>}
+        {tab === 'today' && title === 'Bolbol' && <p>{greeting()}</p>}
       </header>
-      <main>{body}</main>
+      <main key={route.value}>{body}</main>
       <nav class="tabs" aria-label="Main">
         <div class="inner">
           {TABS.map((t) => (
             <a href={`#/${t.id}`} aria-current={t.id === tab ? 'page' : undefined}>
-              <span class="i" aria-hidden="true">{t.icon}</span>
+              <span class="i"><Icon name={t.id} size={22} /></span>
               {t.label}
             </a>
           ))}

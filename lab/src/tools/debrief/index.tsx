@@ -9,6 +9,7 @@ import { KeyGate } from '../../ui/KeyGate';
 import { Recorder } from '../../ui/Recorder';
 import { CardReview } from '../../ui/CardReview';
 import { MetricTile } from '../../ui/Spark';
+import { Icon } from '../../ui/Icon';
 import {
   analyseStep, average, chatSpeakers, cleanupStep, createSession, createTextSession, debriefSessions, deleteSession, parseChat, pickSpeaker, saveStep, setTurns, transcribeStep,
   type DebriefState, type Turn,
@@ -57,14 +58,14 @@ function Home() {
     <>
       <section class="card stack">
         <div class="seg" role="tablist">
-          <button role="tab" aria-selected={mode === 'chat'} onClick={() => setMode('chat')}>💬 A text chat</button>
-          <button role="tab" aria-selected={mode === 'retell'} onClick={() => setMode('retell')}>📞 After a call</button>
+          <button role="tab" aria-selected={mode === 'chat'} onClick={() => setMode('chat')}>A text chat</button>
+          <button role="tab" aria-selected={mode === 'retell'} onClick={() => setMode('retell')}>After a call</button>
         </div>
         {mode === 'chat' ? <ChatInput /> : <RetellInput />}
       </section>
 
       {(series.chat.length > 0 || series.speech.length > 0) && (
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
+        <div class="stats">
           <MetricTile label="Chat errors per 100 words" value={series.chat.at(-1)} before={series.chat.at(-2)} series={series.chat} />
           <MetricTile label="Spoken errors per 100 words" value={series.speech.at(-1)} before={series.speech.at(-2)} series={series.speech} />
         </div>
@@ -75,10 +76,10 @@ function Home() {
           <h3 style={{ margin: 0 }}>Past debriefs</h3>
           {sessions.map((s) => {
             const st = s.analysis as DebriefState;
-            const icon = st.kind === 'chat' ? '💬' : st.kind === 'retell' ? '📞' : '🎙️';
+            const icon = st.kind === 'chat' ? 'debrief' : 'speak';
             return (
-              <a key={s.id} href={`#/tool/debrief/${s.id}`} class="row" style={{ textDecoration: 'none', color: 'inherit', borderBlockStart: '1px solid var(--line)', paddingBlockStart: 8, flexWrap: 'nowrap' }}>
-                <span aria-hidden="true">{icon}</span>
+              <a key={s.id} href={`#/tool/debrief/${s.id}`} class="row" style={{ textDecoration: 'none', color: 'inherit', borderBlockStart: '1px solid var(--hairline)', paddingBlockStart: 12, flexWrap: 'nowrap' }}>
+                <span class="faint" style={{ display: 'grid' }}><Icon name={icon} size={20} /></span>
                 <span class="grow">{new Date(s.startedAt).toLocaleString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}</span>
                 {st.metrics ? <span class="small">{st.metrics.errorsPer100.toFixed(1)} errors/100</span> : <span class="pill next">{st.error ? 'Needs a retry' : 'In progress'}</span>}
               </a>
@@ -237,7 +238,7 @@ function SessionView({ id }: { id: string }) {
         <section class="card stack">
           <h2>Working on it</h2>
           {steps.map(([, label], i) => (
-            <div class="row"><span>{i < stepIndex ? '✓' : i === stepIndex ? (running ? '⏳' : '•') : '○'}</span><span class={i > stepIndex ? 'muted' : ''}>{label}</span></div>
+            <div class="row"><span>{i < stepIndex ? '✓' : i === stepIndex ? (running ? '…' : '•') : '○'}</span><span class={i > stepIndex ? 'muted' : ''}>{label}</span></div>
           ))}
           <p class="small muted" style={{ margin: 0 }}>You can leave this screen; it carries on from the last finished step next time.</p>
           {st.error && (
@@ -330,7 +331,7 @@ function Results({ s, st, all, show, play, onSaved }: {
 
   return (
     <>
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
+      <div class="stats">
         {written ? (
           <>
             <MetricTile label="Errors per 100 words" value={m.errorsPer100} before={average(same, 'errorsPer100', s.id)} />
