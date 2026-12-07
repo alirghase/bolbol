@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Persian 1000">
-<meta name="theme-color" content="#e63950">
+<meta name="theme-color" content="#0f6e66">
 <meta name="description" content="Learn spoken Tehrani Persian: 1000 everyday phrases, plus 100 new every Sunday chosen from what you have mastered.">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -13,7 +13,7 @@
 <title>Persian 1000</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Nunito:wght@600;700;800;900&family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday study: bright, friendly, one thing done well
    IDEA a Persian bazaar stall: pomegranate, saffron, pistachio and lapis, on a tiled band
@@ -164,6 +164,42 @@ select{max-width:46vw}
 .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:14px;font-size:15px;font-weight:700;opacity:0;transition:opacity .2s;pointer-events:none;z-index:10;max-width:90vw;text-align:center}
 .toast.on{opacity:1}
 @media(max-width:430px){.logo span{display:none}.figs b{font-size:18px}}
+/* Bolbol design system (docs/design.md): calm, warm, Persian. These overrides retheme the phrase deck to match the portal. */
+:root{--bg:light-dark(#f6f3ee,#111214);--ink:light-dark(#1d1b18,#f1ede6);--mut:light-dark(#5f5a52,#a7a39c);--line:light-dark(#e7e1d7,#2c2e33);--card:light-dark(#ffffff,#1a1b1e);--soft:light-dark(#efebe4,#24262a);--tq:light-dark(#0f6e66,#5bc5b6);--tqd:light-dark(#0b5a53,#79d3c6);--tqt:light-dark(#e1f0ed,#173532);--on:light-dark(#ffffff,#08201d);--band:light-dark(#0f6e66,#163c38);--sf:light-dark(#d9a441,#e8b45a);--saft:light-dark(#f8eedc,#33291a);--sfl:light-dark(#ecd6ae,#4d3d22);--sfk:light-dark(#8a5a14,#f0c983);--red:light-dark(#b23a48,#f08a94);--redl:light-dark(#ebc3c8,#5a2a31);--pink:light-dark(#f7e4e5,#3a1e22);--pis:light-dark(#4e8a33,#8fcb6c);--pist:light-dark(#e9f2e1,#1e2e17);--pil:light-dark(#c9dcb9,#33502a);--pik:light-dark(#3d6e27,#a9d98c);--t1:light-dark(#ebc3c8,#5a2a31);--t2:light-dark(#b9dcd6,#2b5a54);--t3:light-dark(#8fbf72,#4f8f2e)}
+body{font-family:'Inter',Vazirmatn,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.fa{font-family:Vazirmatn,system-ui,sans-serif}
+:focus-visible{outline:2px solid var(--tq)}
+header{border-end-start-radius:24px;border-end-end-radius:24px}
+header svg.pat{opacity:.07}
+.logo b{font:700 28px/1.2 Vazirmatn,sans-serif}
+.hb,.figs>div:not(.ring){background:rgb(255 255 255/.12)}
+.hb.on{color:var(--tq)}
+.figs b{font-weight:650}
+.figs small{font-weight:500}
+.card{border:0;box-shadow:0 0 0 1px light-dark(rgb(29 27 24/.06),#2a2c31),0 1px 2px light-dark(rgb(29 27 24/.06),transparent)}
+.show,.btn,.grades button,.ib:not(.q2){box-shadow:none!important}
+.show:active,.btn:active,.grades button:active,.ib:not(.q2):active{transform:scale(.98)}
+.show{border:0;border-radius:14px;font-size:17px;font-weight:600}
+.grades button{border:0;border-radius:14px;font-weight:600}
+.grades small{font-weight:500}
+.btn{border:0;background:var(--soft);color:var(--ink);font-weight:600;border-radius:14px}
+.btn.solid{background:var(--tq);color:var(--on)}
+.ib{border:0;background:var(--soft);font-weight:600}
+.q,.ans .en{font-weight:650}
+.ans{border-top:1px solid var(--line)}
+.ans .fa.big{font-weight:600}
+.say{font-weight:600}
+.pill{font-weight:600;color:light-dark(#3b2600,#1d1406)}
+.news{border:0}
+.theme{border:0;box-shadow:0 0 0 1px var(--line)}
+.theme.on{box-shadow:0 0 0 2px var(--tq)}
+.list{border-top:1px solid var(--line)}.list li{border-bottom:1px solid var(--line)}
+.hub{box-shadow:none}
+.word{border:0}
+.leaf{border:0;box-shadow:0 0 0 1px var(--line)}
+input[type=search],select,.dlg input{border:1px solid transparent;background:var(--soft)}
+h2.h,.done h2,.vocab b{font-weight:700}
+.lnk{font-weight:600}
 </style>
 </head>
 <body>
