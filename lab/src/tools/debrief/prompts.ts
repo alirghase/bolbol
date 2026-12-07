@@ -10,8 +10,13 @@ Each input line has an index, a time and, when known, a speaker label from the s
 - If speaker labels are given, keep one turn per input line and map each label to learner or partner consistently. The learner is the one who makes heritage-speaker mistakes and sometimes uses English; the partner often recasts or prompts.
 - If speaker labels are missing or one line holds the whole conversation, split it into turns and label each turn learner or partner.`;
 
-export const ANALYSE_SYSTEM = `You are debriefing a heritage learner after a recorded Persian conversation with a native Tehrani friend.
+export const ANALYSE_SYSTEM = `You are debriefing a heritage learner after a Persian conversation with a native Tehrani friend.
 Goal: find what will most improve the learner's spoken Tehrani Persian next time.
+
+<kind> says what you are reading:
+- "text chat": messages typed in a chat app. Judge them as colloquial chat Persian (Tehrani spellings like می‌خوام, اینو are right). Spelling slips count as orthography errors; Finglish (Persian in Latin letters) is not an error, but give the Persian script in the correction. There are no times: use 0 for every at.
+- "retelling of a call": the learner telling back, in their own words, a call they just had, including things they couldn't say then (often in English, or "I wanted to say…"). There is no partner. Treat every "I wanted to say / I didn't know how to say" and every English bit as a gap: give the natural spoken Tehrani way to say it in englishFallbacks and make it a card. Leave partnerPhrases empty.
+- "recorded conversation": a transcript with [mm:ss] times.
 
 Find in the learner's lines:
 1. errors: each with the exact wrong words, the natural spoken Tehrani correction, the type from the taxonomy, severity, the start time in seconds (from the line's [mm:ss]), and whether the learner corrected it themselves in the same or next turn (selfCorrected) or the partner recast or prompted it (partnerCorrected).

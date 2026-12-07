@@ -8,6 +8,8 @@
 | Effort | 1 weekend + evenings |
 | Depends on | recorder, transcribe (diarise), redact, `claude.parse` (`extract`, `correct`), cards, errors, Use-It detection |
 
+> **Changed 7 Dec 2026 (D-22):** calls are not recorded. The tool takes a pasted text chat (WhatsApp export or copied lines; the learner picks which sender is them; the friend's messages are sent only with their OK) or a retelling of a call: the learner tells the call back in their own voice (recorded and transcribed, never anyone else's voice) or types it, with English for the gaps. Text sessions skip transcription and go straight to analysis with `<kind>` set; written sessions record `chat.errorsPer100` and `chat.englishPer100` instead of the speech metrics, and their errors use channel `writing`. Prompt changes for `<kind>` have not had an eval run yet. The flow below describes the original recorded-call design, still used for older sessions.
+
 ## Purpose
 
 The plan's first rule: *every conversation produces material*. Debrief turns a recorded friend session into (1) the learner's errors with corrections, (2) every English fallback with its Persian, (3) the friend's useful phrases, (4) ≤ 10 new cards, and (5) fluency numbers, in a 5-minute review the learner does right after the call.

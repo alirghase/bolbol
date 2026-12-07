@@ -21,8 +21,18 @@ export interface Turn {
   uncertain: string[];
 }
 
+/**
+ * What was debriefed. The learner doesn't record calls (7 Dec 2026), so the main inputs are a
+ * pasted text chat and a retelling of a call in their own voice or words. 'audio' is kept for
+ * sessions made before that.
+ */
+export type DebriefKind = 'chat' | 'retell' | 'audio';
+
 export interface DebriefState {
   stage: Stage;
+  kind?: DebriefKind;
+  /** Placeholder → name, for text debriefs (audio ones keep this in the transcript row). Stays on the device. */
+  redactions?: { placeholder: string; original: string }[];
   consent: boolean;
   marks: number[];
   inferredSpeakers?: boolean;
@@ -35,7 +45,7 @@ export interface DebriefState {
   error?: string;
 }
 
-export interface DebriefMetrics { errorsPer100: number; englishPerMin: number; talkShare: number; wpm?: number; minutesSpoken: number; learnerWords: number; errors: number }
+export interface DebriefMetrics { errorsPer100: number; englishPerMin: number; talkShare: number; wpm?: number; minutesSpoken: number; learnerWords: number; errors: number; english: number }
 
 // ---------- storage ----------
 
@@ -51,15 +61,78 @@ async function put(s: SessionRow, st: DebriefState, status?: SessionRow['status'
   return next;
 }
 
-export async function createSession(audio: Blob, opts: { consent: boolean; marks: number[]; durationSec?: number; topic?: string }): Promise<SessionRow> {
+export async function createSession(audio: Blob, opts: { consent: boolean; marks: number[]; durationSec?: number; topic?: string; kind?: 'retell' | 'audio' }): Promise<SessionRow> {
   const now = Date.now();
   const id = ulid(now);
-  const st: DebriefState = { stage: 'captured', consent: opts.consent, marks: opts.marks, costUsd: 0 };
-  const row: SessionRow = { id, tool: 'debrief', startedAt: now, updatedAt: now, status: 'captured', durationSec: opts.durationSec, topic: opts.topic, analysis: st };
+  const kind = opts.kind ?? 'audio';
+  // A retelling is only the learner's own voice: nobody else to ask.
+  const st: DebriefState = { stage: 'captured', kind, consent: kind === 'retell' ? false : opts.consent, marks: opts.marks, costUsd: 0 };
+  const row: SessionRow = { id, tool: 'debrief', startedAt: now, updatedAt: now, status: 'captured', durationSec: opts.durationSec, topic: opts.topic, mode: kind, analysis: st };
   await db.transaction('rw', db.sessions, db.audio, async () => {
     await db.sessions.add(row);
     await db.audio.put({ sessionId: id, blob: audio, mime: audio.type, at: now, marks: opts.marks });
   });
+  return row;
+}
+
+// ---------- text chats ----------
+
+export interface ChatLine { who: string; text: string }
+
+const MEDIA = /^<?(media omitted|image omitted|video omitted|audio omitted|sticker omitted|gif omitted|document omitted|this message was deleted|you deleted this message)>?$/i;
+// WhatsApp Android "07/12/2026, 21:15 - Ali: hi", iOS "[07/12/2026, 21:15:03] Ali: hi", or plain "Ali: hi".
+const LINE = /^(?:\u200e?\[?\d{1,4}[./-]\d{1,2}[./-]\d{1,4},?\s+\d{1,2}:\d{2}(?::\d{2})?\s*(?:[ap]\.?m\.?)?\]?\s*(?:-\s*)?)?([^:\n]{1,40}?):\s(.*)$/i;
+
+/** Split a pasted chat into messages. Lines without a "Name:" prefix continue the previous message. */
+export function parseChat(text: string): ChatLine[] {
+  const out: ChatLine[] = [];
+  for (const raw of text.replace(/\r/g, '').split('\n')) {
+    const line = raw.replace(/^\u200e/, '').trim();
+    if (!line) continue;
+    const m = LINE.exec(line);
+    if (m && !/^https?$/i.test(m[1]!.trim())) {
+      const body = m[2]!.trim();
+      if (MEDIA.test(body)) continue;
+      out.push({ who: m[1]!.trim(), text: body });
+    } else if (out.length) {
+      out[out.length - 1]!.text += `\n${line}`;
+    } else {
+      out.push({ who: '?', text: line });
+    }
+  }
+  return out;
+}
+
+export function chatSpeakers(lines: ChatLine[]): string[] {
+  const n = new Map<string, number>();
+  for (const l of lines) n.set(l.who, (n.get(l.who) ?? 0) + 1);
+  return [...n.keys()].sort((a, b) => n.get(b)! - n.get(a)!);
+}
+
+/**
+ * A debrief from text: a pasted chat (learner picks who they are) or a typed retelling of a call.
+ * Names are hidden before anything is stored for sending; the friend's messages are only kept
+ * when they agreed (consent).
+ */
+export async function createTextSession(
+  settings: Settings,
+  input: { kind: 'chat'; lines: ChatLine[]; me: string; consent: boolean } | { kind: 'retell'; text: string },
+): Promise<SessionRow> {
+  const now = Date.now();
+  const redactions: NonNullable<DebriefState['redactions']> = [];
+  const hide = (t: string) => {
+    const r = redact(t, settings.redactNames, settings.friendName);
+    for (const x of r.redactions) if (!redactions.some((y) => y.placeholder === x.placeholder)) redactions.push(x);
+    return r.text;
+  };
+  const turns: Turn[] = input.kind === 'retell'
+    ? [{ i: 0, speaker: 'learner', clean: hide(input.text.trim()), english: [], uncertain: [] }]
+    : input.lines
+      .map((l, i) => ({ i, speaker: (l.who === input.me ? 'learner' : 'partner') as Turn['speaker'], clean: hide(l.text), english: [], uncertain: [] }))
+      .filter((t) => input.consent || t.speaker === 'learner');
+  const st: DebriefState = { stage: 'cleaned', kind: input.kind, consent: input.kind === 'chat' && input.consent, marks: [], turns, redactions, costUsd: 0 };
+  const row: SessionRow = { id: ulid(now), tool: 'debrief', startedAt: now, updatedAt: now, status: 'transcribed', mode: input.kind, analysis: st };
+  await db.sessions.add(row);
   return row;
 }
 
@@ -78,7 +151,9 @@ export async function transcribeStep(s: SessionRow, settings: Settings): Promise
   if (!p) return put(s, { ...st, error: 'Add an OpenAI or Azure Speech key in Settings, or set up the bridge, to transcribe.' });
   let t: Transcript;
   try {
-    t = await p.transcribe(audio.blob, { diarise: true, speakers: 2, hint: s.topic });
+    const retell = st.kind === 'retell';
+    t = await p.transcribe(audio.blob, { diarise: !retell, speakers: retell ? 1 : 2, hint: s.topic });
+    if (retell) t = { ...t, segments: t.segments.map((x) => ({ ...x, speaker: 'learner' })) };
   } catch (e) {
     return put(s, { ...st, error: e instanceof TranscribeError || e instanceof Error ? e.message : String(e) });
   }
@@ -97,6 +172,9 @@ export async function transcribeStep(s: SessionRow, settings: Settings): Promise
   await db.transcripts.put(tr);
   const durationSec = s.durationSec ?? t.durationSec;
   const hasTimes = segments.some((x) => x.end > 0);
+  if (st.kind === 'retell') {
+    return put({ ...s, transcriptId: tr.id, durationSec }, { ...st, stage: 'transcribed', learnerLabel: 'learner', inferredSpeakers: !hasTimes, error: undefined }, 'transcribed');
+  }
   const nextStage: Stage = !st.consent ? 'pick-speaker' : 'transcribed';
   if (!st.consent && labels.length < 2) {
     return put({ ...s, transcriptId: tr.id, durationSec }, { ...st, stage: 'failed', error: 'Without your friend\'s agreement only your own lines can be analysed, and this service could not tell the two voices apart. Use Azure Speech, which separates speakers, or ask your friend.' }, 'failed');
@@ -166,7 +244,9 @@ export async function analyseStep(s: SessionRow, settings: Settings): Promise<Se
   if (!st.turns?.length) return put(s, { ...st, error: 'There is nothing to analyse yet.' });
   const transcript = st.turns.map((t) => `[${mmss(t.start)}] ${t.speaker}: ${t.clean}`).join('\n');
   const known = await knownPhrases(transcript);
+  const kind = st.kind ?? 'audio';
   const input = [
+    `<kind>${kind === 'chat' ? 'text chat' : kind === 'retell' ? 'retelling of a call' : 'recorded conversation'}</kind>`,
     `<weekly_focus>${settings.weeklyFocus.join(', ') || 'none set'}</weekly_focus>`,
     `<phrases_of_the_day>none yet</phrases_of_the_day>`,
     `<known_phrases>\n${known.join('\n')}\n</known_phrases>`,
@@ -183,7 +263,7 @@ export async function analyseStep(s: SessionRow, settings: Settings): Promise<Se
       cards: dedupeDrafts(r.data.cards, existing, 10),
       errors: r.data.errors.map((e) => ({ ...e, severity: clampSeverity(e.severity) })),
     };
-    const metrics = computeMetrics(st.turns, result, s.durationSec);
+    const metrics = computeMetrics(st.turns, result, s.transcriptId ? s.durationSec : undefined);
     return put(s, { ...st, result, metrics, stage: 'analysed', costUsd: st.costUsd + r.costUsd, error: undefined }, 'analysed');
   } catch (e) {
     return put(s, { ...st, error: e instanceof Error ? e.message : String(e) });
@@ -213,6 +293,7 @@ export function computeMetrics(turns: Turn[], result: Pick<AnalysisOut, 'errors'
     minutesSpoken: learnerSec / 60,
     learnerWords,
     errors: counted,
+    english,
   };
 }
 
@@ -225,8 +306,10 @@ export async function saveStep(s: SessionRow, accepted: CardDraft[]): Promise<Se
   const source = { tool: 'debrief' as const, sessionId: s.id };
   const cards = accepted.map((d) => cardFromDraft(d, source, now));
   const byWrong = new Map(cards.filter((c) => c.wrong).map((c) => [key(c.wrong!), c.id]));
+  const kind = st.kind ?? 'audio';
+  const spoken = kind === 'audio' || !!s.transcriptId;
   const errors: ErrorRow[] = st.result.errors.map((e) => ({
-    id: ulid(now), at: now, source: { ...source, at: e.at }, channel: 'speech', type: e.type, wrong: e.wrong, right: e.right,
+    id: ulid(now), at: now, source: { ...source, at: e.at }, channel: spoken ? 'speech' : 'writing', type: e.type, wrong: e.wrong, right: e.right,
     context: e.context, explanation: e.explanation, severity: clampSeverity(e.severity), selfCorrected: e.selfCorrected,
     friendCorrected: e.partnerCorrected, cardId: byWrong.get(key(e.wrong)), correctUsesSince: 0,
   }));
@@ -235,10 +318,16 @@ export async function saveStep(s: SessionRow, accepted: CardDraft[]): Promise<Se
     await db.errors.bulkPut(errors);
     const m = st.metrics!;
     const opts = { tool: 'debrief' as const, sessionId: s.id, at: now };
-    await recordMetric('speech.errorsPer100', m.errorsPer100, opts);
-    await recordMetric('speech.englishPerMin', m.englishPerMin, opts);
-    await recordMetric('speech.talkShare', m.talkShare, opts);
-    if (m.wpm !== undefined) await recordMetric('speech.wpm', m.wpm, opts);
+    if (!spoken) {
+      // Written (a chat, or a typed retelling): its own series, so typing doesn't blur the speaking numbers.
+      await recordMetric('chat.errorsPer100', m.errorsPer100, opts);
+      await recordMetric('chat.englishPer100', m.learnerWords ? (m.english / m.learnerWords) * 100 : 0, opts);
+    } else {
+      await recordMetric('speech.errorsPer100', m.errorsPer100, opts);
+      await recordMetric('speech.englishPerMin', m.englishPerMin, opts);
+      if (kind === 'audio') await recordMetric('speech.talkShare', m.talkShare, opts);
+      if (m.wpm !== undefined) await recordMetric('speech.wpm', m.wpm, opts);
+    }
     await setHabit(5, true, londonDate(now));
     await db.sessions.put({ ...s, status: 'done', wordCount: m.learnerWords, metrics: { ...m, wpm: m.wpm ?? -1 }, analysis: { ...st, stage: 'done' }, updatedAt: now });
   });

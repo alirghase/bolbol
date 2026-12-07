@@ -43,6 +43,8 @@ If time runs short, the first four tools (Debrief, Verb Ladder, Daftar, Use-It) 
 - [x] P1-08 `core/claude`: client (lazy-loaded SDK, structured outputs, cached Persian pack, Opus refusal fallbacks, typed errors, cost log, 90% pause for non-essential tools), routes, Persian pack v1; `core/privacy/redact` with tests.
 - [x] P1-09 Debrief pipeline (capture → transcribe → redact → clean → speaker check → analyse → review → store), resumable per step. Lives in `tools/debrief/logic.ts` for now; moves to `core/pipeline.ts` when Mirror needs it.
 - [~] P1-10 Conversation Debrief: upload or record (with marked moments), consent note, per-session partner toggle, speaker pick/check, results (numbers vs last 7, top 3 fixes, errors by type, self-corrections, English fallbacks, friend's phrases, marked moments, card review), transcript tab with tap-to-play, delete session. **Not yet:** `evals/debrief` (needs your OK to spend credit), Use-It detection (comes with Use-It), fix-card retirement counts.
+- [x] P1-10 follow-up (7 Dec): Debrief reworked for text chats and after-call retellings, no call recording (D-22).
+- [x] Minimal app (D-21): Today / Practice / Me, Up next, streak.
 - [ ] P1-05, P1-07, P1-11
 
 Exit: the learner records a real friend session on 12–14 Dec and gets a useful Debrief with cards in the deck the next morning.
