@@ -1,0 +1,61 @@
+# Decisions, assumptions and open questions
+
+Add a row whenever a dependency, provider, model default or data format changes. Newest last.
+
+## Decisions
+
+| ID | Decision | Why | Alternatives considered |
+|---|---|---|---|
+| D-01 | **Persian only.** No language-agnostic core, no `langs/` folder, no French. Persian logic (register, RTL, ZWNJ, ezafe, Finglish, colloquial verbs) is first-class in `core/fa`. | The learner wants this project focused on Persian. Abstraction for a second language would slow every build and blur Persian-specific behaviour. When French comes (July 2027 at the earliest), it gets its own project that can copy what worked. | Language-pack abstraction from the original plan (`langs/fa`, `langs/fr`): dropped. |
+| D-02 | **Build inside the existing `persian-1000` repository, renamed `bolbol`** (Dec 2026). Persian 1000 stays at the root as a no-build app with its Sunday job; the portal and tools live in `lab/` and deploy to `/bolbol/lab/`. *Revised 7 Dec 2026; the specs first proposed a separate `farsi-lab` repo.* | The learner chose one repository and one name for the whole "everything app". Keeping Persian 1000 untouched at the root protects the working app and Sunday job; `lab/` gives the tools a typed, tested build. Same repo removes the sync script and lock file. | New `farsi-lab` repo importing Persian 1000 data (original spec); rewriting Persian 1000 as tabs of the new app. |
+| D-03 | **Bolbol owns scheduling (FSRS)** after a one-time import of Persian 1000 progress; Persian 1000 keeps producing weekly phrases. | Cards come from many sources with different difficulty; FSRS handles that and supports per-learner tuning. One source of truth for review state. | Keep Persian 1000's fixed intervals; sync two schedulers (fragile). |
+| D-04 | **Static, local-first PWA with bring-your-own-key.** No backend of ours. | Free to host, private by default, easy to share. | Server with accounts: cost, privacy and maintenance for a one-learner project. |
+| D-05 | **Transcription provider chosen by a bake-off** (Phase 1, P1-06), behind a `Transcriber` interface. Starting assumption: local bridge (faster-whisper) for long sessions at home, Azure fast transcription for word timestamps + diarisation on the go, OpenAI `gpt-transcribe` for short clips. | Persian colloquial ASR quality is the biggest risk; OpenAI's `whisper-1` (word timestamps) and diarise model are deprecated and shut down on 26 Feb 2027, mid-plan. | Single provider. Results to be recorded here. |
+| D-06 | **Claude model routing**: Opus 5.5 for corrections, generation and Sara; Haiku 5.5 for extraction and glosses. Overridable in Settings; changes need an eval run. | Quality where it matters, low cost for volume. | All-Opus (≈ 2× cost); all-Haiku (weaker corrections). |
+| D-07 | **Batch content via scheduled Claude Code tasks** where possible (verb tables, graded library, possibly news), live calls only for the learner's own input. | Batch output is shared and runs on the Claude plan, not the API key. | Everything live via API. |
+| D-08 | News Simplifier runs as **(open)**: GitHub Action with a repo secret, or a scheduled Claude Code task. | Decide in Phase 5 based on reliability of scheduled tasks. | |
+| D-09 | **Preact + signals** over React. | Smaller bundle for a phone PWA; same JSX. | React 19. |
+| D-10 | Fix cards retire after **3 correct uses**; phrases become `active` after **3 real uses in ≥ 2 contexts**. | Plan's rules ("retire after 3 correct uses"; "known once you've said it"). | |
+| D-11 | Plan extras folded in: **Chat Coach** → Sara Voice text mode; **Voice-note Pipeline** → Clip Miner source; **4-3-2** → Fluency Mirror mode. | Avoids near-duplicate tools. | Separate tools. |
+| D-12 | **Budget Bolbol against the Max plan's $100/month API credit**, cycle 26th → 25th, with envelopes per tool family, a 70% warning and a 90% pause on non-essential calls. | The credit is already paid for; using it for higher-quality corrections beats saving tokens, but the daily habits must never be blocked by a runaway batch job or eval. | Calendar-month budget; a low soft cap ($15). |
+| D-13 | **Relative base and hash routes** (`#/speak`, `#/tool/debrief`) instead of `preact-iso` path routes with `base: '/farsi-lab/'`. | The portal lives in a sub-folder of Pages and the repo was renamed mid-build; hash routes need no 404 fallback and survive any rename. | `preact-iso` with an absolute base and a `404.html` redirect. |
+| D-14 | **Own `repair()` rules for mechanical fixes** (ZWNJ after می/نمی, before ها/ام, Persian punctuation) instead of Virastar for now. | Covers the spec's listed cases with golden tests and no dependency; Virastar can replace it if Daftar's evals show gaps. | Virastar 0.22 as a dependency. |
+| D-15 | **TypeScript 5.9**, not 7. | TS 7 (the new native compiler) is newer than the Vite and Vitest type tooling used here; 5.9 type-checks cleanly. Revisit in Phase 3. | TS 7.0. |
+| D-16 | **ts-fsrs v6** (installed 6.0.1). Its `DefaultScheduler()` is async and defaults to the FSRS-7 model; the scheduler brick will pin the model version explicitly and record it here. | The spec assumed FSRS-6 with the v5-style API. | ts-fsrs 5.x. |
+| D-17 | **Name: Bolbol (بلبل, nightingale)** for the repo and the portal. | Chosen by the learner, 7 Dec 2026. | `farsi-lab`, `persian-learning`. |
+
+## Dependencies
+
+| Package | Version at spec time | Licence | Purpose |
+|---|---|---|---|
+| `preact`, `@preact/signals` | 11.3, 2.11 | MIT | UI |
+| `vite`, `vite-plugin-pwa`, `workbox-window` | 8.4, 2.0 | MIT | Build, PWA |
+| `@fontsource/nunito`, `@fontsource/vazirmatn` | 5.3 | OFL-1.1 | Self-hosted fonts |
+| `vitest`, `happy-dom`, `fake-indexeddb` | 5.1, 21, 6.2 | MIT / MIT / Apache-2.0 | Tests |
+| `dexie` | 4.4 | Apache-2.0 | IndexedDB |
+| `ts-fsrs` | 6.0 (see D-16) | MIT | Scheduling |
+| `zod` | latest | MIT | Validation |
+| `@anthropic-ai/sdk` | latest | MIT | Claude |
+| `diff-match-patch` | 1.0.5 | Apache-2.0 | Character diffs |
+| `uplot` | 1.6 | MIT | Charts |
+| `microsoft-cognitiveservices-speech-sdk` | latest | MIT | Azure TTS/STT (if REST isn't enough) |
+| bridge: `faster-whisper`, `fastapi`, `pyannote.audio` (optional) | latest | MIT / MIT / MIT (models have their own terms) | Local transcription |
+
+## Assumptions (change any that are wrong)
+
+1. Bolbol lives in the renamed `persian-1000` repo (`bolbol`), with the portal in `lab/` (D-02).
+2. One learner first; public sharing from June, per tool, once its metric moved.
+3. API calls are paid from the Claude Max plan's **US$100/month API credit**, linked to the learner's individual Console organisation (renews on the 26th). Expected spend at full daily use ≈ $15–30 a cycle, leaving headroom for quality, batch generation and evals. Transcription and TTS are separate (Azure/OpenAI free tiers or pay-as-you-go).
+4. Azure Speech free tier (F0) for TTS (0.5 M characters/month) and 5 hours/month of STT; pay-as-you-go beyond.
+5. The friend agrees to recorded sessions (consent screen in Debrief) and can review Verb Ladder tables and a 100-pair register corpus (≈ 2 hours total in December).
+6. Phone: iPhone (Safari PWA). In-app recording stops when the screen locks on iOS, so long friend calls are recorded by another app and uploaded.
+7. UK time zone for all day boundaries and schedules.
+
+## Open questions
+
+| # | Question | Default until answered |
+|---|---|---|
+| Q-1 | How are friend sessions held: in person, phone, WhatsApp call, video? Determines the recording path. | Upload an audio file (works for all three) |
+| Q-2 | Is the Mac available daily to run the local bridge? | Use Azure for word timestamps; bridge optional |
+| Q-3 | ~~Repo name and whether it's public from day one.~~ Answered: `bolbol` (D-17), public (it already was). | MIT licence still to add |
+| Q-4 | Does the friend want a "friend view" of each Debrief? | Not in v1 |

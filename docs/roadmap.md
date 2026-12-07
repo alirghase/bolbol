@@ -1,0 +1,137 @@
+# Roadmap
+
+Built in the order of the fluency plan's build order, so each tool is ready when the learning phase needs it. Effort assumes weekends plus a few evenings with Claude Code. Every tool follows the same gate: **build → use it daily for 2 weeks → check its metric → make it public only if the metric moved.**
+
+| Build phase | Dates | Learning phase (plan) | Tools | Self-test |
+|---|---|---|---|---|
+| 1 Foundations | 7 Dec – 3 Jan | Unfreeze (weeks 1–4) | Shared core, Conversation Debrief, Verb Ladder, Daftar, Use-It Tracker, register engine, minimal error list | Baseline 12 Dec; Test 1 on 2 Jan |
+| 2 Speak & listen | 4 Jan – 14 Feb | Flow (weeks 5–10) | Fluency Mirror, Session Prep, Clip Miner, Coverage Meter | Test 2 on 13 Feb |
+| 3 Read & write | February (overlaps) | Flow → Range | Graded Reader, Dictation Trainer | |
+| 4 Partner & feedback | March | Range (weeks 11–18) | Sara Voice, Shadow Coach, Error Dashboard (full) | Test 3 on 10 Apr |
+| 5 Range | April – May | Range → Fluency | Popup Reader (+ extension), Graded Listening, Majid Companion, Register Switcher UI, News Simplifier | |
+| 6 Polish & publish | June | Fluency (weeks 19–26) | Public build, onboarding, evidence page, docs | Test 4 on 5 Jun |
+
+If time runs short, the first four tools (Debrief, Verb Ladder, Daftar, Use-It) carry most of the value. Everything after Phase 2 is "as time allows" and should never cost a speaking session.
+
+---
+
+## Phase 1 · Foundations (7 Dec – 3 Jan)
+
+### 1a · Shared core + Conversation Debrief (weeks 1–2, 7–20 Dec)
+
+| ID | Ticket | Spec |
+|---|---|---|
+| P1-01 | Scaffold: Vite + Preact + TS strict, pnpm, ESLint (logical-properties rule), Vitest, Playwright, PWA plugin, GitHub Pages deploy Action with relative `base: './'` (served at `/bolbol/lab/`) | architecture.md |
+| P1-02 | Theme, `<FaText>`, Vazirmatn + Nunito self-hosted, bottom nav with 5 tabs, Settings (keys, transcriber, voices, redaction names, budget) | ui.md |
+| P1-03 | Dexie schema v1 (all tables in data-model.md), repositories, export/import JSON | data-model.md |
+| P1-04 | `core/fa`: normalise, key, repair (Virastar), tokenise, variant map, lemmatiser v1, taxonomy, golden fixtures | persian.md |
+| P1-05 | Load Persian 1000 data from `../` (same repo, D-02); FSRS wrapper; Persian 1000 import (phrases + localStorage progress); review screen with time-to-reveal; knowledge ladder; lexicon build | scheduler.md |
+| P1-06 | **Transcription test** (bake-off) on 5 reference clips (bridge vs Azure vs OpenAI); record results in decisions.md D-05; implement chosen providers behind `Transcriber` | speech.md |
+| P1-07 | Recorder (OPFS chunks, upload), Azure TTS with cache + Web Speech fallback | speech.md |
+| P1-08 | `core/claude`: client, routes, Persian pack v1, parse/stream, cost log, error handling; `core/privacy/redact` with tests | claude.md, privacy-and-sharing.md |
+| P1-09 | `core/pipeline` (capture → transcribe → redact → analyse → review → store), resumable | architecture.md |
+| P1-10 | Conversation Debrief + `evals/debrief` | tools/01 |
+| P1-11 | Today tab v1: due reviews, habit checklist (manual ticks), cost | ui.md |
+
+**Progress**
+
+- [x] P1-01 Scaffold in `lab/` (Vite 8, Preact 11, TS strict, pnpm, Vitest, PWA) and the Pages deploy Action. ESLint and Playwright come with the first tool that needs them.
+- [x] P1-02 Portal shell: theme, `<FaText>`, self-hosted Nunito + Vazirmatn, 5-tab nav, every tool listed with its status, Settings (keys, transcriber, budget, names to hide, backup). Voices come with P1-07.
+- [x] P1-03 Dexie schema v1 (all tables), repositories, export/import JSON.
+- [~] P1-04 `core/fa`: normalise, key, repair, tokenise, variant map, taxonomy, golden fixtures. Lemmatiser v1 comes with Use-It.
+- [ ] P1-05 … P1-11
+
+Exit: the learner records a real friend session on 12–14 Dec and gets a useful Debrief with cards in the deck the next morning.
+
+### 1b · Verb Ladder (week 3, 21–27 Dec)
+
+| ID | Ticket |
+|---|---|
+| P1-12 | `verbs.json` drafted by a Claude Code batch run (top 150 verbs), engine + snapshot tests; friend reviews the first 30 verbs |
+| P1-13 | Verb Ladder tool (Ladder, Mixed, Contrast, Error replay; self-graded; TTS cache) |
+
+### 1c · Daftar + Use-It (week 4, 28 Dec – 3 Jan)
+
+| ID | Ticket |
+|---|---|
+| P1-14 | Register rules engine v1 (≈ 40 rules, 100-pair corpus) in `core/fa/register.ts` |
+| P1-15 | Daftar + `evals/daftar` |
+| P1-16 | Use-It Tracker: selection, `useIt.detect` (wired into Debrief and Daftar), Today card |
+| P1-17 | Minimal error list in Progress (last 50 errors, filters, counts) |
+| P1-18 | Monthly self-test recording flow (record only; metrics fill in once Mirror exists) |
+
+**Phase 1 exit criteria**
+- Daily use of reviews, Verb Ladder, Daftar and Debrief for the last week of December.
+- Metrics recorded: `speech.errorsPer100`, `speech.englishPerMin`, `write.errorsPer100`, `verbs.medianMs`, `use.dailyHits`.
+- Test 1 (2 Jan): 3 minutes with no pause over 5 s; 600 phrases known.
+
+---
+
+## Phase 2 · Speak & listen (4 Jan – 14 Feb)
+
+| ID | Ticket | Spec |
+|---|---|---|
+| P2-01 | Fluency metrics module + unit tests on synthetic timestamps | metrics.md |
+| P2-02 | Fluency Mirror (free, 4-3-2, benchmark, self-test) + `topics.json` | tools/05 |
+| P2-03 | Backfill metrics for the baseline and Test 1 recordings | tools/05 |
+| P2-04 | Session Prep + Debrief hand-off + used-items check | tools/06 |
+| P2-05 | `<AudioPlayer>` segment/loop mode, `<Diff>` word level | ui.md |
+| P2-06 | Clip Miner (upload, bridge URL fetch, window, cleanup, segment drill, miss tags, next-day re-listen) | tools/07 |
+| P2-07 | Frequency list build script + Coverage Meter (text, srt/vtt, library, missing-word cards) | tools/08 |
+| P2-08 | Sunday progress summary to Persian 1000's job (mastery + errors + mined) | scheduler.md |
+
+**Exit**: Saturday benchmarks charted weekly; a new-clip WER benchmark every 2 weeks; Test 2 (13 Feb): 60 wpm, < 4 errors/min, 70% of a B1 podcast, a 30-minute chat with no English.
+
+## Phase 3 · Read & write (February)
+
+| ID | Ticket | Spec |
+|---|---|---|
+| P3-01 | `<GlossSheet>` + `<FaText tap>` (Popup Reader core, lexicon-first, batched gloss prefetch) | tools/14 |
+| P3-02 | Graded Reader: generator, validator, revision loop, reading view, questions, metrics | tools/09 |
+| P3-03 | Shared graded library batch job (Claude Code scheduled task) for A2/B1 | tools/09 |
+| P3-04 | Dictation Trainer (all modes, homophone classes, CER) | tools/10 |
+
+**Exit**: one graded story read aloud nightly for 2 weeks; `read.lookupsPer100` and `dictation.cer` charted.
+
+## Phase 4 · Partner & feedback (March)
+
+| ID | Ticket | Spec |
+|---|---|---|
+| P4-01 | Sara Voice: push-to-talk, streaming reply, sentence TTS, modes, recap, background analysis; latency logging; model choice by eval | tools/11 |
+| P4-02 | Shadow Coach: loop, record, alignment, timing strip, pronunciation focus sets | tools/12 |
+| P4-03 | Error Dashboard full: charts, recurring errors, Sunday review wizard, tests view, habit grid | tools/13 |
+| P4-04 | Weekly focus injected into all analysing prompts | claude.md |
+
+**Exit**: Sara used on non-friend days for 2 weeks with p50 latency < 3.5 s; first Sunday review sets the weekly focus. Test 3 (10 Apr): 80 wpm, talk about work, 70% of a film scene with Persian subtitles, Nowruz calls fully in Persian.
+
+## Phase 5 · Range (April – May)
+
+| ID | Ticket | Spec |
+|---|---|---|
+| P5-01 | Popup Reader view + browser extension (Chrome MV3) | tools/14 |
+| P5-02 | Graded Listening: dialogue generator, two-voice SSML rendering, drills, passive playlist | tools/15 |
+| P5-03 | Majid Companion: watch list, embed, mine this line, card replay, 48-h rewatch | tools/16 |
+| P5-04 | Register Switcher UI + Claude polish + practice mode | tools/17 |
+| P5-05 | News Simplifier job + news reader + paste mode | tools/18 |
+| P5-06 | FSRS personal parameter tuning (≥ 1,000 reviews) | scheduler.md |
+
+## Phase 6 · Polish & publish (June)
+
+| ID | Ticket |
+|---|---|
+| P6-01 | Public build: tool registry flags, onboarding (BYOK walkthrough, costs), generic Sara persona, About/credits/licences |
+| P6-02 | Evidence page with the learner's opt-in before/after numbers per tool |
+| P6-03 | Accessibility and performance pass (budgets in architecture.md) |
+| P6-04 | Contact Majid about the Companion before promoting it |
+| P6-05 | Decide on the optional no-key proxy (Cloudflare Worker) based on demand |
+| P6-06 | Maintenance mode: from July Persian drops to 15 minutes of reviews a day + 3 friend sessions a week; Bolbol's Today tab gets a "maintenance" profile with those minimums |
+
+**Exit**: Test 4 (5 Jun): 100 wpm, < 2 errors/min, 80% of a film without subtitles, a 60-minute chat with a new person.
+
+---
+
+## Working rhythm with Claude Code
+
+- One ticket per session where possible; one tool per PR.
+- Start each tool session with: "Read CLAUDE.md and docs/tools/NN-*.md, list the acceptance criteria as tests, then implement."
+- After each tool ships, use it for 2 weeks before building on it; note what changed in the spec's "Deviations" section (add one at the bottom when needed).

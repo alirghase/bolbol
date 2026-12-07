@@ -215,7 +215,7 @@ select{max-width:46vw}
         <label>Start over<button class="btn danger" id="reset">Reset progress</button></label>
       </div>
       <p class="count" id="syncNote">Your progress is saved in this browser.</p>
-      <p class="count"><a href="https://github.com/alirghase/persian-1000" style="color:var(--tq)">About this app</a></p>
+      <p class="count"><a href="https://github.com/alirghase/bolbol" style="color:var(--tq)">About this app</a></p>
     </section>
   </div>
 </main>
@@ -231,7 +231,7 @@ const parseDay=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(s||'');return m?Math.f
 const INT=[0,1,3,7,16,35,90,180];
 const CATS={starters:'Sentence starters',aboutme:'About me',stories:'Telling stories',followups:'Follow-up questions',banter:'Banter & humour',reactions:'Reactions',glue:'Conversation glue',smalltalk:'Small talk',opinions:'Opinions',plans:'Plans & invites',requests:'Requests',taarof:'Taarof & politeness',food:'Food & eating',shopping:'Shopping',transport:'Getting around',time:'Time & plans',feelings:'Feelings',family:'Family & friends',work:'Work & study',phone:'Phone & texting',health:'Health',home:'Home & routine',problems:'Problems & sorry',idioms:'Idioms',support:'Support & wishes'};
 const catName=c=>CATS[c]||(c?c[0].toUpperCase()+c.slice(1):'Other');
-const KEY='p1000-progress',REPO='https://github.com/alirghase/persian-1000';
+const KEY='p1000-progress',REPO='https://github.com/alirghase/bolbol';
 let P=[],byId=new Map(),latest=null;
 let S={cards:{},settings:{newPerDay:20,dir:'en-fa',auto:true,goal:30},days:{},intro:{}};
 let db=null,uid=null,tts=null,faVoice=null,canWrite=false;

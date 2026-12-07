@@ -1,8 +1,19 @@
+# Bolbol · بلبل
+
+Bolbol (*nightingale*) is one learner's Persian "everything app", built brick by brick toward fluent spoken Tehrani Persian by June 2027. It has two parts:
+
+- **Persian 1000**, the phrase deck below: **https://alirghase.github.io/bolbol/**
+- **The Bolbol portal**, where the 18 tools from [`docs/tools/`](docs/tools/) are added one at a time (Conversation Debrief, Verb Ladder, Daftar, Use-It Tracker first): **https://alirghase.github.io/bolbol/lab/**
+
+The portal's specs are in [`docs/`](docs/) and the instructions for Claude Code in [`CLAUDE.md`](CLAUDE.md). This repository was called `persian-1000` until December 2026.
+
+---
+
 # Persian 1000 · هزار جمله
 
 A small, mobile-first web app that does one thing: it grows your **spoken Tehrani Persian** one phrase at a time. It starts with 1,000 everyday phrases plus a [core set](CORE.md) of 754 built around the most frequent spoken words, and adds 100 more every Sunday, chosen from what you have already mastered.
 
-**Open the app: https://alirghase.github.io/persian-1000/**
+**Open the app: https://alirghase.github.io/bolbol/**
 
 It's free, with no sign-up. On iPhone, open it in Safari, tap Share, then *Add to Home Screen*. Your progress is saved on your device, and the app works offline after it has opened once.
 
@@ -50,6 +61,9 @@ The batch's `focus` line says what the week targets, and the app shows it in the
 | `phrases/`, `tools/build_base.py` | Source batches for the first 1,000, writing guidelines (`BRIEF.md`) and the build script |
 | `partner/` | A note on using a Claude voice chat as a speaking partner (outside the app) |
 | `screens/` | Screenshots |
+| `lab/` | The Bolbol portal (Vite + Preact + TypeScript), deployed to `lab/` on the site |
+| `docs/`, `CLAUDE.md` | Specs for the portal and its tools, and how Claude Code works in this repo |
+| `.github/workflows/pages.yml` | Tests and builds the portal, then deploys it with Persian 1000 to GitHub Pages |
 
 ## Data (claude.ai version)
 
