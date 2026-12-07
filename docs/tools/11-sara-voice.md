@@ -75,3 +75,28 @@ Minutes spoken in Persian per week (with Sara and the friend combined), `speech.
 5. Recap appears on «تموم» and the background analysis writes errors and proposed cards (same review UI as Debrief).
 6. On `evals/sara` (scripted learner turns with planted errors), Sara prompts for self-correction on ≥ 50% of severity ≥ 2 errors, never more than once in 3 turns, and stays in spoken Tehrani (no formal verb endings) on ≥ 98% of turns.
 7. Text mode works offline-queued: typed turns wait for the network rather than failing.
+
+## As built (December 2026)
+
+Brought forward from Phase 4 (decisions.md, D-30). What differs from the spec above, and why:
+
+- **Help, then repeat.** On top of the feedback rules, when the learner is stuck (taps *Help*, says «کمک», uses English, or is quiet for 6 s in hands-free mode) Sara gives one natural sentence on a visible line `بگو: <Persian> | <Finglish> | <English>` and waits for the learner to say it back. A wrong repeat gets the same line again, up to three tries. The app shows the line as a *Say this* card (Finglish behind the toggle, a slow replay button) and scores the learner's next turn against it by word match (`repeatScore`, ZWNJ and letter variants ignored), showing *Said it* or the missing words. Only the Persian part of the line is spoken.
+- **Hearing.** Uses the learner's speech service (OpenAI, Azure or the bridge) if one is set up; otherwise the browser's own recognition (Web Speech, fa-IR), which is free and streams a live caption. Typing always works. Turn end: 1.2 s of quiet.
+- **Voice.** Azure (Dilara by default, Farid if chosen) rendered per sentence through the shared `core/speech/tts.ts` (same file as the listening tools, cached in `ttsCache`); otherwise the device's Persian voice if it has one; otherwise text only, with a link to set up Azure.
+- **Hands-free** (on by default): Sara listens again after she finishes speaking. Off: tap the mic each turn.
+- **Editing ASR.** "Send straight away" is on by default for latency (Settings → Sara Voice); turn it off to check the words first. Either way, the last turn has *Heard wrong? Fix it*, which takes it back into the box with Sara's reply removed.
+- **Cost.** Separate monthly cap (`saraCapUsd`, default $20) with an 80% warning; Sara stops at the cap. Requests cache the Persian pack and the persona (1 h) and the newest user turn (5 min), so each turn pays full price only for what's new. Today's phrases, mode, scenario and the "so far" note go in a third, uncached system block. After 36 turns, all but the last 16 are folded into a note by the `extract` route. Settings shows spend this cycle and the average cost per chat.
+- **End-of-chat analysis** runs on the `correct` route with a cut-down version of the Debrief analysis (errors with `prompted`, English fallbacks, up to 8 cards, praise), in `tools/sara/`. It isn't shared code with Debrief because tools can't import each other; moving the analyser into `core/` is a follow-up. Errors, accepted cards, metrics (`sara.minutes`, `speech.englishPerMin` tagged `source: sara`, `sara.selfCorrectRate`, `sara.latencyP50`, per-turn `sara.firstAudioMs`), Use-It detection and the habit 5 tick are saved.
+- **Not yet:** tap-to-gloss on Sara's words (comes with the Popup Reader's gloss sheet), Finglish for Sara's whole reply (only on *Say this* lines), saving the learner's audio, and the `evals/sara` run (criterion 6) and the latency measurement on a real phone (criterion 1), which need the learner's keys. The 400 ms gap target (criterion 2) relies on rendering the next sentence while the current one plays.
+
+### Acceptance criteria status
+
+| # | Status |
+|---|---|
+| 1 | Logged per turn (`sara.firstAudioMs`, median on the end screen); needs a real Azure run to confirm < 3.5 s |
+| 2 | Next sentence renders while the current one plays; needs a real Azure run |
+| 3 | Done: auto-send toggle in Settings, and *Fix it* on the last turn |
+| 4 | Done: Persian-only mode, prompt rule plus Latin-script detection in the app |
+| 5 | Done: recap on «تموم» or *Finish*, then errors and cards through `CardReview` |
+| 6 | Eval not run yet (costs money; ask first) |
+| 7 | Done: typed turns made offline wait and send on reconnect |
