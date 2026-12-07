@@ -1,0 +1,9053 @@
+{
+ "batch": 0,
+ "part": 1,
+ "added": "2026-12-07",
+ "focus": "Core set: everyday phrases built around the most frequent spoken words.",
+ "items": [
+  {
+   "id": "c-0001",
+   "fa": "توی ترافیکم، دیر می‌رسم.",
+   "en": "I'm stuck in traffic, I'll be late.",
+   "cat": "transport",
+   "formal": "در ترافیک هستم، دیر می‌رسم.",
+   "tr": "tooye teraafikam, dir miresam.",
+   "words": [
+    "توی"
+   ],
+   "rank": 45
+  },
+  {
+   "id": "c-0002",
+   "fa": "گوشیم توی کیفمه.",
+   "en": "My phone's in my bag.",
+   "cat": "home",
+   "formal": "گوشی‌ام در کیفم است.",
+   "tr": "gooshim tooye kifame.",
+   "words": [
+    "توی"
+   ],
+   "rank": 45
+  },
+  {
+   "id": "c-0003",
+   "fa": "اما و اگه نیار.",
+   "en": "No ifs or buts.",
+   "cat": "idioms",
+   "note": "Said when someone keeps making excuses.",
+   "formal": "اما و اگر نیاور.",
+   "tr": "amaa vo age nayaar.",
+   "words": [
+    "اما"
+   ],
+   "rank": 50
+  },
+  {
+   "id": "c-0004",
+   "fa": "هی، چه خبر؟",
+   "en": "Hey, what's up?",
+   "cat": "starters",
+   "tr": "hey, che khabar?",
+   "words": [
+    "هی"
+   ],
+   "rank": 84
+  },
+  {
+   "id": "c-0005",
+   "fa": "هی می‌گه نمی‌تونم.",
+   "en": "He keeps saying he can't.",
+   "cat": "glue",
+   "note": "«هی» before a verb = 'keeps doing'.",
+   "formal": "مدام می‌گوید نمی‌توانم.",
+   "tr": "hey mige nemitoonam.",
+   "words": [
+    "هی"
+   ],
+   "rank": 84
+  },
+  {
+   "id": "c-0006",
+   "fa": "چون خسته بودم نیومدم.",
+   "en": "I didn't come because I was tired.",
+   "cat": "glue",
+   "formal": "چون خسته بودم نیامدم.",
+   "tr": "chon khaste boodam nayoomadam.",
+   "words": [
+    "چون"
+   ],
+   "rank": 106
+  },
+  {
+   "id": "c-0007",
+   "fa": "هنوز انجامش ندادم.",
+   "en": "I haven't done it yet.",
+   "cat": "work",
+   "formal": "هنوز انجامش نداده‌ام.",
+   "tr": "hanooz anjaamesh nadaadam.",
+   "words": [
+    "انجام"
+   ],
+   "rank": 115
+  },
+  {
+   "id": "c-0008",
+   "fa": "کارامو انجام دادم.",
+   "en": "I've done my stuff.",
+   "cat": "work",
+   "formal": "کارهایم را انجام دادم.",
+   "tr": "kaaraamo anjaam daadam.",
+   "words": [
+    "انجام"
+   ],
+   "rank": 115
+  },
+  {
+   "id": "c-0009",
+   "fa": "شاید یه کاری داشته.",
+   "en": "Maybe he had something to do.",
+   "cat": "opinions",
+   "formal": "شاید کاری داشته است.",
+   "tr": "shaayad ye kaari daashte.",
+   "words": [
+    "داشته"
+   ],
+   "rank": 123
+  },
+  {
+   "id": "c-0010",
+   "fa": "حتماً دلیلی داشته.",
+   "en": "He must have had a reason.",
+   "cat": "opinions",
+   "formal": "حتماً دلیلی داشته است.",
+   "tr": "hatman dalili daashte.",
+   "words": [
+    "دلیلی",
+    "داشته"
+   ],
+   "rank": 123
+  },
+  {
+   "id": "c-0011",
+   "fa": "در این مورد باهاش حرف زدم.",
+   "en": "I talked to him about this.",
+   "cat": "glue",
+   "formal": "در این مورد با او صحبت کردم.",
+   "tr": "dar in mored baahaash harf zadam.",
+   "words": [
+    "مورد"
+   ],
+   "rank": 139
+  },
+  {
+   "id": "c-0012",
+   "fa": "مرد حسابی، چرا زنگ نزدی؟",
+   "en": "Man, why didn't you call?!",
+   "cat": "reactions",
+   "note": "Exasperated, friendly scolding.",
+   "formal": "مرد حسابی، چرا تلفن نکردی؟",
+   "tr": "mard-e hesaabi, cheraa zang nazadi?",
+   "words": [
+    "مرد",
+    "حسابی"
+   ],
+   "rank": 141
+  },
+  {
+   "id": "c-0013",
+   "fa": "تنها نرو، باهات میام.",
+   "en": "Don't go alone, I'll come with you.",
+   "cat": "support",
+   "formal": "تنها نرو، با تو می‌آیم.",
+   "tr": "tanhaa naro, baahaat miyaam.",
+   "words": [
+    "تنها"
+   ],
+   "rank": 153
+  },
+  {
+   "id": "c-0014",
+   "fa": "تنها زندگی می‌کنی؟",
+   "en": "Do you live alone?",
+   "cat": "smalltalk",
+   "tr": "tanhaa zendegi mikoni?",
+   "words": [
+    "تنها"
+   ],
+   "rank": 153
+  },
+  {
+   "id": "c-0015",
+   "fa": "آقای رضایی هستن؟",
+   "en": "Is Mr. Rezaei in?",
+   "cat": "phone",
+   "note": "Polite plural هستن for one respected person.",
+   "formal": "آیا آقای رضایی هستند؟",
+   "tr": "aaghaa-ye rezaayi hastan?",
+   "words": [
+    "آقای",
+    "هستن"
+   ],
+   "rank": 160
+  },
+  {
+   "id": "c-0016",
+   "fa": "از اول همین‌جوری بوده.",
+   "en": "It's always been like this.",
+   "cat": "opinions",
+   "formal": "از اول همین‌طور بوده است.",
+   "tr": "az avval hamin-joori boode.",
+   "words": [
+    "بوده"
+   ],
+   "rank": 161
+  },
+  {
+   "id": "c-0017",
+   "fa": "حتی یه زنگ هم نزد.",
+   "en": "He didn't even call once.",
+   "cat": "problems",
+   "formal": "حتی یک زنگ هم نزد.",
+   "tr": "hattaa ye zang ham nazad.",
+   "words": [
+    "حتی"
+   ],
+   "rank": 164
+  },
+  {
+   "id": "c-0018",
+   "fa": "بازی دیشبو دیدی؟",
+   "en": "Did you see last night's game?",
+   "cat": "smalltalk",
+   "formal": "بازی دیشب را دیدی؟",
+   "tr": "baazi-ye dishabo didi?",
+   "words": [
+    "بازی",
+    "دیدی"
+   ],
+   "rank": 169
+  },
+  {
+   "id": "c-0019",
+   "fa": "بچه‌ها دارن بازی می‌کنن.",
+   "en": "The kids are playing.",
+   "cat": "family",
+   "formal": "بچه‌ها دارند بازی می‌کنند.",
+   "tr": "bachche-haa daaran baazi mikonan.",
+   "words": [
+    "دارن",
+    "بازی"
+   ],
+   "rank": 169
+  },
+  {
+   "id": "c-0020",
+   "fa": "پسر خوبیه.",
+   "en": "He's a good guy.",
+   "cat": "opinions",
+   "formal": "پسر خوبی است.",
+   "tr": "pesar-e khoobiye.",
+   "words": [
+    "پسر"
+   ],
+   "rank": 174
+  },
+  {
+   "id": "c-0021",
+   "fa": "آدم خسته می‌شه دیگه.",
+   "en": "You get tired, you know.",
+   "cat": "feelings",
+   "note": "«آدم» = generic 'one/you'.",
+   "formal": "آدم خسته می‌شود دیگر.",
+   "tr": "aadam khaste mishe dige.",
+   "words": [
+    "آدم"
+   ],
+   "rank": 178
+  },
+  {
+   "id": "c-0022",
+   "fa": "آدم خوبیه، بهش اعتماد دارم.",
+   "en": "He's a good guy, I trust him.",
+   "cat": "opinions",
+   "formal": "آدم خوبی است، به او اعتماد دارم.",
+   "tr": "aadam-e khoobiye, behesh e'temaad daaram.",
+   "words": [
+    "آدم"
+   ],
+   "rank": 178
+  },
+  {
+   "id": "c-0023",
+   "fa": "مغز آدم سوت می‌کشه!",
+   "en": "It blows your mind!",
+   "cat": "idioms",
+   "note": "Lit. 'your brain whistles'.",
+   "formal": "مغز آدم سوت می‌کشد!",
+   "tr": "maghz-e aadam soot mikeshe!",
+   "words": [
+    "مغز",
+    "آدم"
+   ],
+   "rank": 178
+  },
+  {
+   "id": "c-0024",
+   "fa": "باید یه کاری کنن.",
+   "en": "They need to do something about it.",
+   "cat": "opinions",
+   "formal": "باید یک کاری بکنند.",
+   "tr": "baayad ye kaari konan.",
+   "words": [
+    "کنن"
+   ],
+   "rank": 181
+  },
+  {
+   "id": "c-0025",
+   "fa": "دارن میان، تو راهن.",
+   "en": "They're coming, they're on their way.",
+   "cat": "plans",
+   "formal": "دارند می‌آیند، در راه هستند.",
+   "tr": "daaran miyaan, too raahan.",
+   "words": [
+    "دارن"
+   ],
+   "rank": 182
+  },
+  {
+   "id": "c-0026",
+   "fa": "یه دختر و یه پسر دارن.",
+   "en": "They have a daughter and a son.",
+   "cat": "family",
+   "formal": "یک دختر و یک پسر دارند.",
+   "tr": "ye dokhtar-o ye pesar daaran.",
+   "words": [
+    "دختر",
+    "دارن"
+   ],
+   "rank": 182
+  },
+  {
+   "id": "c-0027",
+   "fa": "همه هستن؟",
+   "en": "Is everyone here?",
+   "cat": "starters",
+   "formal": "همه هستند؟",
+   "tr": "hame hastan?",
+   "words": [
+    "هستن"
+   ],
+   "rank": 184
+  },
+  {
+   "id": "c-0028",
+   "fa": "عزیزم، کجایی؟",
+   "en": "Where are you, dear?",
+   "cat": "phone",
+   "tr": "azizam, kojaa'i?",
+   "words": [
+    "عزیزم"
+   ],
+   "rank": 191
+  },
+  {
+   "id": "c-0029",
+   "fa": "مرسی عزیزم، لطف داری.",
+   "en": "Thanks dear, that's sweet of you.",
+   "cat": "taarof",
+   "formal": "ممنون عزیزم، لطف داری.",
+   "tr": "mersi azizam, lotf daari.",
+   "words": [
+    "عزیزم"
+   ],
+   "rank": 191
+  },
+  {
+   "id": "c-0030",
+   "fa": "خانم، ببخشید، این چنده؟",
+   "en": "Excuse me, ma'am, how much is this?",
+   "cat": "shopping",
+   "formal": "خانم، ببخشید، این چند است؟",
+   "tr": "khaanoom, bebakhshid, in chande?",
+   "words": [
+    "خانم"
+   ],
+   "rank": 192
+  },
+  {
+   "id": "c-0031",
+   "fa": "متاسفم که دیر کردم.",
+   "en": "Sorry I'm late.",
+   "cat": "reactions",
+   "tr": "moteassefam ke dir kardam.",
+   "words": [
+    "متاسفم"
+   ],
+   "rank": 199
+  },
+  {
+   "id": "c-0032",
+   "fa": "واقعاً متاسفم، نمی‌دونستم.",
+   "en": "I'm really sorry, I didn't know.",
+   "cat": "support",
+   "formal": "واقعاً متأسفم، نمی‌دانستم.",
+   "tr": "vaaghe'an moteassefam, nemidoonestam.",
+   "words": [
+    "متاسفم"
+   ],
+   "rank": 199
+  },
+  {
+   "id": "c-0033",
+   "fa": "برای چند نفر؟",
+   "en": "For how many people?",
+   "cat": "food",
+   "note": "Typical waiter question at a restaurant.",
+   "tr": "baraa-ye chand nafar?",
+   "words": [
+    "نفر"
+   ],
+   "rank": 203
+  },
+  {
+   "id": "c-0034",
+   "fa": "یه میز برای چهار نفر.",
+   "en": "A table for four.",
+   "cat": "food",
+   "formal": "یک میز برای چهار نفر.",
+   "tr": "ye miz baraa-ye chaahaar nafar.",
+   "words": [
+    "نفر"
+   ],
+   "rank": 203
+  },
+  {
+   "id": "c-0035",
+   "fa": "یه نفر زنگ زده بود.",
+   "en": "Someone called.",
+   "cat": "phone",
+   "formal": "یک نفر زنگ زده بود.",
+   "tr": "ye nafar zang zade bood.",
+   "words": [
+    "نفر",
+    "زده"
+   ],
+   "rank": 203
+  },
+  {
+   "id": "c-0036",
+   "fa": "ساعت هشت باید اون‌جا باشم.",
+   "en": "I have to be there at eight.",
+   "cat": "plans",
+   "formal": "ساعت هشت باید آن‌جا باشم.",
+   "tr": "saa'at-e hasht baayad oonjaa baasham.",
+   "words": [
+    "باشم"
+   ],
+   "rank": 206
+  },
+  {
+   "id": "c-0037",
+   "fa": "به خاطر من نگران نباش.",
+   "en": "Don't worry on my account.",
+   "cat": "support",
+   "tr": "be khaater-e man negaraan nabaash.",
+   "words": [
+    "خاطر",
+    "بخاطر"
+   ],
+   "rank": 212
+  },
+  {
+   "id": "c-0038",
+   "fa": "به خاطر ترافیک دیر رسیدم.",
+   "en": "I was late because of the traffic.",
+   "cat": "transport",
+   "tr": "be khaater-e teraafik dir residam.",
+   "words": [
+    "بخاطر",
+    "خاطر"
+   ],
+   "rank": 212
+  },
+  {
+   "id": "c-0039",
+   "fa": "اصلاً همچین چیزی وجود نداره.",
+   "en": "There's no such thing.",
+   "cat": "opinions",
+   "formal": "اصلاً چنین چیزی وجود ندارد.",
+   "tr": "aslan hamchin chizi vojood nadaare.",
+   "words": [
+    "وجود"
+   ],
+   "rank": 219
+  },
+  {
+   "id": "c-0040",
+   "fa": "مردم چی می‌گن؟",
+   "en": "What will people say?",
+   "cat": "opinions",
+   "note": "Classic worry about appearances.",
+   "formal": "مردم چه می‌گویند؟",
+   "tr": "mardom chi migan?",
+   "words": [
+    "مردم"
+   ],
+   "rank": 221
+  },
+  {
+   "id": "c-0041",
+   "fa": "می‌تونی از ماشین من استفاده کنی.",
+   "en": "You can use my car.",
+   "cat": "requests",
+   "formal": "می‌توانی از ماشین من استفاده کنی.",
+   "tr": "mitooni az maashin-e man estefaade koni.",
+   "words": [
+    "استفاده"
+   ],
+   "rank": 225
+  },
+  {
+   "id": "c-0042",
+   "fa": "خودش بهم گفت.",
+   "en": "She told me herself.",
+   "cat": "glue",
+   "formal": "خودش به من گفت.",
+   "tr": "khodesh behem goft.",
+   "words": [
+    "خودش"
+   ],
+   "rank": 227
+  },
+  {
+   "id": "c-0043",
+   "fa": "بذار خودش تصمیم بگیره.",
+   "en": "Let him decide for himself.",
+   "cat": "opinions",
+   "formal": "بگذار خودش تصمیم بگیرد.",
+   "tr": "bezaar khodesh tasmim begire.",
+   "words": [
+    "خودش"
+   ],
+   "rank": 227
+  },
+  {
+   "id": "c-0044",
+   "fa": "کجا می‌خوای بری؟",
+   "en": "Where do you want to go?",
+   "cat": "plans",
+   "formal": "کجا می‌خواهی بروی؟",
+   "tr": "kojaa mikhaay beri?",
+   "words": [
+    "بری"
+   ],
+   "rank": 243
+  },
+  {
+   "id": "c-0045",
+   "fa": "اسم این به فارسی چیه؟",
+   "en": "What's this called in Persian?",
+   "cat": "starters",
+   "formal": "اسم این به فارسی چیست؟",
+   "tr": "esm-e in be faarsi chiye?",
+   "words": [
+    "اسم"
+   ],
+   "rank": 252
+  },
+  {
+   "id": "c-0046",
+   "fa": "حال می‌ده!",
+   "en": "That's so much fun!",
+   "cat": "reactions",
+   "note": "Very colloquial; said about fun activities.",
+   "formal": "لذت‌بخش است!",
+   "tr": "haal mide!",
+   "words": [
+    "میده"
+   ],
+   "rank": 267
+  },
+  {
+   "id": "c-0047",
+   "fa": "بوی خوبی می‌ده.",
+   "en": "It smells good.",
+   "cat": "food",
+   "formal": "بوی خوبی می‌دهد.",
+   "tr": "boo-ye khoobi mide.",
+   "words": [
+    "میده"
+   ],
+   "rank": 267
+  },
+  {
+   "id": "c-0048",
+   "fa": "به کمک نیاز داری؟",
+   "en": "Do you need help?",
+   "cat": "requests",
+   "tr": "be komak niyaaz daari?",
+   "words": [
+    "نیاز"
+   ],
+   "rank": 273
+  },
+  {
+   "id": "c-0049",
+   "fa": "زن و بچه داره.",
+   "en": "He's got a wife and kids.",
+   "cat": "family",
+   "formal": "زن و بچه دارد.",
+   "tr": "zan o bachche daare.",
+   "words": [
+    "زن"
+   ],
+   "rank": 279
+  },
+  {
+   "id": "c-0050",
+   "fa": "زن داداشم امروز میاد.",
+   "en": "My sister-in-law is coming today.",
+   "cat": "family",
+   "note": "«زن داداش» = brother's wife.",
+   "formal": "زن برادرم امروز می‌آید.",
+   "tr": "zan-daadaasham emrooz miaad.",
+   "words": [
+    "زن"
+   ],
+   "rank": 279
+  },
+  {
+   "id": "c-0051",
+   "fa": "دارن چی کار می‌کنن؟",
+   "en": "What are they doing?",
+   "cat": "glue",
+   "formal": "دارند چه کار می‌کنند؟",
+   "tr": "daaran chi kaar mikonan?",
+   "words": [
+    "میکنن"
+   ],
+   "rank": 299
+  },
+  {
+   "id": "c-0052",
+   "fa": "نباید این‌کارو می‌کردی.",
+   "en": "You shouldn't have done that.",
+   "cat": "opinions",
+   "formal": "نباید این کار را می‌کردی.",
+   "tr": "nabaayad in kaaro mikardi.",
+   "words": [
+    "نباید",
+    "اینکار"
+   ],
+   "rank": 303
+  },
+  {
+   "id": "c-0053",
+   "fa": "نباید بهش می‌گفتم.",
+   "en": "I shouldn't have told him.",
+   "cat": "feelings",
+   "formal": "نباید به او می‌گفتم.",
+   "tr": "nabaayad behesh migoftam.",
+   "words": [
+    "نباید"
+   ],
+   "rank": 303
+  },
+  {
+   "id": "c-0054",
+   "fa": "یه کم زمان می‌بره.",
+   "en": "It takes a bit of time.",
+   "cat": "time",
+   "formal": "کمی زمان می‌برد.",
+   "tr": "ye kam zamaan mibare.",
+   "words": [
+    "زمان",
+    "میبره"
+   ],
+   "rank": 307
+  },
+  {
+   "id": "c-0055",
+   "fa": "ترافیک باعث شد دیر برسم.",
+   "en": "The traffic made me late.",
+   "cat": "problems",
+   "tr": "teraafik baa'es shod dir beresam.",
+   "words": [
+    "باعث"
+   ],
+   "rank": 319
+  },
+  {
+   "id": "c-0056",
+   "fa": "نشون بده ببینم.",
+   "en": "Show me, let me see.",
+   "cat": "requests",
+   "formal": "نشان بده ببینم.",
+   "tr": "neshoon bede bebinam.",
+   "words": [
+    "نشون"
+   ],
+   "rank": 327
+  },
+  {
+   "id": "c-0057",
+   "fa": "من همچین حرفی نزدم.",
+   "en": "I never said anything like that.",
+   "cat": "problems",
+   "formal": "من چنین حرفی نزدم.",
+   "tr": "man hamchin harfi nazadam.",
+   "words": [
+    "همچین"
+   ],
+   "rank": 342
+  },
+  {
+   "id": "c-0058",
+   "fa": "همچین آدمی نیست.",
+   "en": "He's not that kind of person.",
+   "cat": "opinions",
+   "formal": "چنین آدمی نیست.",
+   "tr": "hamchin aadami nist.",
+   "words": [
+    "همچین"
+   ],
+   "rank": 342
+  },
+  {
+   "id": "c-0059",
+   "fa": "رفیق صمیمیمه.",
+   "en": "He's my best friend.",
+   "cat": "aboutme",
+   "formal": "رفیق صمیمی من است.",
+   "tr": "rafigh-e samimime.",
+   "words": [
+    "رفیق"
+   ],
+   "rank": 349
+  },
+  {
+   "id": "c-0060",
+   "fa": "رفیق نیمه‌راه نباش.",
+   "en": "Don't bail on me halfway.",
+   "cat": "idioms",
+   "note": "Lit. 'don't be a halfway friend'.",
+   "tr": "rafigh-e nime-raah nabaash.",
+   "words": [
+    "رفیق"
+   ],
+   "rank": 349
+  },
+  {
+   "id": "c-0061",
+   "fa": "این‌کارو نکن، تو رو خدا.",
+   "en": "Please, don't do that.",
+   "cat": "requests",
+   "formal": "این کار را نکن، تو را به خدا.",
+   "tr": "in kaaro nakon, to ro khodaa.",
+   "words": [
+    "اینکارو"
+   ],
+   "rank": 350
+  },
+  {
+   "id": "c-0062",
+   "fa": "کارو تموم کردی؟",
+   "en": "Did you finish the job?",
+   "cat": "work",
+   "formal": "کار را تمام کردی؟",
+   "tr": "kaaro tamoom kardi?",
+   "words": [
+    "کارو"
+   ],
+   "rank": 352
+  },
+  {
+   "id": "c-0063",
+   "fa": "بهترین دوستمه.",
+   "en": "She's my best friend.",
+   "cat": "aboutme",
+   "formal": "بهترین دوستم است.",
+   "tr": "behtarin doostame.",
+   "words": [
+    "بهترین"
+   ],
+   "rank": 364
+  },
+  {
+   "id": "c-0064",
+   "fa": "بهترین کار اینه که صبر کنیم.",
+   "en": "The best thing is to wait.",
+   "cat": "opinions",
+   "formal": "بهترین کار این است که صبر کنیم.",
+   "tr": "behtarin kaar ine ke sabr konim.",
+   "words": [
+    "بهترین"
+   ],
+   "rank": 364
+  },
+  {
+   "id": "c-0065",
+   "fa": "احساس می‌کنم یه چیزی درست نیست.",
+   "en": "I feel like something's not right.",
+   "cat": "feelings",
+   "formal": "احساس می‌کنم چیزی درست نیست.",
+   "tr": "ehsaas mikonam ye chizi dorost nist.",
+   "words": [
+    "احساس"
+   ],
+   "rank": 370
+  },
+  {
+   "id": "c-0066",
+   "fa": "بذار بره، کاریش نداشته باش.",
+   "en": "Let him go, leave him alone.",
+   "cat": "requests",
+   "formal": "بگذار برود، کاری به کارش نداشته باش.",
+   "tr": "bezaar bere, kaarish nadaashte baash.",
+   "words": [
+    "بره"
+   ],
+   "rank": 374
+  },
+  {
+   "id": "c-0067",
+   "fa": "آقا، همین سمت راست نگه دارید.",
+   "en": "Just pull over on the right here, please.",
+   "cat": "transport",
+   "note": "Said to a taxi driver.",
+   "tr": "aaghaa, hamin samt-e raast negah daarin.",
+   "words": [
+    "آقا",
+    "سمت"
+   ],
+   "rank": 378
+  },
+  {
+   "id": "c-0068",
+   "fa": "چی کار می‌تونم بکنم؟",
+   "en": "What can I do?",
+   "cat": "support",
+   "formal": "چه کار می‌توانم بکنم؟",
+   "tr": "chi kaar mitoonam bokonam?",
+   "words": [
+    "بکنم"
+   ],
+   "rank": 387
+  },
+  {
+   "id": "c-0069",
+   "fa": "باید یه فکری بکنم.",
+   "en": "I need to figure something out.",
+   "cat": "problems",
+   "formal": "باید فکری بکنم.",
+   "tr": "baayad ye fekri bokonam.",
+   "words": [
+    "بکنم"
+   ],
+   "rank": 387
+  },
+  {
+   "id": "c-0070",
+   "fa": "رمزو اشتباه وارد کردم.",
+   "en": "I entered the password wrong.",
+   "cat": "phone",
+   "formal": "رمز را اشتباه وارد کردم.",
+   "tr": "ramzo eshtebaah vaared kardam.",
+   "words": [
+    "وارد"
+   ],
+   "rank": 388
+  },
+  {
+   "id": "c-0071",
+   "fa": "پولو بهش دادی؟",
+   "en": "Did you give him the money?",
+   "cat": "glue",
+   "formal": "پول را به او دادی؟",
+   "tr": "poolo behesh daadi?",
+   "words": [
+    "دادی"
+   ],
+   "rank": 398
+  },
+  {
+   "id": "c-0072",
+   "fa": "باهات حرف دارم.",
+   "en": "I need to talk to you.",
+   "cat": "starters",
+   "note": "Can sound serious, like 'we need to talk'.",
+   "formal": "با تو حرف دارم.",
+   "tr": "baahaat harf daaram.",
+   "words": [
+    "باهات"
+   ],
+   "rank": 400
+  },
+  {
+   "id": "c-0073",
+   "fa": "بهشون زنگ زدی؟",
+   "en": "Did you call them?",
+   "cat": "phone",
+   "formal": "به آن‌ها زنگ زدی؟",
+   "tr": "beheshoon zang zadi?",
+   "words": [
+    "بهشون"
+   ],
+   "rank": 403
+  },
+  {
+   "id": "c-0074",
+   "fa": "بهشون بگو دیر میام.",
+   "en": "Tell them I'll be late.",
+   "cat": "plans",
+   "formal": "به آن‌ها بگو دیر می‌آیم.",
+   "tr": "beheshoon begoo dir miyaam.",
+   "words": [
+    "بهشون"
+   ],
+   "rank": 403
+  },
+  {
+   "id": "c-0075",
+   "fa": "بهت خبر دادن؟",
+   "en": "Did they let you know?",
+   "cat": "glue",
+   "formal": "آیا به تو خبر دادند؟",
+   "tr": "behet khabar daadan?",
+   "words": [
+    "دادن"
+   ],
+   "rank": 404
+  },
+  {
+   "id": "c-0076",
+   "fa": "فردا می‌تونیم همدیگه رو ببینیم؟",
+   "en": "Can we meet up tomorrow?",
+   "cat": "plans",
+   "formal": "فردا می‌توانیم همدیگر را ببینیم؟",
+   "tr": "fardaa mitoonim hamdige ro bebinim?",
+   "words": [
+    "میتونیم"
+   ],
+   "rank": 411
+  },
+  {
+   "id": "c-0077",
+   "fa": "ماه دیگه می‌رم مسافرت.",
+   "en": "I'm going on a trip next month.",
+   "cat": "plans",
+   "formal": "ماه دیگر به مسافرت می‌روم.",
+   "tr": "maah-e dige miram mosaaferat.",
+   "words": [
+    "ماه"
+   ],
+   "rank": 412
+  },
+  {
+   "id": "c-0078",
+   "fa": "تیر ماه می‌ریم شمال.",
+   "en": "We're going up north in Tir.",
+   "cat": "plans",
+   "note": "Tir: Iranian month, late June to late July.",
+   "formal": "تیرماه به شمال می‌رویم.",
+   "tr": "tir-maah mirim shomaal.",
+   "words": [
+    "تیر",
+    "ماه"
+   ],
+   "rank": 412
+  },
+  {
+   "id": "c-0079",
+   "fa": "نمی‌خوام برم.",
+   "en": "I don't want to go.",
+   "cat": "feelings",
+   "formal": "نمی‌خواهم بروم.",
+   "tr": "nemikhaam beram.",
+   "words": [
+    "نمیخوام"
+   ],
+   "rank": 415
+  },
+  {
+   "id": "c-0080",
+   "fa": "نمی‌خوام مزاحمت بشم.",
+   "en": "I don't want to bother you.",
+   "cat": "taarof",
+   "formal": "نمی‌خواهم مزاحمت شوم.",
+   "tr": "nemikhaam mozaahemet sham.",
+   "words": [
+    "نمیخوام"
+   ],
+   "rank": 415
+  },
+  {
+   "id": "c-0081",
+   "fa": "نمی‌خوام بحث کنم.",
+   "en": "I don't want to argue.",
+   "cat": "problems",
+   "formal": "نمی‌خواهم بحث کنم.",
+   "tr": "nemikhaam bahs konam.",
+   "words": [
+    "نمیخوام",
+    "بحث"
+   ],
+   "rank": 415
+  },
+  {
+   "id": "c-0082",
+   "fa": "اندازه نیست، کوچیکه.",
+   "en": "It doesn't fit, it's too small.",
+   "cat": "shopping",
+   "formal": "اندازه نیست، کوچک است.",
+   "tr": "andaaze nist, koochike.",
+   "words": [
+    "اندازه"
+   ],
+   "rank": 421
+  },
+  {
+   "id": "c-0083",
+   "fa": "می‌خوام دکتر بشم.",
+   "en": "I want to become a doctor.",
+   "cat": "aboutme",
+   "formal": "می‌خواهم دکتر بشوم.",
+   "tr": "mikhaam doktor besham.",
+   "words": [
+    "بشم"
+   ],
+   "rank": 424
+  },
+  {
+   "id": "c-0084",
+   "fa": "امیدوارم زود خوب بشی.",
+   "en": "I hope you get better soon.",
+   "cat": "health",
+   "formal": "امیدوارم زود خوب شوی.",
+   "tr": "omidvaaram zood khoob beshi.",
+   "words": [
+    "بشی"
+   ],
+   "rank": 425
+  },
+  {
+   "id": "c-0085",
+   "fa": "بهش اعتماد دارم.",
+   "en": "I trust him.",
+   "cat": "opinions",
+   "formal": "به او اعتماد دارم.",
+   "tr": "behesh e'temaad daaram.",
+   "words": [
+    "اعتماد"
+   ],
+   "rank": 436
+  },
+  {
+   "id": "c-0086",
+   "fa": "بهش اعتماد نکن.",
+   "en": "Don't trust him.",
+   "cat": "opinions",
+   "formal": "به او اعتماد نکن.",
+   "tr": "behesh e'temaad nakon.",
+   "words": [
+    "اعتماد"
+   ],
+   "rank": 436
+  },
+  {
+   "id": "c-0087",
+   "fa": "حس خوبی بهش ندارم.",
+   "en": "I don't have a good feeling about it.",
+   "cat": "feelings",
+   "formal": "حس خوبی به آن ندارم.",
+   "tr": "hess-e khoobi behesh nadaaram.",
+   "words": [
+    "حس"
+   ],
+   "rank": 439
+  },
+  {
+   "id": "c-0088",
+   "fa": "اصلاً حس رفتن ندارم.",
+   "en": "I really don't feel like going.",
+   "cat": "feelings",
+   "tr": "aslan hess-e raftan nadaaram.",
+   "words": [
+    "حس"
+   ],
+   "rank": 439
+  },
+  {
+   "id": "c-0089",
+   "fa": "اگه وقت نداری، اشکال نداره.",
+   "en": "If you don't have time, no worries.",
+   "cat": "taarof",
+   "formal": "اگر وقت نداری، اشکالی ندارد.",
+   "tr": "age vaght nadaari, eshkaal nadaare.",
+   "words": [
+    "نداری"
+   ],
+   "rank": 442
+  },
+  {
+   "id": "c-0090",
+   "fa": "بریم فیلم ببینیم؟",
+   "en": "Shall we go see a movie?",
+   "cat": "plans",
+   "formal": "برویم فیلم ببینیم؟",
+   "tr": "berim film bebinim?",
+   "words": [
+    "فیلم"
+   ],
+   "rank": 445
+  },
+  {
+   "id": "c-0091",
+   "fa": "تو این فیلم نقش کیو بازی می‌کنه؟",
+   "en": "Who does he play in this movie?",
+   "cat": "smalltalk",
+   "formal": "در این فیلم نقش چه کسی را بازی می‌کند؟",
+   "tr": "too in film naghsh-e kio baazi mikone?",
+   "words": [
+    "نقش",
+    "فیلم"
+   ],
+   "rank": 445
+  },
+  {
+   "id": "c-0092",
+   "fa": "ممنونم که اومدی.",
+   "en": "Thanks for coming.",
+   "cat": "taarof",
+   "formal": "ممنونم که آمدی.",
+   "tr": "mamnoonam ke oomadi.",
+   "words": [
+    "ممنونم"
+   ],
+   "rank": 450
+  },
+  {
+   "id": "c-0093",
+   "fa": "روز مادر مبارک!",
+   "en": "Happy Mother's Day!",
+   "cat": "family",
+   "tr": "rooz-e maadar mobaarak!",
+   "words": [
+    "مادر"
+   ],
+   "rank": 451
+  },
+  {
+   "id": "c-0094",
+   "fa": "خیلی شبیه باباشه.",
+   "en": "He looks a lot like his dad.",
+   "cat": "family",
+   "formal": "خیلی شبیه پدرش است.",
+   "tr": "kheyli shabih-e baabaashe.",
+   "words": [
+    "شبیه"
+   ],
+   "rank": 456
+  },
+  {
+   "id": "c-0095",
+   "fa": "کلی عشق کردیم.",
+   "en": "We had a blast.",
+   "cat": "reactions",
+   "note": "Slang: «عشق کردن» = to really enjoy.",
+   "formal": "خیلی لذت بردیم.",
+   "tr": "kolli eshgh kardim.",
+   "words": [
+    "عشق"
+   ],
+   "rank": 459
+  },
+  {
+   "id": "c-0096",
+   "fa": "موضوع چیه؟",
+   "en": "What's going on? / What's it about?",
+   "cat": "glue",
+   "formal": "موضوع چیست؟",
+   "tr": "mozoo' chiye?",
+   "words": [
+    "موضوع"
+   ],
+   "rank": 471
+  },
+  {
+   "id": "c-0097",
+   "fa": "موضوع این نیست.",
+   "en": "That's not the point.",
+   "cat": "opinions",
+   "tr": "mozoo' in nist.",
+   "words": [
+    "موضوع"
+   ],
+   "rank": 471
+  },
+  {
+   "id": "c-0098",
+   "fa": "نمی‌تونی بیای؟",
+   "en": "Can't you come?",
+   "cat": "plans",
+   "formal": "نمی‌توانی بیایی؟",
+   "tr": "nemitooni biyaay?",
+   "words": [
+    "نمیتونی"
+   ],
+   "rank": 473
+  },
+  {
+   "id": "c-0099",
+   "fa": "براش یه کادو خریدم.",
+   "en": "I bought him a present.",
+   "cat": "shopping",
+   "formal": "برایش یک هدیه خریدم.",
+   "tr": "baraash ye kaado kharidam.",
+   "words": [
+    "براش"
+   ],
+   "rank": 482
+  },
+  {
+   "id": "c-0100",
+   "fa": "اصلاً براش اهمیت نداره.",
+   "en": "He doesn't care at all.",
+   "cat": "opinions",
+   "formal": "اصلاً برایش اهمیت ندارد.",
+   "tr": "aslan baraash ahammiyat nadaare.",
+   "words": [
+    "اهمیت",
+    "براش"
+   ],
+   "rank": 482
+  },
+  {
+   "id": "c-0101",
+   "fa": "غیر از این راهی نداریم.",
+   "en": "We have no other option.",
+   "cat": "problems",
+   "tr": "gheyr az in raahi nadaarim.",
+   "words": [
+    "غیر"
+   ],
+   "rank": 483
+  },
+  {
+   "id": "c-0102",
+   "fa": "بعداً بهتون زنگ می‌زنم.",
+   "en": "I'll call you later.",
+   "cat": "phone",
+   "formal": "بعداً به شما زنگ می‌زنم.",
+   "tr": "ba'dan behetoon zang mizanam.",
+   "words": [
+    "بهتون"
+   ],
+   "rank": 484
+  },
+  {
+   "id": "c-0103",
+   "fa": "بهتون خبر می‌دم.",
+   "en": "I'll let you know.",
+   "cat": "work",
+   "note": "Polite/plural 'you'.",
+   "formal": "به شما خبر می‌دهم.",
+   "tr": "behetoon khabar midam.",
+   "words": [
+    "بهتون"
+   ],
+   "rank": 484
+  },
+  {
+   "id": "c-0104",
+   "fa": "بررسی می‌کنم و بهتون خبر می‌دم.",
+   "en": "I'll look into it and get back to you.",
+   "cat": "work",
+   "formal": "بررسی می‌کنم و به شما خبر می‌دهم.",
+   "tr": "barresi mikonam-o behetoon khabar midam.",
+   "words": [
+    "بررسی",
+    "بهتون"
+   ],
+   "rank": 484
+  },
+  {
+   "id": "c-0105",
+   "fa": "باک رو پر کن.",
+   "en": "Fill up the tank.",
+   "cat": "transport",
+   "formal": "باک را پر کن.",
+   "tr": "baak ro por kon.",
+   "words": [
+    "پر"
+   ],
+   "rank": 486
+  },
+  {
+   "id": "c-0106",
+   "fa": "مشکل واقعی اینه که وقت نداریم.",
+   "en": "The real problem is we don't have time.",
+   "cat": "opinions",
+   "formal": "مشکل واقعی این است که وقت نداریم.",
+   "tr": "moshkel-e vaaghe'i ine ke vaght nadaarim.",
+   "words": [
+    "واقعی"
+   ],
+   "rank": 489
+  },
+  {
+   "id": "c-0107",
+   "fa": "به اندازه کافی خوردم.",
+   "en": "I've had enough to eat.",
+   "cat": "food",
+   "note": "Polite way to decline more food.",
+   "formal": "به اندازه‌ی کافی خوردم.",
+   "tr": "be andaaze-ye kaafi khordam.",
+   "words": [
+    "کافی"
+   ],
+   "rank": 493
+  },
+  {
+   "id": "c-0108",
+   "fa": "سریع برمی‌گردم.",
+   "en": "I'll be right back.",
+   "cat": "time",
+   "tr": "sari' barmigardam.",
+   "words": [
+    "سریع"
+   ],
+   "rank": 494
+  },
+  {
+   "id": "c-0109",
+   "fa": "یه سؤال سریع دارم.",
+   "en": "I have a quick question.",
+   "cat": "starters",
+   "formal": "یک سؤال سریع دارم.",
+   "tr": "ye so'aal-e sari' daaram.",
+   "words": [
+    "سریع"
+   ],
+   "rank": 494
+  },
+  {
+   "id": "c-0110",
+   "fa": "منتظر بودم زنگ بزنی.",
+   "en": "I was waiting for you to call.",
+   "cat": "phone",
+   "tr": "montazer boodam zang bezani.",
+   "words": [
+    "منتظر"
+   ],
+   "rank": 495
+  },
+  {
+   "id": "c-0111",
+   "fa": "منتظر چی هستی؟ برو دیگه!",
+   "en": "What are you waiting for? Go!",
+   "cat": "requests",
+   "formal": "منتظر چه هستی؟ برو دیگر!",
+   "tr": "montazer-e chi hasti? boro dige!",
+   "words": [
+    "منتظر"
+   ],
+   "rank": 495
+  },
+  {
+   "id": "c-0112",
+   "fa": "یه زمانی این‌جا زندگی می‌کردیم.",
+   "en": "We used to live here once.",
+   "cat": "aboutme",
+   "formal": "زمانی این‌جا زندگی می‌کردیم.",
+   "tr": "ye zamaani injaa zendegi mikardim.",
+   "words": [
+    "زمانی"
+   ],
+   "rank": 496
+  },
+  {
+   "id": "c-0113",
+   "fa": "احتمالاً دیر می‌رسم.",
+   "en": "I'll probably be late.",
+   "cat": "time",
+   "tr": "ehtemaalan dir miresam.",
+   "words": [
+    "احتمالا"
+   ],
+   "rank": 500
+  },
+  {
+   "id": "c-0114",
+   "fa": "عاشق غذای ایرانی‌ام.",
+   "en": "I love Iranian food.",
+   "cat": "food",
+   "formal": "عاشق غذای ایرانی هستم.",
+   "tr": "aashegh-e ghazaa-ye iraani-am.",
+   "words": [
+    "عاشق"
+   ],
+   "rank": 502
+  },
+  {
+   "id": "c-0115",
+   "fa": "عاشق شده.",
+   "en": "He's fallen in love.",
+   "cat": "feelings",
+   "formal": "عاشق شده است.",
+   "tr": "aashegh shode.",
+   "words": [
+    "عاشق"
+   ],
+   "rank": 502
+  },
+  {
+   "id": "c-0116",
+   "fa": "کی زنگ زده بود؟",
+   "en": "Who called?",
+   "cat": "phone",
+   "formal": "چه کسی زنگ زده بود؟",
+   "tr": "ki zang zade bood?",
+   "words": [
+    "زده"
+   ],
+   "rank": 503
+  },
+  {
+   "id": "c-0117",
+   "fa": "خشکم زده بود.",
+   "en": "I was frozen in shock.",
+   "cat": "idioms",
+   "note": "Lit. 'I had dried up'.",
+   "tr": "khoshkam zade bood.",
+   "words": [
+    "زده"
+   ],
+   "rank": 503
+  },
+  {
+   "id": "c-0118",
+   "fa": "خودشو زده به اون راه.",
+   "en": "He's playing dumb.",
+   "cat": "idioms",
+   "note": "Lit. 'he's struck himself onto that road'.",
+   "formal": "خودش را به آن راه زده است.",
+   "tr": "khodesho zade be oon raah.",
+   "words": [
+    "خودشو",
+    "زده"
+   ],
+   "rank": 503
+  },
+  {
+   "id": "c-0119",
+   "fa": "کلیدت این‌جاست، رو میز.",
+   "en": "Your key's here, on the table.",
+   "cat": "home",
+   "formal": "کلیدت این‌جاست، روی میز.",
+   "tr": "kilidet injaast, roo miz.",
+   "words": [
+    "اینجاست"
+   ],
+   "rank": 504
+  },
+  {
+   "id": "c-0120",
+   "fa": "این‌جا به دنیا اومدم ولی پدر مادرم ایرانی‌ان.",
+   "en": "I was born here, but my parents are Iranian.",
+   "cat": "aboutme",
+   "note": "Handy diaspora intro.",
+   "formal": "این‌جا به دنیا آمدم ولی پدر و مادرم ایرانی هستند.",
+   "tr": "injaa be donyaa oomadam vali pedar maadaram iraani-an.",
+   "words": [
+    "اومدم"
+   ],
+   "rank": 505
+  },
+  {
+   "id": "c-0121",
+   "fa": "هنوز درست نشده.",
+   "en": "It still hasn't been fixed.",
+   "cat": "problems",
+   "formal": "هنوز درست نشده است.",
+   "tr": "hanooz dorost nashode.",
+   "words": [
+    "نشده"
+   ],
+   "rank": 509
+  },
+  {
+   "id": "c-0122",
+   "fa": "دیدی گفتم؟",
+   "en": "See, I told you!",
+   "cat": "reactions",
+   "tr": "didi goftam?",
+   "words": [
+    "دیدی"
+   ],
+   "rank": 515
+  },
+  {
+   "id": "c-0123",
+   "fa": "مسابقه رو دیدی؟",
+   "en": "Did you watch the match?",
+   "cat": "smalltalk",
+   "formal": "مسابقه را دیدی؟",
+   "tr": "mosaabeghe ro didi?",
+   "words": [
+    "مسابقه",
+    "دیدی"
+   ],
+   "rank": 515
+  },
+  {
+   "id": "c-0124",
+   "fa": "همینه که هست.",
+   "en": "It is what it is.",
+   "cat": "idioms",
+   "note": "Also 'take it or leave it'.",
+   "formal": "همین است که هست.",
+   "tr": "hamine ke hast.",
+   "words": [
+    "همینه"
+   ],
+   "rank": 521
+  },
+  {
+   "id": "c-0125",
+   "fa": "بچه‌ها رو بردم مدرسه.",
+   "en": "I took the kids to school.",
+   "cat": "family",
+   "formal": "بچه‌ها را به مدرسه بردم.",
+   "tr": "bachche-haa ro bordam madrese.",
+   "words": [
+    "مدرسه"
+   ],
+   "rank": 526
+  },
+  {
+   "id": "c-0126",
+   "fa": "دیشب بازی تیم ملی رو دیدی؟",
+   "en": "Did you watch the national team's game last night?",
+   "cat": "smalltalk",
+   "formal": "دیشب بازی تیم ملی را دیدی؟",
+   "tr": "dishab baazi-ye tim-e melli ro didi?",
+   "words": [
+    "تیم"
+   ],
+   "rank": 527
+  },
+  {
+   "id": "c-0127",
+   "fa": "برنامه تغییر کرده.",
+   "en": "The plan has changed.",
+   "cat": "plans",
+   "formal": "برنامه تغییر کرده است.",
+   "tr": "barnaame taghyir karde.",
+   "words": [
+    "تغییر"
+   ],
+   "rank": 529
+  },
+  {
+   "id": "c-0128",
+   "fa": "چقدر تغییر کردی!",
+   "en": "You've changed so much!",
+   "cat": "smalltalk",
+   "formal": "چقدر تغییر کرده‌ای!",
+   "tr": "cheghadr taghyir kardi!",
+   "words": [
+    "تغییر"
+   ],
+   "rank": 529
+  },
+  {
+   "id": "c-0129",
+   "fa": "خیلی خوشحالم که اومدی.",
+   "en": "I'm so glad you came.",
+   "cat": "feelings",
+   "formal": "خیلی خوشحالم که آمدی.",
+   "tr": "kheyli khoshhaalam ke oomadi.",
+   "words": [
+    "خوشحالم"
+   ],
+   "rank": 531
+  },
+  {
+   "id": "c-0130",
+   "fa": "اونم میاد؟",
+   "en": "Is he coming too?",
+   "cat": "plans",
+   "formal": "او هم می‌آید؟",
+   "tr": "oonam miaad?",
+   "words": [
+    "اونم"
+   ],
+   "rank": 536
+  },
+  {
+   "id": "c-0131",
+   "fa": "داستان چیه؟",
+   "en": "What's the story?",
+   "cat": "glue",
+   "note": "Asking what happened or what's going on.",
+   "formal": "داستان چیست؟",
+   "tr": "daastaan chiye?",
+   "words": [
+    "داستان"
+   ],
+   "rank": 548
+  },
+  {
+   "id": "c-0132",
+   "fa": "اون یه داستان دیگه‌ست.",
+   "en": "That's a whole other story.",
+   "cat": "idioms",
+   "formal": "آن داستان دیگری است.",
+   "tr": "oon ye daastaan-e dige-ast.",
+   "words": [
+    "داستان"
+   ],
+   "rank": 548
+  },
+  {
+   "id": "c-0133",
+   "fa": "همیشه این کارو می‌کرد.",
+   "en": "He always used to do that.",
+   "cat": "glue",
+   "formal": "همیشه این کار را می‌کرد.",
+   "tr": "hamishe in kaaro mikard.",
+   "words": [
+    "میکرد"
+   ],
+   "rank": 550
+  },
+  {
+   "id": "c-0134",
+   "fa": "مطمئنم درست می‌شه.",
+   "en": "I'm sure it'll work out.",
+   "cat": "support",
+   "formal": "مطمئنم درست می‌شود.",
+   "tr": "motma'ennam dorost mishe.",
+   "words": [
+    "مطمئنم"
+   ],
+   "rank": 551
+  },
+  {
+   "id": "c-0135",
+   "fa": "سیگار رو ترک کردم.",
+   "en": "I quit smoking.",
+   "cat": "health",
+   "formal": "سیگار را ترک کردم.",
+   "tr": "sigaar ro tark kardam.",
+   "words": [
+    "ترک",
+    "سیگار"
+   ],
+   "rank": 568
+  },
+  {
+   "id": "c-0136",
+   "fa": "صدای منو داری؟",
+   "en": "Can you hear me?",
+   "cat": "phone",
+   "formal": "صدای مرا داری؟",
+   "tr": "sedaa-ye mano daari?",
+   "words": [
+    "صدای"
+   ],
+   "rank": 570
+  },
+  {
+   "id": "c-0137",
+   "fa": "صدای تلویزیونو کم کن.",
+   "en": "Turn the TV down.",
+   "cat": "home",
+   "formal": "صدای تلویزیون را کم کن.",
+   "tr": "sedaa-ye televiziyono kam kon.",
+   "words": [
+    "صدای"
+   ],
+   "rank": 570
+  },
+  {
+   "id": "c-0138",
+   "fa": "یه سوال دارم.",
+   "en": "I have a question.",
+   "cat": "requests",
+   "formal": "یک سؤال دارم.",
+   "tr": "ye so'aal daaram.",
+   "words": [
+    "سوال"
+   ],
+   "rank": 577
+  },
+  {
+   "id": "c-0139",
+   "fa": "جدا؟ باورم نمی‌شه!",
+   "en": "Seriously? I can't believe it!",
+   "cat": "reactions",
+   "note": "«جدا؟» = 'really?'",
+   "formal": "جداً؟ باورم نمی‌شود!",
+   "tr": "jedan? baavaram nemishe!",
+   "words": [
+    "جدا"
+   ],
+   "rank": 578
+  },
+  {
+   "id": "c-0140",
+   "fa": "خارج زندگی می‌کنه.",
+   "en": "He lives abroad.",
+   "cat": "family",
+   "note": "«خارج» alone means abroad.",
+   "formal": "در خارج زندگی می‌کند.",
+   "tr": "khaarej zendegi mikone.",
+   "words": [
+    "خارج"
+   ],
+   "rank": 579
+  },
+  {
+   "id": "c-0141",
+   "fa": "برادرم خارج درس می‌خونه.",
+   "en": "My brother's studying abroad.",
+   "cat": "family",
+   "formal": "برادرم در خارج درس می‌خواند.",
+   "tr": "baraadaram khaarej dars mikhoone.",
+   "words": [
+    "برادرم",
+    "خارج"
+   ],
+   "rank": 579
+  },
+  {
+   "id": "c-0142",
+   "fa": "همش تقصیر منه.",
+   "en": "It's all my fault.",
+   "cat": "feelings",
+   "formal": "همه‌اش تقصیر من است.",
+   "tr": "hamash taghsir-e mane.",
+   "words": [
+    "همش"
+   ],
+   "rank": 580
+  },
+  {
+   "id": "c-0143",
+   "fa": "همش سرش تو گوشیشه.",
+   "en": "He's always on his phone.",
+   "cat": "family",
+   "formal": "همیشه سرش در گوشی‌اش است.",
+   "tr": "hamash sarash too gooshishe.",
+   "words": [
+    "همش",
+    "سرش"
+   ],
+   "rank": 580
+  },
+  {
+   "id": "c-0144",
+   "fa": "نون نداریم.",
+   "en": "We're out of bread.",
+   "cat": "home",
+   "formal": "نان نداریم.",
+   "tr": "noon nadaarim.",
+   "words": [
+    "نداریم"
+   ],
+   "rank": 582
+  },
+  {
+   "id": "c-0145",
+   "fa": "وقت نداریم، عجله کن.",
+   "en": "We don't have time, hurry up.",
+   "cat": "time",
+   "tr": "vaght nadaarim, ajale kon.",
+   "words": [
+    "نداریم"
+   ],
+   "rank": 582
+  },
+  {
+   "id": "c-0146",
+   "fa": "این همون چیزیه که می‌خواست.",
+   "en": "That's exactly what he wanted.",
+   "cat": "glue",
+   "formal": "این همان چیزی است که می‌خواست.",
+   "tr": "in hamoon chiziye ke mikhaast.",
+   "words": [
+    "چیزیه",
+    "میخواست"
+   ],
+   "rank": 583
+  },
+  {
+   "id": "c-0147",
+   "fa": "ورزش برای بدن خوبه.",
+   "en": "Exercise is good for your body.",
+   "cat": "health",
+   "formal": "ورزش برای بدن خوب است.",
+   "tr": "varzesh baraa-ye badan khoobe.",
+   "words": [
+    "بدن"
+   ],
+   "rank": 585
+  },
+  {
+   "id": "c-0148",
+   "fa": "اگه بفهمن عصبانی می‌شن.",
+   "en": "If they find out, they'll be angry.",
+   "cat": "problems",
+   "formal": "اگر بفهمند عصبانی می‌شوند.",
+   "tr": "age befahman asabaani mishan.",
+   "words": [
+    "میشن",
+    "عصبانی"
+   ],
+   "rank": 586
+  },
+  {
+   "id": "c-0149",
+   "fa": "بچه‌ها زود بزرگ می‌شن.",
+   "en": "Kids grow up fast.",
+   "cat": "family",
+   "formal": "بچه‌ها زود بزرگ می‌شوند.",
+   "tr": "bachche-haa zood bozorg mishan.",
+   "words": [
+    "میشن"
+   ],
+   "rank": 586
+  },
+  {
+   "id": "c-0150",
+   "fa": "کنترل تلویزیون کجاست؟",
+   "en": "Where's the TV remote?",
+   "cat": "home",
+   "tr": "kontorol-e televiziyon kojaast?",
+   "words": [
+    "کنترل"
+   ],
+   "rank": 596
+  },
+  {
+   "id": "c-0151",
+   "fa": "این دلیل نمی‌شه.",
+   "en": "That's no excuse.",
+   "cat": "opinions",
+   "note": "Lit. 'this doesn't make a reason'.",
+   "formal": "این دلیل نمی‌شود.",
+   "tr": "in dalil nemishe.",
+   "words": [
+    "دلیل"
+   ],
+   "rank": 610
+  },
+  {
+   "id": "c-0152",
+   "fa": "این فیلمو قبلاً دیده.",
+   "en": "He's already seen this movie.",
+   "cat": "smalltalk",
+   "formal": "این فیلم را قبلاً دیده است.",
+   "tr": "in filmo ghablan dide.",
+   "words": [
+    "دیده"
+   ],
+   "rank": 611
+  },
+  {
+   "id": "c-0153",
+   "fa": "به چیزی احتیاج داری؟",
+   "en": "Do you need anything?",
+   "cat": "requests",
+   "tr": "be chizi ehtiyaaj daari?",
+   "words": [
+    "احتیاج"
+   ],
+   "rank": 612
+  },
+  {
+   "id": "c-0154",
+   "fa": "درک می‌کنم چی می‌گی.",
+   "en": "I understand what you're saying.",
+   "cat": "support",
+   "formal": "درک می‌کنم چه می‌گویی.",
+   "tr": "dark mikonam chi migi.",
+   "words": [
+    "درک"
+   ],
+   "rank": 616
+  },
+  {
+   "id": "c-0155",
+   "fa": "هیچ‌کس جواب نداد.",
+   "en": "Nobody picked up.",
+   "cat": "phone",
+   "tr": "hichkas javaab nadaad.",
+   "words": [
+    "هیچکس"
+   ],
+   "rank": 620
+  },
+  {
+   "id": "c-0156",
+   "fa": "هیچ‌کس نمی‌دونه.",
+   "en": "Nobody knows.",
+   "cat": "glue",
+   "formal": "هیچ‌کس نمی‌داند.",
+   "tr": "hichkas nemidoone.",
+   "words": [
+    "نمیدونه",
+    "هیچکس"
+   ],
+   "rank": 620
+  },
+  {
+   "id": "c-0157",
+   "fa": "یه لیوان آب برام بیار.",
+   "en": "Bring me a glass of water.",
+   "cat": "requests",
+   "formal": "یک لیوان آب برایم بیاور.",
+   "tr": "ye livaan aab baraam biyaar.",
+   "words": [
+    "بیار"
+   ],
+   "rank": 621
+  },
+  {
+   "id": "c-0158",
+   "fa": "اونو بیار این‌جا.",
+   "en": "Bring that over here.",
+   "cat": "requests",
+   "formal": "آن را بیاور این‌جا.",
+   "tr": "oono biyaar injaa.",
+   "words": [
+    "بیار"
+   ],
+   "rank": 621
+  },
+  {
+   "id": "c-0159",
+   "fa": "دوتا چایی لطفاً.",
+   "en": "Two teas, please.",
+   "cat": "food",
+   "formal": "دو تا چای لطفاً.",
+   "tr": "do taa chaayi lotfan.",
+   "words": [
+    "دوتا"
+   ],
+   "rank": 628
+  },
+  {
+   "id": "c-0160",
+   "fa": "این کتاب رو خوندی؟",
+   "en": "Have you read this book?",
+   "cat": "smalltalk",
+   "formal": "این کتاب را خواندی؟",
+   "tr": "in ketaab ro khoondi?",
+   "words": [
+    "کتاب"
+   ],
+   "rank": 630
+  },
+  {
+   "id": "c-0161",
+   "fa": "پدرم بازنشسته‌ست.",
+   "en": "My father's retired.",
+   "cat": "aboutme",
+   "formal": "پدرم بازنشسته است.",
+   "tr": "pedaram baazneshaste-ast.",
+   "words": [
+    "پدرم"
+   ],
+   "rank": 639
+  },
+  {
+   "id": "c-0162",
+   "fa": "می‌خوام بدونم چی شده.",
+   "en": "I want to know what happened.",
+   "cat": "requests",
+   "formal": "می‌خواهم بدانم چه شده.",
+   "tr": "mikhaam bedoonam chi shode.",
+   "words": [
+    "بدونم"
+   ],
+   "rank": 651
+  },
+  {
+   "id": "c-0163",
+   "fa": "داشتن دعوا می‌کردن.",
+   "en": "They were fighting.",
+   "cat": "family",
+   "formal": "داشتند دعوا می‌کردند.",
+   "tr": "daashtan da'vaa mikardan.",
+   "words": [
+    "داشتن",
+    "میکردن"
+   ],
+   "rank": 652
+  },
+  {
+   "id": "c-0164",
+   "fa": "یه کوچولو صبر کن.",
+   "en": "Wait just a sec.",
+   "cat": "requests",
+   "note": "Cute, softened version of «یه کم».",
+   "formal": "کمی صبر کن.",
+   "tr": "ye koochoolo sabr kon.",
+   "words": [
+    "کوچولو"
+   ],
+   "rank": 661
+  },
+  {
+   "id": "c-0165",
+   "fa": "نمی‌تونه بیاد.",
+   "en": "He can't come.",
+   "cat": "plans",
+   "formal": "نمی‌تواند بیاید.",
+   "tr": "nemitoone biyaad.",
+   "words": [
+    "نمیتونه"
+   ],
+   "rank": 662
+  },
+  {
+   "id": "c-0166",
+   "fa": "حداقل یه زنگ می‌زدی!",
+   "en": "You could at least have called!",
+   "cat": "problems",
+   "formal": "حداقل یک زنگ می‌زدی!",
+   "tr": "hadde-aghal ye zang mizadi!",
+   "words": [
+    "حداقل"
+   ],
+   "rank": 669
+  },
+  {
+   "id": "c-0167",
+   "fa": "بلیت‌ها رو گرفتن؟",
+   "en": "Did they get the tickets?",
+   "cat": "plans",
+   "formal": "بلیت‌ها را گرفتند؟",
+   "tr": "belit-haa ro gereftan?",
+   "words": [
+    "گرفتن"
+   ],
+   "rank": 670
+  },
+  {
+   "id": "c-0168",
+   "fa": "پسرم کلاس اوله.",
+   "en": "My son's in first grade.",
+   "cat": "family",
+   "formal": "پسرم کلاس اول است.",
+   "tr": "pesaram kelaas-e avvale.",
+   "words": [
+    "پسرم"
+   ],
+   "rank": 677
+  },
+  {
+   "id": "c-0169",
+   "fa": "بهش توجه نکن.",
+   "en": "Don't pay any attention to him.",
+   "cat": "support",
+   "formal": "به او توجه نکن.",
+   "tr": "behesh tavajjoh nakon.",
+   "words": [
+    "توجه"
+   ],
+   "rank": 678
+  },
+  {
+   "id": "c-0170",
+   "fa": "تو آینده می‌خوای چی کاره بشی؟",
+   "en": "What do you want to be in the future?",
+   "cat": "smalltalk",
+   "formal": "در آینده می‌خواهی چه کاره شوی؟",
+   "tr": "too aayande mikhaay chi kaare beshi?",
+   "words": [
+    "آینده"
+   ],
+   "rank": 679
+  },
+  {
+   "id": "c-0171",
+   "fa": "صدا قطع و وصل می‌شه.",
+   "en": "The sound keeps cutting out.",
+   "cat": "phone",
+   "formal": "صدا قطع و وصل می‌شود.",
+   "tr": "sedaa ghat' o vasl mishe.",
+   "words": [
+    "صدا"
+   ],
+   "rank": 680
+  },
+  {
+   "id": "c-0172",
+   "fa": "ساعت چهار می‌بینمت.",
+   "en": "See you at four.",
+   "cat": "plans",
+   "tr": "saa'at-e chaahaar mibinamet.",
+   "words": [
+    "چهار"
+   ],
+   "rank": 683
+  },
+  {
+   "id": "c-0173",
+   "fa": "شما چی پیشنهاد می‌کنید؟",
+   "en": "What do you recommend?",
+   "cat": "food",
+   "note": "Ask a waiter or shopkeeper.",
+   "formal": "شما چه پیشنهاد می‌کنید؟",
+   "tr": "shomaa chi pishnahaad mikonid?",
+   "words": [
+    "پیشنهاد"
+   ],
+   "rank": 687
+  },
+  {
+   "id": "c-0174",
+   "fa": "دوستت هم بیاد.",
+   "en": "Your friend can come too.",
+   "cat": "plans",
+   "formal": "دوستت هم بیاید.",
+   "tr": "doostet ham biyaad.",
+   "words": [
+    "دوستت"
+   ],
+   "rank": 695
+  },
+  {
+   "id": "c-0175",
+   "fa": "منم دوستت دارم.",
+   "en": "I love you too.",
+   "cat": "feelings",
+   "formal": "من هم دوستت دارم.",
+   "tr": "manam doostet daaram.",
+   "words": [
+    "دوستت"
+   ],
+   "rank": 695
+  },
+  {
+   "id": "c-0176",
+   "fa": "چرا این‌قدر داد می‌زنی؟",
+   "en": "Why are you yelling so much?",
+   "cat": "problems",
+   "formal": "چرا این‌قدر فریاد می‌زنی؟",
+   "tr": "cheraa inghadr daad mizani?",
+   "words": [
+    "میزنی"
+   ],
+   "rank": 700
+  },
+  {
+   "id": "c-0177",
+   "fa": "کی بهم سر می‌زنی؟",
+   "en": "When are you coming to see me?",
+   "cat": "plans",
+   "formal": "کی به من سر می‌زنی؟",
+   "tr": "key behem sar mizani?",
+   "words": [
+    "میزنی"
+   ],
+   "rank": 700
+  },
+  {
+   "id": "c-0178",
+   "fa": "باید زودتر آماده بشیم.",
+   "en": "We need to get ready sooner.",
+   "cat": "plans",
+   "formal": "باید زودتر آماده بشویم.",
+   "tr": "baayad zoodtar aamaade beshim.",
+   "words": [
+    "بشیم"
+   ],
+   "rank": 701
+  },
+  {
+   "id": "c-0179",
+   "fa": "شماها کی میاین؟",
+   "en": "When are you guys coming?",
+   "cat": "plans",
+   "note": "«شماها» = you all, informal plural.",
+   "formal": "شما کی می‌آیید؟",
+   "tr": "shomaa-haa key miyaayn?",
+   "words": [
+    "شماها"
+   ],
+   "rank": 702
+  },
+  {
+   "id": "c-0180",
+   "fa": "رابطه‌ت با خانواده‌ت چطوره؟",
+   "en": "How's your relationship with your family?",
+   "cat": "family",
+   "formal": "رابطه‌ات با خانواده‌ات چطور است؟",
+   "tr": "raabete-t baa khaanevaade-t chetore?",
+   "words": [
+    "رابطه"
+   ],
+   "rank": 703
+  },
+  {
+   "id": "c-0181",
+   "fa": "رابطه‌شون خراب شده.",
+   "en": "Things have gone bad between them.",
+   "cat": "problems",
+   "formal": "رابطه‌شان خراب شده است.",
+   "tr": "raabete-shoon kharaab shode.",
+   "words": [
+    "رابطه"
+   ],
+   "rank": 703
+  },
+  {
+   "id": "c-0182",
+   "fa": "کی می‌رسه؟",
+   "en": "When will it get here?",
+   "cat": "time",
+   "formal": "کی می‌رسد؟",
+   "tr": "key mirese?",
+   "words": [
+    "میرسه"
+   ],
+   "rank": 711
+  },
+  {
+   "id": "c-0183",
+   "fa": "بهش بگو بهم زنگ بزنه.",
+   "en": "Tell him to call me.",
+   "cat": "phone",
+   "formal": "به او بگو به من زنگ بزند.",
+   "tr": "behesh begoo behem zang bezane.",
+   "words": [
+    "بزنه"
+   ],
+   "rank": 712
+  },
+  {
+   "id": "c-0184",
+   "fa": "نفر بعدی کیه؟",
+   "en": "Who's next?",
+   "cat": "glue",
+   "formal": "نفر بعدی کیست؟",
+   "tr": "nafar-e ba'di kiye?",
+   "words": [
+    "بعدی"
+   ],
+   "rank": 713
+  },
+  {
+   "id": "c-0185",
+   "fa": "قسمت بعدی رو دیدی؟",
+   "en": "Have you watched the next episode?",
+   "cat": "smalltalk",
+   "formal": "قسمت بعدی را دیدی؟",
+   "tr": "ghesmat-e ba'di ro didi?",
+   "words": [
+    "قسمت",
+    "بعدی"
+   ],
+   "rank": 713
+  },
+  {
+   "id": "c-0186",
+   "fa": "تلفنو جواب نمی‌ده.",
+   "en": "She's not picking up.",
+   "cat": "phone",
+   "formal": "تلفن را جواب نمی‌دهد.",
+   "tr": "telefono javaab nemide.",
+   "words": [
+    "تلفن"
+   ],
+   "rank": 716
+  },
+  {
+   "id": "c-0187",
+   "fa": "این چیزا مهم نیست.",
+   "en": "These things don't matter.",
+   "cat": "support",
+   "formal": "این چیزها مهم نیست.",
+   "tr": "in chizaa mohem nist.",
+   "words": [
+    "چیزا"
+   ],
+   "rank": 720
+  },
+  {
+   "id": "c-0188",
+   "fa": "من از این‌جور چیزا خوشم نمیاد.",
+   "en": "I'm not into that kind of thing.",
+   "cat": "opinions",
+   "formal": "من از این‌جور چیزها خوشم نمی‌آید.",
+   "tr": "man az injoor chizaa khosham nemiyaad.",
+   "words": [
+    "اینجور",
+    "چیزا"
+   ],
+   "rank": 720
+  },
+  {
+   "id": "c-0189",
+   "fa": "رفتار زشتی بود.",
+   "en": "That was rude.",
+   "cat": "opinions",
+   "tr": "raftaar-e zeshti bood.",
+   "words": [
+    "رفتار"
+   ],
+   "rank": 721
+  },
+  {
+   "id": "c-0190",
+   "fa": "طبیعی رفتار کن.",
+   "en": "Act natural.",
+   "cat": "requests",
+   "tr": "tabi'i raftaar kon.",
+   "words": [
+    "طبیعی",
+    "رفتار"
+   ],
+   "rank": 721
+  },
+  {
+   "id": "c-0191",
+   "fa": "از جات تکون نخور.",
+   "en": "Don't move from your spot.",
+   "cat": "requests",
+   "formal": "از جایت تکان نخور.",
+   "tr": "az jaat tekoon nakhor.",
+   "words": [
+    "تکون"
+   ],
+   "rank": 722
+  },
+  {
+   "id": "c-0192",
+   "fa": "یه چیزایی شنیدم.",
+   "en": "I've heard a few things.",
+   "cat": "smalltalk",
+   "formal": "چیزهایی شنیده‌ام.",
+   "tr": "ye chizaa'i shenidam.",
+   "words": [
+    "چیزایی"
+   ],
+   "rank": 723
+  },
+  {
+   "id": "c-0193",
+   "fa": "پدرت چی کاره‌ست؟",
+   "en": "What does your dad do?",
+   "cat": "family",
+   "formal": "پدرت چه کاره است؟",
+   "tr": "pedaret chi kaarast?",
+   "words": [
+    "پدرت"
+   ],
+   "rank": 724
+  },
+  {
+   "id": "c-0194",
+   "fa": "مواظب خودتون باشین.",
+   "en": "Take care of yourselves.",
+   "cat": "support",
+   "formal": "مواظب خودتان باشید.",
+   "tr": "movaazeb-e khodetoon baashin.",
+   "words": [
+    "باشین"
+   ],
+   "rank": 725
+  },
+  {
+   "id": "c-0195",
+   "fa": "بالاخره رسیدی!",
+   "en": "You finally made it!",
+   "cat": "reactions",
+   "tr": "baalaakhare residi!",
+   "words": [
+    "بالاخره"
+   ],
+   "rank": 727
+  },
+  {
+   "id": "c-0196",
+   "fa": "یه کاپشن سیاه می‌خوام.",
+   "en": "I want a black jacket.",
+   "cat": "shopping",
+   "formal": "یک کاپشن سیاه می‌خواهم.",
+   "tr": "ye kaapshan-e siyaah mikhaam.",
+   "words": [
+    "سیاه"
+   ],
+   "rank": 731
+  },
+  {
+   "id": "c-0197",
+   "fa": "دختره خیلی بامزه بود.",
+   "en": "That girl was really funny.",
+   "cat": "opinions",
+   "note": "ـه here means 'that girl' we talked about.",
+   "formal": "آن دختر خیلی بامزه بود.",
+   "tr": "dokhtare kheyli baamaze bood.",
+   "words": [
+    "دختره",
+    "بامزه"
+   ],
+   "rank": 732
+  },
+  {
+   "id": "c-0198",
+   "fa": "به فوتبال علاقه داری؟",
+   "en": "Are you into football?",
+   "cat": "smalltalk",
+   "tr": "be footbaal alaaghe daari?",
+   "words": [
+    "علاقه"
+   ],
+   "rank": 735
+  },
+  {
+   "id": "c-0199",
+   "fa": "قسمت نبود.",
+   "en": "It wasn't meant to be.",
+   "cat": "idioms",
+   "note": "«قسمت» = fate, destiny here.",
+   "tr": "ghesmat nabood.",
+   "words": [
+    "قسمت"
+   ],
+   "rank": 736
+  },
+  {
+   "id": "c-0200",
+   "fa": "مسئول این قسمت کیه؟",
+   "en": "Who's in charge of this section?",
+   "cat": "work",
+   "formal": "مسئول این قسمت کیست؟",
+   "tr": "mas'ool-e in ghesmat kiye?",
+   "words": [
+    "مسئول",
+    "قسمت"
+   ],
+   "rank": 736
+  },
+  {
+   "id": "c-0201",
+   "fa": "می‌خوام بدونی که روت حساب می‌کنم.",
+   "en": "I want you to know I'm counting on you.",
+   "cat": "support",
+   "formal": "می‌خواهم بدانی که رویت حساب می‌کنم.",
+   "tr": "mikhaam bedooni ke rut hesaab mikonam.",
+   "words": [
+    "بدونی"
+   ],
+   "rank": 737
+  },
+  {
+   "id": "c-0202",
+   "fa": "باید بدونی که دوستت دارم.",
+   "en": "You should know that I love you.",
+   "cat": "feelings",
+   "formal": "باید بدانی که دوستت دارم.",
+   "tr": "baayad bedooni ke doostet daaram.",
+   "words": [
+    "بدونی"
+   ],
+   "rank": 737
+  },
+  {
+   "id": "c-0203",
+   "fa": "توش چی هست؟",
+   "en": "What's in it?",
+   "cat": "food",
+   "formal": "داخلش چه هست؟",
+   "tr": "tush chi hast?",
+   "words": [
+    "توش"
+   ],
+   "rank": 740
+  },
+  {
+   "id": "c-0204",
+   "fa": "می‌بینی؟ گفتم که!",
+   "en": "See? I told you!",
+   "cat": "reactions",
+   "tr": "mibini? goftam ke!",
+   "words": [
+    "بینی"
+   ],
+   "rank": 743
+  },
+  {
+   "id": "c-0205",
+   "fa": "کامل توضیح بده.",
+   "en": "Explain it fully.",
+   "cat": "requests",
+   "tr": "kaamel tozih bede.",
+   "words": [
+    "کامل"
+   ],
+   "rank": 745
+  },
+  {
+   "id": "c-0206",
+   "fa": "اون که نمی‌تونه کاری بکنه.",
+   "en": "There's nothing he can do.",
+   "cat": "problems",
+   "formal": "او که نمی‌تواند کاری بکند.",
+   "tr": "oon ke nemitoone kaari bokone.",
+   "words": [
+    "بکنه"
+   ],
+   "rank": 747
+  },
+  {
+   "id": "c-0207",
+   "fa": "هیچ راهی نداره؟",
+   "en": "Is there no way at all?",
+   "cat": "problems",
+   "formal": "هیچ راهی ندارد؟",
+   "tr": "hich raahi nadaare?",
+   "words": [
+    "راهی"
+   ],
+   "rank": 755
+  },
+  {
+   "id": "c-0208",
+   "fa": "باشه، فعلاً خداحافظ.",
+   "en": "Okay, bye for now.",
+   "cat": "phone",
+   "tr": "baashe, fe'lan khodaahaafez.",
+   "words": [
+    "خداحافظ"
+   ],
+   "rank": 757
+  },
+  {
+   "id": "c-0209",
+   "fa": "پا شو دیگه!",
+   "en": "Get up already!",
+   "cat": "requests",
+   "formal": "برخیز دیگر!",
+   "tr": "paa sho dige!",
+   "words": [
+    "پا"
+   ],
+   "rank": 759
+  },
+  {
+   "id": "c-0210",
+   "fa": "باهام میای؟",
+   "en": "Will you come with me?",
+   "cat": "plans",
+   "formal": "با من می‌آیی؟",
+   "tr": "baaham miyaay?",
+   "words": [
+    "باهام"
+   ],
+   "rank": 760
+  },
+  {
+   "id": "c-0211",
+   "fa": "باهام حرف بزن.",
+   "en": "Talk to me.",
+   "cat": "support",
+   "formal": "با من حرف بزن.",
+   "tr": "baaham harf bezan.",
+   "words": [
+    "باهام"
+   ],
+   "rank": 760
+  },
+  {
+   "id": "c-0212",
+   "fa": "هر وقت آزاد شدی بهم زنگ بزن.",
+   "en": "Call me whenever you're free.",
+   "cat": "phone",
+   "formal": "هر وقت آزاد شدی به من زنگ بزن.",
+   "tr": "har vaght aazaad shodi behem zang bezan.",
+   "words": [
+    "آزاد"
+   ],
+   "rank": 768
+  },
+  {
+   "id": "c-0213",
+   "fa": "این‌جا چی نوشته؟",
+   "en": "What does it say here?",
+   "cat": "requests",
+   "formal": "این‌جا چه نوشته است؟",
+   "tr": "injaa chi neveshte?",
+   "words": [
+    "نوشته"
+   ],
+   "rank": 771
+  },
+  {
+   "id": "c-0214",
+   "fa": "یه دوست قدیمی رو دیدم.",
+   "en": "I ran into an old friend.",
+   "cat": "smalltalk",
+   "formal": "یک دوست قدیمی را دیدم.",
+   "tr": "ye doost-e ghadimi ro didam.",
+   "words": [
+    "قدیمی"
+   ],
+   "rank": 774
+  },
+  {
+   "id": "c-0215",
+   "fa": "خدا می‌دونه.",
+   "en": "God knows.",
+   "cat": "reactions",
+   "formal": "خدا می‌داند.",
+   "tr": "khodaa midoone.",
+   "words": [
+    "میدونه"
+   ],
+   "rank": 777
+  },
+  {
+   "id": "c-0216",
+   "fa": "کسی می‌دونه کجاست؟",
+   "en": "Does anyone know where it is?",
+   "cat": "glue",
+   "formal": "کسی می‌داند کجاست؟",
+   "tr": "kasi midoone kojaast?",
+   "words": [
+    "میدونه"
+   ],
+   "rank": 777
+  },
+  {
+   "id": "c-0217",
+   "fa": "پرواز ساعت چنده؟",
+   "en": "What time is the flight?",
+   "cat": "transport",
+   "formal": "پرواز ساعت چند است؟",
+   "tr": "parvaaz saa'at chande?",
+   "words": [
+    "پرواز"
+   ],
+   "rank": 778
+  },
+  {
+   "id": "c-0218",
+   "fa": "از کدوم کشور اومدی؟",
+   "en": "Which country are you from?",
+   "cat": "smalltalk",
+   "formal": "از کدام کشور آمده‌ای؟",
+   "tr": "az kodoom keshvar oomadi?",
+   "words": [
+    "کشور"
+   ],
+   "rank": 779
+  },
+  {
+   "id": "c-0219",
+   "fa": "منو مسخره می‌کنی؟",
+   "en": "Are you making fun of me?",
+   "cat": "feelings",
+   "formal": "مرا مسخره می‌کنی؟",
+   "tr": "mano maskhare mikoni?",
+   "words": [
+    "مسخره"
+   ],
+   "rank": 783
+  },
+  {
+   "id": "c-0220",
+   "fa": "باید وقت بیشتری بذاری.",
+   "en": "You need to put in more time.",
+   "cat": "work",
+   "formal": "باید وقت بیشتری بگذاری.",
+   "tr": "baayad vaght-e bishtari bezaari.",
+   "words": [
+    "بیشتری"
+   ],
+   "rank": 791
+  },
+  {
+   "id": "c-0221",
+   "fa": "فرصت نکردم.",
+   "en": "I didn't get a chance.",
+   "cat": "work",
+   "note": "Common excuse for not doing something.",
+   "tr": "forsat nakardam.",
+   "words": [
+    "فرصت"
+   ],
+   "rank": 800
+  },
+  {
+   "id": "c-0222",
+   "fa": "دلم خواست.",
+   "en": "I just felt like it.",
+   "cat": "feelings",
+   "tr": "delam khaast.",
+   "words": [
+    "خواست"
+   ],
+   "rank": 802
+  },
+  {
+   "id": "c-0223",
+   "fa": "هر چی دلت خواست سفارش بده.",
+   "en": "Order whatever you like.",
+   "cat": "food",
+   "formal": "هر چه دلت خواست سفارش بده.",
+   "tr": "har chi delet khaast sefaaresh bede.",
+   "words": [
+    "خواست"
+   ],
+   "rank": 802
+  },
+  {
+   "id": "c-0224",
+   "fa": "زودباش، دیرمون شد!",
+   "en": "Hurry up, we're late!",
+   "cat": "time",
+   "formal": "زود باش، دیرمان شد!",
+   "tr": "zood baash, diremoon shod!",
+   "words": [
+    "زودباش"
+   ],
+   "rank": 804
+  },
+  {
+   "id": "c-0225",
+   "fa": "صبر کن بچه‌ها آماده بشن.",
+   "en": "Wait for the kids to get ready.",
+   "cat": "family",
+   "formal": "صبر کن بچه‌ها آماده شوند.",
+   "tr": "sabr kon bachche-haa aamaade beshan.",
+   "words": [
+    "بشن"
+   ],
+   "rank": 806
+  },
+  {
+   "id": "c-0226",
+   "fa": "رفتیم دیدن مادربزرگم.",
+   "en": "We went to visit my grandma.",
+   "cat": "family",
+   "formal": "رفتیم به دیدن مادربزرگم.",
+   "tr": "raftim didan-e maadarbozorgam.",
+   "words": [
+    "دیدن"
+   ],
+   "rank": 808
+  },
+  {
+   "id": "c-0227",
+   "fa": "خطر نداره؟",
+   "en": "Isn't it dangerous?",
+   "cat": "problems",
+   "formal": "خطر ندارد؟",
+   "tr": "khatar nadaare?",
+   "words": [
+    "خطر"
+   ],
+   "rank": 811
+  },
+  {
+   "id": "c-0228",
+   "fa": "اون زنی که دیروز اومد کی بود؟",
+   "en": "Who was that woman who came yesterday?",
+   "cat": "glue",
+   "formal": "آن زنی که دیروز آمد که بود؟",
+   "tr": "oon zani ke dirooz oomad ki bood?",
+   "words": [
+    "زنی"
+   ],
+   "rank": 827
+  },
+  {
+   "id": "c-0229",
+   "fa": "خیلی تلاش کرد.",
+   "en": "He tried really hard.",
+   "cat": "work",
+   "tr": "kheyli talaash kard.",
+   "words": [
+    "تلاش"
+   ],
+   "rank": 828
+  },
+  {
+   "id": "c-0230",
+   "fa": "چه عجیب!",
+   "en": "How weird!",
+   "cat": "reactions",
+   "tr": "che ajib!",
+   "words": [
+    "عجیب"
+   ],
+   "rank": 830
+  },
+  {
+   "id": "c-0231",
+   "fa": "تو هم همراه ما میای؟",
+   "en": "Are you coming with us too?",
+   "cat": "plans",
+   "formal": "تو هم همراه ما می‌آیی؟",
+   "tr": "to ham hamraah-e maa miaay?",
+   "words": [
+    "همراه"
+   ],
+   "rank": 833
+  },
+  {
+   "id": "c-0232",
+   "fa": "از جون من چی می‌خوان؟",
+   "en": "What do they want from me?!",
+   "cat": "problems",
+   "note": "Exasperated.",
+   "formal": "از جان من چه می‌خواهند؟",
+   "tr": "az joon-e man chi mikhaan?",
+   "words": [
+    "میخوان",
+    "خوان"
+   ],
+   "rank": 835
+  },
+  {
+   "id": "c-0233",
+   "fa": "زود برگرد.",
+   "en": "Come back soon.",
+   "cat": "family",
+   "tr": "zood bargard.",
+   "words": [
+    "برگرد"
+   ],
+   "rank": 837
+  },
+  {
+   "id": "c-0234",
+   "fa": "ما بهتون خبر می‌دیم.",
+   "en": "We'll let you know.",
+   "cat": "work",
+   "formal": "ما به شما خبر می‌دهیم.",
+   "tr": "maa behetoon khabar midim.",
+   "words": [
+    "میدیم"
+   ],
+   "rank": 838
+  },
+  {
+   "id": "c-0235",
+   "fa": "دست نزن، داغه!",
+   "en": "Don't touch, it's hot!",
+   "cat": "home",
+   "formal": "دست نزن، داغ است!",
+   "tr": "dast nazan, daaghe!",
+   "words": [
+    "نزن"
+   ],
+   "rank": 839
+  },
+  {
+   "id": "c-0236",
+   "fa": "باید ببریمش بیمارستان.",
+   "en": "We have to take him to the hospital.",
+   "cat": "health",
+   "formal": "باید او را به بیمارستان ببریم.",
+   "tr": "baayad bebarimesh bimaarestaan.",
+   "words": [
+    "بیمارستان"
+   ],
+   "rank": 840
+  },
+  {
+   "id": "c-0237",
+   "fa": "شما اهل کجا هستین؟",
+   "en": "Where are you from?",
+   "cat": "smalltalk",
+   "note": "Polite.",
+   "formal": "شما اهل کجا هستید؟",
+   "tr": "shomaa ahl-e kojaa hastin?",
+   "words": [
+    "اهل",
+    "هستین"
+   ],
+   "rank": 841
+  },
+  {
+   "id": "c-0238",
+   "fa": "مادرت چطوره؟",
+   "en": "How's your mother?",
+   "cat": "family",
+   "formal": "مادرت چطور است؟",
+   "tr": "maadaret chetore?",
+   "words": [
+    "مادرت"
+   ],
+   "rank": 842
+  },
+  {
+   "id": "c-0239",
+   "fa": "فشار کار خیلی زیاده.",
+   "en": "The work pressure is huge.",
+   "cat": "work",
+   "formal": "فشار کار خیلی زیاد است.",
+   "tr": "feshaar-e kaar kheyli ziyaade.",
+   "words": [
+    "فشار"
+   ],
+   "rank": 845
+  },
+  {
+   "id": "c-0240",
+   "fa": "فشار خونش بالاست.",
+   "en": "His blood pressure is high.",
+   "cat": "health",
+   "tr": "feshaar-e khoonesh baalaast.",
+   "words": [
+    "فشار"
+   ],
+   "rank": 845
+  },
+  {
+   "id": "c-0241",
+   "fa": "گزارش رو تا فردا می‌فرستم.",
+   "en": "I'll send the report by tomorrow.",
+   "cat": "work",
+   "formal": "گزارش را تا فردا می‌فرستم.",
+   "tr": "gozaaresh ro taa fardaa miferestam.",
+   "words": [
+    "گزارش"
+   ],
+   "rank": 848
+  },
+  {
+   "id": "c-0242",
+   "fa": "برام خیلی مهمه.",
+   "en": "It really matters to me.",
+   "cat": "feelings",
+   "formal": "برایم خیلی مهم است.",
+   "tr": "baraam kheyli mohemme.",
+   "words": [
+    "مهمه"
+   ],
+   "rank": 850
+  },
+  {
+   "id": "c-0243",
+   "fa": "تورو خدا بیا.",
+   "en": "Please, come!",
+   "cat": "requests",
+   "note": "Pleading; lit. 'by God'.",
+   "formal": "تو را به خدا بیا.",
+   "tr": "to ro khodaa biyaa.",
+   "words": [
+    "تورو"
+   ],
+   "rank": 853
+  },
+  {
+   "id": "c-0244",
+   "fa": "این‌جا قهوه هم می‌دن؟",
+   "en": "Do they serve coffee here too?",
+   "cat": "food",
+   "formal": "این‌جا قهوه هم می‌دهند؟",
+   "tr": "injaa ghahve ham midan?",
+   "words": [
+    "میدن"
+   ],
+   "rank": 854
+  },
+  {
+   "id": "c-0245",
+   "fa": "چه خبره این‌جا؟",
+   "en": "What's going on here?",
+   "cat": "reactions",
+   "formal": "این‌جا چه خبر است؟",
+   "tr": "che khabare injaa?",
+   "words": [
+    "خبره"
+   ],
+   "rank": 857
+  },
+  {
+   "id": "c-0246",
+   "fa": "خانوم، ببخشید...",
+   "en": "Excuse me, ma'am...",
+   "cat": "starters",
+   "formal": "خانم، ببخشید...",
+   "tr": "khaanoom, bebakhshid...",
+   "words": [
+    "خانوم"
+   ],
+   "rank": 859
+  },
+  {
+   "id": "c-0247",
+   "fa": "خانومش دکتره.",
+   "en": "His wife is a doctor.",
+   "cat": "family",
+   "note": "«خانومش» = his wife, colloquial.",
+   "formal": "همسرش پزشک است.",
+   "tr": "khaanoomesh doktore.",
+   "words": [
+    "خانوم"
+   ],
+   "rank": 859
+  },
+  {
+   "id": "c-0248",
+   "fa": "خودشون می‌دونن.",
+   "en": "That's up to them.",
+   "cat": "opinions",
+   "formal": "خودشان می‌دانند.",
+   "tr": "khodeshoon midoonan.",
+   "words": [
+    "خودشون"
+   ],
+   "rank": 860
+  },
+  {
+   "id": "c-0249",
+   "fa": "اصلاً انتظار نداشتم.",
+   "en": "I really didn't expect that.",
+   "cat": "reactions",
+   "tr": "aslan entezaar nadaashtam.",
+   "words": [
+    "انتظار"
+   ],
+   "rank": 862
+  },
+  {
+   "id": "c-0250",
+   "fa": "چندتا می‌خوای؟",
+   "en": "How many do you want?",
+   "cat": "shopping",
+   "formal": "چند تا می‌خواهی؟",
+   "tr": "chand-taa mikhaay?",
+   "words": [
+    "چندتا"
+   ],
+   "rank": 863
+  },
+  {
+   "id": "c-0251",
+   "fa": "امیدوارم بتونیم بیایم.",
+   "en": "I hope we can make it.",
+   "cat": "plans",
+   "formal": "امیدوارم بتوانیم بیاییم.",
+   "tr": "omidvaaram betoonim biyaaym.",
+   "words": [
+    "بتونیم"
+   ],
+   "rank": 872
+  },
+  {
+   "id": "c-0252",
+   "fa": "اینو چجوری درست کردی؟",
+   "en": "How did you make this?",
+   "cat": "food",
+   "formal": "این را چگونه درست کردی؟",
+   "tr": "ino chejoori dorost kardi?",
+   "words": [
+    "چجوری"
+   ],
+   "rank": 875
+  },
+  {
+   "id": "c-0253",
+   "fa": "اگه بتونی بیای خیلی خوب می‌شه.",
+   "en": "It'd be great if you could come.",
+   "cat": "requests",
+   "formal": "اگر بتوانی بیایی خیلی خوب می‌شود.",
+   "tr": "age betooni biyaay kheyli khoob mishe.",
+   "words": [
+    "بتونی"
+   ],
+   "rank": 881
+  },
+  {
+   "id": "c-0254",
+   "fa": "چرا عصبانی‌ای؟",
+   "en": "Why are you angry?",
+   "cat": "feelings",
+   "formal": "چرا عصبانی هستی؟",
+   "tr": "cheraa asabaani-i?",
+   "words": [
+    "عصبانی"
+   ],
+   "rank": 883
+  },
+  {
+   "id": "c-0255",
+   "fa": "اگه بتونه، میاد.",
+   "en": "If he can, he'll come.",
+   "cat": "plans",
+   "formal": "اگر بتواند، می‌آید.",
+   "tr": "age betoone, miyaad.",
+   "words": [
+    "بتونه"
+   ],
+   "rank": 884
+  },
+  {
+   "id": "c-0256",
+   "fa": "مشکلت حل شد؟",
+   "en": "Did your problem get sorted?",
+   "cat": "problems",
+   "tr": "moshkelet hal shod?",
+   "words": [
+    "حل"
+   ],
+   "rank": 885
+  },
+  {
+   "id": "c-0257",
+   "fa": "سر خیابون منتظرتم.",
+   "en": "I'm waiting for you at the top of the street.",
+   "cat": "transport",
+   "formal": "سر خیابان منتظرت هستم.",
+   "tr": "sar-e khiyaaboon montazeretam.",
+   "words": [
+    "خیابون"
+   ],
+   "rank": 886
+  },
+  {
+   "id": "c-0258",
+   "fa": "کی برنده شد؟",
+   "en": "Who won?",
+   "cat": "smalltalk",
+   "formal": "چه کسی برنده شد؟",
+   "tr": "ki barande shod?",
+   "words": [
+    "برنده"
+   ],
+   "rank": 887
+  },
+  {
+   "id": "c-0259",
+   "fa": "چک کن ببین رسیده یا نه.",
+   "en": "Check whether it's arrived.",
+   "cat": "work",
+   "formal": "بررسی کن ببین رسیده است یا نه.",
+   "tr": "chek kon bebin reside yaa na.",
+   "words": [
+    "چک"
+   ],
+   "rank": 888
+  },
+  {
+   "id": "c-0260",
+   "fa": "اون‌وقت تو چی گفتی؟",
+   "en": "And then what did you say?",
+   "cat": "glue",
+   "formal": "آن‌وقت تو چه گفتی؟",
+   "tr": "oon vaght to chi gofti?",
+   "words": [
+    "اونوقت"
+   ],
+   "rank": 889
+  },
+  {
+   "id": "c-0261",
+   "fa": "یه نفس راحت کشیدم.",
+   "en": "I breathed a sigh of relief.",
+   "cat": "feelings",
+   "formal": "یک نفس راحت کشیدم.",
+   "tr": "ye nafas-e raahat keshidam.",
+   "words": [
+    "نفس"
+   ],
+   "rank": 891
+  },
+  {
+   "id": "c-0262",
+   "fa": "می‌بینی چی می‌گم؟",
+   "en": "See what I mean?",
+   "cat": "glue",
+   "formal": "می‌بینی چه می‌گویم؟",
+   "tr": "mibini chi migam?",
+   "words": [
+    "میبینی"
+   ],
+   "rank": 892
+  },
+  {
+   "id": "c-0263",
+   "fa": "معنی نداره!",
+   "en": "That's not on! / That makes no sense!",
+   "cat": "reactions",
+   "note": "Scolding: 'there's no excuse for this'.",
+   "formal": "معنی ندارد!",
+   "tr": "ma'ni nadaare!",
+   "words": [
+    "معنی"
+   ],
+   "rank": 893
+  },
+  {
+   "id": "c-0264",
+   "fa": "کاش می‌شد بیشتر بمونم.",
+   "en": "I wish I could stay longer.",
+   "cat": "feelings",
+   "formal": "کاش می‌شد بیشتر بمانم.",
+   "tr": "kaash mishod bishtar bemoonam.",
+   "words": [
+    "میشد"
+   ],
+   "rank": 894
+  },
+  {
+   "id": "c-0265",
+   "fa": "ارزش نداره.",
+   "en": "It's not worth it.",
+   "cat": "opinions",
+   "formal": "ارزش ندارد.",
+   "tr": "arzesh nadaare.",
+   "words": [
+    "ارزش"
+   ],
+   "rank": 899
+  },
+  {
+   "id": "c-0266",
+   "fa": "زیاد انتظار نداشته باش.",
+   "en": "Don't expect too much.",
+   "cat": "opinions",
+   "tr": "ziyaad entezaar nadaashte baash.",
+   "words": [
+    "نداشته"
+   ],
+   "rank": 903
+  },
+  {
+   "id": "c-0267",
+   "fa": "جشن تولدش کیه؟",
+   "en": "When's her birthday party?",
+   "cat": "plans",
+   "formal": "جشن تولدش کی است؟",
+   "tr": "jashn-e tavalodesh keye?",
+   "words": [
+    "جشن"
+   ],
+   "rank": 905
+  },
+  {
+   "id": "c-0268",
+   "fa": "درمورد چی حرف می‌زنی؟",
+   "en": "What are you talking about?",
+   "cat": "glue",
+   "formal": "درباره‌ی چه حرف می‌زنی؟",
+   "tr": "dar mored-e chi harf mizani?",
+   "words": [
+    "درمورد"
+   ],
+   "rank": 908
+  },
+  {
+   "id": "c-0269",
+   "fa": "شرط می‌بندم یادش رفته.",
+   "en": "I bet he forgot.",
+   "cat": "opinions",
+   "formal": "شرط می‌بندم یادش رفته است.",
+   "tr": "shart mibandam yaadesh rafte.",
+   "words": [
+    "شرط"
+   ],
+   "rank": 909
+  },
+  {
+   "id": "c-0270",
+   "fa": "من این‌جام اگه کاری داشتی.",
+   "en": "I'm here if you need anything.",
+   "cat": "support",
+   "formal": "من این‌جا هستم اگر کاری داشتی.",
+   "tr": "man injaam age kaari daashti.",
+   "words": [
+    "اینجام"
+   ],
+   "rank": 912
+  },
+  {
+   "id": "c-0271",
+   "fa": "تنهایی رفتی؟",
+   "en": "Did you go on your own?",
+   "cat": "smalltalk",
+   "tr": "tanhaayi rafti?",
+   "words": [
+    "تنهایی"
+   ],
+   "rank": 916
+  },
+  {
+   "id": "c-0272",
+   "fa": "هر چی بگه قبول دارم.",
+   "en": "Whatever he says, I'll go with it.",
+   "cat": "opinions",
+   "formal": "هر چه بگوید قبول دارم.",
+   "tr": "har chi bege ghabool daaram.",
+   "words": [
+    "بگه"
+   ],
+   "rank": 918
+  },
+  {
+   "id": "c-0273",
+   "fa": "آدمی نیست که دروغ بگه.",
+   "en": "He's not the kind of person who lies.",
+   "cat": "opinions",
+   "formal": "آدمی نیست که دروغ بگوید.",
+   "tr": "aadami nist ke doroogh bege.",
+   "words": [
+    "آدمی",
+    "بگه"
+   ],
+   "rank": 918
+  },
+  {
+   "id": "c-0274",
+   "fa": "خونه نیستن.",
+   "en": "They're not home.",
+   "cat": "phone",
+   "formal": "خانه نیستند.",
+   "tr": "khoone nistan.",
+   "words": [
+    "نیستن"
+   ],
+   "rank": 923
+  },
+  {
+   "id": "c-0275",
+   "fa": "صدمه ندیدی؟",
+   "en": "You didn't get hurt?",
+   "cat": "support",
+   "formal": "آسیب ندیدی؟",
+   "tr": "sadame nadidi?",
+   "words": [
+    "صدمه"
+   ],
+   "rank": 924
+  },
+  {
+   "id": "c-0276",
+   "fa": "امشب نمی‌تونیم بیایم.",
+   "en": "We can't come tonight.",
+   "cat": "plans",
+   "formal": "امشب نمی‌توانیم بیاییم.",
+   "tr": "emshab nemitoonim biyaaym.",
+   "words": [
+    "نمیتونیم"
+   ],
+   "rank": 925
+  },
+  {
+   "id": "c-0277",
+   "fa": "خیلی ساده بگم...",
+   "en": "To put it simply...",
+   "cat": "glue",
+   "formal": "خیلی ساده بگویم...",
+   "tr": "kheyli saade begam...",
+   "words": [
+    "ساده"
+   ],
+   "rank": 929
+  },
+  {
+   "id": "c-0278",
+   "fa": "همین کافیه، مرسی.",
+   "en": "That's enough, thanks.",
+   "cat": "food",
+   "formal": "همین کافی است، ممنون.",
+   "tr": "hamin kaafiye, mersi.",
+   "words": [
+    "کافیه"
+   ],
+   "rank": 931
+  },
+  {
+   "id": "c-0279",
+   "fa": "طبقه چندم می‌شینید؟",
+   "en": "What floor do you live on?",
+   "cat": "home",
+   "note": "«نشستن» = to live (somewhere) in Tehrani.",
+   "formal": "در طبقه‌ی چندم زندگی می‌کنید؟",
+   "tr": "tabaghe-ye chandom mishinin?",
+   "words": [
+    "طبقه"
+   ],
+   "rank": 932
+  },
+  {
+   "id": "c-0280",
+   "fa": "مارو هم دعوت کن.",
+   "en": "Invite us too.",
+   "cat": "plans",
+   "formal": "ما را هم دعوت کن.",
+   "tr": "maaro ham da'vat kon.",
+   "words": [
+    "مارو"
+   ],
+   "rank": 933
+  },
+  {
+   "id": "c-0281",
+   "fa": "مارو یادت نره.",
+   "en": "Don't forget about us.",
+   "cat": "taarof",
+   "formal": "ما را فراموش نکن.",
+   "tr": "maaro yaadet nare.",
+   "words": [
+    "مارو"
+   ],
+   "rank": 933
+  },
+  {
+   "id": "c-0282",
+   "fa": "نذار ببینه.",
+   "en": "Don't let him see.",
+   "cat": "requests",
+   "formal": "نگذار ببیند.",
+   "tr": "nazaar bebine.",
+   "words": [
+    "ببینه"
+   ],
+   "rank": 934
+  },
+  {
+   "id": "c-0283",
+   "fa": "جز تو کسی رو ندارم.",
+   "en": "I've got no one but you.",
+   "cat": "feelings",
+   "formal": "جز تو کسی را ندارم.",
+   "tr": "joz to kasi ro nadaaram.",
+   "words": [
+    "جز"
+   ],
+   "rank": 937
+  },
+  {
+   "id": "c-0284",
+   "fa": "ایشون همکارم هستن.",
+   "en": "This is my colleague.",
+   "cat": "work",
+   "note": "Polite 'he/she' for introducing someone.",
+   "formal": "ایشان همکارم هستند.",
+   "tr": "ishoon hamkaaram hastan.",
+   "words": [
+    "ایشون"
+   ],
+   "rank": 939
+  },
+  {
+   "id": "c-0285",
+   "fa": "لازم نیست چیزی رو ثابت کنی.",
+   "en": "You don't have to prove anything.",
+   "cat": "support",
+   "formal": "لازم نیست چیزی را ثابت کنی.",
+   "tr": "laazem nist chizi ro saabet koni.",
+   "words": [
+    "ثابت"
+   ],
+   "rank": 941
+  },
+  {
+   "id": "c-0286",
+   "fa": "اشتباه بزرگی کردم.",
+   "en": "I made a big mistake.",
+   "cat": "problems",
+   "tr": "eshtebaah-e bozorgi kardam.",
+   "words": [
+    "بزرگی"
+   ],
+   "rank": 947
+  },
+  {
+   "id": "c-0287",
+   "fa": "سر خیابون اصلی پیاده‌ام کنید.",
+   "en": "Drop me off at the main road.",
+   "cat": "transport",
+   "formal": "سر خیابان اصلی پیاده‌ام کنید.",
+   "tr": "sar-e khiyaaboon-e asli piyaade-am konid.",
+   "words": [
+    "اصلی"
+   ],
+   "rank": 948
+  },
+  {
+   "id": "c-0288",
+   "fa": "داری به من تیکه می‌ندازی؟",
+   "en": "Are you taking a dig at me?",
+   "cat": "idioms",
+   "note": "«تیکه انداختن» = make a snide remark.",
+   "formal": "داری به من کنایه می‌زنی؟",
+   "tr": "daari be man tike mindaazi?",
+   "words": [
+    "تیکه"
+   ],
+   "rank": 950
+  },
+  {
+   "id": "c-0289",
+   "fa": "یه تیکه کیک برام بذار.",
+   "en": "Save me a piece of cake.",
+   "cat": "food",
+   "formal": "یک تکه کیک برایم بگذار.",
+   "tr": "ye tike keyk baraam bezaar.",
+   "words": [
+    "تیکه"
+   ],
+   "rank": 950
+  },
+  {
+   "id": "c-0290",
+   "fa": "داداش، چه خبر؟",
+   "en": "Hey bro, what's up?",
+   "cat": "starters",
+   "note": "Also used for male friends.",
+   "formal": "برادر، چه خبر؟",
+   "tr": "daadaash, che khabar?",
+   "words": [
+    "داداش"
+   ],
+   "rank": 952
+  },
+  {
+   "id": "c-0291",
+   "fa": "اصلاً ایده ندارم.",
+   "en": "I have no idea.",
+   "cat": "reactions",
+   "formal": "اصلاً ایده‌ای ندارم.",
+   "tr": "aslan ide nadaaram.",
+   "words": [
+    "ایده"
+   ],
+   "rank": 953
+  },
+  {
+   "id": "c-0292",
+   "fa": "تمومش کن دیگه!",
+   "en": "Cut it out already!",
+   "cat": "reactions",
+   "formal": "تمامش کن دیگر!",
+   "tr": "tamoomesh kon dige!",
+   "words": [
+    "تمومش"
+   ],
+   "rank": 956
+  },
+  {
+   "id": "c-0293",
+   "fa": "اون پیرهن سفیده رو نشونم بدین.",
+   "en": "Show me that white shirt.",
+   "cat": "shopping",
+   "formal": "آن پیراهن سفید را نشانم بدهید.",
+   "tr": "oon pirhan sefide ro neshoonam bedin.",
+   "words": [
+    "سفید"
+   ],
+   "rank": 958
+  },
+  {
+   "id": "c-0294",
+   "fa": "خودشه!",
+   "en": "That's it! / That's the one!",
+   "cat": "reactions",
+   "formal": "خودش است!",
+   "tr": "khodeshe!",
+   "words": [
+    "خودشه"
+   ],
+   "rank": 960
+  },
+  {
+   "id": "c-0295",
+   "fa": "کارش خیلی خوبه.",
+   "en": "He's really good at what he does.",
+   "cat": "work",
+   "formal": "کارش خیلی خوب است.",
+   "tr": "kaaresh kheyli khoobe.",
+   "words": [
+    "کارش"
+   ],
+   "rank": 961
+  },
+  {
+   "id": "c-0296",
+   "fa": "قسم می‌خورم راست می‌گم.",
+   "en": "I swear I'm telling the truth.",
+   "cat": "opinions",
+   "formal": "قسم می‌خورم راست می‌گویم.",
+   "tr": "ghasam mikhoram raast migam.",
+   "words": [
+    "قسم"
+   ],
+   "rank": 963
+  },
+  {
+   "id": "c-0297",
+   "fa": "درخواستمو قبول کردن.",
+   "en": "They accepted my application.",
+   "cat": "work",
+   "formal": "درخواستم را قبول کردند.",
+   "tr": "darkhaastamo ghabool kardan.",
+   "words": [
+    "درخواست"
+   ],
+   "rank": 965
+  },
+  {
+   "id": "c-0298",
+   "fa": "فردا می‌رم دفتر.",
+   "en": "I'm going to the office tomorrow.",
+   "cat": "work",
+   "formal": "فردا به دفتر می‌روم.",
+   "tr": "fardaa miram daftar.",
+   "words": [
+    "دفتر"
+   ],
+   "rank": 967
+  },
+  {
+   "id": "c-0299",
+   "fa": "بریم یه قدم بزنیم؟",
+   "en": "Shall we go for a walk?",
+   "cat": "plans",
+   "formal": "برویم کمی قدم بزنیم؟",
+   "tr": "berim ye ghadam bezanim?",
+   "words": [
+    "قدم"
+   ],
+   "rank": 970
+  },
+  {
+   "id": "c-0300",
+   "fa": "بابت دیشب ببخشید.",
+   "en": "Sorry about last night.",
+   "cat": "support",
+   "tr": "baabat-e dishab bebakhshid.",
+   "words": [
+    "بابت"
+   ],
+   "rank": 971
+  },
+  {
+   "id": "c-0301",
+   "fa": "مرسی بابت همه‌چی.",
+   "en": "Thanks for everything.",
+   "cat": "taarof",
+   "formal": "متشکرم بابت همه‌چیز.",
+   "tr": "mersi baabat-e hame chi.",
+   "words": [
+    "بابت"
+   ],
+   "rank": 971
+  },
+  {
+   "id": "c-0302",
+   "fa": "تا حالا این‌طوری نبوده.",
+   "en": "It's never been like this before.",
+   "cat": "problems",
+   "formal": "تا حالا این‌طور نبوده است.",
+   "tr": "taa haalaa intori naboode.",
+   "words": [
+    "نبوده"
+   ],
+   "rank": 973
+  },
+  {
+   "id": "c-0303",
+   "fa": "طبقه‌ی دوم، واحد سه.",
+   "en": "Second floor, unit three.",
+   "cat": "home",
+   "tr": "tabaghe-ye dovvom, vaahed-e se.",
+   "words": [
+    "دوم",
+    "واحد"
+   ],
+   "rank": 974
+  },
+  {
+   "id": "c-0304",
+   "fa": "جریان چیه؟",
+   "en": "What's the story?",
+   "cat": "glue",
+   "note": "Asking what's going on.",
+   "formal": "جریان چیست؟",
+   "tr": "jaryaan chiye?",
+   "words": [
+    "جریان"
+   ],
+   "rank": 976
+  },
+  {
+   "id": "c-0305",
+   "fa": "مراسم کِیه؟",
+   "en": "When's the ceremony?",
+   "cat": "plans",
+   "note": "Weddings, funerals, memorials.",
+   "formal": "مراسم کی است؟",
+   "tr": "maraasem keye?",
+   "words": [
+    "مراسم"
+   ],
+   "rank": 979
+  },
+  {
+   "id": "c-0306",
+   "fa": "باید برم اداره.",
+   "en": "I have to go to the office.",
+   "cat": "work",
+   "note": "اداره: a government or company office.",
+   "formal": "باید به اداره بروم.",
+   "tr": "baayad beram edaare.",
+   "words": [
+    "اداره"
+   ],
+   "rank": 980
+  },
+  {
+   "id": "c-0307",
+   "fa": "وضعیت خیلی خرابه.",
+   "en": "Things are really bad.",
+   "cat": "problems",
+   "formal": "وضعیت خیلی خراب است.",
+   "tr": "vaz'iyat kheyli kharaabe.",
+   "words": [
+    "وضعیت"
+   ],
+   "rank": 981
+  },
+  {
+   "id": "c-0308",
+   "fa": "براتون چایی بیارم؟",
+   "en": "Can I get you some tea?",
+   "cat": "taarof",
+   "formal": "برایتان چای بیاورم؟",
+   "tr": "baraatoon chaayi biyaaram?",
+   "words": [
+    "براتون"
+   ],
+   "rank": 983
+  },
+  {
+   "id": "c-0309",
+   "fa": "یه ثانیه صبر کن.",
+   "en": "Hang on a second.",
+   "cat": "requests",
+   "formal": "یک ثانیه صبر کن.",
+   "tr": "ye saaniye sabr kon.",
+   "words": [
+    "ثانیه"
+   ],
+   "rank": 984
+  },
+  {
+   "id": "c-0310",
+   "fa": "چی آوردی؟",
+   "en": "What did you bring?",
+   "cat": "home",
+   "formal": "چه آوردی؟",
+   "tr": "chi aavordi?",
+   "words": [
+    "آوردی"
+   ],
+   "rank": 986
+  },
+  {
+   "id": "c-0311",
+   "fa": "بهترین روز زندگیم بود.",
+   "en": "It was the best day of my life.",
+   "cat": "feelings",
+   "formal": "بهترین روز زندگی‌ام بود.",
+   "tr": "behtarin rooz-e zendegim bood.",
+   "words": [
+    "زندگیم"
+   ],
+   "rank": 987
+  },
+  {
+   "id": "c-0312",
+   "fa": "پیامم بهت رسیده؟",
+   "en": "Did you get my message?",
+   "cat": "phone",
+   "formal": "پیامم به تو رسیده است؟",
+   "tr": "payaamam behet reside?",
+   "words": [
+    "رسیده"
+   ],
+   "rank": 988
+  },
+  {
+   "id": "c-0313",
+   "fa": "اگه تو موقعیت من بودی چی کار می‌کردی؟",
+   "en": "What would you do in my position?",
+   "cat": "opinions",
+   "formal": "اگر در موقعیت من بودی چه کار می‌کردی؟",
+   "tr": "age too mogheiyat-e man boodi chi kaar mikardi?",
+   "words": [
+    "موقعیت"
+   ],
+   "rank": 991
+  },
+  {
+   "id": "c-0314",
+   "fa": "مسئله این نیست.",
+   "en": "That's not the point.",
+   "cat": "opinions",
+   "tr": "mas'ale in nist.",
+   "words": [
+    "مسئله"
+   ],
+   "rank": 993
+  },
+  {
+   "id": "c-0315",
+   "fa": "ما هم کم کم بلند می‌شیم.",
+   "en": "We'll be heading off soon too.",
+   "cat": "taarof",
+   "note": "Polite signal that guests are about to leave.",
+   "formal": "ما هم کم‌کم بلند می‌شویم.",
+   "tr": "maa ham kam-kam boland mishim.",
+   "words": [
+    "میشیم"
+   ],
+   "rank": 997
+  },
+  {
+   "id": "c-0316",
+   "fa": "شنیدی چی شد؟",
+   "en": "Did you hear what happened?",
+   "cat": "smalltalk",
+   "formal": "شنیدی چه شد؟",
+   "tr": "shenidi chi shod?",
+   "words": [
+    "شنیدی"
+   ],
+   "rank": 1002
+  },
+  {
+   "id": "c-0317",
+   "fa": "به‌زودی می‌بینمت.",
+   "en": "See you soon.",
+   "cat": "time",
+   "tr": "be zoodi mibinamet.",
+   "words": [
+    "زودی"
+   ],
+   "rank": 1003
+  },
+  {
+   "id": "c-0318",
+   "fa": "چرا خبرم نکردی؟",
+   "en": "Why didn't you let me know?",
+   "cat": "problems",
+   "formal": "چرا به من خبر ندادی؟",
+   "tr": "cheraa khabaram nakardi?",
+   "words": [
+    "نکردی"
+   ],
+   "rank": 1004
+  },
+  {
+   "id": "c-0319",
+   "fa": "کیفت اون‌جاست.",
+   "en": "Your bag's over there.",
+   "cat": "home",
+   "formal": "کیفت آن‌جاست.",
+   "tr": "kifet oonjaast.",
+   "words": [
+    "اونجاست"
+   ],
+   "rank": 1005
+  },
+  {
+   "id": "c-0320",
+   "fa": "محل کارم نزدیکه.",
+   "en": "My work is close by.",
+   "cat": "aboutme",
+   "formal": "محل کارم نزدیک است.",
+   "tr": "mahall-e kaaram nazdike.",
+   "words": [
+    "محل"
+   ],
+   "rank": 1006
+  },
+  {
+   "id": "c-0321",
+   "fa": "نیازی نیست.",
+   "en": "There's no need.",
+   "cat": "taarof",
+   "tr": "niyaazi nist.",
+   "words": [
+    "نیازی"
+   ],
+   "rank": 1009
+  },
+  {
+   "id": "c-0322",
+   "fa": "سرش خیلی شلوغه.",
+   "en": "He's really busy.",
+   "cat": "work",
+   "formal": "سرش خیلی شلوغ است.",
+   "tr": "sarash kheyli shoologhe.",
+   "words": [
+    "سرش"
+   ],
+   "rank": 1010
+  },
+  {
+   "id": "c-0323",
+   "fa": "نمی‌خوای بیای؟",
+   "en": "Don't you want to come?",
+   "cat": "plans",
+   "formal": "نمی‌خواهی بیایی؟",
+   "tr": "nemikhaay biyaay?",
+   "words": [
+    "نمیخوای"
+   ],
+   "rank": 1011
+  },
+  {
+   "id": "c-0324",
+   "fa": "برا چی؟",
+   "en": "What for?",
+   "cat": "glue",
+   "formal": "برای چه؟",
+   "tr": "baraa chi?",
+   "words": [
+    "برا"
+   ],
+   "rank": 1013
+  },
+  {
+   "id": "c-0325",
+   "fa": "همون‌طور که گفتم…",
+   "en": "As I said…",
+   "cat": "glue",
+   "formal": "همان‌طور که گفتم…",
+   "tr": "hamoon-toor ke goftam…",
+   "words": [
+    "همونطور"
+   ],
+   "rank": 1015
+  },
+  {
+   "id": "c-0326",
+   "fa": "زود باش وگرنه دیر می‌رسیم.",
+   "en": "Hurry up or we'll be late.",
+   "cat": "time",
+   "tr": "zood baash vagarna dir mirasim.",
+   "words": [
+    "وگرنه"
+   ],
+   "rank": 1017
+  },
+  {
+   "id": "c-0327",
+   "fa": "یه ذره بیشتر بریز.",
+   "en": "Pour a little more.",
+   "cat": "food",
+   "formal": "کمی بیشتر بریز.",
+   "tr": "ye zarre bishtar beriz.",
+   "words": [
+    "ذره"
+   ],
+   "rank": 1019
+  },
+  {
+   "id": "c-0328",
+   "fa": "امکان داره یه لحظه بیاید؟",
+   "en": "Could you come over for a sec?",
+   "cat": "requests",
+   "formal": "امکان دارد یک لحظه بیایید؟",
+   "tr": "emkaan daare ye lahze biyaayd?",
+   "words": [
+    "امکان"
+   ],
+   "rank": 1027
+  },
+  {
+   "id": "c-0329",
+   "fa": "به نظرت احترام می‌ذارم ولی…",
+   "en": "I respect your opinion, but…",
+   "cat": "opinions",
+   "formal": "به نظرت احترام می‌گذارم ولی…",
+   "tr": "be nazaret ehteraam mizaaram vali…",
+   "words": [
+    "احترام"
+   ],
+   "rank": 1030
+  },
+  {
+   "id": "c-0330",
+   "fa": "می‌بینم که سرت شلوغه.",
+   "en": "I can see you're busy.",
+   "cat": "work",
+   "formal": "می‌بینم که سرت شلوغ است.",
+   "tr": "mibinam ke saret shoologhe.",
+   "words": [
+    "بینم"
+   ],
+   "rank": 1036
+  },
+  {
+   "id": "c-0331",
+   "fa": "چه کار احمقانه‌ای!",
+   "en": "What a stupid thing to do!",
+   "cat": "reactions",
+   "tr": "che kaar-e ahmaghaane'i!",
+   "words": [
+    "احمقانه"
+   ],
+   "rank": 1038
+  },
+  {
+   "id": "c-0332",
+   "fa": "نتیجه کنکور اومد؟",
+   "en": "Are the entrance exam results out?",
+   "cat": "smalltalk",
+   "formal": "نتیجه‌ی کنکور آمد؟",
+   "tr": "natije-ye konkoor oomad?",
+   "words": [
+    "نتیجه"
+   ],
+   "rank": 1041
+  },
+  {
+   "id": "c-0333",
+   "fa": "امیدوارم به موقع برسه.",
+   "en": "I hope it gets there on time.",
+   "cat": "time",
+   "formal": "امیدوارم به موقع برسد.",
+   "tr": "omidvaaram be moghe' berese.",
+   "words": [
+    "برسه"
+   ],
+   "rank": 1044
+  },
+  {
+   "id": "c-0334",
+   "fa": "محض اطلاع",
+   "en": "Just so you know",
+   "cat": "glue",
+   "note": "FYI; often before passing on news.",
+   "tr": "mahz-e ettelaa'",
+   "words": [
+    "محض"
+   ],
+   "rank": 1045
+  },
+  {
+   "id": "c-0335",
+   "fa": "محض رضای خدا یه بار گوش کن.",
+   "en": "For God's sake, listen for once.",
+   "cat": "requests",
+   "formal": "محض رضای خدا یک بار گوش کن.",
+   "tr": "mahz-e rezaa-ye khodaa ye baar goosh kon.",
+   "words": [
+    "محض"
+   ],
+   "rank": 1045
+  },
+  {
+   "id": "c-0336",
+   "fa": "از کله‌ی سحر بیدارم.",
+   "en": "I've been up since the crack of dawn.",
+   "cat": "idioms",
+   "note": "Lit. 'since the head of dawn'.",
+   "formal": "از سحر بیدارم.",
+   "tr": "az kalle-ye sahar bidaaram.",
+   "words": [
+    "کله"
+   ],
+   "rank": 1046
+  },
+  {
+   "id": "c-0337",
+   "fa": "شک دارم بیاد.",
+   "en": "I doubt he'll come.",
+   "cat": "opinions",
+   "formal": "شک دارم بیاید.",
+   "tr": "shak daaram biyaad.",
+   "words": [
+    "شک"
+   ],
+   "rank": 1048
+  },
+  {
+   "id": "c-0338",
+   "fa": "بین خودمون می‌مونه.",
+   "en": "It stays between us.",
+   "cat": "idioms",
+   "formal": "بین خودمان می‌ماند.",
+   "tr": "beyn-e khodemoon mimoone.",
+   "words": [
+    "میمونه"
+   ],
+   "rank": 1050
+  },
+  {
+   "id": "c-0339",
+   "fa": "قیمتش دو برابر شده.",
+   "en": "Its price has doubled.",
+   "cat": "shopping",
+   "formal": "قیمتش دو برابر شده است.",
+   "tr": "gheymatesh do baraabar shode.",
+   "words": [
+    "برابر"
+   ],
+   "rank": 1054
+  },
+  {
+   "id": "c-0340",
+   "fa": "سر چی بحث‌تون شد؟",
+   "en": "What did you argue about?",
+   "cat": "problems",
+   "formal": "سر چه بحث‌تان شد؟",
+   "tr": "sar-e chi bahsetoon shod?",
+   "words": [
+    "بحث"
+   ],
+   "rank": 1061
+  },
+  {
+   "id": "c-0341",
+   "fa": "دیگه از حد گذشته.",
+   "en": "This has gone too far.",
+   "cat": "problems",
+   "formal": "دیگر از حد گذشته است.",
+   "tr": "dige az hadd gozashte.",
+   "words": [
+    "حد"
+   ],
+   "rank": 1063
+  },
+  {
+   "id": "c-0342",
+   "fa": "بیش از حد شلوغه.",
+   "en": "It's way too crowded.",
+   "cat": "problems",
+   "formal": "بیش از حد شلوغ است.",
+   "tr": "bish az hadd shoologhe.",
+   "words": [
+    "بیش",
+    "حد"
+   ],
+   "rank": 1063
+  },
+  {
+   "id": "c-0343",
+   "fa": "همه رو اشتباهی پاک کردم.",
+   "en": "I deleted them all by mistake.",
+   "cat": "problems",
+   "formal": "همه را اشتباهی پاک کردم.",
+   "tr": "hame ro eshtebaahi paak kardam.",
+   "words": [
+    "پاک"
+   ],
+   "rank": 1064
+  },
+  {
+   "id": "c-0344",
+   "fa": "یه لحظه ساکت باشید.",
+   "en": "Be quiet for a second, everyone.",
+   "cat": "requests",
+   "formal": "یک لحظه ساکت باشید.",
+   "tr": "ye lahze saaket baashin.",
+   "words": [
+    "ساکت"
+   ],
+   "rank": 1065
+  },
+  {
+   "id": "c-0345",
+   "fa": "الو، صدامو داری؟",
+   "en": "Hello, can you hear me?",
+   "cat": "phone",
+   "formal": "الو، صدایم را داری؟",
+   "tr": "alo, sedaamo daari?",
+   "words": [
+    "الو"
+   ],
+   "rank": 1067
+  },
+  {
+   "id": "c-0346",
+   "fa": "فک کنم دیر کنه.",
+   "en": "I think he'll be late.",
+   "cat": "opinions",
+   "note": "فک کنم is the chat spelling of فکر کنم.",
+   "formal": "فکر کنم دیر کند.",
+   "tr": "fek konam dir kone.",
+   "words": [
+    "فک"
+   ],
+   "rank": 1068
+  },
+  {
+   "id": "c-0347",
+   "fa": "فک نکنم.",
+   "en": "I don't think so.",
+   "cat": "reactions",
+   "formal": "فکر نکنم.",
+   "tr": "fek nakonam.",
+   "words": [
+    "فک"
+   ],
+   "rank": 1068
+  },
+  {
+   "id": "c-0348",
+   "fa": "آدمای این‌جا خیلی مهربونن.",
+   "en": "People here are really kind.",
+   "cat": "opinions",
+   "formal": "آدم‌های این‌جا خیلی مهربان‌اند.",
+   "tr": "aadamaa-ye injaa kheyli mehraboonan.",
+   "words": [
+    "آدمای"
+   ],
+   "rank": 1071
+  },
+  {
+   "id": "c-0349",
+   "fa": "از این نوع چیزا خوشم نمیاد.",
+   "en": "I'm not into this kind of thing.",
+   "cat": "opinions",
+   "formal": "از این نوع چیزها خوشم نمی‌آید.",
+   "tr": "az in no' chizaa khosham nemiyaad.",
+   "words": [
+    "نوع"
+   ],
+   "rank": 1074
+  },
+  {
+   "id": "c-0350",
+   "fa": "امروز خیلی باد میاد.",
+   "en": "It's really windy today.",
+   "cat": "smalltalk",
+   "formal": "امروز باد زیادی می‌آید.",
+   "tr": "emrooz kheyli baad miyaad.",
+   "words": [
+    "باد"
+   ],
+   "rank": 1078
+  },
+  {
+   "id": "c-0351",
+   "fa": "می‌تونی امشب بمونی؟",
+   "en": "Can you stay tonight?",
+   "cat": "plans",
+   "formal": "می‌توانی امشب بمانی؟",
+   "tr": "mitooni emshab bemooni?",
+   "words": [
+    "بمونی"
+   ],
+   "rank": 1079
+  },
+  {
+   "id": "c-0352",
+   "fa": "هنوز باهاش در ارتباطی؟",
+   "en": "Are you still in touch with her?",
+   "cat": "smalltalk",
+   "formal": "هنوز با او در ارتباط هستی؟",
+   "tr": "hanooz baahaash dar ertebaati?",
+   "words": [
+    "ارتباط"
+   ],
+   "rank": 1082
+  },
+  {
+   "id": "c-0353",
+   "fa": "این اطراف داروخونه هست؟",
+   "en": "Is there a pharmacy around here?",
+   "cat": "transport",
+   "formal": "این اطراف داروخانه هست؟",
+   "tr": "in atraaf daaroo-khoone hast?",
+   "words": [
+    "اطراف"
+   ],
+   "rank": 1083
+  },
+  {
+   "id": "c-0354",
+   "fa": "از دست من کاری ساخته نیست.",
+   "en": "There's nothing I can do.",
+   "cat": "idioms",
+   "tr": "az dast-e man kaari saakhte nist.",
+   "words": [
+    "ساخته"
+   ],
+   "rank": 1084
+  },
+  {
+   "id": "c-0355",
+   "fa": "چقدر فاصله داره تا این‌جا؟",
+   "en": "How far is it from here?",
+   "cat": "transport",
+   "formal": "تا این‌جا چقدر فاصله دارد؟",
+   "tr": "cheghadr faasele daare taa injaa?",
+   "words": [
+    "فاصله"
+   ],
+   "rank": 1087
+  },
+  {
+   "id": "c-0356",
+   "fa": "اگه خدا بخواد.",
+   "en": "God willing.",
+   "cat": "reactions",
+   "formal": "اگر خدا بخواهد.",
+   "tr": "age khodaa bekhaad.",
+   "words": [
+    "بخواد"
+   ],
+   "rank": 1091
+  },
+  {
+   "id": "c-0357",
+   "fa": "هر وقت بخواد می‌تونه بیاد.",
+   "en": "He can come whenever he wants.",
+   "cat": "plans",
+   "formal": "هر وقت بخواهد می‌تواند بیاید.",
+   "tr": "har vaght bekhaad mitoone biyaad.",
+   "words": [
+    "بخواد"
+   ],
+   "rank": 1091
+  },
+  {
+   "id": "c-0358",
+   "fa": "واسه خودت دردسر درست نکن.",
+   "en": "Don't get yourself into trouble.",
+   "cat": "problems",
+   "formal": "برای خودت دردسر درست نکن.",
+   "tr": "vaase khodet dardesar dorost nakon.",
+   "words": [
+    "دردسر"
+   ],
+   "rank": 1093
+  },
+  {
+   "id": "c-0359",
+   "fa": "ببخشید دردسر دادم.",
+   "en": "Sorry for the trouble.",
+   "cat": "taarof",
+   "formal": "ببخشید زحمت دادم.",
+   "tr": "bebakhshid dardesar daadam.",
+   "words": [
+    "دردسر"
+   ],
+   "rank": 1093
+  },
+  {
+   "id": "c-0360",
+   "fa": "بالاخره تونستم بخوابم.",
+   "en": "I finally managed to get some sleep.",
+   "cat": "health",
+   "formal": "بالاخره توانستم بخوابم.",
+   "tr": "baalaakhare toonestam bekhaabam.",
+   "words": [
+    "تونستم"
+   ],
+   "rank": 1094
+  },
+  {
+   "id": "c-0361",
+   "fa": "همشون رفتن.",
+   "en": "They've all left.",
+   "cat": "glue",
+   "formal": "همه‌شان رفتند.",
+   "tr": "hamashoon raftan.",
+   "words": [
+    "همشون"
+   ],
+   "rank": 1095
+  },
+  {
+   "id": "c-0362",
+   "fa": "یه مقدار گرونه.",
+   "en": "It's a bit pricey.",
+   "cat": "shopping",
+   "formal": "کمی گران است.",
+   "tr": "ye meghdaar geroone.",
+   "words": [
+    "مقدار"
+   ],
+   "rank": 1096
+  },
+  {
+   "id": "c-0363",
+   "fa": "حسابی خسته‌ام.",
+   "en": "I'm really tired.",
+   "cat": "feelings",
+   "formal": "حسابی خسته هستم.",
+   "tr": "hesaabi khaste-am.",
+   "words": [
+    "حسابی"
+   ],
+   "rank": 1101
+  },
+  {
+   "id": "c-0364",
+   "fa": "تاریخ انقضاش کیه؟",
+   "en": "When does it expire?",
+   "cat": "shopping",
+   "formal": "تاریخ انقضایش کی است؟",
+   "tr": "taarikh-e enghezaash keye?",
+   "words": [
+    "تاریخ"
+   ],
+   "rank": 1105
+  },
+  {
+   "id": "c-0365",
+   "fa": "زیر تخت قایم شده بود.",
+   "en": "He was hiding under the bed.",
+   "cat": "home",
+   "formal": "زیر تخت پنهان شده بود.",
+   "tr": "zir-e takht ghaayem shode bood.",
+   "words": [
+    "تخت",
+    "قایم"
+   ],
+   "rank": 1107
+  },
+  {
+   "id": "c-0366",
+   "fa": "چیزای لازم رو خریدی؟",
+   "en": "Did you buy the stuff we need?",
+   "cat": "shopping",
+   "formal": "چیزهای لازم را خریدی؟",
+   "tr": "chizaa-ye laazem ro kharidi?",
+   "words": [
+    "چیزای"
+   ],
+   "rank": 1108
+  },
+  {
+   "id": "c-0367",
+   "fa": "این آهنگ مال کیه؟",
+   "en": "Who's this song by?",
+   "cat": "smalltalk",
+   "formal": "این آهنگ مال کیست؟",
+   "tr": "in aahang maal-e kiye?",
+   "words": [
+    "آهنگ"
+   ],
+   "rank": 1109
+  },
+  {
+   "id": "c-0368",
+   "fa": "اگه بخوام راستشو بگم...",
+   "en": "To be honest...",
+   "cat": "glue",
+   "formal": "اگر بخواهم راستش را بگویم...",
+   "tr": "age bekhaam raastesho begam...",
+   "words": [
+    "بخوام"
+   ],
+   "rank": 1110
+  },
+  {
+   "id": "c-0369",
+   "fa": "دیگه تحمل ندارم.",
+   "en": "I can't take it anymore.",
+   "cat": "feelings",
+   "formal": "دیگر تحمل ندارم.",
+   "tr": "dige tahammol nadaaram.",
+   "words": [
+    "تحمل"
+   ],
+   "rank": 1113
+  },
+  {
+   "id": "c-0370",
+   "fa": "یه جای امن بذارش.",
+   "en": "Put it somewhere safe.",
+   "cat": "home",
+   "formal": "آن را یک جای امن بگذار.",
+   "tr": "ye jaa-ye amn bezaaresh.",
+   "words": [
+    "امن"
+   ],
+   "rank": 1114
+  },
+  {
+   "id": "c-0371",
+   "fa": "دوربین گوشیم خرابه.",
+   "en": "My phone camera's broken.",
+   "cat": "phone",
+   "formal": "دوربین گوشی‌ام خراب است.",
+   "tr": "doorbin-e gooshim kharaabe.",
+   "words": [
+    "دوربین"
+   ],
+   "rank": 1117
+  },
+  {
+   "id": "c-0372",
+   "fa": "کِی پخش می‌شه؟",
+   "en": "When's it on? / When does it air?",
+   "cat": "smalltalk",
+   "note": "For TV shows, matches, episodes.",
+   "formal": "کی پخش می‌شود؟",
+   "tr": "key pakhsh mishe?",
+   "words": [
+    "پخش"
+   ],
+   "rank": 1121
+  },
+  {
+   "id": "c-0373",
+   "fa": "همه‌جا دنبالش گشتم.",
+   "en": "I looked everywhere for it.",
+   "cat": "problems",
+   "tr": "hame jaa dombaalesh gashtam.",
+   "words": [
+    "دنبالش"
+   ],
+   "rank": 1123
+  },
+  {
+   "id": "c-0374",
+   "fa": "امشب ماهی داریم.",
+   "en": "We're having fish tonight.",
+   "cat": "food",
+   "tr": "emshab maahi daarim.",
+   "words": [
+    "ماهی"
+   ],
+   "rank": 1125
+  },
+  {
+   "id": "c-0375",
+   "fa": "با این شرایط نمی‌شه.",
+   "en": "It's not possible under these conditions.",
+   "cat": "problems",
+   "formal": "با این شرایط نمی‌شود.",
+   "tr": "baa in sharaayet nemishe.",
+   "words": [
+    "شرایط"
+   ],
+   "rank": 1126
+  },
+  {
+   "id": "c-0376",
+   "fa": "نسبت به پارسال گرون‌تر شده.",
+   "en": "It's pricier than last year.",
+   "cat": "shopping",
+   "formal": "نسبت به پارسال گران‌تر شده است.",
+   "tr": "nesbat be paarsaal geroon-tar shode.",
+   "words": [
+    "نسبت"
+   ],
+   "rank": 1130
+  },
+  {
+   "id": "c-0377",
+   "fa": "اونی که دیروز دیدیم.",
+   "en": "The one we saw yesterday.",
+   "cat": "glue",
+   "formal": "آن که دیروز دیدیم.",
+   "tr": "ooni ke diruz didim.",
+   "words": [
+    "اونی",
+    "دیدیم"
+   ],
+   "rank": 1132
+  },
+  {
+   "id": "c-0378",
+   "fa": "با هزار سختی پیداش کردم.",
+   "en": "It was a real struggle to find it.",
+   "cat": "problems",
+   "formal": "با هزار سختی پیدایش کردم.",
+   "tr": "baa hezaar sakhti peydaash kardam.",
+   "words": [
+    "سختی"
+   ],
+   "rank": 1134
+  },
+  {
+   "id": "c-0379",
+   "fa": "مقصر اونه، نه من.",
+   "en": "It's his fault, not mine.",
+   "cat": "problems",
+   "formal": "مقصر اوست، نه من.",
+   "tr": "moghasser oone, na man.",
+   "words": [
+    "اونه"
+   ],
+   "rank": 1135
+  },
+  {
+   "id": "c-0380",
+   "fa": "جاده خیلی شلوغ بود.",
+   "en": "The road was really busy.",
+   "cat": "transport",
+   "tr": "jaadde kheyli sholoogh bood.",
+   "words": [
+    "جاده"
+   ],
+   "rank": 1136
+  },
+  {
+   "id": "c-0381",
+   "fa": "بگو بیان تو.",
+   "en": "Tell them to come in.",
+   "cat": "home",
+   "formal": "بگو بیایند داخل.",
+   "tr": "begoo biyaan too.",
+   "words": [
+    "بیان"
+   ],
+   "rank": 1137
+  },
+  {
+   "id": "c-0382",
+   "fa": "کِی قراره بیان؟",
+   "en": "When are they supposed to come?",
+   "cat": "plans",
+   "formal": "کی قرار است بیایند؟",
+   "tr": "key gharaare biyaan?",
+   "words": [
+    "بیان"
+   ],
+   "rank": 1137
+  },
+  {
+   "id": "c-0383",
+   "fa": "اینو واست گرفتم.",
+   "en": "I got this for you.",
+   "cat": "home",
+   "formal": "این را برایت گرفتم.",
+   "tr": "ino vaaset gereftam.",
+   "words": [
+    "واست"
+   ],
+   "rank": 1138
+  },
+  {
+   "id": "c-0384",
+   "fa": "ببینید، مسئله اینه که…",
+   "en": "Look, the thing is…",
+   "cat": "glue",
+   "formal": "ببینید، مسئله این است که…",
+   "tr": "bebinin, mas'ale ine ke…",
+   "words": [
+    "ببینید"
+   ],
+   "rank": 1140
+  },
+  {
+   "id": "c-0385",
+   "fa": "ازشون بپرس.",
+   "en": "Ask them.",
+   "cat": "requests",
+   "formal": "از آن‌ها بپرس.",
+   "tr": "azeshoon bepors.",
+   "words": [
+    "ازشون"
+   ],
+   "rank": 1141
+  },
+  {
+   "id": "c-0386",
+   "fa": "ما که بچه نیستیم!",
+   "en": "We're not kids!",
+   "cat": "reactions",
+   "tr": "maa ke bachche nistim!",
+   "words": [
+    "نیستیم"
+   ],
+   "rank": 1144
+  },
+  {
+   "id": "c-0387",
+   "fa": "سرعت اینترنت خیلی پایینه.",
+   "en": "The internet's really slow.",
+   "cat": "problems",
+   "formal": "سرعت اینترنت خیلی پایین است.",
+   "tr": "sor'at-e internet kheyli paayine.",
+   "words": [
+    "سرعت"
+   ],
+   "rank": 1145
+  },
+  {
+   "id": "c-0388",
+   "fa": "یه شلوار جین می‌خوام.",
+   "en": "I'd like a pair of jeans.",
+   "cat": "shopping",
+   "formal": "یک شلوار جین می‌خواهم.",
+   "tr": "ye shalvaar jin mikhaam.",
+   "words": [
+    "جین"
+   ],
+   "rank": 1148
+  },
+  {
+   "id": "c-0389",
+   "fa": "کارت تمومه؟",
+   "en": "Are you done?",
+   "cat": "work",
+   "formal": "کارت تمام است؟",
+   "tr": "kaaret tamoome?",
+   "words": [
+    "تمومه"
+   ],
+   "rank": 1149
+  },
+  {
+   "id": "c-0390",
+   "fa": "دخترم کلاس اوله.",
+   "en": "My daughter's in first grade.",
+   "cat": "family",
+   "formal": "دخترم کلاس اول است.",
+   "tr": "dokhtaram kelaas avvale.",
+   "words": [
+    "دخترم"
+   ],
+   "rank": 1150
+  },
+  {
+   "id": "c-0391",
+   "fa": "یه سؤال شخصی بپرسم؟",
+   "en": "Can I ask a personal question?",
+   "cat": "starters",
+   "formal": "یک سؤال شخصی بپرسم؟",
+   "tr": "ye so'aal-e shakhsi beporsam?",
+   "words": [
+    "شخصی"
+   ],
+   "rank": 1152
+  },
+  {
+   "id": "c-0392",
+   "fa": "این‌جا نور کمه.",
+   "en": "It's too dark in here.",
+   "cat": "home",
+   "formal": "این‌جا نور کم است.",
+   "tr": "injaa noor kame.",
+   "words": [
+    "نور"
+   ],
+   "rank": 1154
+  },
+  {
+   "id": "c-0393",
+   "fa": "نیومدم، چون‌که خیلی خسته بودم.",
+   "en": "I didn't come because I was really tired.",
+   "cat": "glue",
+   "formal": "نیامدم، چون خیلی خسته بودم.",
+   "tr": "nayoomadam, choon ke kheyli khaste boodam.",
+   "words": [
+    "چونکه"
+   ],
+   "rank": 1155
+  },
+  {
+   "id": "c-0394",
+   "fa": "شکل مامانشه.",
+   "en": "She looks like her mom.",
+   "cat": "family",
+   "formal": "شبیه مادرش است.",
+   "tr": "shekl-e maamaaneshe.",
+   "words": [
+    "شکل"
+   ],
+   "rank": 1157
+  },
+  {
+   "id": "c-0395",
+   "fa": "دلیلی نداره نگران باشی.",
+   "en": "There's no reason to worry.",
+   "cat": "support",
+   "formal": "دلیلی ندارد نگران باشی.",
+   "tr": "dalili nadaare negaraan baashi.",
+   "words": [
+    "دلیلی"
+   ],
+   "rank": 1159
+  },
+  {
+   "id": "c-0396",
+   "fa": "باید برگردم خونه.",
+   "en": "I have to go back home.",
+   "cat": "plans",
+   "formal": "باید به خانه برگردم.",
+   "tr": "baayad bargardam khoone.",
+   "words": [
+    "برگردم"
+   ],
+   "rank": 1161
+  },
+  {
+   "id": "c-0397",
+   "fa": "خودمو رسوندم.",
+   "en": "I got there as fast as I could.",
+   "cat": "transport",
+   "formal": "خودم را رساندم.",
+   "tr": "khodamo resoondam.",
+   "words": [
+    "خودمو"
+   ],
+   "rank": 1164
+  },
+  {
+   "id": "c-0398",
+   "fa": "هواپیما تأخیر داره.",
+   "en": "The plane is delayed.",
+   "cat": "transport",
+   "formal": "هواپیما تأخیر دارد.",
+   "tr": "havaapeymaa ta'khir daare.",
+   "words": [
+    "هواپیما"
+   ],
+   "rank": 1165
+  },
+  {
+   "id": "c-0399",
+   "fa": "سلام به همگی!",
+   "en": "Hi everyone!",
+   "cat": "starters",
+   "tr": "salaam be hamegi!",
+   "words": [
+    "همگی"
+   ],
+   "rank": 1166
+  },
+  {
+   "id": "c-0400",
+   "fa": "خودش خواسته.",
+   "en": "He asked for it.",
+   "cat": "opinions",
+   "note": "Also 'it was his own choice'.",
+   "formal": "خودش خواسته است.",
+   "tr": "khodesh khaaste.",
+   "words": [
+    "خواسته"
+   ],
+   "rank": 1167
+  },
+  {
+   "id": "c-0401",
+   "fa": "کمتر شکر بریز.",
+   "en": "Put in less sugar.",
+   "cat": "food",
+   "tr": "kamtar shekar beriz.",
+   "words": [
+    "کمتر"
+   ],
+   "rank": 1168
+  },
+  {
+   "id": "c-0402",
+   "fa": "چراغ قرمز بود.",
+   "en": "The light was red.",
+   "cat": "transport",
+   "tr": "cheraagh ghermez bood.",
+   "words": [
+    "قرمز"
+   ],
+   "rank": 1171
+  },
+  {
+   "id": "c-0403",
+   "fa": "آقایون، بفرمایید.",
+   "en": "Gentlemen, please, go ahead.",
+   "cat": "taarof",
+   "formal": "آقایان، بفرمایید.",
+   "tr": "aaghaayoon, befarmaayid.",
+   "words": [
+    "آقایون"
+   ],
+   "rank": 1174
+  },
+  {
+   "id": "c-0404",
+   "fa": "آدما عوض نمی‌شن.",
+   "en": "People don't change.",
+   "cat": "opinions",
+   "formal": "آدم‌ها عوض نمی‌شوند.",
+   "tr": "aadamaa avaz nemishan.",
+   "words": [
+    "آدما"
+   ],
+   "rank": 1178
+  },
+  {
+   "id": "c-0405",
+   "fa": "برم یه سیگار بکشم.",
+   "en": "I'm going out for a smoke.",
+   "cat": "plans",
+   "formal": "بروم یک سیگار بکشم.",
+   "tr": "beram ye sigaar bekesham.",
+   "words": [
+    "بکشم"
+   ],
+   "rank": 1181
+  },
+  {
+   "id": "c-0406",
+   "fa": "متاسفانه نمی‌تونم بیام.",
+   "en": "Unfortunately I can't come.",
+   "cat": "plans",
+   "formal": "متأسفانه نمی‌توانم بیایم.",
+   "tr": "moteassefaane nemitoonam biyaam.",
+   "words": [
+    "متاسفانه"
+   ],
+   "rank": 1185
+  },
+  {
+   "id": "c-0407",
+   "fa": "باهاشون حرف زدی؟",
+   "en": "Did you talk to them?",
+   "cat": "glue",
+   "formal": "با آن‌ها حرف زدی؟",
+   "tr": "baahaashoon harf zadi?",
+   "words": [
+    "باهاشون"
+   ],
+   "rank": 1186
+  },
+  {
+   "id": "c-0408",
+   "fa": "جاش این‌جا نیست.",
+   "en": "It doesn't go here.",
+   "cat": "home",
+   "formal": "جایش این‌جا نیست.",
+   "tr": "jaash injaa nist.",
+   "words": [
+    "جاش"
+   ],
+   "rank": 1187
+  },
+  {
+   "id": "c-0409",
+   "fa": "بجنب دیگه، دیر شد!",
+   "en": "Hurry up, we're late!",
+   "cat": "time",
+   "formal": "بجنب دیگر، دیر شد!",
+   "tr": "bejomb dige, dir shod!",
+   "words": [
+    "بجنب"
+   ],
+   "rank": 1188
+  },
+  {
+   "id": "c-0410",
+   "fa": "حدود ساعت پنج می‌رسم.",
+   "en": "I'll get there around five.",
+   "cat": "time",
+   "tr": "hodood-e saa'at-e panj miresam.",
+   "words": [
+    "حدود"
+   ],
+   "rank": 1192
+  },
+  {
+   "id": "c-0411",
+   "fa": "به تو ربطی نداره.",
+   "en": "It's none of your business.",
+   "cat": "reactions",
+   "note": "Blunt.",
+   "formal": "به تو ربطی ندارد.",
+   "tr": "be to rabti nadaare.",
+   "words": [
+    "ربطی"
+   ],
+   "rank": 1195
+  },
+  {
+   "id": "c-0412",
+   "fa": "هتل رزرو کردی؟",
+   "en": "Did you book a hotel?",
+   "cat": "plans",
+   "tr": "hotel rezerv kardi?",
+   "words": [
+    "هتل"
+   ],
+   "rank": 1197
+  },
+  {
+   "id": "c-0413",
+   "fa": "لازمه منم بیام؟",
+   "en": "Do I need to come too?",
+   "cat": "plans",
+   "formal": "لازم است من هم بیایم؟",
+   "tr": "laazeme manam biyaam?",
+   "words": [
+    "لازمه"
+   ],
+   "rank": 1198
+  },
+  {
+   "id": "c-0414",
+   "fa": "لیست خرید رو برام بفرست.",
+   "en": "Send me the shopping list.",
+   "cat": "shopping",
+   "formal": "لیست خرید را برایم بفرست.",
+   "tr": "list-e kharid ro baraam befrest.",
+   "words": [
+    "لیست"
+   ],
+   "rank": 1199
+  },
+  {
+   "id": "c-0415",
+   "fa": "یه کیلو گوشت چرخ‌کرده می‌خوام.",
+   "en": "A kilo of ground meat, please.",
+   "cat": "shopping",
+   "formal": "یک کیلو گوشت چرخ‌کرده می‌خواهم.",
+   "tr": "ye kilo goosht-e charkh-karde mikhaam.",
+   "words": [
+    "گوشت"
+   ],
+   "rank": 1203
+  },
+  {
+   "id": "c-0416",
+   "fa": "جعبه دستمال کاغذی کجاست؟",
+   "en": "Where's the tissue box?",
+   "cat": "home",
+   "formal": "جعبه‌ی دستمال کاغذی کجاست؟",
+   "tr": "ja'be-ye dastmaal kaaghazi kojaast?",
+   "words": [
+    "جعبه"
+   ],
+   "rank": 1205
+  },
+  {
+   "id": "c-0417",
+   "fa": "بدتر شد که!",
+   "en": "Now it's even worse!",
+   "cat": "problems",
+   "formal": "بدتر شد!",
+   "tr": "badtar shod ke!",
+   "words": [
+    "بدتر"
+   ],
+   "rank": 1206
+  },
+  {
+   "id": "c-0418",
+   "fa": "از این بدتر نمی‌شه.",
+   "en": "It can't get any worse.",
+   "cat": "reactions",
+   "formal": "از این بدتر نمی‌شود.",
+   "tr": "az in badtar nemishe.",
+   "words": [
+    "بدتر"
+   ],
+   "rank": 1206
+  },
+  {
+   "id": "c-0419",
+   "fa": "بیست دقیقه دیگه می‌رسم.",
+   "en": "I'll be there in twenty minutes.",
+   "cat": "time",
+   "formal": "بیست دقیقه‌ی دیگر می‌رسم.",
+   "tr": "bist daghighe-ye dige miresam.",
+   "words": [
+    "بیست"
+   ],
+   "rank": 1211
+  },
+  {
+   "id": "c-0420",
+   "fa": "نمی‌دونی چقدر خوشحالم!",
+   "en": "You have no idea how happy I am!",
+   "cat": "feelings",
+   "formal": "نمی‌دانی چقدر خوشحالم!",
+   "tr": "nemidooni cheghadr khoshhaalam!",
+   "words": [
+    "نمیدونی"
+   ],
+   "rank": 1218
+  },
+  {
+   "id": "c-0421",
+   "fa": "چه بچه‌ی بامزه‌ایه!",
+   "en": "What a cute kid!",
+   "cat": "reactions",
+   "formal": "چه بچه‌ی بامزه‌ای است!",
+   "tr": "che bachche-ye baamaze-iye!",
+   "words": [
+    "ایه"
+   ],
+   "rank": 1220
+  },
+  {
+   "id": "c-0422",
+   "fa": "ازتون یه خواهش دارم.",
+   "en": "I have a favor to ask you.",
+   "cat": "requests",
+   "formal": "از شما یک خواهش دارم.",
+   "tr": "azetoon ye khaahesh daaram.",
+   "words": [
+    "ازتون"
+   ],
+   "rank": 1221
+  },
+  {
+   "id": "c-0423",
+   "fa": "نباید تنهاش بذاری.",
+   "en": "You shouldn't leave him alone.",
+   "cat": "support",
+   "formal": "نباید او را تنها بگذاری.",
+   "tr": "nabaayad tanhaash bezaari.",
+   "words": [
+    "بذاری"
+   ],
+   "rank": 1223
+  },
+  {
+   "id": "c-0424",
+   "fa": "انگار با دیوار حرف می‌زنم.",
+   "en": "It's like talking to a wall.",
+   "cat": "idioms",
+   "tr": "engaar baa divaar harf mizanam.",
+   "words": [
+    "دیوار"
+   ],
+   "rank": 1227
+  },
+  {
+   "id": "c-0425",
+   "fa": "حرفاش روم تاثیر گذاشت.",
+   "en": "What he said really affected me.",
+   "cat": "feelings",
+   "formal": "حرف‌هایش روی من تأثیر گذاشت.",
+   "tr": "harfaash room ta'sir gozaasht.",
+   "words": [
+    "تاثیر"
+   ],
+   "rank": 1228
+  },
+  {
+   "id": "c-0426",
+   "fa": "هممون می‌دونیم چی شد.",
+   "en": "We all know what happened.",
+   "cat": "glue",
+   "formal": "همه‌مان می‌دانیم چه شد.",
+   "tr": "hamamoon midoonim chi shod.",
+   "words": [
+    "هممون",
+    "میدونیم"
+   ],
+   "rank": 1230
+  },
+  {
+   "id": "c-0427",
+   "fa": "کمکی از دستم برمیاد؟",
+   "en": "Is there anything I can do?",
+   "cat": "support",
+   "formal": "کمکی از دستم برمی‌آید؟",
+   "tr": "komaki az dastam barmiyaad?",
+   "words": [
+    "کمکی"
+   ],
+   "rank": 1232
+  },
+  {
+   "id": "c-0428",
+   "fa": "وقت غذا خوردن نداشتم.",
+   "en": "I didn't have time to eat.",
+   "cat": "food",
+   "tr": "vaght-e ghazaa khordan nadaashtam.",
+   "words": [
+    "خوردن"
+   ],
+   "rank": 1233
+  },
+  {
+   "id": "c-0429",
+   "fa": "قصد ندارم برم.",
+   "en": "I don't intend to go.",
+   "cat": "plans",
+   "formal": "قصد ندارم بروم.",
+   "tr": "ghasd nadaaram beram.",
+   "words": [
+    "قصد"
+   ],
+   "rank": 1234
+  },
+  {
+   "id": "c-0430",
+   "fa": "خبر ندارن.",
+   "en": "They don't know about it.",
+   "cat": "glue",
+   "formal": "خبر ندارند.",
+   "tr": "khabar nadaaran.",
+   "words": [
+    "ندارن"
+   ],
+   "rank": 1237
+  },
+  {
+   "id": "c-0431",
+   "fa": "عزیز دلم",
+   "en": "My dear / sweetheart",
+   "cat": "family",
+   "note": "Affectionate; to children, partners, close friends.",
+   "tr": "aziz-e delam",
+   "words": [
+    "عزیز"
+   ],
+   "rank": 1238
+  },
+  {
+   "id": "c-0432",
+   "fa": "دانشگاه می‌ری یا کار می‌کنی؟",
+   "en": "Are you at uni or working?",
+   "cat": "smalltalk",
+   "formal": "دانشگاه می‌روی یا کار می‌کنی؟",
+   "tr": "daaneshgaah miri yaa kaar mikoni?",
+   "words": [
+    "دانشگاه"
+   ],
+   "rank": 1239
+  },
+  {
+   "id": "c-0433",
+   "fa": "اتاقتو تمیز کن.",
+   "en": "Clean your room.",
+   "cat": "home",
+   "formal": "اتاقت را تمیز کن.",
+   "tr": "otaaghet-o tamiz kon.",
+   "words": [
+    "تمیز"
+   ],
+   "rank": 1240
+  },
+  {
+   "id": "c-0434",
+   "fa": "سر چهارراه بپیچ سمت چپ.",
+   "en": "Turn left at the intersection.",
+   "cat": "transport",
+   "formal": "سر چهارراه به سمت چپ بپیچ.",
+   "tr": "sar-e chaahaar-raah bepich samt-e chap.",
+   "words": [
+    "چپ"
+   ],
+   "rank": 1241
+  },
+  {
+   "id": "c-0435",
+   "fa": "امید داشته باش، درست می‌شه.",
+   "en": "Don't lose hope, it'll work out.",
+   "cat": "support",
+   "formal": "امید داشته باش، درست می‌شود.",
+   "tr": "omid daashte baash, dorost mishe.",
+   "words": [
+    "امید"
+   ],
+   "rank": 1242
+  },
+  {
+   "id": "c-0436",
+   "fa": "رسیدی یه تک بزن.",
+   "en": "Give me a missed call when you get there.",
+   "cat": "phone",
+   "note": "«تک» = a quick ring to signal.",
+   "formal": "رسیدی یک تک بزن.",
+   "tr": "residi ye tak bezan.",
+   "words": [
+    "تک"
+   ],
+   "rank": 1243
+  },
+  {
+   "id": "c-0437",
+   "fa": "دلم آتیش گرفت.",
+   "en": "It broke my heart.",
+   "cat": "idioms",
+   "note": "Lit. 'my heart caught fire'; strong pity.",
+   "formal": "دلم سوخت.",
+   "tr": "delam aatish gereft.",
+   "words": [
+    "آتیش"
+   ],
+   "rank": 1244
+  },
+  {
+   "id": "c-0438",
+   "fa": "واو، چه خوشگله!",
+   "en": "Wow, it's so pretty!",
+   "cat": "reactions",
+   "formal": "وای، چه زیباست!",
+   "tr": "vaav, che khoshgele!",
+   "words": [
+    "واو"
+   ],
+   "rank": 1250
+  },
+  {
+   "id": "c-0439",
+   "fa": "امشب چی کار می‌کنین؟",
+   "en": "What are you guys doing tonight?",
+   "cat": "plans",
+   "formal": "امشب چه کار می‌کنید؟",
+   "tr": "emshab chi kaar mikonin?",
+   "words": [
+    "میکنین"
+   ],
+   "rank": 1263
+  },
+  {
+   "id": "c-0440",
+   "fa": "نگهش دار، لازمش دارم.",
+   "en": "Keep it, I need it.",
+   "cat": "requests",
+   "tr": "negahesh daar, laazemesh daaram.",
+   "words": [
+    "نگهش"
+   ],
+   "rank": 1264
+  },
+  {
+   "id": "c-0441",
+   "fa": "بذار برن.",
+   "en": "Let them go.",
+   "cat": "glue",
+   "formal": "بگذار بروند.",
+   "tr": "bezaar beran.",
+   "words": [
+    "برن"
+   ],
+   "rank": 1265
+  },
+  {
+   "id": "c-0442",
+   "fa": "قرصه اثر نکرد.",
+   "en": "The pill didn't work.",
+   "cat": "health",
+   "formal": "قرص اثر نکرد.",
+   "tr": "ghorse asar nakard.",
+   "words": [
+    "اثر"
+   ],
+   "rank": 1268
+  },
+  {
+   "id": "c-0443",
+   "fa": "درد سینه داره.",
+   "en": "He has chest pain.",
+   "cat": "health",
+   "formal": "درد سینه دارد.",
+   "tr": "dard-e sine daare.",
+   "words": [
+    "سینه"
+   ],
+   "rank": 1269
+  },
+  {
+   "id": "c-0444",
+   "fa": "اشتباهی زنگ زدم.",
+   "en": "I called by mistake.",
+   "cat": "phone",
+   "note": "Also 'wrong number'.",
+   "tr": "eshtebaahi zang zadam.",
+   "words": [
+    "اشتباهی"
+   ],
+   "rank": 1271
+  },
+  {
+   "id": "c-0445",
+   "fa": "کلید رو جا گذاشتم.",
+   "en": "I left the key behind.",
+   "cat": "home",
+   "formal": "کلید را جا گذاشتم.",
+   "tr": "kelid ro jaa gozaashtam.",
+   "words": [
+    "کلید"
+   ],
+   "rank": 1276
+  },
+  {
+   "id": "c-0446",
+   "fa": "رییس امروز نیومده.",
+   "en": "The boss didn't come in today.",
+   "cat": "work",
+   "formal": "رئیس امروز نیامده است.",
+   "tr": "ra'is emrooz nayoomade.",
+   "words": [
+    "رییس"
+   ],
+   "rank": 1279
+  },
+  {
+   "id": "c-0447",
+   "fa": "نکنه اتفاقی بیفته.",
+   "en": "What if something happens?",
+   "cat": "feelings",
+   "formal": "نکند اتفاقی بیفتد.",
+   "tr": "nakone ettefaaghi biofte.",
+   "words": [
+    "بیفته"
+   ],
+   "rank": 1280
+  },
+  {
+   "id": "c-0448",
+   "fa": "از ترس نزدیک بود سکته کنم.",
+   "en": "I almost had a heart attack, I was so scared.",
+   "cat": "feelings",
+   "tr": "az tars nazdik bood sekte konam.",
+   "words": [
+    "ترس"
+   ],
+   "rank": 1283
+  },
+  {
+   "id": "c-0449",
+   "fa": "بگو نونم بیاره.",
+   "en": "Tell him to bring bread too.",
+   "cat": "home",
+   "formal": "بگو نان هم بیاورد.",
+   "tr": "begoo noonam biyaare.",
+   "words": [
+    "بیاره"
+   ],
+   "rank": 1286
+  },
+  {
+   "id": "c-0450",
+   "fa": "من که چیزی نگفتم!",
+   "en": "I didn't say anything!",
+   "cat": "reactions",
+   "tr": "man ke chizi nagoftam!",
+   "words": [
+    "نگفتم"
+   ],
+   "rank": 1290
+  },
+  {
+   "id": "c-0451",
+   "fa": "به خاطر دوستی‌مون چیزی نگفتم.",
+   "en": "I kept quiet for the sake of our friendship.",
+   "cat": "feelings",
+   "formal": "به خاطر دوستی‌مان چیزی نگفتم.",
+   "tr": "be khaater-e doosti-moon chizi nagoftam.",
+   "words": [
+    "دوستی",
+    "نگفتم"
+   ],
+   "rank": 1290
+  },
+  {
+   "id": "c-0452",
+   "fa": "دنبال شغل می‌گردم.",
+   "en": "I'm looking for a job.",
+   "cat": "work",
+   "tr": "donbaal-e shoghl migardam.",
+   "words": [
+    "شغل"
+   ],
+   "rank": 1293
+  },
+  {
+   "id": "c-0453",
+   "fa": "برامون یه چایی بریز.",
+   "en": "Pour us some tea.",
+   "cat": "food",
+   "formal": "برایمان یک چای بریز.",
+   "tr": "baraamoon ye chaayi beriz.",
+   "words": [
+    "برامون"
+   ],
+   "rank": 1296
+  },
+  {
+   "id": "c-0454",
+   "fa": "بچه‌هاشون رو هم آوردن.",
+   "en": "They brought their kids too.",
+   "cat": "family",
+   "formal": "بچه‌هایشان را هم آوردند.",
+   "tr": "bachche-haashoon ro ham aavordan.",
+   "words": [
+    "هاشون"
+   ],
+   "rank": 1298
+  },
+  {
+   "id": "c-0455",
+   "fa": "باید یه وکیل بگیری.",
+   "en": "You need to get a lawyer.",
+   "cat": "problems",
+   "formal": "باید یک وکیل بگیری.",
+   "tr": "baayad ye vakil begiri.",
+   "words": [
+    "وکیل"
+   ],
+   "rank": 1302
+  },
+  {
+   "id": "c-0456",
+   "fa": "شب می‌ریم خونه‌ی عمو اینا.",
+   "en": "Tonight we're going to my uncle's.",
+   "cat": "family",
+   "note": "«اینا» after a name = 'and family'.",
+   "formal": "شب به خانه‌ی عمو و خانواده‌اش می‌رویم.",
+   "tr": "shab mirim khoone-ye amoo inaa.",
+   "words": [
+    "عمو"
+   ],
+   "rank": 1304
+  },
+  {
+   "id": "c-0457",
+   "fa": "برای کسایی که دیر میان صبر نمی‌کنیم.",
+   "en": "We're not waiting for people who come late.",
+   "cat": "plans",
+   "formal": "برای کسانی که دیر می‌آیند صبر نمی‌کنیم.",
+   "tr": "baraa-ye kasaayi ke dir miyaan sabr nemikonim.",
+   "words": [
+    "کسایی"
+   ],
+   "rank": 1306
+  },
+  {
+   "id": "c-0458",
+   "fa": "بالای یخچاله.",
+   "en": "It's on top of the fridge.",
+   "cat": "home",
+   "formal": "بالای یخچال است.",
+   "tr": "baalaa-ye yakhchaale.",
+   "words": [
+    "بالای"
+   ],
+   "rank": 1308
+  },
+  {
+   "id": "c-0459",
+   "fa": "اینا کجا می‌رن؟",
+   "en": "Where are they off to?",
+   "cat": "glue",
+   "formal": "این‌ها کجا می‌روند؟",
+   "tr": "inaa kojaa miran?",
+   "words": [
+    "میرن"
+   ],
+   "rank": 1309
+  },
+  {
+   "id": "c-0460",
+   "fa": "اینو کجا بذارم؟",
+   "en": "Where should I put this?",
+   "cat": "home",
+   "formal": "این را کجا بگذارم؟",
+   "tr": "ino kojaa bezaaram?",
+   "words": [
+    "بذارم"
+   ],
+   "rank": 1310
+  },
+  {
+   "id": "c-0461",
+   "fa": "برام عکس فرستاده.",
+   "en": "He's sent me a photo.",
+   "cat": "phone",
+   "formal": "برایم عکس فرستاده است.",
+   "tr": "baraam aks ferestaade.",
+   "words": [
+    "فرستاده"
+   ],
+   "rank": 1313
+  },
+  {
+   "id": "c-0462",
+   "fa": "اون پسره کی بود؟",
+   "en": "Who was that guy?",
+   "cat": "smalltalk",
+   "formal": "آن پسر که بود؟",
+   "tr": "oon pesare ki bood?",
+   "words": [
+    "پسره"
+   ],
+   "rank": 1316
+  },
+  {
+   "id": "c-0463",
+   "fa": "نصف شب بیدار شدم.",
+   "en": "I woke up in the middle of the night.",
+   "cat": "health",
+   "formal": "نیمه‌شب بیدار شدم.",
+   "tr": "nesf-e shab bidaar shodam.",
+   "words": [
+    "نصف"
+   ],
+   "rank": 1318
+  },
+  {
+   "id": "c-0464",
+   "fa": "نصف نصف حساب کنیم.",
+   "en": "Let's split it half and half.",
+   "cat": "food",
+   "tr": "nesf nesf hesaab konim.",
+   "words": [
+    "نصف"
+   ],
+   "rank": 1318
+  },
+  {
+   "id": "c-0465",
+   "fa": "ظاهرا جلسه کنسل شده.",
+   "en": "Apparently the meeting's been cancelled.",
+   "cat": "work",
+   "formal": "ظاهراً جلسه لغو شده است.",
+   "tr": "zaaheran jalase kansel shode.",
+   "words": [
+    "ظاهرا"
+   ],
+   "rank": 1328
+  },
+  {
+   "id": "c-0466",
+   "fa": "یه گاف گنده دادم.",
+   "en": "I made a huge blunder.",
+   "cat": "idioms",
+   "formal": "یک اشتباه بزرگ کردم.",
+   "tr": "ye gaaf-e gonde daadam.",
+   "words": [
+    "گنده"
+   ],
+   "rank": 1329
+  },
+  {
+   "id": "c-0467",
+   "fa": "کرم برای پوست خشک دارید؟",
+   "en": "Do you have cream for dry skin?",
+   "cat": "shopping",
+   "tr": "kerem baraa-ye poost-e khoshk daarin?",
+   "words": [
+    "پوست"
+   ],
+   "rank": 1332
+  },
+  {
+   "id": "c-0468",
+   "fa": "دوستش دارم.",
+   "en": "I love her / I like it.",
+   "cat": "feelings",
+   "formal": "او را دوست دارم.",
+   "tr": "doostesh daaram.",
+   "words": [
+    "دوستش"
+   ],
+   "rank": 1335
+  },
+  {
+   "id": "c-0469",
+   "fa": "بفرمایید، خدمت شما.",
+   "en": "Here you are.",
+   "cat": "taarof",
+   "note": "Polite when handing something over.",
+   "tr": "befarmaayid, khedmat-e shomaa.",
+   "words": [
+    "خدمت"
+   ],
+   "rank": 1336
+  },
+  {
+   "id": "c-0470",
+   "fa": "هیچ حسی بهش ندارم.",
+   "en": "I don't feel anything for him.",
+   "cat": "feelings",
+   "formal": "هیچ حسی به او ندارم.",
+   "tr": "hich hessi behesh nadaaram.",
+   "words": [
+    "حسی"
+   ],
+   "rank": 1337
+  },
+  {
+   "id": "c-0471",
+   "fa": "چه غلطی کردی؟",
+   "en": "What the hell did you do?",
+   "cat": "problems",
+   "note": "Rude; only with close people or when angry.",
+   "formal": "چه کار اشتباهی کردی؟",
+   "tr": "che ghalati kardi?",
+   "words": [
+    "غلطی"
+   ],
+   "rank": 1339
+  },
+  {
+   "id": "c-0472",
+   "fa": "این همیشه برای من اتفاق میفته.",
+   "en": "This always happens to me.",
+   "cat": "problems",
+   "formal": "این همیشه برای من اتفاق می‌افتد.",
+   "tr": "in hamishe baraa-ye man ettefaagh miofte.",
+   "words": [
+    "میفته"
+   ],
+   "rank": 1342
+  },
+  {
+   "id": "c-0473",
+   "fa": "یادت می‌مونه؟",
+   "en": "Will you remember?",
+   "cat": "glue",
+   "formal": "یادت می‌ماند؟",
+   "tr": "yaadet mimoone?",
+   "words": [
+    "مونه"
+   ],
+   "rank": 1343
+  },
+  {
+   "id": "c-0474",
+   "fa": "الان برات میارم.",
+   "en": "I'll bring it to you right now.",
+   "cat": "requests",
+   "formal": "الان برایت می‌آورم.",
+   "tr": "alaan baraat miyaaram.",
+   "words": [
+    "میارم"
+   ],
+   "rank": 1344
+  },
+  {
+   "id": "c-0475",
+   "fa": "واسم بفرست.",
+   "en": "Send it to me.",
+   "cat": "phone",
+   "formal": "برایم بفرست.",
+   "tr": "vaasam befrest.",
+   "words": [
+    "واسم"
+   ],
+   "rank": 1345
+  },
+  {
+   "id": "c-0476",
+   "fa": "تا میدون آزادی چقدر می‌شه؟",
+   "en": "How much to Azadi Square?",
+   "cat": "transport",
+   "formal": "تا میدان آزادی چقدر می‌شود؟",
+   "tr": "taa meydoon-e aazaadi cheghadr mishe?",
+   "words": [
+    "آزادی"
+   ],
+   "rank": 1346
+  },
+  {
+   "id": "c-0477",
+   "fa": "با همسر و بچه‌هاش اومد.",
+   "en": "He came with his wife and kids.",
+   "cat": "family",
+   "note": "«همسر» is the polite word for spouse.",
+   "formal": "با همسر و بچه‌هایش آمد.",
+   "tr": "baa hamsar o bachche-haash oomad.",
+   "words": [
+    "همسر"
+   ],
+   "rank": 1347
+  },
+  {
+   "id": "c-0478",
+   "fa": "همین‌طوره.",
+   "en": "That's right. / That's how it is.",
+   "cat": "reactions",
+   "formal": "همین‌طور است.",
+   "tr": "hamintore.",
+   "words": [
+    "همینطوره"
+   ],
+   "rank": 1348
+  },
+  {
+   "id": "c-0479",
+   "fa": "آشغال‌ها رو ببر بیرون.",
+   "en": "Take the trash out.",
+   "cat": "home",
+   "formal": "آشغال‌ها را بیرون ببر.",
+   "tr": "aashghaal-haa ro bebar biroon.",
+   "words": [
+    "آشغال"
+   ],
+   "rank": 1350
+  },
+  {
+   "id": "c-0480",
+   "fa": "همیشه بهونه میاره.",
+   "en": "He's always making excuses.",
+   "cat": "opinions",
+   "formal": "همیشه بهانه می‌آورد.",
+   "tr": "hamishe bahoone miyaare.",
+   "words": [
+    "میاره"
+   ],
+   "rank": 1353
+  },
+  {
+   "id": "c-0481",
+   "fa": "بهتری؟",
+   "en": "Are you feeling better?",
+   "cat": "health",
+   "formal": "حالت بهتر است؟",
+   "tr": "behtari?",
+   "words": [
+    "بهتری"
+   ],
+   "rank": 1354
+  },
+  {
+   "id": "c-0482",
+   "fa": "اونا هم می‌تونن بیان؟",
+   "en": "Can they come too?",
+   "cat": "plans",
+   "formal": "آن‌ها هم می‌توانند بیایند؟",
+   "tr": "oonaa ham mitoonan biyaan?",
+   "words": [
+    "میتونن"
+   ],
+   "rank": 1356
+  },
+  {
+   "id": "c-0483",
+   "fa": "ساختمون آسانسور داره؟",
+   "en": "Does the building have an elevator?",
+   "cat": "home",
+   "formal": "ساختمان آسانسور دارد؟",
+   "tr": "saakhtemoon aasaansor daare?",
+   "words": [
+    "ساختمون"
+   ],
+   "rank": 1359
+  },
+  {
+   "id": "c-0484",
+   "fa": "خیلی هیجان دارم!",
+   "en": "I'm so excited!",
+   "cat": "feelings",
+   "tr": "kheyli hayajaan daaram!",
+   "words": [
+    "هیجان"
+   ],
+   "rank": 1363
+  },
+  {
+   "id": "c-0485",
+   "fa": "یه روز عادی بود.",
+   "en": "It was just a normal day.",
+   "cat": "smalltalk",
+   "formal": "یک روز عادی بود.",
+   "tr": "ye rooz-e aadi bood.",
+   "words": [
+    "عادی"
+   ],
+   "rank": 1370
+  },
+  {
+   "id": "c-0486",
+   "fa": "محکم بگیرش.",
+   "en": "Hold it tight.",
+   "cat": "requests",
+   "tr": "mohkam begiresh.",
+   "words": [
+    "محکم"
+   ],
+   "rank": 1371
+  },
+  {
+   "id": "c-0487",
+   "fa": "چه بلایی سرت اومده؟",
+   "en": "What on earth happened to you?",
+   "cat": "reactions",
+   "formal": "چه بلایی سرت آمده؟",
+   "tr": "che balaa'i saret oomade?",
+   "words": [
+    "بلایی"
+   ],
+   "rank": 1372
+  },
+  {
+   "id": "c-0488",
+   "fa": "طبق معمول دیر کرد.",
+   "en": "As usual, he was late.",
+   "cat": "time",
+   "tr": "tebgh-e ma'mool dir kard.",
+   "words": [
+    "طبق"
+   ],
+   "rank": 1375
+  },
+  {
+   "id": "c-0489",
+   "fa": "دخترا هنوز آماده نشدن.",
+   "en": "The girls aren't ready yet.",
+   "cat": "family",
+   "formal": "دخترها هنوز آماده نشده‌اند.",
+   "tr": "dokhtaraa hanooz aamaade nashodan.",
+   "words": [
+    "دخترا"
+   ],
+   "rank": 1377
+  },
+  {
+   "id": "c-0490",
+   "fa": "واقعیت اینه که خسته شدم.",
+   "en": "The truth is, I'm tired of it.",
+   "cat": "feelings",
+   "formal": "واقعیت این است که خسته شده‌ام.",
+   "tr": "vaagheiyat ine ke khaste shodam.",
+   "words": [
+    "واقعیت"
+   ],
+   "rank": 1379
+  },
+  {
+   "id": "c-0491",
+   "fa": "باید برم بانک.",
+   "en": "I have to go to the bank.",
+   "cat": "plans",
+   "formal": "باید به بانک بروم.",
+   "tr": "baayad beram baank.",
+   "words": [
+    "بانک"
+   ],
+   "rank": 1380
+  },
+  {
+   "id": "c-0492",
+   "fa": "از این کار متنفرم.",
+   "en": "I hate doing this.",
+   "cat": "feelings",
+   "tr": "az in kaar motenafferam.",
+   "words": [
+    "متنفرم"
+   ],
+   "rank": 1381
+  },
+  {
+   "id": "c-0493",
+   "fa": "این گرما منو کشت.",
+   "en": "This heat is killing me.",
+   "cat": "reactions",
+   "formal": "این گرما مرا کشت.",
+   "tr": "in garmaa mano kosht.",
+   "words": [
+    "کشت"
+   ],
+   "rank": 1383
+  },
+  {
+   "id": "c-0494",
+   "fa": "چیزی می‌خوای بخوری؟",
+   "en": "Do you want something to eat?",
+   "cat": "food",
+   "formal": "چیزی می‌خواهی بخوری؟",
+   "tr": "chizi mikhaay bokhori?",
+   "words": [
+    "بخوری"
+   ],
+   "rank": 1384
+  },
+  {
+   "id": "c-0495",
+   "fa": "یه کم نمک اضافه کن.",
+   "en": "Add a little salt.",
+   "cat": "food",
+   "formal": "کمی نمک اضافه کن.",
+   "tr": "ye kam namak ezaafe kon.",
+   "words": [
+    "اضافه"
+   ],
+   "rank": 1385
+  },
+  {
+   "id": "c-0496",
+   "fa": "کار خاصی نمی‌کنم.",
+   "en": "Nothing special, really.",
+   "cat": "smalltalk",
+   "note": "Answer to «چی کار می‌کنی؟»",
+   "tr": "kaar-e khaasi nemikonam.",
+   "words": [
+    "خاصی"
+   ],
+   "rank": 1386
+  },
+  {
+   "id": "c-0497",
+   "fa": "بابا دراز کشیده، آروم.",
+   "en": "Dad's lying down, keep it down.",
+   "cat": "family",
+   "formal": "بابا دراز کشیده است، آرام.",
+   "tr": "baabaa deraaz keshide, aaroom.",
+   "words": [
+    "کشیده"
+   ],
+   "rank": 1388
+  },
+  {
+   "id": "c-0498",
+   "fa": "فکر کنم خوشش اومد.",
+   "en": "I think he liked it.",
+   "cat": "opinions",
+   "formal": "فکر کنم خوشش آمد.",
+   "tr": "fekr konam khoshesh oomad.",
+   "words": [
+    "خوشش"
+   ],
+   "rank": 1392
+  },
+  {
+   "id": "c-0499",
+   "fa": "اینو به عنوان هدیه برات گرفتم.",
+   "en": "I got this for you as a gift.",
+   "cat": "shopping",
+   "formal": "این را به عنوان هدیه برایت گرفتم.",
+   "tr": "ino be onvaan-e hediye baraat gereftam.",
+   "words": [
+    "بعنوان"
+   ],
+   "rank": 1393
+  },
+  {
+   "id": "c-0500",
+   "fa": "بزرگ‌ترین اشتباهم بود.",
+   "en": "It was my biggest mistake.",
+   "cat": "feelings",
+   "tr": "bozorg-tarin eshtebaaham bood.",
+   "words": [
+    "بزرگترین"
+   ],
+   "rank": 1398
+  },
+  {
+   "id": "c-0501",
+   "fa": "وسیله داری؟",
+   "en": "Do you have a ride?",
+   "cat": "transport",
+   "note": "وسیله here means a car or way to get there.",
+   "tr": "vasile daari?",
+   "words": [
+    "وسیله"
+   ],
+   "rank": 1401
+  },
+  {
+   "id": "c-0502",
+   "fa": "گند زدم.",
+   "en": "I screwed up.",
+   "cat": "problems",
+   "note": "Slangy but very common.",
+   "formal": "خراب کردم.",
+   "tr": "gand zadam.",
+   "words": [
+    "گند"
+   ],
+   "rank": 1402
+  },
+  {
+   "id": "c-0503",
+   "fa": "باشه بابا، تسلیم!",
+   "en": "Okay, okay, I give up!",
+   "cat": "reactions",
+   "note": "Playful surrender in an argument.",
+   "formal": "باشه، تسلیم!",
+   "tr": "baashe baabaa, taslim!",
+   "words": [
+    "تسلیم"
+   ],
+   "rank": 1403
+  },
+  {
+   "id": "c-0504",
+   "fa": "یه چیزی بخورم، میام.",
+   "en": "Let me grab a bite, then I'll come.",
+   "cat": "food",
+   "formal": "چیزی بخورم، می‌آیم.",
+   "tr": "ye chizi bokhoram, miyaam.",
+   "words": [
+    "بخورم"
+   ],
+   "rank": 1405
+  },
+  {
+   "id": "c-0505",
+   "fa": "اسمت یادم رفت، ببخشید.",
+   "en": "Sorry, I forgot your name.",
+   "cat": "smalltalk",
+   "formal": "اسمت را فراموش کردم، ببخشید.",
+   "tr": "esmet yaadam raft, bebakhshid.",
+   "words": [
+    "اسمت"
+   ],
+   "rank": 1411
+  },
+  {
+   "id": "c-0506",
+   "fa": "امروز تخفیف ویژه داریم.",
+   "en": "We have a special discount today.",
+   "cat": "shopping",
+   "tr": "emrooz takhfif-e vizhe daarim.",
+   "words": [
+    "ویژه"
+   ],
+   "rank": 1412
+  },
+  {
+   "id": "c-0507",
+   "fa": "امروز هوا چهل درجه بود.",
+   "en": "It was forty degrees today.",
+   "cat": "smalltalk",
+   "tr": "emrooz havaa chehel daraje bood.",
+   "words": [
+    "درجه"
+   ],
+   "rank": 1413
+  },
+  {
+   "id": "c-0508",
+   "fa": "چی می‌خواستی بگی؟",
+   "en": "What were you going to say?",
+   "cat": "glue",
+   "formal": "چه می‌خواستی بگویی؟",
+   "tr": "chi mikhaasti begi?",
+   "words": [
+    "میخواستی"
+   ],
+   "rank": 1414
+  },
+  {
+   "id": "c-0509",
+   "fa": "چه جور موسیقی گوش می‌دی؟",
+   "en": "What kind of music do you listen to?",
+   "cat": "smalltalk",
+   "formal": "چه نوع موسیقی گوش می‌دهی؟",
+   "tr": "che jur moosighi goosh midi?",
+   "words": [
+    "موسیقی"
+   ],
+   "rank": 1417
+  },
+  {
+   "id": "c-0510",
+   "fa": "کی قراره برگردی؟",
+   "en": "When are you supposed to be back?",
+   "cat": "plans",
+   "formal": "کی قرار است برگردی؟",
+   "tr": "key gharaare bargardi?",
+   "words": [
+    "برگردی"
+   ],
+   "rank": 1421
+  },
+  {
+   "id": "c-0511",
+   "fa": "خیلی عجیبه، نه؟",
+   "en": "That's really weird, isn't it?",
+   "cat": "reactions",
+   "formal": "خیلی عجیب است، نه؟",
+   "tr": "kheyli ajibe, na?",
+   "words": [
+    "عجیبه"
+   ],
+   "rank": 1422
+  },
+  {
+   "id": "c-0512",
+   "fa": "هر روز این اتفاق می‌افته.",
+   "en": "This happens every day.",
+   "cat": "problems",
+   "formal": "هر روز این اتفاق می‌افتد.",
+   "tr": "har rooz in ettefaagh miofte.",
+   "words": [
+    "افته"
+   ],
+   "rank": 1423
+  },
+  {
+   "id": "c-0513",
+   "fa": "رنگ آبی بهت میاد.",
+   "en": "Blue suits you.",
+   "cat": "shopping",
+   "formal": "رنگ آبی به تو می‌آید.",
+   "tr": "rang-e aabi behet miyaad.",
+   "words": [
+    "آبی"
+   ],
+   "rank": 1425
+  },
+  {
+   "id": "c-0514",
+   "fa": "تو زندگیت چی می‌خوای؟",
+   "en": "What do you want out of life?",
+   "cat": "opinions",
+   "formal": "در زندگی‌ات چه می‌خواهی؟",
+   "tr": "too zendegit chi mikhaay?",
+   "words": [
+    "زندگیت"
+   ],
+   "rank": 1428
+  },
+  {
+   "id": "c-0515",
+   "fa": "من چایی می‌خورم.",
+   "en": "I'll have tea.",
+   "cat": "food",
+   "formal": "من چای می‌خورم.",
+   "tr": "man chaayi mikhoram.",
+   "words": [
+    "میخورم"
+   ],
+   "rank": 1429
+  },
+  {
+   "id": "c-0516",
+   "fa": "مریض شدم، نمی‌تونم بیام.",
+   "en": "I'm sick, I can't come.",
+   "cat": "health",
+   "formal": "بیمار شده‌ام، نمی‌توانم بیایم.",
+   "tr": "mariz shodam, nemitoonam biyaam.",
+   "words": [
+    "مریض"
+   ],
+   "rank": 1430
+  },
+  {
+   "id": "c-0517",
+   "fa": "اهمیتی نداره.",
+   "en": "It doesn't matter.",
+   "cat": "reactions",
+   "formal": "اهمیتی ندارد.",
+   "tr": "ahamiyyati nadaare.",
+   "words": [
+    "اهمیتی"
+   ],
+   "rank": 1431
+  },
+  {
+   "id": "c-0518",
+   "fa": "موقعی که رسیدی زنگ بزن.",
+   "en": "Call me when you get there.",
+   "cat": "phone",
+   "formal": "وقتی رسیدی زنگ بزن.",
+   "tr": "mowghe'i ke residi zang bezan.",
+   "words": [
+    "موقعی"
+   ],
+   "rank": 1449
+  },
+  {
+   "id": "c-0519",
+   "fa": "ببخشید، این صندلی خالیه؟",
+   "en": "Excuse me, is this seat free?",
+   "cat": "transport",
+   "formal": "ببخشید، این صندلی خالی است؟",
+   "tr": "bebakhshid, in sandali khaaliye?",
+   "words": [
+    "صندلی"
+   ],
+   "rank": 1450
+  },
+  {
+   "id": "c-0520",
+   "fa": "یه دسته گل گرفتم.",
+   "en": "I got a bunch of flowers.",
+   "cat": "shopping",
+   "formal": "یک دسته گل گرفتم.",
+   "tr": "ye daste gol gereftam.",
+   "words": [
+    "دسته"
+   ],
+   "rank": 1451
+  },
+  {
+   "id": "c-0521",
+   "fa": "کارمون تموم شد.",
+   "en": "We're done.",
+   "cat": "work",
+   "formal": "کارمان تمام شد.",
+   "tr": "kaaremoon tamoom shod.",
+   "words": [
+    "کارمون"
+   ],
+   "rank": 1452
+  },
+  {
+   "id": "c-0522",
+   "fa": "اصلاً انگیزه ندارم.",
+   "en": "I have zero motivation.",
+   "cat": "feelings",
+   "tr": "aslan angize nadaaram.",
+   "words": [
+    "انگیزه"
+   ],
+   "rank": 1454
+  },
+  {
+   "id": "c-0523",
+   "fa": "بچه‌هامون با هم دوستن.",
+   "en": "Our kids are friends.",
+   "cat": "family",
+   "formal": "بچه‌هایمان با هم دوست هستند.",
+   "tr": "bachche-haamoon baa ham doostan.",
+   "words": [
+    "هامون"
+   ],
+   "rank": 1455
+  },
+  {
+   "id": "c-0524",
+   "fa": "دیشب تونستی بخوابی؟",
+   "en": "Did you manage to sleep last night?",
+   "cat": "health",
+   "formal": "دیشب توانستی بخوابی؟",
+   "tr": "dishab toonesti bekhaabi?",
+   "words": [
+    "تونستی"
+   ],
+   "rank": 1457
+  },
+  {
+   "id": "c-0525",
+   "fa": "رانندگی بلدی؟",
+   "en": "Can you drive?",
+   "cat": "transport",
+   "tr": "raanandegi baladi?",
+   "words": [
+    "رانندگی"
+   ],
+   "rank": 1459
+  },
+  {
+   "id": "c-0526",
+   "fa": "مجبورم برم.",
+   "en": "I have to go.",
+   "cat": "plans",
+   "formal": "مجبورم بروم.",
+   "tr": "majbooram beram.",
+   "words": [
+    "مجبورم"
+   ],
+   "rank": 1460
+  },
+  {
+   "id": "c-0527",
+   "fa": "دوستان، یه لحظه گوش کنین.",
+   "en": "Guys, listen for a sec.",
+   "cat": "work",
+   "note": "Addressing a group, e.g. at work.",
+   "formal": "دوستان، یک لحظه گوش کنید.",
+   "tr": "doostaan, ye lahze goosh konin.",
+   "words": [
+    "دوستان"
+   ],
+   "rank": 1471
+  },
+  {
+   "id": "c-0528",
+   "fa": "دیگه سن و سالی ازش گذشته.",
+   "en": "He's getting on in years.",
+   "cat": "idioms",
+   "formal": "دیگر سن و سالی از او گذشته است.",
+   "tr": "dige sen o saali azash gozashte.",
+   "words": [
+    "سن"
+   ],
+   "rank": 1472
+  },
+  {
+   "id": "c-0529",
+   "fa": "بهتره برگردیم.",
+   "en": "We'd better head back.",
+   "cat": "plans",
+   "formal": "بهتر است برگردیم.",
+   "tr": "behtare bargardim.",
+   "words": [
+    "برگردیم"
+   ],
+   "rank": 1474
+  },
+  {
+   "id": "c-0530",
+   "fa": "خیلی بد برخورد کرد.",
+   "en": "He was really rude about it.",
+   "cat": "problems",
+   "tr": "kheyli bad barkhord kard.",
+   "words": [
+    "برخورد"
+   ],
+   "rank": 1475
+  },
+  {
+   "id": "c-0531",
+   "fa": "می‌تونی منو ببری فرودگاه؟",
+   "en": "Can you take me to the airport?",
+   "cat": "transport",
+   "formal": "می‌توانی مرا به فرودگاه ببری؟",
+   "tr": "mitooni mano bebari foroodgaah?",
+   "words": [
+    "ببری"
+   ],
+   "rank": 1478
+  },
+  {
+   "id": "c-0532",
+   "fa": "یه نفرو می‌شناسم که...",
+   "en": "I know someone who...",
+   "cat": "glue",
+   "formal": "کسی را می‌شناسم که...",
+   "tr": "ye nafaro mishenaasam ke...",
+   "words": [
+    "میشناسم"
+   ],
+   "rank": 1479
+  },
+  {
+   "id": "c-0533",
+   "fa": "یه سرماخوردگی شدید گرفتم.",
+   "en": "I've caught a bad cold.",
+   "cat": "health",
+   "formal": "یک سرماخوردگی شدید گرفته‌ام.",
+   "tr": "ye sarmaa-khordegi-ye shadid gereftam.",
+   "words": [
+    "شدید"
+   ],
+   "rank": 1480
+  },
+  {
+   "id": "c-0534",
+   "fa": "باید با مدیر حرف بزنم.",
+   "en": "I need to speak to the manager.",
+   "cat": "shopping",
+   "formal": "باید با مدیر صحبت کنم.",
+   "tr": "baayad baa modir harf bezanam.",
+   "words": [
+    "مدیر"
+   ],
+   "rank": 1481
+  },
+  {
+   "id": "c-0535",
+   "fa": "گمونم یادش رفته.",
+   "en": "I guess he forgot.",
+   "cat": "opinions",
+   "formal": "گمانم یادش رفته است.",
+   "tr": "gamoonam yaadesh rafte.",
+   "words": [
+    "گمونم"
+   ],
+   "rank": 1483
+  },
+  {
+   "id": "c-0536",
+   "fa": "بیا، بگیرش.",
+   "en": "Here, take it.",
+   "cat": "requests",
+   "tr": "biyaa, begiresh.",
+   "words": [
+    "بگیرش"
+   ],
+   "rank": 1489
+  },
+  {
+   "id": "c-0537",
+   "fa": "بلیتامونو گرفتیم.",
+   "en": "We've got our tickets.",
+   "cat": "plans",
+   "formal": "بلیت‌هایمان را گرفتیم.",
+   "tr": "belitaamoono gereftim.",
+   "words": [
+    "گرفتیم"
+   ],
+   "rank": 1495
+  },
+  {
+   "id": "c-0538",
+   "fa": "جالبه، نمی‌دونستم.",
+   "en": "Interesting, I didn't know that.",
+   "cat": "reactions",
+   "formal": "جالب است، نمی‌دانستم.",
+   "tr": "jaalebe, nemidoonestam.",
+   "words": [
+    "جالبه"
+   ],
+   "rank": 1496
+  },
+  {
+   "id": "c-0539",
+   "fa": "بالاخره خلاص شدم!",
+   "en": "Finally, I'm done with it!",
+   "cat": "feelings",
+   "tr": "baalaakhare khalaas shodam!",
+   "words": [
+    "خلاص"
+   ],
+   "rank": 1498
+  },
+  {
+   "id": "c-0540",
+   "fa": "نتونستم بیام، ببخشید.",
+   "en": "Sorry, I couldn't make it.",
+   "cat": "problems",
+   "formal": "نتوانستم بیایم، ببخشید.",
+   "tr": "natoonestam biyaam, bebakhshid.",
+   "words": [
+    "نتونستم"
+   ],
+   "rank": 1506
+  },
+  {
+   "id": "c-0541",
+   "fa": "چی بهش بگیم؟",
+   "en": "What should we tell him?",
+   "cat": "glue",
+   "formal": "چه به او بگوییم؟",
+   "tr": "chi behesh begim?",
+   "words": [
+    "بگیم"
+   ],
+   "rank": 1507
+  },
+  {
+   "id": "c-0542",
+   "fa": "یه بخشی از پولو دادم.",
+   "en": "I paid part of the money.",
+   "cat": "shopping",
+   "formal": "بخشی از پول را دادم.",
+   "tr": "ye bakhshi az poolo daadam.",
+   "words": [
+    "بخشی"
+   ],
+   "rank": 1509
+  },
+  {
+   "id": "c-0543",
+   "fa": "من به این چیزا اعتقاد ندارم.",
+   "en": "I don't believe in that stuff.",
+   "cat": "opinions",
+   "formal": "من به این چیزها اعتقاد ندارم.",
+   "tr": "man be in chizaa e'teghaad nadaaram.",
+   "words": [
+    "اعتقاد"
+   ],
+   "rank": 1512
+  },
+  {
+   "id": "c-0544",
+   "fa": "بعضی وقتا می‌رم باشگاه.",
+   "en": "Sometimes I go to the gym.",
+   "cat": "aboutme",
+   "formal": "بعضی وقت‌ها به باشگاه می‌روم.",
+   "tr": "ba'zi vaghtaa miram baashgaah.",
+   "words": [
+    "وقتا"
+   ],
+   "rank": 1515
+  },
+  {
+   "id": "c-0545",
+   "fa": "عین باباشه.",
+   "en": "He's just like his dad.",
+   "cat": "family",
+   "formal": "عین پدرش است.",
+   "tr": "eyn-e baabaashe.",
+   "words": [
+    "عین"
+   ],
+   "rank": 1516
+  },
+  {
+   "id": "c-0546",
+   "fa": "اسمتونو بگید لطفاً.",
+   "en": "Your name, please.",
+   "cat": "requests",
+   "formal": "لطفاً اسمتان را بگویید.",
+   "tr": "esmetoono begid lotfan.",
+   "words": [
+    "بگید"
+   ],
+   "rank": 1519
+  },
+  {
+   "id": "c-0547",
+   "fa": "صبر کن خوابش ببره.",
+   "en": "Wait till he falls asleep.",
+   "cat": "family",
+   "formal": "صبر کن خوابش ببرد.",
+   "tr": "sabr kon khaabesh bebare.",
+   "words": [
+    "ببره"
+   ],
+   "rank": 1520
+  },
+  {
+   "id": "c-0548",
+   "fa": "نقاشی بلدی؟",
+   "en": "Can you draw?",
+   "cat": "aboutme",
+   "tr": "naghghaashi baladi?",
+   "words": [
+    "نقاشی"
+   ],
+   "rank": 1522
+  },
+  {
+   "id": "c-0549",
+   "fa": "بذار یه چیزی بخوره.",
+   "en": "Let him eat something.",
+   "cat": "food",
+   "formal": "بگذار چیزی بخورد.",
+   "tr": "bezaar ye chizi bokhore.",
+   "words": [
+    "بخوره"
+   ],
+   "rank": 1527
+  },
+  {
+   "id": "c-0550",
+   "fa": "براش پیغام گذاشتم.",
+   "en": "I left him a message.",
+   "cat": "phone",
+   "formal": "برایش پیغام گذاشتم.",
+   "tr": "baraash peyghaam gozaashtam.",
+   "words": [
+    "پیغام"
+   ],
+   "rank": 1528
+  },
+  {
+   "id": "c-0551",
+   "fa": "مگه روانی‌ای؟",
+   "en": "Are you crazy or what?",
+   "cat": "reactions",
+   "note": "Teasing among friends; can be rude.",
+   "formal": "مگر دیوانه هستی؟",
+   "tr": "mage ravaani-i?",
+   "words": [
+    "روانی"
+   ],
+   "rank": 1529
+  },
+  {
+   "id": "c-0552",
+   "fa": "هیچ کاری نکرد.",
+   "en": "He didn't do a thing.",
+   "cat": "problems",
+   "tr": "hich kaari nakard.",
+   "words": [
+    "نکرد"
+   ],
+   "rank": 1530
+  },
+  {
+   "id": "c-0553",
+   "fa": "شوهر خواهرم مهندسه.",
+   "en": "My sister's husband is an engineer.",
+   "cat": "family",
+   "formal": "شوهر خواهرم مهندس است.",
+   "tr": "shohar-khaaharam mohandese.",
+   "words": [
+    "شوهر"
+   ],
+   "rank": 1531
+  },
+  {
+   "id": "c-0554",
+   "fa": "کاش می‌تونستم بیام.",
+   "en": "I wish I could come.",
+   "cat": "feelings",
+   "formal": "کاش می‌توانستم بیایم.",
+   "tr": "kaash mitoonestam biyaam.",
+   "words": [
+    "میتونستم"
+   ],
+   "rank": 1533
+  },
+  {
+   "id": "c-0555",
+   "fa": "ولم کن!",
+   "en": "Leave me alone!",
+   "cat": "problems",
+   "formal": "رهایم کن!",
+   "tr": "velam kon!",
+   "words": [
+    "ولم"
+   ],
+   "rank": 1534
+  },
+  {
+   "id": "c-0556",
+   "fa": "یخ کردم!",
+   "en": "I'm freezing!",
+   "cat": "feelings",
+   "tr": "yakh kardam!",
+   "words": [
+    "یخ"
+   ],
+   "rank": 1536
+  },
+  {
+   "id": "c-0557",
+   "fa": "نباید کسی بدونه.",
+   "en": "Nobody can know.",
+   "cat": "glue",
+   "formal": "نباید کسی بداند.",
+   "tr": "nabaayad kasi bedoone.",
+   "words": [
+    "بدونه"
+   ],
+   "rank": 1537
+  },
+  {
+   "id": "c-0558",
+   "fa": "یه کم احساسی شدم.",
+   "en": "I got a bit emotional.",
+   "cat": "feelings",
+   "formal": "کمی احساساتی شدم.",
+   "tr": "ye kam ehsaasi shodam.",
+   "words": [
+    "احساسی"
+   ],
+   "rank": 1541
+  },
+  {
+   "id": "c-0559",
+   "fa": "موهامو کوتاه کردم.",
+   "en": "I got my hair cut.",
+   "cat": "aboutme",
+   "formal": "موهایم را کوتاه کردم.",
+   "tr": "moohaamo kootaah kardam.",
+   "words": [
+    "کوتاه"
+   ],
+   "rank": 1545
+  },
+  {
+   "id": "c-0560",
+   "fa": "وسایل رو بذار تو ماشین.",
+   "en": "Put the stuff in the car.",
+   "cat": "home",
+   "formal": "وسایل را در ماشین بگذار.",
+   "tr": "vasaayel ro bezaar tu maashin.",
+   "words": [
+    "وسایل"
+   ],
+   "rank": 1547
+  },
+  {
+   "id": "c-0561",
+   "fa": "آخر هفته بریم ساحل؟",
+   "en": "Shall we go to the beach this weekend?",
+   "cat": "plans",
+   "formal": "آخر هفته به ساحل برویم؟",
+   "tr": "aakhar-e hafte berim saahel?",
+   "words": [
+    "ساحل"
+   ],
+   "rank": 1549
+  },
+  {
+   "id": "c-0562",
+   "fa": "بچه‌هاتون چطورن؟",
+   "en": "How are your kids?",
+   "cat": "smalltalk",
+   "formal": "بچه‌هایتان چطورند؟",
+   "tr": "bachche-haatoon chetoran?",
+   "words": [
+    "هاتون"
+   ],
+   "rank": 1551
+  },
+  {
+   "id": "c-0563",
+   "fa": "ببخشید، می‌تونید کمکم کنید؟",
+   "en": "Excuse me, could you help me?",
+   "cat": "requests",
+   "formal": "ببخشید، می‌توانید به من کمک کنید؟",
+   "tr": "bebakhshid, mitoonid komakam konid?",
+   "words": [
+    "میتونید"
+   ],
+   "rank": 1554
+  },
+  {
+   "id": "c-0564",
+   "fa": "رسیدن خونه؟",
+   "en": "Did they get home?",
+   "cat": "family",
+   "formal": "به خانه رسیدند؟",
+   "tr": "residan khoone?",
+   "words": [
+    "رسیدن"
+   ],
+   "rank": 1556
+  },
+  {
+   "id": "c-0565",
+   "fa": "بچه که بودیم این کارو می‌کردیم.",
+   "en": "We used to do this as kids.",
+   "cat": "aboutme",
+   "formal": "وقتی بچه بودیم این کار را می‌کردیم.",
+   "tr": "bachche ke boodim in kaaro mikardim.",
+   "words": [
+    "میکردیم"
+   ],
+   "rank": 1557
+  },
+  {
+   "id": "c-0566",
+   "fa": "کم‌کم عادت کردم.",
+   "en": "I've gradually got used to it.",
+   "cat": "feelings",
+   "tr": "kam-kam aadat kardam.",
+   "words": [
+    "عادت"
+   ],
+   "rank": 1558
+  },
+  {
+   "id": "c-0567",
+   "fa": "هرکاری از دستم بربیاد می‌کنم.",
+   "en": "I'll do whatever I can.",
+   "cat": "support",
+   "formal": "هر کاری از دستم بربیاید می‌کنم.",
+   "tr": "har kaari az dastam barbiyaad mikonam.",
+   "words": [
+    "هرکاری"
+   ],
+   "rank": 1561
+  },
+  {
+   "id": "c-0568",
+   "fa": "تا حالا ندیدم.",
+   "en": "I've never seen it.",
+   "cat": "glue",
+   "formal": "تا حالا ندیده‌ام.",
+   "tr": "taa haalaa nadidam.",
+   "words": [
+    "ندیدم"
+   ],
+   "rank": 1563
+  },
+  {
+   "id": "c-0569",
+   "fa": "می‌تونم اینو ببرم؟",
+   "en": "Can I take this?",
+   "cat": "requests",
+   "formal": "می‌توانم این را ببرم؟",
+   "tr": "mitoonam ino bebaram?",
+   "words": [
+    "ببرم"
+   ],
+   "rank": 1566
+  },
+  {
+   "id": "c-0570",
+   "fa": "هیچ‌وقت گردن نمی‌گیره.",
+   "en": "He never takes responsibility.",
+   "cat": "idioms",
+   "note": "Lit. 'doesn't take it on his neck'.",
+   "formal": "هیچ‌وقت مسئولیت را نمی‌پذیرد.",
+   "tr": "hichvaght gardan nemigire.",
+   "words": [
+    "گردن"
+   ],
+   "rank": 1569
+  },
+  {
+   "id": "c-0571",
+   "fa": "می‌خوام بفهمم چی شده.",
+   "en": "I want to find out what happened.",
+   "cat": "problems",
+   "formal": "می‌خواهم بفهمم چه شده است.",
+   "tr": "mikhaam befahmam chi shode.",
+   "words": [
+    "بفهمم"
+   ],
+   "rank": 1573
+  },
+  {
+   "id": "c-0572",
+   "fa": "می‌دونید کجاست؟",
+   "en": "Do you know where it is?",
+   "cat": "requests",
+   "note": "Polite/plural.",
+   "formal": "می‌دانید کجاست؟",
+   "tr": "midoonid kojaast?",
+   "words": [
+    "میدونید"
+   ],
+   "rank": 1577
+  },
+  {
+   "id": "c-0573",
+   "fa": "این چیزو از کجا خریدی؟",
+   "en": "Where'd you buy this thing?",
+   "cat": "shopping",
+   "formal": "این چیز را از کجا خریدی؟",
+   "tr": "in chizo az kojaa kharidi?",
+   "words": [
+    "چیزو"
+   ],
+   "rank": 1578
+  },
+  {
+   "id": "c-0574",
+   "fa": "تا برگرده صبر می‌کنم.",
+   "en": "I'll wait till he gets back.",
+   "cat": "time",
+   "formal": "تا برگردد صبر می‌کنم.",
+   "tr": "taa bargarde sabr mikonam.",
+   "words": [
+    "برگرده"
+   ],
+   "rank": 1579
+  },
+  {
+   "id": "c-0575",
+   "fa": "غذا رو آوردن.",
+   "en": "The food's here.",
+   "cat": "food",
+   "formal": "غذا را آوردند.",
+   "tr": "ghazaa ro aavordan.",
+   "words": [
+    "آوردن"
+   ],
+   "rank": 1582
+  },
+  {
+   "id": "c-0576",
+   "fa": "ذهنم درگیر این قضیه‌ست.",
+   "en": "I can't stop thinking about this.",
+   "cat": "feelings",
+   "formal": "ذهنم درگیر این قضیه است.",
+   "tr": "zehnam dargir-e in ghaziye-ast.",
+   "words": [
+    "درگیر"
+   ],
+   "rank": 1584
+  },
+  {
+   "id": "c-0577",
+   "fa": "گناه داره!",
+   "en": "Poor thing!",
+   "cat": "reactions",
+   "note": "Pity for a person or animal.",
+   "formal": "گناه دارد!",
+   "tr": "gonaah daare!",
+   "words": [
+    "گناه"
+   ],
+   "rank": 1587
+  },
+  {
+   "id": "c-0578",
+   "fa": "چیزی لازمه بیاریم؟",
+   "en": "Should we bring anything?",
+   "cat": "plans",
+   "formal": "چیزی لازم است بیاوریم؟",
+   "tr": "chizi laazeme biyaarim?",
+   "words": [
+    "بیاریم"
+   ],
+   "rank": 1589
+  },
+  {
+   "id": "c-0579",
+   "fa": "جوون که بودیم، کلی سفر می‌رفتیم.",
+   "en": "When we were young, we travelled a lot.",
+   "cat": "aboutme",
+   "formal": "جوان که بودیم، خیلی سفر می‌رفتیم.",
+   "tr": "javoon ke boodim, kolli safar miraftim.",
+   "words": [
+    "جوون"
+   ],
+   "rank": 1590
+  },
+  {
+   "id": "c-0580",
+   "fa": "همین‌جوری پرسیدم.",
+   "en": "Just asking.",
+   "cat": "glue",
+   "formal": "همین‌طوری پرسیدم.",
+   "tr": "hamin-joori porsidam.",
+   "words": [
+    "همینجوری"
+   ],
+   "rank": 1592
+  },
+  {
+   "id": "c-0581",
+   "fa": "اوکی، پس فردا می‌بینمت.",
+   "en": "Okay, see you tomorrow then.",
+   "cat": "phone",
+   "formal": "باشد، پس فردا می‌بینمت.",
+   "tr": "okey, pas fardaa mibinamet.",
+   "words": [
+    "اوکی"
+   ],
+   "rank": 1595
+  },
+  {
+   "id": "c-0582",
+   "fa": "قراره بهم زنگ بزنن.",
+   "en": "They're supposed to call me.",
+   "cat": "phone",
+   "formal": "قرار است به من زنگ بزنند.",
+   "tr": "gharaare behem zang bezanan.",
+   "words": [
+    "بزنن"
+   ],
+   "rank": 1602
+  },
+  {
+   "id": "c-0583",
+   "fa": "هنوز مشخص نیست.",
+   "en": "It's not clear yet.",
+   "cat": "plans",
+   "tr": "hanooz moshakhkhas nist.",
+   "words": [
+    "مشخص"
+   ],
+   "rank": 1605
+  },
+  {
+   "id": "c-0584",
+   "fa": "یه شونه تخم‌مرغ بدید.",
+   "en": "A tray of eggs, please.",
+   "cat": "shopping",
+   "formal": "یک شانه تخم‌مرغ بدهید.",
+   "tr": "ye shoone tokhm-e morgh bedid.",
+   "words": [
+    "تخم"
+   ],
+   "rank": 1607
+  },
+  {
+   "id": "c-0585",
+   "fa": "کی اینو آورد؟",
+   "en": "Who brought this?",
+   "cat": "home",
+   "formal": "چه کسی این را آورد؟",
+   "tr": "ki ino aavord?",
+   "words": [
+    "آورد"
+   ],
+   "rank": 1613
+  },
+  {
+   "id": "c-0586",
+   "fa": "راس ساعت هشت اون‌جا باش.",
+   "en": "Be there at eight sharp.",
+   "cat": "time",
+   "formal": "رأس ساعت هشت آن‌جا باش.",
+   "tr": "raas-e saa'at-e hasht oonjaa baash.",
+   "words": [
+    "راس"
+   ],
+   "rank": 1616
+  },
+  {
+   "id": "c-0587",
+   "fa": "صاحب این ماشین کیه؟",
+   "en": "Whose car is this?",
+   "cat": "problems",
+   "formal": "صاحب این ماشین کیست؟",
+   "tr": "saahab-e in maashin kiye?",
+   "words": [
+    "صاحب"
+   ],
+   "rank": 1618
+  },
+  {
+   "id": "c-0588",
+   "fa": "یه رستوران خوب سراغ داری؟",
+   "en": "Know any good restaurants?",
+   "cat": "food",
+   "formal": "یک رستوران خوب سراغ داری؟",
+   "tr": "ye restooraan-e khoob soraagh daari?",
+   "words": [
+    "رستوران"
+   ],
+   "rank": 1621
+  },
+  {
+   "id": "c-0589",
+   "fa": "این‌جا رو امضا کنید.",
+   "en": "Sign here, please.",
+   "cat": "work",
+   "formal": "این‌جا را امضا کنید.",
+   "tr": "injaa ro emzaa konid.",
+   "words": [
+    "امضا"
+   ],
+   "rank": 1622
+  },
+  {
+   "id": "c-0590",
+   "fa": "مادرش مریضه.",
+   "en": "Her mom is sick.",
+   "cat": "family",
+   "formal": "مادرش مریض است.",
+   "tr": "maadaresh marize.",
+   "words": [
+    "مادرش"
+   ],
+   "rank": 1623
+  },
+  {
+   "id": "c-0591",
+   "fa": "یه تیکه کیک می‌خوری؟",
+   "en": "Want a piece of cake?",
+   "cat": "food",
+   "formal": "یک تکه کیک می‌خوری؟",
+   "tr": "ye tikke keyk mikhori?",
+   "words": [
+    "کیک"
+   ],
+   "rank": 1624
+  },
+  {
+   "id": "c-0592",
+   "fa": "نمی‌تونم تمرکز کنم.",
+   "en": "I can't concentrate.",
+   "cat": "work",
+   "formal": "نمی‌توانم تمرکز کنم.",
+   "tr": "nemitoonam tamarkoz konam.",
+   "words": [
+    "تمرکز"
+   ],
+   "rank": 1630
+  },
+  {
+   "id": "c-0593",
+   "fa": "خیلی باهوش و زرنگه.",
+   "en": "He's really smart and sharp.",
+   "cat": "opinions",
+   "formal": "خیلی باهوش و زرنگ است.",
+   "tr": "kheyli baahoosh o zerange.",
+   "words": [
+    "باهوش"
+   ],
+   "rank": 1636
+  },
+  {
+   "id": "c-0594",
+   "fa": "امشب مرغ داریم.",
+   "en": "We're having chicken tonight.",
+   "cat": "food",
+   "tr": "emshab morgh daarim.",
+   "words": [
+    "مرغ"
+   ],
+   "rank": 1638
+  },
+  {
+   "id": "c-0595",
+   "fa": "تویی؟ نشناختمت.",
+   "en": "Is that you? I didn't recognise you.",
+   "cat": "phone",
+   "formal": "تو هستی؟ نشناختمت.",
+   "tr": "toyi? nashnaakhtamet.",
+   "words": [
+    "تویی"
+   ],
+   "rank": 1639
+  },
+  {
+   "id": "c-0596",
+   "fa": "باید اول عضو بشی.",
+   "en": "You have to sign up first.",
+   "cat": "requests",
+   "formal": "باید اول عضو شوی.",
+   "tr": "baayad avval ozv beshi.",
+   "words": [
+    "عضو"
+   ],
+   "rank": 1640
+  },
+  {
+   "id": "c-0597",
+   "fa": "ماجرا رو برام تعریف کن.",
+   "en": "Tell me the whole story.",
+   "cat": "starters",
+   "formal": "ماجرا را برایم تعریف کن.",
+   "tr": "maajaraa ro baraam ta'rif kon.",
+   "words": [
+    "ماجرا"
+   ],
+   "rank": 1641
+  },
+  {
+   "id": "c-0598",
+   "fa": "همون دختری که بهت گفتم.",
+   "en": "The girl I told you about.",
+   "cat": "glue",
+   "formal": "همان دختری که به تو گفتم.",
+   "tr": "hamoon dokhtari ke behet goftam.",
+   "words": [
+    "دختری"
+   ],
+   "rank": 1645
+  },
+  {
+   "id": "c-0599",
+   "fa": "داروهاتو خوردی؟",
+   "en": "Did you take your medicine?",
+   "cat": "health",
+   "formal": "داروهایت را خوردی؟",
+   "tr": "daaroo-haato khordi?",
+   "words": [
+    "دارو"
+   ],
+   "rank": 1647
+  },
+  {
+   "id": "c-0600",
+   "fa": "مغازه تا چند بازه؟",
+   "en": "Until what time is the shop open?",
+   "cat": "shopping",
+   "formal": "مغازه تا ساعت چند باز است؟",
+   "tr": "maghaaze taa chand baaze?",
+   "words": [
+    "مغازه"
+   ],
+   "rank": 1650
+  },
+  {
+   "id": "c-0601",
+   "fa": "چرا دیروز نبودی؟",
+   "en": "Why weren't you there yesterday?",
+   "cat": "smalltalk",
+   "tr": "cheraa diruz naboodi?",
+   "words": [
+    "نبودی"
+   ],
+   "rank": 1652
+  },
+  {
+   "id": "c-0602",
+   "fa": "این برای فروش نیست.",
+   "en": "This isn't for sale.",
+   "cat": "shopping",
+   "tr": "in baraa-ye foroosh nist.",
+   "words": [
+    "فروش"
+   ],
+   "rank": 1657
+  },
+  {
+   "id": "c-0603",
+   "fa": "زیرنویس فارسی داره؟",
+   "en": "Does it have Persian subtitles?",
+   "cat": "smalltalk",
+   "formal": "زیرنویس فارسی دارد؟",
+   "tr": "zirnevis-e faarsi daare?",
+   "words": [
+    "زیرنویس"
+   ],
+   "rank": 1659
+  },
+  {
+   "id": "c-0604",
+   "fa": "طبقه‌ی سوم زندگی می‌کنیم.",
+   "en": "We live on the third floor.",
+   "cat": "home",
+   "formal": "در طبقه‌ی سوم زندگی می‌کنیم.",
+   "tr": "tabaghe-ye sevvom zendegi mikonim.",
+   "words": [
+    "سوم"
+   ],
+   "rank": 1663
+  },
+  {
+   "id": "c-0605",
+   "fa": "چرا قیافه گرفتی؟",
+   "en": "Why are you sulking?",
+   "cat": "feelings",
+   "note": "«قیافه گرفتن» = to sulk or act aloof.",
+   "formal": "چرا اخم کرده‌ای؟",
+   "tr": "cheraa ghiyaafe gerefti?",
+   "words": [
+    "قیافه"
+   ],
+   "rank": 1664
+  },
+  {
+   "id": "c-0606",
+   "fa": "این چه کاریه؟",
+   "en": "Why would you do that?",
+   "cat": "reactions",
+   "note": "Mild reproach; also used in taarof: 'you shouldn't have!'",
+   "formal": "این چه کاری است؟",
+   "tr": "in che kaariye?",
+   "words": [
+    "کاریه"
+   ],
+   "rank": 1665
+  },
+  {
+   "id": "c-0607",
+   "fa": "مصرف بنزینش خیلی بالاست.",
+   "en": "It uses a lot of petrol.",
+   "cat": "transport",
+   "tr": "masraf-e benzinesh kheyli baalaast.",
+   "words": [
+    "مصرف"
+   ],
+   "rank": 1667
+  },
+  {
+   "id": "c-0608",
+   "fa": "تلویزیون چی داره؟",
+   "en": "What's on TV?",
+   "cat": "home",
+   "formal": "تلویزیون چه برنامه‌ای دارد؟",
+   "tr": "televiziyoon chi daare?",
+   "words": [
+    "تلویزیون"
+   ],
+   "rank": 1668
+  },
+  {
+   "id": "c-0609",
+   "fa": "مثه همیشه.",
+   "en": "Same as always.",
+   "cat": "reactions",
+   "formal": "مثل همیشه.",
+   "tr": "mese hamishe.",
+   "words": [
+    "مثه"
+   ],
+   "rank": 1669
+  },
+  {
+   "id": "c-0610",
+   "fa": "بذارید این دفعه من حساب کنم.",
+   "en": "Let me pay this time.",
+   "cat": "taarof",
+   "formal": "بگذارید این دفعه من حساب کنم.",
+   "tr": "bezaarid in daf'e man hesaab konam.",
+   "words": [
+    "بذارید"
+   ],
+   "rank": 1672
+  },
+  {
+   "id": "c-0611",
+   "fa": "سرویس بهداشتی کجاست؟",
+   "en": "Where's the restroom?",
+   "cat": "requests",
+   "tr": "servis-e behdaashti kojaast?",
+   "words": [
+    "سرویس"
+   ],
+   "rank": 1673
+  },
+  {
+   "id": "c-0612",
+   "fa": "براشون یه کادو گرفتم.",
+   "en": "I got them a present.",
+   "cat": "family",
+   "formal": "برایشان یک هدیه گرفتم.",
+   "tr": "baraashoon ye kaado gereftam.",
+   "words": [
+    "براشون"
+   ],
+   "rank": 1674
+  },
+  {
+   "id": "c-0613",
+   "fa": "من خودم کلی مشکلات دارم.",
+   "en": "I've got plenty of problems of my own.",
+   "cat": "problems",
+   "tr": "man khodam kolli moshkelaat daaram.",
+   "words": [
+    "مشکلات"
+   ],
+   "rank": 1677
+  },
+  {
+   "id": "c-0614",
+   "fa": "سفارشمو ثبت کردم.",
+   "en": "I placed my order.",
+   "cat": "shopping",
+   "formal": "سفارشم را ثبت کردم.",
+   "tr": "sefaareshamo sabt kardam.",
+   "words": [
+    "ثبت"
+   ],
+   "rank": 1681
+  },
+  {
+   "id": "c-0615",
+   "fa": "نمی‌خوام بشنوم!",
+   "en": "I don't want to hear it!",
+   "cat": "reactions",
+   "formal": "نمی‌خواهم بشنوم!",
+   "tr": "nemikhaam beshnavam!",
+   "words": [
+    "بشنوم"
+   ],
+   "rank": 1685
+  },
+  {
+   "id": "c-0616",
+   "fa": "لباسام کثیف شد.",
+   "en": "My clothes got dirty.",
+   "cat": "home",
+   "formal": "لباس‌هایم کثیف شد.",
+   "tr": "lebaasaam kasif shod.",
+   "words": [
+    "کثیف"
+   ],
+   "rank": 1686
+  },
+  {
+   "id": "c-0617",
+   "fa": "یه کم آرامش می‌خوام.",
+   "en": "I just want some peace and quiet.",
+   "cat": "feelings",
+   "formal": "کمی آرامش می‌خواهم.",
+   "tr": "ye kam aaraamesh mikhaam.",
+   "words": [
+    "آرامش"
+   ],
+   "rank": 1687
+  },
+  {
+   "id": "c-0618",
+   "fa": "ما که نمی‌دونیم.",
+   "en": "How would we know?",
+   "cat": "reactions",
+   "formal": "ما که نمی‌دانیم.",
+   "tr": "maa ke nemidoonim.",
+   "words": [
+    "دونیم"
+   ],
+   "rank": 1690
+  },
+  {
+   "id": "c-0619",
+   "fa": "بلیت رفت و برگشت گرفتی؟",
+   "en": "Did you get a round-trip ticket?",
+   "cat": "transport",
+   "tr": "belit-e raft o bargasht gerefti?",
+   "words": [
+    "برگشت"
+   ],
+   "rank": 1692
+  },
+  {
+   "id": "c-0620",
+   "fa": "از نگهبان بپرس.",
+   "en": "Ask the security guard.",
+   "cat": "transport",
+   "tr": "az negahbaan bepors.",
+   "words": [
+    "نگهبان"
+   ],
+   "rank": 1696
+  },
+  {
+   "id": "c-0621",
+   "fa": "یه هدیه مناسب پیدا نکردم.",
+   "en": "I couldn't find a suitable gift.",
+   "cat": "shopping",
+   "formal": "یک هدیه‌ی مناسب پیدا نکردم.",
+   "tr": "ye hediye-ye monaaseb peydaa nakardam.",
+   "words": [
+    "مناسب"
+   ],
+   "rank": 1697
+  },
+  {
+   "id": "c-0622",
+   "fa": "ناراحت نمی‌شم، بگو.",
+   "en": "Go ahead, I won't be upset.",
+   "cat": "support",
+   "formal": "ناراحت نمی‌شوم، بگو.",
+   "tr": "naaraahat nemisham, begoo.",
+   "words": [
+    "نمیشم"
+   ],
+   "rank": 1699
+  },
+  {
+   "id": "c-0623",
+   "fa": "از طریق اینستا پیداش کردم.",
+   "en": "I found him through Instagram.",
+   "cat": "smalltalk",
+   "formal": "از طریق اینستاگرام پیدایش کردم.",
+   "tr": "az tarigh-e instaa peydaash kardam.",
+   "words": [
+    "طریق"
+   ],
+   "rank": 1702
+  },
+  {
+   "id": "c-0624",
+   "fa": "ماشینو بردن تعمیرگاه.",
+   "en": "They took the car to the mechanic.",
+   "cat": "transport",
+   "formal": "ماشین را به تعمیرگاه بردند.",
+   "tr": "maashino bordan ta'mirgaah.",
+   "words": [
+    "بردن"
+   ],
+   "rank": 1703
+  },
+  {
+   "id": "c-0625",
+   "fa": "لو نده!",
+   "en": "Don't give it away!",
+   "cat": "requests",
+   "note": "Don't reveal a secret or surprise.",
+   "tr": "low nade!",
+   "words": [
+    "لو"
+   ],
+   "rank": 1704
+  },
+  {
+   "id": "c-0626",
+   "fa": "باید برنامه‌ریزی کنیم.",
+   "en": "We need to plan this.",
+   "cat": "plans",
+   "tr": "baayad barnaame-rizi konim.",
+   "words": [
+    "ریزی"
+   ],
+   "rank": 1706
+  },
+  {
+   "id": "c-0627",
+   "fa": "می‌تونن فردا بیان؟",
+   "en": "Can they come tomorrow?",
+   "cat": "plans",
+   "formal": "می‌توانند فردا بیایند؟",
+   "tr": "mitoonan fardaa biyaan?",
+   "words": [
+    "تونن"
+   ],
+   "rank": 1707
+  },
+  {
+   "id": "c-0628",
+   "fa": "دلم برای همتون تنگ شده.",
+   "en": "I miss you all.",
+   "cat": "feelings",
+   "formal": "دلم برای همه‌تان تنگ شده است.",
+   "tr": "delam baraa-ye hamatoon tang shode.",
+   "words": [
+    "همتون"
+   ],
+   "rank": 1710
+  },
+  {
+   "id": "c-0629",
+   "fa": "امیدوار باش!",
+   "en": "Stay hopeful!",
+   "cat": "support",
+   "tr": "omidvaar baash!",
+   "words": [
+    "امیدوار"
+   ],
+   "rank": 1712
+  },
+  {
+   "id": "c-0630",
+   "fa": "تازه استخدام شدم.",
+   "en": "I just got hired.",
+   "cat": "work",
+   "formal": "تازه استخدام شده‌ام.",
+   "tr": "taaze estekhdaam shodam.",
+   "words": [
+    "استخدام"
+   ],
+   "rank": 1715
+  },
+  {
+   "id": "c-0631",
+   "fa": "این شیر بو می‌ده.",
+   "en": "This milk smells off.",
+   "cat": "food",
+   "note": "«بو دادن» = to smell bad.",
+   "formal": "این شیر بو می‌دهد.",
+   "tr": "in shir boo mide.",
+   "words": [
+    "بو"
+   ],
+   "rank": 1716
+  },
+  {
+   "id": "c-0632",
+   "fa": "صفحه‌ی گوشیم شکسته.",
+   "en": "My phone screen is cracked.",
+   "cat": "problems",
+   "formal": "صفحه‌ی گوشی‌ام شکسته است.",
+   "tr": "safhe-ye gooshim shekaste.",
+   "words": [
+    "صفحه",
+    "شکسته"
+   ],
+   "rank": 1719
+  },
+  {
+   "id": "c-0633",
+   "fa": "شایدم نیاد.",
+   "en": "Or maybe he won't come.",
+   "cat": "glue",
+   "formal": "شاید هم نیاید.",
+   "tr": "shaayadam nayaad.",
+   "words": [
+    "شایدم"
+   ],
+   "rank": 1723
+  },
+  {
+   "id": "c-0634",
+   "fa": "خیلی هیجان‌انگیز بود!",
+   "en": "It was so exciting!",
+   "cat": "reactions",
+   "tr": "kheyli hayajaan-angiz bood!",
+   "words": [
+    "انگیز"
+   ],
+   "rank": 1727
+  },
+  {
+   "id": "c-0635",
+   "fa": "قضیه خیلی پیچیده شده.",
+   "en": "It's gotten really complicated.",
+   "cat": "problems",
+   "formal": "قضیه خیلی پیچیده شده است.",
+   "tr": "ghaziye kheyli pichide shode.",
+   "words": [
+    "پیچیده"
+   ],
+   "rank": 1728
+  },
+  {
+   "id": "c-0636",
+   "fa": "چهره‌اش خیلی آشناست.",
+   "en": "Her face looks really familiar.",
+   "cat": "smalltalk",
+   "tr": "chehre-ash kheyli aashenaast.",
+   "words": [
+    "چهره"
+   ],
+   "rank": 1729
+  },
+  {
+   "id": "c-0637",
+   "fa": "به کسی نمی‌گم.",
+   "en": "I won't tell anyone.",
+   "cat": "support",
+   "formal": "به کسی نمی‌گویم.",
+   "tr": "be kasi nemigam.",
+   "words": [
+    "نمیگم"
+   ],
+   "rank": 1732
+  },
+  {
+   "id": "c-0638",
+   "fa": "گاهی اوقات بهمون سر می‌زنه.",
+   "en": "He drops by to see us sometimes.",
+   "cat": "family",
+   "formal": "گاهی اوقات به ما سر می‌زند.",
+   "tr": "gaahi oghaat behemoon sar mizane.",
+   "words": [
+    "گاهی",
+    "اوقات"
+   ],
+   "rank": 1734
+  },
+  {
+   "id": "c-0639",
+   "fa": "مدرکت چیه؟",
+   "en": "What's your degree?",
+   "cat": "aboutme",
+   "formal": "مدرک تحصیلی‌ات چیست؟",
+   "tr": "madraket chiye?",
+   "words": [
+    "مدرک"
+   ],
+   "rank": 1735
+  },
+  {
+   "id": "c-0640",
+   "fa": "نون و کره بیار.",
+   "en": "Bring the bread and butter.",
+   "cat": "food",
+   "formal": "نان و کره بیاور.",
+   "tr": "noon o kare biyaar.",
+   "words": [
+    "کره"
+   ],
+   "rank": 1738
+  },
+  {
+   "id": "c-0641",
+   "fa": "قیمت‌ها خیلی رفته بالا.",
+   "en": "Prices have gone way up.",
+   "cat": "shopping",
+   "formal": "قیمت‌ها خیلی بالا رفته است.",
+   "tr": "gheymat-haa kheyli rafte baalaa.",
+   "words": [
+    "قیمت"
+   ],
+   "rank": 1739
+  },
+  {
+   "id": "c-0642",
+   "fa": "اونایی که دیروز خریدیم کجان؟",
+   "en": "Where are the ones we bought yesterday?",
+   "cat": "home",
+   "formal": "آن‌هایی که دیروز خریدیم کجا هستند؟",
+   "tr": "oonaayi ke diruz kharidim kojaan?",
+   "words": [
+    "اونایی"
+   ],
+   "rank": 1740
+  },
+  {
+   "id": "c-0643",
+   "fa": "اصلاً نا ندارم.",
+   "en": "I've got no energy at all.",
+   "cat": "health",
+   "formal": "اصلاً توان ندارم.",
+   "tr": "aslan naa nadaaram.",
+   "words": [
+    "نا"
+   ],
+   "rank": 1742
+  },
+  {
+   "id": "c-0644",
+   "fa": "یه روز قرار بذاریم.",
+   "en": "Let's set a day to meet.",
+   "cat": "plans",
+   "formal": "یک روز قرار بگذاریم.",
+   "tr": "ye rooz gharaar bezaarim.",
+   "words": [
+    "بذاریم"
+   ],
+   "rank": 1746
+  },
+  {
+   "id": "c-0645",
+   "fa": "تازه از سفر برگشته.",
+   "en": "He's just back from a trip.",
+   "cat": "smalltalk",
+   "formal": "تازه از سفر برگشته است.",
+   "tr": "taaze az safar bargashte.",
+   "words": [
+    "برگشته"
+   ],
+   "rank": 1747
+  },
+  {
+   "id": "c-0646",
+   "fa": "چه قشنگ!",
+   "en": "How pretty!",
+   "cat": "reactions",
+   "formal": "چه زیبا!",
+   "tr": "che ghashang!",
+   "words": [
+    "قشنگ"
+   ],
+   "rank": 1748
+  },
+  {
+   "id": "c-0647",
+   "fa": "بیا دنبالم.",
+   "en": "Come pick me up.",
+   "cat": "transport",
+   "tr": "biyaa donbaalam.",
+   "words": [
+    "دنبالم"
+   ],
+   "rank": 1749
+  },
+  {
+   "id": "c-0648",
+   "fa": "جرات نداره بهش بگه.",
+   "en": "He doesn't dare tell her.",
+   "cat": "opinions",
+   "formal": "جرئت ندارد به او بگوید.",
+   "tr": "jor'at nadaare behesh bege.",
+   "words": [
+    "جرات"
+   ],
+   "rank": 1750
+  },
+  {
+   "id": "c-0649",
+   "fa": "با یه شرکت همکاری می‌کنم.",
+   "en": "I work with a company (freelance / on projects).",
+   "cat": "work",
+   "formal": "با یک شرکت همکاری می‌کنم.",
+   "tr": "baa ye sherkat hamkaari mikonam.",
+   "words": [
+    "همکاری"
+   ],
+   "rank": 1751
+  },
+  {
+   "id": "c-0650",
+   "fa": "کلاس خصوصی می‌ره.",
+   "en": "She takes private lessons.",
+   "cat": "aboutme",
+   "formal": "کلاس خصوصی می‌رود.",
+   "tr": "kelaas-e khosoosi mire.",
+   "words": [
+    "خصوصی"
+   ],
+   "rank": 1755
+  },
+  {
+   "id": "c-0651",
+   "fa": "به ایمیلم دسترسی ندارم.",
+   "en": "I can't get into my email.",
+   "cat": "work",
+   "tr": "be imeylam dastresi nadaaram.",
+   "words": [
+    "دسترسی"
+   ],
+   "rank": 1756
+  },
+  {
+   "id": "c-0652",
+   "fa": "این‌جا امنه؟",
+   "en": "Is it safe here?",
+   "cat": "problems",
+   "formal": "این‌جا امن است؟",
+   "tr": "injaa amne?",
+   "words": [
+    "امنه"
+   ],
+   "rank": 1759
+  },
+  {
+   "id": "c-0653",
+   "fa": "این روزا خیلی عصبی‌ام.",
+   "en": "I'm really on edge these days.",
+   "cat": "feelings",
+   "formal": "این روزها خیلی عصبی هستم.",
+   "tr": "in roozaa kheyli asabi-am.",
+   "words": [
+    "عصبی"
+   ],
+   "rank": 1763
+  },
+  {
+   "id": "c-0654",
+   "fa": "فقط لباس مارک می‌پوشه.",
+   "en": "She only wears designer clothes.",
+   "cat": "shopping",
+   "formal": "فقط لباس مارک می‌پوشد.",
+   "tr": "faghat lebaas-e maark mipooshe.",
+   "words": [
+    "مارک"
+   ],
+   "rank": 1766
+  },
+  {
+   "id": "c-0655",
+   "fa": "بدو بیا!",
+   "en": "Come quick!",
+   "cat": "requests",
+   "tr": "bodo biyaa!",
+   "words": [
+    "بدو"
+   ],
+   "rank": 1767
+  },
+  {
+   "id": "c-0656",
+   "fa": "چند تا زبان بلدی؟",
+   "en": "How many languages do you speak?",
+   "cat": "aboutme",
+   "formal": "چند زبان بلدی؟",
+   "tr": "chand taa zabaan baladi?",
+   "words": [
+    "زبان"
+   ],
+   "rank": 1769
+  },
+  {
+   "id": "c-0657",
+   "fa": "زبان فرانسه می‌خونم.",
+   "en": "I'm learning French.",
+   "cat": "aboutme",
+   "formal": "زبان فرانسه می‌خوانم.",
+   "tr": "zabaan-e faraanse mikhoonam.",
+   "words": [
+    "زبان",
+    "فرانسه"
+   ],
+   "rank": 1769
+  },
+  {
+   "id": "c-0658",
+   "fa": "دیر وقته، برو بخواب.",
+   "en": "It's late, go to bed.",
+   "cat": "home",
+   "formal": "دیر وقت است، برو بخواب.",
+   "tr": "dir vaghte, boro bekhaab.",
+   "words": [
+    "بخواب"
+   ],
+   "rank": 1770
+  },
+  {
+   "id": "c-0659",
+   "fa": "امروز اصلاً انرژی ندارم.",
+   "en": "I have zero energy today.",
+   "cat": "feelings",
+   "tr": "emrooz aslan enerzhi nadaaram.",
+   "words": [
+    "انرژی"
+   ],
+   "rank": 1771
+  },
+  {
+   "id": "c-0660",
+   "fa": "سیب‌زمینی سرخ‌کرده می‌خوای؟",
+   "en": "Do you want fries?",
+   "cat": "food",
+   "formal": "سیب‌زمینی سرخ‌کرده می‌خواهی؟",
+   "tr": "sib-zamini sorkh-karde mikhaay?",
+   "words": [
+    "زمینی"
+   ],
+   "rank": 1772
+  },
+  {
+   "id": "c-0661",
+   "fa": "فردا جشن تولد دخترمه.",
+   "en": "Tomorrow's my daughter's birthday party.",
+   "cat": "family",
+   "formal": "فردا جشن تولد دخترم است.",
+   "tr": "fardaa jashn-e tavallod-e dokhtarame.",
+   "words": [
+    "تولد"
+   ],
+   "rank": 1775
+  },
+  {
+   "id": "c-0662",
+   "fa": "یه مدتی نبودم.",
+   "en": "I was away for a while.",
+   "cat": "smalltalk",
+   "formal": "مدتی نبودم.",
+   "tr": "ye moddati naboodam.",
+   "words": [
+    "مدتی"
+   ],
+   "rank": 1778
+  },
+  {
+   "id": "c-0663",
+   "fa": "هرچیزی لازم داشتی بگو.",
+   "en": "Just say if you need anything.",
+   "cat": "support",
+   "formal": "هر چیزی لازم داشتی بگو.",
+   "tr": "har chizi laazem daashti begoo.",
+   "words": [
+    "هرچیزی"
+   ],
+   "rank": 1779
+  },
+  {
+   "id": "c-0664",
+   "fa": "پولی همراهم نیست.",
+   "en": "I don't have any money on me.",
+   "cat": "shopping",
+   "tr": "pooli hamraaham nist.",
+   "words": [
+    "پولی"
+   ],
+   "rank": 1781
+  },
+  {
+   "id": "c-0665",
+   "fa": "مدل موهاتو عوض کردی؟",
+   "en": "Did you change your hairstyle?",
+   "cat": "smalltalk",
+   "formal": "مدل موهایت را عوض کردی؟",
+   "tr": "model-e moohaato avaz kardi?",
+   "words": [
+    "مدل"
+   ],
+   "rank": 1787
+  },
+  {
+   "id": "c-0666",
+   "fa": "بذارین کمکتون کنم.",
+   "en": "Let me help you.",
+   "cat": "taarof",
+   "formal": "بگذارید کمکتان کنم.",
+   "tr": "bezaarin komaketoon konam.",
+   "words": [
+    "بذارین"
+   ],
+   "rank": 1788
+  },
+  {
+   "id": "c-0667",
+   "fa": "خودشون باید تصمیم بگیرن.",
+   "en": "They have to decide for themselves.",
+   "cat": "opinions",
+   "formal": "خودشان باید تصمیم بگیرند.",
+   "tr": "khodeshoon baayad tasmim begiran.",
+   "words": [
+    "بگیرن"
+   ],
+   "rank": 1790
+  },
+  {
+   "id": "c-0668",
+   "fa": "پسرت چند سالشه؟",
+   "en": "How old is your son?",
+   "cat": "family",
+   "formal": "پسرت چند سالش است؟",
+   "tr": "pesaret chand saaleshe?",
+   "words": [
+    "پسرت"
+   ],
+   "rank": 1791
+  },
+  {
+   "id": "c-0669",
+   "fa": "خونه‌شون جنوب شهره.",
+   "en": "They live in the south of the city.",
+   "cat": "smalltalk",
+   "formal": "خانه‌شان جنوب شهر است.",
+   "tr": "khoone-shoon jonoob-e shahre.",
+   "words": [
+    "جنوب"
+   ],
+   "rank": 1795
+  },
+  {
+   "id": "c-0670",
+   "fa": "قبلاً زیاد این‌جا میومد.",
+   "en": "He used to come here a lot.",
+   "cat": "time",
+   "formal": "قبلاً زیاد این‌جا می‌آمد.",
+   "tr": "ghablan ziyaad injaa miyoomad.",
+   "words": [
+    "میومد"
+   ],
+   "rank": 1796
+  },
+  {
+   "id": "c-0671",
+   "fa": "یه سایز بزرگ‌تر دارین؟",
+   "en": "Do you have a bigger size?",
+   "cat": "shopping",
+   "formal": "یک سایز بزرگ‌تر دارید؟",
+   "tr": "ye saayz bozorg-tar daarin?",
+   "words": [
+    "بزرگتر"
+   ],
+   "rank": 1800
+  },
+  {
+   "id": "c-0672",
+   "fa": "فایده نداره.",
+   "en": "It's no use.",
+   "cat": "reactions",
+   "formal": "فایده ندارد.",
+   "tr": "faayede nadaare.",
+   "words": [
+    "فایده"
+   ],
+   "rank": 1805
+  },
+  {
+   "id": "c-0673",
+   "fa": "کجا بودین تا حالا؟",
+   "en": "Where have you been all this time?",
+   "cat": "family",
+   "formal": "تا حالا کجا بودید؟",
+   "tr": "kojaa boodin taa haalaa?",
+   "words": [
+    "بودین"
+   ],
+   "rank": 1808
+  },
+  {
+   "id": "c-0674",
+   "fa": "می‌تونی اینو برداری؟",
+   "en": "Can you pick this up?",
+   "cat": "requests",
+   "formal": "می‌توانی این را برداری؟",
+   "tr": "mitooni ino bardaari?",
+   "words": [
+    "برداری"
+   ],
+   "rank": 1810
+  },
+  {
+   "id": "c-0675",
+   "fa": "خیلی خرج برداشت.",
+   "en": "It ended up costing a lot.",
+   "cat": "shopping",
+   "tr": "kheyli kharj bardaasht.",
+   "words": [
+    "خرج"
+   ],
+   "rank": 1813
+  },
+  {
+   "id": "c-0676",
+   "fa": "از کار اخراج شد.",
+   "en": "He got fired.",
+   "cat": "work",
+   "tr": "az kaar ekhraaj shod.",
+   "words": [
+    "اخراج"
+   ],
+   "rank": 1821
+  },
+  {
+   "id": "c-0677",
+   "fa": "احتمال داره دیر برسم.",
+   "en": "I might be late.",
+   "cat": "time",
+   "formal": "احتمال دارد دیر برسم.",
+   "tr": "ehtemaal daare dir beresam.",
+   "words": [
+    "احتمال"
+   ],
+   "rank": 1822
+  },
+  {
+   "id": "c-0678",
+   "fa": "از دیدنت خوشحال شدم.",
+   "en": "It was nice seeing you.",
+   "cat": "taarof",
+   "tr": "az didanet khoshhaal shodam.",
+   "words": [
+    "دیدنت"
+   ],
+   "rank": 1824
+  },
+  {
+   "id": "c-0679",
+   "fa": "یه کم سریع‌تر برید، دیرم شده.",
+   "en": "Go a bit faster, I'm late.",
+   "cat": "transport",
+   "note": "To a taxi driver.",
+   "formal": "کمی سریع‌تر بروید، دیرم شده است.",
+   "tr": "ye kam sari'tar berid, diram shode.",
+   "words": [
+    "سریعتر"
+   ],
+   "rank": 1826
+  },
+  {
+   "id": "c-0680",
+   "fa": "تاحالا رفتی شمال؟",
+   "en": "Have you ever been up north?",
+   "cat": "smalltalk",
+   "note": "«شمال» = Caspian coast provinces.",
+   "formal": "تا به حال شمال رفته‌ای؟",
+   "tr": "taa haalaa rafti shomaal?",
+   "words": [
+    "تاحالا"
+   ],
+   "rank": 1831
+  },
+  {
+   "id": "c-0681",
+   "fa": "یادمه وقتی بچه بودم...",
+   "en": "I remember when I was a kid...",
+   "cat": "aboutme",
+   "formal": "یادم است وقتی بچه بودم...",
+   "tr": "yaadame vaghti bachche boodam...",
+   "words": [
+    "یادمه"
+   ],
+   "rank": 1836
+  },
+  {
+   "id": "c-0682",
+   "fa": "خیلی خطرناک رانندگی می‌کنه.",
+   "en": "He drives really dangerously.",
+   "cat": "transport",
+   "formal": "خیلی خطرناک رانندگی می‌کند.",
+   "tr": "kheyli khatarnaak raanandegi mikone.",
+   "words": [
+    "خطرناک"
+   ],
+   "rank": 1841
+  },
+  {
+   "id": "c-0683",
+   "fa": "این کت چنده؟",
+   "en": "How much is this jacket?",
+   "cat": "shopping",
+   "formal": "این کت چند است؟",
+   "tr": "in kot chande?",
+   "words": [
+    "کت"
+   ],
+   "rank": 1843
+  },
+  {
+   "id": "c-0684",
+   "fa": "امیدوارم بفهمی چی می‌گم.",
+   "en": "I hope you get what I'm saying.",
+   "cat": "opinions",
+   "formal": "امیدوارم بفهمی چه می‌گویم.",
+   "tr": "omidvaaram befahmi chi migam.",
+   "words": [
+    "بفهمی"
+   ],
+   "rank": 1844
+  },
+  {
+   "id": "c-0685",
+   "fa": "فعلاً موجود نداریم.",
+   "en": "We're out of stock right now.",
+   "cat": "shopping",
+   "tr": "fe'lan mojood nadaarim.",
+   "words": [
+    "موجود"
+   ],
+   "rank": 1845
+  },
+  {
+   "id": "c-0686",
+   "fa": "نذار بفهمه.",
+   "en": "Don't let him find out.",
+   "cat": "requests",
+   "formal": "نگذار بفهمد.",
+   "tr": "nazaar befahme.",
+   "words": [
+    "بفهمه"
+   ],
+   "rank": 1847
+  },
+  {
+   "id": "c-0687",
+   "fa": "پولم به این نمی‌رسه.",
+   "en": "I can't afford this.",
+   "cat": "shopping",
+   "formal": "پولم به این نمی‌رسد.",
+   "tr": "poolam be in nemirese.",
+   "words": [
+    "رسه"
+   ],
+   "rank": 1848
+  },
+  {
+   "id": "c-0688",
+   "fa": "با پست برات می‌فرستم.",
+   "en": "I'll mail it to you.",
+   "cat": "shopping",
+   "formal": "با پست برایت می‌فرستم.",
+   "tr": "baa post baraat miferestam.",
+   "words": [
+    "پست"
+   ],
+   "rank": 1854
+  },
+  {
+   "id": "c-0689",
+   "fa": "صدامو می‌شنوی؟",
+   "en": "Can you hear me?",
+   "cat": "phone",
+   "formal": "صدایم را می‌شنوی؟",
+   "tr": "sedaamo mishenavi?",
+   "words": [
+    "میشنوی"
+   ],
+   "rank": 1855
+  },
+  {
+   "id": "c-0690",
+   "fa": "امشب همین‌جا بمونیم.",
+   "en": "Let's stay right here tonight.",
+   "cat": "plans",
+   "formal": "امشب همین‌جا بمانیم.",
+   "tr": "emshab hamin-jaa bemoonim.",
+   "words": [
+    "بمونیم"
+   ],
+   "rank": 1859
+  },
+  {
+   "id": "c-0691",
+   "fa": "مامانت چطوره؟",
+   "en": "How's your mom?",
+   "cat": "family",
+   "formal": "مادرت چطور است؟",
+   "tr": "maamaanet chetore?",
+   "words": [
+    "مامانت"
+   ],
+   "rank": 1860
+  },
+  {
+   "id": "c-0692",
+   "fa": "گمشو بابا!",
+   "en": "Get outta here!",
+   "cat": "reactions",
+   "note": "Rude, but jokey between close friends.",
+   "formal": "گم شو!",
+   "tr": "gomsho baabaa!",
+   "words": [
+    "گمشو"
+   ],
+   "rank": 1863
+  },
+  {
+   "id": "c-0693",
+   "fa": "بدترین روز عمرم بود.",
+   "en": "It was the worst day of my life.",
+   "cat": "feelings",
+   "tr": "badtarin rooz-e omram bood.",
+   "words": [
+    "بدترین"
+   ],
+   "rank": 1865
+  },
+  {
+   "id": "c-0694",
+   "fa": "باهاتون تماس می‌گیرم.",
+   "en": "I'll get in touch with you.",
+   "cat": "phone",
+   "formal": "با شما تماس می‌گیرم.",
+   "tr": "baahaatoon tamaas migiram.",
+   "words": [
+    "باهاتون"
+   ],
+   "rank": 1866
+  },
+  {
+   "id": "c-0695",
+   "fa": "کارت ملی‌تون لطفاً.",
+   "en": "Your national ID card, please.",
+   "cat": "work",
+   "note": "Asked at banks, offices, etc.",
+   "formal": "کارت ملی‌تان لطفاً.",
+   "tr": "kaart-e melli-toon lotfan.",
+   "words": [
+    "ملی"
+   ],
+   "rank": 1867
+  },
+  {
+   "id": "c-0696",
+   "fa": "دیروز تو خیابون دیدمش.",
+   "en": "I saw him on the street yesterday.",
+   "cat": "smalltalk",
+   "formal": "دیروز در خیابان دیدمش.",
+   "tr": "diruz too khiyaaboon didamesh.",
+   "words": [
+    "دیدمش"
+   ],
+   "rank": 1869
+  },
+  {
+   "id": "c-0697",
+   "fa": "اولش ترسیدم.",
+   "en": "At first I was scared.",
+   "cat": "feelings",
+   "tr": "avvalesh tarsidam.",
+   "words": [
+    "اولش"
+   ],
+   "rank": 1872
+  },
+  {
+   "id": "c-0698",
+   "fa": "بابات خونه‌ست؟",
+   "en": "Is your dad home?",
+   "cat": "family",
+   "formal": "پدرت خانه است؟",
+   "tr": "baabaat khoone-ast?",
+   "words": [
+    "بابات"
+   ],
+   "rank": 1873
+  },
+  {
+   "id": "c-0699",
+   "fa": "با پسرا رفتیم بیرون.",
+   "en": "I went out with the guys.",
+   "cat": "smalltalk",
+   "formal": "با پسرها بیرون رفتیم.",
+   "tr": "baa pesaraa raftim biroon.",
+   "words": [
+    "پسرا"
+   ],
+   "rank": 1877
+  },
+  {
+   "id": "c-0700",
+   "fa": "خیلی تعجب کردم!",
+   "en": "I was really surprised!",
+   "cat": "reactions",
+   "tr": "kheyli ta'ajjob kardam!",
+   "words": [
+    "تعجب"
+   ],
+   "rank": 1878
+  },
+  {
+   "id": "c-0701",
+   "fa": "تابستون می‌ریم دریا.",
+   "en": "We're going to the seaside this summer.",
+   "cat": "plans",
+   "formal": "تابستان به دریا می‌رویم.",
+   "tr": "taabestoon mirim daryaa.",
+   "words": [
+    "دریا"
+   ],
+   "rank": 1879
+  },
+  {
+   "id": "c-0702",
+   "fa": "فصل جدیدش اومده.",
+   "en": "The new season is out.",
+   "cat": "smalltalk",
+   "formal": "فصل جدیدش آمده است.",
+   "tr": "fasl-e jadidesh oomade.",
+   "words": [
+    "فصل"
+   ],
+   "rank": 1883
+  },
+  {
+   "id": "c-0703",
+   "fa": "آرزو کن!",
+   "en": "Make a wish!",
+   "cat": "reactions",
+   "note": "Before blowing out birthday candles.",
+   "tr": "aarezoo kon!",
+   "words": [
+    "آرزو"
+   ],
+   "rank": 1884
+  },
+  {
+   "id": "c-0704",
+   "fa": "بالاخره تونست کار پیدا کنه.",
+   "en": "He finally managed to find a job.",
+   "cat": "work",
+   "formal": "بالاخره توانست کار پیدا کند.",
+   "tr": "baalaakhare toonest kaar peydaa kone.",
+   "words": [
+    "تونست"
+   ],
+   "rank": 1885
+  },
+  {
+   "id": "c-0705",
+   "fa": "نرو، بمون.",
+   "en": "Don't go, stay.",
+   "cat": "requests",
+   "formal": "نرو، بمان.",
+   "tr": "naro, bemoon.",
+   "words": [
+    "نرو"
+   ],
+   "rank": 1888
+  },
+  {
+   "id": "c-0706",
+   "fa": "یاد دوران دانشجویی افتادم.",
+   "en": "It reminded me of my student days.",
+   "cat": "feelings",
+   "tr": "yaad-e dowraan-e daaneshjooyi oftaadam.",
+   "words": [
+    "دوران"
+   ],
+   "rank": 1889
+  },
+  {
+   "id": "c-0707",
+   "fa": "بچه‌ها کجان؟",
+   "en": "Where is everyone?",
+   "cat": "glue",
+   "note": "«بچه_ها» often means 'the guys', not kids.",
+   "formal": "بچه‌ها کجا هستند؟",
+   "tr": "bachche-haa kojaan?",
+   "words": [
+    "کجان"
+   ],
+   "rank": 1892
+  },
+  {
+   "id": "c-0708",
+   "fa": "تازه برگشتم خونه.",
+   "en": "I just got back home.",
+   "cat": "home",
+   "formal": "تازه به خانه برگشته‌ام.",
+   "tr": "taaze bargashtam khoone.",
+   "words": [
+    "برگشتم"
+   ],
+   "rank": 1893
+  },
+  {
+   "id": "c-0709",
+   "fa": "شلوارم پاره شد.",
+   "en": "My trousers ripped.",
+   "cat": "problems",
+   "tr": "shalvaaram paare shod.",
+   "words": [
+    "پاره"
+   ],
+   "rank": 1896
+  },
+  {
+   "id": "c-0710",
+   "fa": "من مسئولیت قبول نمی‌کنم.",
+   "en": "I'm not taking responsibility for that.",
+   "cat": "work",
+   "tr": "man mas'ooliyat ghabool nemikonam.",
+   "words": [
+    "مسئولیت"
+   ],
+   "rank": 1897
+  },
+  {
+   "id": "c-0711",
+   "fa": "بچه‌ها رو هم ببریم؟",
+   "en": "Should we take the kids too?",
+   "cat": "family",
+   "formal": "بچه‌ها را هم ببریم؟",
+   "tr": "bachchehaa ro ham bebarim?",
+   "words": [
+    "ببریم"
+   ],
+   "rank": 1899
+  },
+  {
+   "id": "c-0712",
+   "fa": "کار مهمی داشتی؟",
+   "en": "Was it something important?",
+   "cat": "phone",
+   "note": "Asked when returning a missed call.",
+   "tr": "kaar-e mohemmi daashti?",
+   "words": [
+    "مهمی"
+   ],
+   "rank": 1901
+  },
+  {
+   "id": "c-0713",
+   "fa": "راجب چی حرف می‌زنین؟",
+   "en": "What are you talking about?",
+   "cat": "glue",
+   "note": "«راجب» is the spoken/chat spelling of «راجع به».",
+   "formal": "راجع به چه حرف می‌زنید؟",
+   "tr": "raajeb-e chi harf mizanin?",
+   "words": [
+    "راجب"
+   ],
+   "rank": 1902
+  },
+  {
+   "id": "c-0714",
+   "fa": "هیچ‌کدوم رو دوست ندارم.",
+   "en": "I don't like either of them.",
+   "cat": "opinions",
+   "formal": "هیچ‌کدام را دوست ندارم.",
+   "tr": "hichkodoom ro doost nadaaram.",
+   "words": [
+    "هیچکدوم"
+   ],
+   "rank": 1904
+  },
+  {
+   "id": "c-0715",
+   "fa": "دیشب دزد اومده بود خونه‌شون.",
+   "en": "Their house got burgled last night.",
+   "cat": "problems",
+   "formal": "دیشب دزد به خانه‌شان آمده بود.",
+   "tr": "dishab dozd oomade bood khoone-shoon.",
+   "words": [
+    "دزد"
+   ],
+   "rank": 1906
+  },
+  {
+   "id": "c-0716",
+   "fa": "داریم فیلم تماشا می‌کنیم.",
+   "en": "We're watching a movie.",
+   "cat": "home",
+   "tr": "daarim film tamaashaa mikonim.",
+   "words": [
+    "تماشا"
+   ],
+   "rank": 1908
+  },
+  {
+   "id": "c-0717",
+   "fa": "یه عالمه کار دارم.",
+   "en": "I've got loads to do.",
+   "cat": "work",
+   "formal": "کلی کار دارم.",
+   "tr": "ye aalame kaar daaram.",
+   "words": [
+    "عالمه"
+   ],
+   "rank": 1910
+  },
+  {
+   "id": "c-0718",
+   "fa": "این برام بزرگه.",
+   "en": "This is too big for me.",
+   "cat": "shopping",
+   "formal": "این برایم بزرگ است.",
+   "tr": "in baraam bozorge.",
+   "words": [
+    "بزرگه"
+   ],
+   "rank": 1911
+  },
+  {
+   "id": "c-0719",
+   "fa": "درست کردنش سخت نیست.",
+   "en": "It's not hard to make.",
+   "cat": "food",
+   "tr": "dorost kardanesh sakht nist.",
+   "words": [
+    "کردنش"
+   ],
+   "rank": 1912
+  },
+  {
+   "id": "c-0720",
+   "fa": "همونی که بهت گفتم.",
+   "en": "The one I told you about.",
+   "cat": "glue",
+   "formal": "همانی که به تو گفتم.",
+   "tr": "hamooni ke behet goftam.",
+   "words": [
+    "همونی"
+   ],
+   "rank": 1913
+  },
+  {
+   "id": "c-0721",
+   "fa": "برات آرزوی موفقیت می‌کنم.",
+   "en": "I wish you all the best.",
+   "cat": "support",
+   "formal": "برایت آرزوی موفقیت می‌کنم.",
+   "tr": "baraat aarezoo-ye movaffaghiyat mikonam.",
+   "words": [
+    "موفقیت"
+   ],
+   "rank": 1914
+  },
+  {
+   "id": "c-0722",
+   "fa": "هرکسی یه نظری داره.",
+   "en": "Everyone's got an opinion.",
+   "cat": "opinions",
+   "formal": "هرکسی نظری دارد.",
+   "tr": "har kasi ye nazari daare.",
+   "words": [
+    "هرکسی"
+   ],
+   "rank": 1920
+  },
+  {
+   "id": "c-0723",
+   "fa": "انگشت به دهن موندم.",
+   "en": "I was stunned.",
+   "cat": "idioms",
+   "note": "Lit. 'I stayed with my finger in my mouth'.",
+   "formal": "انگشت به دهان ماندم.",
+   "tr": "angosht be dahan moondam.",
+   "words": [
+    "انگشت"
+   ],
+   "rank": 1922
+  },
+  {
+   "id": "c-0724",
+   "fa": "می‌تونید کمکم کنید؟",
+   "en": "Could you help me?",
+   "cat": "requests",
+   "note": "Polite.",
+   "formal": "می‌توانید کمکم کنید؟",
+   "tr": "mitoonid komakam konid?",
+   "words": [
+    "تونید"
+   ],
+   "rank": 1923
+  },
+  {
+   "id": "c-0725",
+   "fa": "چه خوشگله!",
+   "en": "It's so pretty!",
+   "cat": "reactions",
+   "formal": "چه زیباست!",
+   "tr": "che khoshgele!",
+   "words": [
+    "خوشگله"
+   ],
+   "rank": 1924
+  },
+  {
+   "id": "c-0726",
+   "fa": "منظور من این نبود.",
+   "en": "That's not what I meant.",
+   "cat": "glue",
+   "tr": "manzoor-e man in nabood.",
+   "words": [
+    "منظور"
+   ],
+   "rank": 1925
+  },
+  {
+   "id": "c-0727",
+   "fa": "قلبم وایستاد!",
+   "en": "My heart stopped!",
+   "cat": "reactions",
+   "note": "After a scare.",
+   "formal": "قلبم ایستاد!",
+   "tr": "ghalbam vaaysaad!",
+   "words": [
+    "قلبم"
+   ],
+   "rank": 1926
+  },
+  {
+   "id": "c-0728",
+   "fa": "ببخشید، می‌دونین بانک کجاست؟",
+   "en": "Excuse me, do you know where the bank is?",
+   "cat": "transport",
+   "formal": "ببخشید، می‌دانید بانک کجاست؟",
+   "tr": "bebakhshid, midoonin baank kojaast?",
+   "words": [
+    "میدونین"
+   ],
+   "rank": 1930
+  },
+  {
+   "id": "c-0729",
+   "fa": "خیلی قشنگه، مبارکه.",
+   "en": "It's lovely, congrats on it.",
+   "cat": "taarof",
+   "note": "Said about someone's new purchase.",
+   "formal": "خیلی زیباست، مبارک است.",
+   "tr": "kheyli ghashange, mobaarake.",
+   "words": [
+    "قشنگه"
+   ],
+   "rank": 1932
+  },
+  {
+   "id": "c-0730",
+   "fa": "ماشینش تو تصادف داغون شد.",
+   "en": "His car got wrecked in the crash.",
+   "cat": "problems",
+   "formal": "ماشینش در تصادف داغان شد.",
+   "tr": "maashinesh too tasaadof daaghoon shod.",
+   "words": [
+    "داغون"
+   ],
+   "rank": 1936
+  },
+  {
+   "id": "c-0731",
+   "fa": "چیز جدیدی نیست.",
+   "en": "Nothing new.",
+   "cat": "smalltalk",
+   "tr": "chiz-e jadidi nist.",
+   "words": [
+    "جدیدی"
+   ],
+   "rank": 1938
+  },
+  {
+   "id": "c-0732",
+   "fa": "باید بفهمیم چی کار کنیم.",
+   "en": "We need to figure out what to do.",
+   "cat": "plans",
+   "formal": "باید بفهمیم چه کار کنیم.",
+   "tr": "baayad befahmim chi kaar konim.",
+   "words": [
+    "بفهمیم"
+   ],
+   "rank": 1939
+  },
+  {
+   "id": "c-0733",
+   "fa": "دارن در می‌زنن، باز کن.",
+   "en": "Someone's knocking, get the door.",
+   "cat": "home",
+   "formal": "دارند در می‌زنند، باز کن.",
+   "tr": "daaran dar mizanan, baaz kon.",
+   "words": [
+    "میزنن"
+   ],
+   "rank": 1940
+  },
+  {
+   "id": "c-0734",
+   "fa": "غذای مخصوص امروز چیه؟",
+   "en": "What's today's special?",
+   "cat": "food",
+   "formal": "غذای مخصوص امروز چیست؟",
+   "tr": "ghazaa-ye makhsoos-e emrooz chiye?",
+   "words": [
+    "مخصوص"
+   ],
+   "rank": 1941
+  },
+  {
+   "id": "c-0735",
+   "fa": "از آدمایی که دروغ می‌گن بدم میاد.",
+   "en": "I can't stand people who lie.",
+   "cat": "opinions",
+   "formal": "از آدم‌هایی که دروغ می‌گویند بدم می‌آید.",
+   "tr": "az aadamaa'i ke doroogh migan badam miyaad.",
+   "words": [
+    "آدمایی"
+   ],
+   "rank": 1942
+  },
+  {
+   "id": "c-0736",
+   "fa": "بعداً دربارش حرف می‌زنیم.",
+   "en": "We'll talk about it later.",
+   "cat": "plans",
+   "formal": "بعداً درباره‌اش حرف می‌زنیم.",
+   "tr": "ba'dan darbaarash harf mizanim.",
+   "words": [
+    "دربارش"
+   ],
+   "rank": 1944
+  },
+  {
+   "id": "c-0737",
+   "fa": "یه مرتبه برق رفت.",
+   "en": "Suddenly the power went out.",
+   "cat": "glue",
+   "note": "«یه مرتبه» = all of a sudden.",
+   "formal": "ناگهان برق رفت.",
+   "tr": "ye martabe bargh raft.",
+   "words": [
+    "مرتبه"
+   ],
+   "rank": 1949
+  },
+  {
+   "id": "c-0738",
+   "fa": "درو بازش کن.",
+   "en": "Open the door.",
+   "cat": "requests",
+   "formal": "در را باز کن.",
+   "tr": "daro baazesh kon.",
+   "words": [
+    "بازش"
+   ],
+   "rank": 1955
+  },
+  {
+   "id": "c-0739",
+   "fa": "دیشب کلی حرف زدیم.",
+   "en": "We talked a lot last night.",
+   "cat": "smalltalk",
+   "tr": "dishab kolli harf zadim.",
+   "words": [
+    "زدیم"
+   ],
+   "rank": 1956
+  },
+  {
+   "id": "c-0740",
+   "fa": "شما بلیت بگیرین، من الان میام.",
+   "en": "You get the tickets, I'll be right there.",
+   "cat": "plans",
+   "formal": "شما بلیت بگیرید، من الان می‌آیم.",
+   "tr": "shomaa belit begirin, man alaan miyaam.",
+   "words": [
+    "بگیرین"
+   ],
+   "rank": 1962
+  },
+  {
+   "id": "c-0741",
+   "fa": "معلم زبانم خیلی خوبه.",
+   "en": "My language teacher is really good.",
+   "cat": "aboutme",
+   "formal": "معلم زبانم خیلی خوب است.",
+   "tr": "mo'allem-e zabaanam kheyli khoobe.",
+   "words": [
+    "معلم"
+   ],
+   "rank": 1963
+  },
+  {
+   "id": "c-0742",
+   "fa": "جای نگرانی نیست.",
+   "en": "There's nothing to worry about.",
+   "cat": "support",
+   "tr": "jaa-ye negaraani nist.",
+   "words": [
+    "نگرانی"
+   ],
+   "rank": 1965
+  },
+  {
+   "id": "c-0743",
+   "fa": "امروز چه کارایی کردی؟",
+   "en": "What did you get up to today?",
+   "cat": "smalltalk",
+   "formal": "امروز چه کارهایی کردی؟",
+   "tr": "emrooz che kaaraayi kardi?",
+   "words": [
+    "کارایی"
+   ],
+   "rank": 1972
+  },
+  {
+   "id": "c-0744",
+   "fa": "دخترت چند سالشه؟",
+   "en": "How old is your daughter?",
+   "cat": "family",
+   "formal": "دخترت چند سالش است؟",
+   "tr": "dokhtaret chand saaleshe?",
+   "words": [
+    "دخترت"
+   ],
+   "rank": 1975
+  },
+  {
+   "id": "c-0745",
+   "fa": "چراغ سبز شد، برو.",
+   "en": "The light's green, go.",
+   "cat": "transport",
+   "tr": "cheraagh sabz shod, boro.",
+   "words": [
+    "سبز"
+   ],
+   "rank": 1976
+  },
+  {
+   "id": "c-0746",
+   "fa": "حامله شده.",
+   "en": "She's pregnant.",
+   "cat": "family",
+   "formal": "باردار شده است.",
+   "tr": "haamele shode.",
+   "words": [
+    "حامله"
+   ],
+   "rank": 1980
+  },
+  {
+   "id": "c-0747",
+   "fa": "آسون نیست.",
+   "en": "It's not easy.",
+   "cat": "opinions",
+   "formal": "آسان نیست.",
+   "tr": "aasoon nist.",
+   "words": [
+    "آسون"
+   ],
+   "rank": 1983
+  },
+  {
+   "id": "c-0748",
+   "fa": "می‌خوام ببینمش.",
+   "en": "I want to see him.",
+   "cat": "plans",
+   "formal": "می‌خواهم ببینمش.",
+   "tr": "mikhaam bebinamesh.",
+   "words": [
+    "ببینمش"
+   ],
+   "rank": 1985
+  },
+  {
+   "id": "c-0749",
+   "fa": "شبکه‌ی سه فوتبال داره.",
+   "en": "Channel 3 has the football on.",
+   "cat": "home",
+   "formal": "شبکه‌ی سه فوتبال پخش می‌کند.",
+   "tr": "shabake-ye se footbaal daare.",
+   "words": [
+    "شبکه"
+   ],
+   "rank": 1986
+  },
+  {
+   "id": "c-0750",
+   "fa": "وایستا ببینم!",
+   "en": "Hold on a sec!",
+   "cat": "reactions",
+   "formal": "بایست ببینم!",
+   "tr": "vaaysaa bebinam!",
+   "words": [
+    "وایستا"
+   ],
+   "rank": 1987
+  },
+  {
+   "id": "c-0751",
+   "fa": "مخصوصاً تو!",
+   "en": "Especially you!",
+   "cat": "reactions",
+   "tr": "makhsoosan to!",
+   "words": [
+    "مخصوصا"
+   ],
+   "rank": 1990
+  },
+  {
+   "id": "c-0752",
+   "fa": "بریم غذای چینی بخوریم؟",
+   "en": "Shall we get Chinese food?",
+   "cat": "food",
+   "formal": "برویم غذای چینی بخوریم؟",
+   "tr": "berim ghazaa-ye chini bokhorim?",
+   "words": [
+    "چینی"
+   ],
+   "rank": 1993
+  },
+  {
+   "id": "c-0753",
+   "fa": "همه‌جا آب ریخته.",
+   "en": "There's water spilled everywhere.",
+   "cat": "home",
+   "formal": "همه‌جا آب ریخته است.",
+   "tr": "hame-jaa aab rikhte.",
+   "words": [
+    "ریخته"
+   ],
+   "rank": 1997
+  },
+  {
+   "id": "c-0754",
+   "fa": "فراموشش کن.",
+   "en": "Forget about it.",
+   "cat": "support",
+   "tr": "faraamooshesh kon.",
+   "words": [
+    "فراموشش"
+   ],
+   "rank": 2000
+  }
+ ]
+}

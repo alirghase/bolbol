@@ -1,0 +1,7670 @@
+[
+ {
+  "fa": "توی ترافیکم، دیر می‌رسم.",
+  "formal": "در ترافیک هستم، دیر می‌رسم.",
+  "tr": "tooye teraafikam, dir miresam.",
+  "en": "I'm stuck in traffic, I'll be late.",
+  "cat": "transport",
+  "words": [
+   "توی"
+  ]
+ },
+ {
+  "fa": "گوشیم توی کیفمه.",
+  "formal": "گوشی‌ام در کیفم است.",
+  "tr": "gooshim tooye kifame.",
+  "en": "My phone's in my bag.",
+  "cat": "home",
+  "words": [
+   "توی"
+  ]
+ },
+ {
+  "fa": "هنوز انجامش ندادم.",
+  "formal": "هنوز انجامش نداده‌ام.",
+  "tr": "hanooz anjaamesh nadaadam.",
+  "en": "I haven't done it yet.",
+  "cat": "work",
+  "words": [
+   "انجام"
+  ]
+ },
+ {
+  "fa": "کارامو انجام دادم.",
+  "formal": "کارهایم را انجام دادم.",
+  "tr": "kaaraamo anjaam daadam.",
+  "en": "I've done my stuff.",
+  "cat": "work",
+  "words": [
+   "انجام"
+  ]
+ },
+ {
+  "fa": "تنها نرو، باهات میام.",
+  "formal": "تنها نرو، با تو می‌آیم.",
+  "tr": "tanhaa naro, baahaat miyaam.",
+  "en": "Don't go alone, I'll come with you.",
+  "cat": "support",
+  "words": [
+   "تنها"
+  ]
+ },
+ {
+  "fa": "تنها زندگی می‌کنی؟",
+  "formal": "تنها زندگی می‌کنی؟",
+  "tr": "tanhaa zendegi mikoni?",
+  "en": "Do you live alone?",
+  "cat": "smalltalk",
+  "words": [
+   "تنها"
+  ]
+ },
+ {
+  "fa": "بازی دیشبو دیدی؟",
+  "formal": "بازی دیشب را دیدی؟",
+  "tr": "baazi-ye dishabo didi?",
+  "en": "Did you see last night's game?",
+  "cat": "smalltalk",
+  "words": [
+   "بازی",
+   "دیدی"
+  ]
+ },
+ {
+  "fa": "بچه‌ها دارن بازی می‌کنن.",
+  "formal": "بچه‌ها دارند بازی می‌کنند.",
+  "tr": "bachche-haa daaran baazi mikonan.",
+  "en": "The kids are playing.",
+  "cat": "family",
+  "words": [
+   "دارن",
+   "بازی"
+  ]
+ },
+ {
+  "fa": "دارن میان، تو راهن.",
+  "formal": "دارند می‌آیند، در راه هستند.",
+  "tr": "daaran miyaan, too raahan.",
+  "en": "They're coming, they're on their way.",
+  "cat": "plans",
+  "words": [
+   "دارن"
+  ]
+ },
+ {
+  "fa": "متاسفم که دیر کردم.",
+  "formal": "متأسفم که دیر کردم.",
+  "tr": "moteassefam ke dir kardam.",
+  "en": "Sorry I'm late.",
+  "cat": "reactions",
+  "words": [
+   "متاسفم"
+  ]
+ },
+ {
+  "fa": "واقعاً متاسفم، نمی‌دونستم.",
+  "formal": "واقعاً متأسفم، نمی‌دانستم.",
+  "tr": "vaaghe'an moteassefam, nemidoonestam.",
+  "en": "I'm really sorry, I didn't know.",
+  "cat": "support",
+  "words": [
+   "متاسفم"
+  ]
+ },
+ {
+  "fa": "یه دختر و یه پسر دارن.",
+  "formal": "یک دختر و یک پسر دارند.",
+  "tr": "ye dokhtar-o ye pesar daaran.",
+  "en": "They have a daughter and a son.",
+  "cat": "family",
+  "words": [
+   "دختر",
+   "دارن"
+  ]
+ },
+ {
+  "fa": "خودش بهم گفت.",
+  "formal": "خودش به من گفت.",
+  "tr": "khodesh behem goft.",
+  "en": "She told me herself.",
+  "cat": "glue",
+  "words": [
+   "خودش"
+  ]
+ },
+ {
+  "fa": "بذار خودش تصمیم بگیره.",
+  "formal": "بگذار خودش تصمیم بگیرد.",
+  "tr": "bezaar khodesh tasmim begire.",
+  "en": "Let him decide for himself.",
+  "cat": "opinions",
+  "words": [
+   "خودش"
+  ]
+ },
+ {
+  "fa": "حال می‌ده!",
+  "formal": "لذت‌بخش است!",
+  "tr": "haal mide!",
+  "en": "That's so much fun!",
+  "cat": "reactions",
+  "note": "Very colloquial; said about fun activities.",
+  "words": [
+   "میده"
+  ]
+ },
+ {
+  "fa": "بوی خوبی می‌ده.",
+  "formal": "بوی خوبی می‌دهد.",
+  "tr": "boo-ye khoobi mide.",
+  "en": "It smells good.",
+  "cat": "food",
+  "words": [
+   "میده"
+  ]
+ },
+ {
+  "fa": "نباید این‌کارو می‌کردی.",
+  "formal": "نباید این کار را می‌کردی.",
+  "tr": "nabaayad in kaaro mikardi.",
+  "en": "You shouldn't have done that.",
+  "cat": "opinions",
+  "words": [
+   "نباید",
+   "اینکار"
+  ]
+ },
+ {
+  "fa": "نباید بهش می‌گفتم.",
+  "formal": "نباید به او می‌گفتم.",
+  "tr": "nabaayad behesh migoftam.",
+  "en": "I shouldn't have told him.",
+  "cat": "feelings",
+  "words": [
+   "نباید"
+  ]
+ },
+ {
+  "fa": "من همچین حرفی نزدم.",
+  "formal": "من چنین حرفی نزدم.",
+  "tr": "man hamchin harfi nazadam.",
+  "en": "I never said anything like that.",
+  "cat": "problems",
+  "words": [
+   "همچین"
+  ]
+ },
+ {
+  "fa": "همچین آدمی نیست.",
+  "formal": "چنین آدمی نیست.",
+  "tr": "hamchin aadami nist.",
+  "en": "He's not that kind of person.",
+  "cat": "opinions",
+  "words": [
+   "همچین"
+  ]
+ },
+ {
+  "fa": "بهترین دوستمه.",
+  "formal": "بهترین دوستم است.",
+  "tr": "behtarin doostame.",
+  "en": "She's my best friend.",
+  "cat": "aboutme",
+  "words": [
+   "بهترین"
+  ]
+ },
+ {
+  "fa": "بهترین کار اینه که صبر کنیم.",
+  "formal": "بهترین کار این است که صبر کنیم.",
+  "tr": "behtarin kaar ine ke sabr konim.",
+  "en": "The best thing is to wait.",
+  "cat": "opinions",
+  "words": [
+   "بهترین"
+  ]
+ },
+ {
+  "fa": "چی کار می‌تونم بکنم؟",
+  "formal": "چه کار می‌توانم بکنم؟",
+  "tr": "chi kaar mitoonam bokonam?",
+  "en": "What can I do?",
+  "cat": "support",
+  "words": [
+   "بکنم"
+  ]
+ },
+ {
+  "fa": "باید یه فکری بکنم.",
+  "formal": "باید فکری بکنم.",
+  "tr": "baayad ye fekri bokonam.",
+  "en": "I need to figure something out.",
+  "cat": "problems",
+  "words": [
+   "بکنم"
+  ]
+ },
+ {
+  "fa": "بهشون زنگ زدی؟",
+  "formal": "به آن‌ها زنگ زدی؟",
+  "tr": "beheshoon zang zadi?",
+  "en": "Did you call them?",
+  "cat": "phone",
+  "words": [
+   "بهشون"
+  ]
+ },
+ {
+  "fa": "بهشون بگو دیر میام.",
+  "formal": "به آن‌ها بگو دیر می‌آیم.",
+  "tr": "beheshoon begoo dir miyaam.",
+  "en": "Tell them I'll be late.",
+  "cat": "plans",
+  "words": [
+   "بهشون"
+  ]
+ },
+ {
+  "fa": "نمی‌خوام برم.",
+  "formal": "نمی‌خواهم بروم.",
+  "tr": "nemikhaam beram.",
+  "en": "I don't want to go.",
+  "cat": "feelings",
+  "words": [
+   "نمیخوام"
+  ]
+ },
+ {
+  "fa": "نمی‌خوام مزاحمت بشم.",
+  "formal": "نمی‌خواهم مزاحمت شوم.",
+  "tr": "nemikhaam mozaahemet sham.",
+  "en": "I don't want to bother you.",
+  "cat": "taarof",
+  "words": [
+   "نمیخوام"
+  ]
+ },
+ {
+  "fa": "نمی‌خوام بحث کنم.",
+  "formal": "نمی‌خواهم بحث کنم.",
+  "tr": "nemikhaam bahs konam.",
+  "en": "I don't want to argue.",
+  "cat": "problems",
+  "words": [
+   "نمیخوام",
+   "بحث"
+  ]
+ },
+ {
+  "fa": "بهش اعتماد دارم.",
+  "formal": "به او اعتماد دارم.",
+  "tr": "behesh e'temaad daaram.",
+  "en": "I trust him.",
+  "cat": "opinions",
+  "words": [
+   "اعتماد"
+  ]
+ },
+ {
+  "fa": "بهش اعتماد نکن.",
+  "formal": "به او اعتماد نکن.",
+  "tr": "behesh e'temaad nakon.",
+  "en": "Don't trust him.",
+  "cat": "opinions",
+  "words": [
+   "اعتماد"
+  ]
+ },
+ {
+  "fa": "ممنونم که اومدی.",
+  "formal": "ممنونم که آمدی.",
+  "tr": "mamnoonam ke oomadi.",
+  "en": "Thanks for coming.",
+  "cat": "taarof",
+  "words": [
+   "ممنونم"
+  ]
+ },
+ {
+  "fa": "موضوع چیه؟",
+  "formal": "موضوع چیست؟",
+  "tr": "mozoo' chiye?",
+  "en": "What's going on? / What's it about?",
+  "cat": "glue",
+  "words": [
+   "موضوع"
+  ]
+ },
+ {
+  "fa": "موضوع این نیست.",
+  "formal": "موضوع این نیست.",
+  "tr": "mozoo' in nist.",
+  "en": "That's not the point.",
+  "cat": "opinions",
+  "words": [
+   "موضوع"
+  ]
+ },
+ {
+  "fa": "بعداً بهتون زنگ می‌زنم.",
+  "formal": "بعداً به شما زنگ می‌زنم.",
+  "tr": "ba'dan behetoon zang mizanam.",
+  "en": "I'll call you later.",
+  "cat": "phone",
+  "words": [
+   "بهتون"
+  ]
+ },
+ {
+  "fa": "بهتون خبر می‌دم.",
+  "formal": "به شما خبر می‌دهم.",
+  "tr": "behetoon khabar midam.",
+  "en": "I'll let you know.",
+  "cat": "work",
+  "note": "Polite/plural 'you'.",
+  "words": [
+   "بهتون"
+  ]
+ },
+ {
+  "fa": "سریع برمی‌گردم.",
+  "formal": "سریع برمی‌گردم.",
+  "tr": "sari' barmigardam.",
+  "en": "I'll be right back.",
+  "cat": "time",
+  "words": [
+   "سریع"
+  ]
+ },
+ {
+  "fa": "یه سؤال سریع دارم.",
+  "formal": "یک سؤال سریع دارم.",
+  "tr": "ye so'aal-e sari' daaram.",
+  "en": "I have a quick question.",
+  "cat": "starters",
+  "words": [
+   "سریع"
+  ]
+ },
+ {
+  "fa": "عاشق غذای ایرانی‌ام.",
+  "formal": "عاشق غذای ایرانی هستم.",
+  "tr": "aashegh-e ghazaa-ye iraani-am.",
+  "en": "I love Iranian food.",
+  "cat": "food",
+  "words": [
+   "عاشق"
+  ]
+ },
+ {
+  "fa": "عاشق شده.",
+  "formal": "عاشق شده است.",
+  "tr": "aashegh shode.",
+  "en": "He's fallen in love.",
+  "cat": "feelings",
+  "words": [
+   "عاشق"
+  ]
+ },
+ {
+  "fa": "دیدی گفتم؟",
+  "formal": "دیدی گفتم؟",
+  "tr": "didi goftam?",
+  "en": "See, I told you!",
+  "cat": "reactions",
+  "words": [
+   "دیدی"
+  ]
+ },
+ {
+  "fa": "برنامه تغییر کرده.",
+  "formal": "برنامه تغییر کرده است.",
+  "tr": "barnaame taghyir karde.",
+  "en": "The plan has changed.",
+  "cat": "plans",
+  "words": [
+   "تغییر"
+  ]
+ },
+ {
+  "fa": "چقدر تغییر کردی!",
+  "formal": "چقدر تغییر کرده‌ای!",
+  "tr": "cheghadr taghyir kardi!",
+  "en": "You've changed so much!",
+  "cat": "smalltalk",
+  "words": [
+   "تغییر"
+  ]
+ },
+ {
+  "fa": "داستان چیه؟",
+  "formal": "داستان چیست؟",
+  "tr": "daastaan chiye?",
+  "en": "What's the story?",
+  "cat": "glue",
+  "note": "Asking what happened or what's going on.",
+  "words": [
+   "داستان"
+  ]
+ },
+ {
+  "fa": "اون یه داستان دیگه‌ست.",
+  "formal": "آن داستان دیگری است.",
+  "tr": "oon ye daastaan-e dige-ast.",
+  "en": "That's a whole other story.",
+  "cat": "idioms",
+  "words": [
+   "داستان"
+  ]
+ },
+ {
+  "fa": "صدای منو داری؟",
+  "formal": "صدای مرا داری؟",
+  "tr": "sedaa-ye mano daari?",
+  "en": "Can you hear me?",
+  "cat": "phone",
+  "words": [
+   "صدای"
+  ]
+ },
+ {
+  "fa": "صدای تلویزیونو کم کن.",
+  "formal": "صدای تلویزیون را کم کن.",
+  "tr": "sedaa-ye televiziyono kam kon.",
+  "en": "Turn the TV down.",
+  "cat": "home",
+  "words": [
+   "صدای"
+  ]
+ },
+ {
+  "fa": "همش تقصیر منه.",
+  "formal": "همه‌اش تقصیر من است.",
+  "tr": "hamash taghsir-e mane.",
+  "en": "It's all my fault.",
+  "cat": "feelings",
+  "words": [
+   "همش"
+  ]
+ },
+ {
+  "fa": "همش سرش تو گوشیشه.",
+  "formal": "همیشه سرش در گوشی‌اش است.",
+  "tr": "hamash sarash too gooshishe.",
+  "en": "He's always on his phone.",
+  "cat": "family",
+  "words": [
+   "همش",
+   "سرش"
+  ]
+ },
+ {
+  "fa": "اگه بفهمن عصبانی می‌شن.",
+  "formal": "اگر بفهمند عصبانی می‌شوند.",
+  "tr": "age befahman asabaani mishan.",
+  "en": "If they find out, they'll be angry.",
+  "cat": "problems",
+  "words": [
+   "میشن",
+   "عصبانی"
+  ]
+ },
+ {
+  "fa": "بچه‌ها زود بزرگ می‌شن.",
+  "formal": "بچه‌ها زود بزرگ می‌شوند.",
+  "tr": "bachche-haa zood bozorg mishan.",
+  "en": "Kids grow up fast.",
+  "cat": "family",
+  "words": [
+   "میشن"
+  ]
+ },
+ {
+  "fa": "این فیلمو قبلاً دیده.",
+  "formal": "این فیلم را قبلاً دیده است.",
+  "tr": "in filmo ghablan dide.",
+  "en": "He's already seen this movie.",
+  "cat": "smalltalk",
+  "words": [
+   "دیده"
+  ]
+ },
+ {
+  "fa": "یه لیوان آب برام بیار.",
+  "formal": "یک لیوان آب برایم بیاور.",
+  "tr": "ye livaan aab baraam biyaar.",
+  "en": "Bring me a glass of water.",
+  "cat": "requests",
+  "words": [
+   "بیار"
+  ]
+ },
+ {
+  "fa": "اونو بیار این‌جا.",
+  "formal": "آن را بیاور این‌جا.",
+  "tr": "oono biyaar injaa.",
+  "en": "Bring that over here.",
+  "cat": "requests",
+  "words": [
+   "بیار"
+  ]
+ },
+ {
+  "fa": "پدرم بازنشسته‌ست.",
+  "formal": "پدرم بازنشسته است.",
+  "tr": "pedaram baazneshaste-ast.",
+  "en": "My father's retired.",
+  "cat": "aboutme",
+  "words": [
+   "پدرم"
+  ]
+ },
+ {
+  "fa": "یه کوچولو صبر کن.",
+  "formal": "کمی صبر کن.",
+  "tr": "ye koochoolo sabr kon.",
+  "en": "Wait just a sec.",
+  "cat": "requests",
+  "note": "Cute, softened version of «یه کم».",
+  "words": [
+   "کوچولو"
+  ]
+ },
+ {
+  "fa": "پسرم کلاس اوله.",
+  "formal": "پسرم کلاس اول است.",
+  "tr": "pesaram kelaas-e avvale.",
+  "en": "My son's in first grade.",
+  "cat": "family",
+  "words": [
+   "پسرم"
+  ]
+ },
+ {
+  "fa": "ساعت چهار می‌بینمت.",
+  "formal": "ساعت چهار می‌بینمت.",
+  "tr": "saa'at-e chaahaar mibinamet.",
+  "en": "See you at four.",
+  "cat": "plans",
+  "words": [
+   "چهار"
+  ]
+ },
+ {
+  "fa": "رابطه‌ت با خانواده‌ت چطوره؟",
+  "formal": "رابطه‌ات با خانواده‌ات چطور است؟",
+  "tr": "raabete-t baa khaanevaade-t chetore?",
+  "en": "How's your relationship with your family?",
+  "cat": "family",
+  "words": [
+   "رابطه"
+  ]
+ },
+ {
+  "fa": "رابطه‌شون خراب شده.",
+  "formal": "رابطه‌شان خراب شده است.",
+  "tr": "raabete-shoon kharaab shode.",
+  "en": "Things have gone bad between them.",
+  "cat": "problems",
+  "words": [
+   "رابطه"
+  ]
+ },
+ {
+  "fa": "تلفنو جواب نمی‌ده.",
+  "formal": "تلفن را جواب نمی‌دهد.",
+  "tr": "telefono javaab nemide.",
+  "en": "She's not picking up.",
+  "cat": "phone",
+  "words": [
+   "تلفن"
+  ]
+ },
+ {
+  "fa": "یه چیزایی شنیدم.",
+  "formal": "چیزهایی شنیده‌ام.",
+  "tr": "ye chizaa'i shenidam.",
+  "en": "I've heard a few things.",
+  "cat": "smalltalk",
+  "words": [
+   "چیزایی"
+  ]
+ },
+ {
+  "fa": "یه کاپشن سیاه می‌خوام.",
+  "formal": "یک کاپشن سیاه می‌خواهم.",
+  "tr": "ye kaapshan-e siyaah mikhaam.",
+  "en": "I want a black jacket.",
+  "cat": "shopping",
+  "words": [
+   "سیاه"
+  ]
+ },
+ {
+  "fa": "می‌خوام بدونی که روت حساب می‌کنم.",
+  "formal": "می‌خواهم بدانی که رویت حساب می‌کنم.",
+  "tr": "mikhaam bedooni ke rut hesaab mikonam.",
+  "en": "I want you to know I'm counting on you.",
+  "cat": "support",
+  "words": [
+   "بدونی"
+  ]
+ },
+ {
+  "fa": "باید بدونی که دوستت دارم.",
+  "formal": "باید بدانی که دوستت دارم.",
+  "tr": "baayad bedooni ke doostet daaram.",
+  "en": "You should know that I love you.",
+  "cat": "feelings",
+  "words": [
+   "بدونی"
+  ]
+ },
+ {
+  "fa": "اون که نمی‌تونه کاری بکنه.",
+  "formal": "او که نمی‌تواند کاری بکند.",
+  "tr": "oon ke nemitoone kaari bokone.",
+  "en": "There's nothing he can do.",
+  "cat": "problems",
+  "words": [
+   "بکنه"
+  ]
+ },
+ {
+  "fa": "باهام میای؟",
+  "formal": "با من می‌آیی؟",
+  "tr": "baaham miyaay?",
+  "en": "Will you come with me?",
+  "cat": "plans",
+  "words": [
+   "باهام"
+  ]
+ },
+ {
+  "fa": "باهام حرف بزن.",
+  "formal": "با من حرف بزن.",
+  "tr": "baaham harf bezan.",
+  "en": "Talk to me.",
+  "cat": "support",
+  "words": [
+   "باهام"
+  ]
+ },
+ {
+  "fa": "خدا می‌دونه.",
+  "formal": "خدا می‌داند.",
+  "tr": "khodaa midoone.",
+  "en": "God knows.",
+  "cat": "reactions",
+  "words": [
+   "میدونه"
+  ]
+ },
+ {
+  "fa": "کسی می‌دونه کجاست؟",
+  "formal": "کسی می‌داند کجاست؟",
+  "tr": "kasi midoone kojaast?",
+  "en": "Does anyone know where it is?",
+  "cat": "glue",
+  "words": [
+   "میدونه"
+  ]
+ },
+ {
+  "fa": "دلم خواست.",
+  "formal": "دلم خواست.",
+  "tr": "delam khaast.",
+  "en": "I just felt like it.",
+  "cat": "feelings",
+  "words": [
+   "خواست"
+  ]
+ },
+ {
+  "fa": "هر چی دلت خواست سفارش بده.",
+  "formal": "هر چه دلت خواست سفارش بده.",
+  "tr": "har chi delet khaast sefaaresh bede.",
+  "en": "Order whatever you like.",
+  "cat": "food",
+  "words": [
+   "خواست"
+  ]
+ },
+ {
+  "fa": "رفتیم دیدن مادربزرگم.",
+  "formal": "رفتیم به دیدن مادربزرگم.",
+  "tr": "raftim didan-e maadarbozorgam.",
+  "en": "We went to visit my grandma.",
+  "cat": "family",
+  "words": [
+   "دیدن"
+  ]
+ },
+ {
+  "fa": "از دیدنت خوشحال شدم.",
+  "formal": "از دیدنت خوشحال شدم.",
+  "tr": "az didanet khoshhaal shodam.",
+  "en": "It was nice seeing you.",
+  "cat": "taarof",
+  "words": [
+   "دیدنت"
+  ]
+ },
+ {
+  "fa": "خیلی تلاش کرد.",
+  "formal": "خیلی تلاش کرد.",
+  "tr": "kheyli talaash kard.",
+  "en": "He tried really hard.",
+  "cat": "work",
+  "words": [
+   "تلاش"
+  ]
+ },
+ {
+  "fa": "زود برگرد.",
+  "formal": "زود برگرد.",
+  "tr": "zood bargard.",
+  "en": "Come back soon.",
+  "cat": "family",
+  "words": [
+   "برگرد"
+  ]
+ },
+ {
+  "fa": "شما اهل کجا هستین؟",
+  "formal": "شما اهل کجا هستید؟",
+  "tr": "shomaa ahl-e kojaa hastin?",
+  "en": "Where are you from?",
+  "cat": "smalltalk",
+  "note": "Polite.",
+  "words": [
+   "اهل",
+   "هستین"
+  ]
+ },
+ {
+  "fa": "برام خیلی مهمه.",
+  "formal": "برایم خیلی مهم است.",
+  "tr": "baraam kheyli mohemme.",
+  "en": "It really matters to me.",
+  "cat": "feelings",
+  "words": [
+   "مهمه"
+  ]
+ },
+ {
+  "fa": "خانوم، ببخشید...",
+  "formal": "خانم، ببخشید...",
+  "tr": "khaanoom, bebakhshid...",
+  "en": "Excuse me, ma'am...",
+  "cat": "starters",
+  "words": [
+   "خانوم"
+  ]
+ },
+ {
+  "fa": "خانومش دکتره.",
+  "formal": "همسرش پزشک است.",
+  "tr": "khaanoomesh doktore.",
+  "en": "His wife is a doctor.",
+  "cat": "family",
+  "note": "«خانومش» = his wife, colloquial.",
+  "words": [
+   "خانوم"
+  ]
+ },
+ {
+  "fa": "امیدوارم بتونیم بیایم.",
+  "formal": "امیدوارم بتوانیم بیاییم.",
+  "tr": "omidvaaram betoonim biyaaym.",
+  "en": "I hope we can make it.",
+  "cat": "plans",
+  "words": [
+   "بتونیم"
+  ]
+ },
+ {
+  "fa": "چرا عصبانی‌ای؟",
+  "formal": "چرا عصبانی هستی؟",
+  "tr": "cheraa asabaani-i?",
+  "en": "Why are you angry?",
+  "cat": "feelings",
+  "words": [
+   "عصبانی"
+  ]
+ },
+ {
+  "fa": "کی برنده شد؟",
+  "formal": "چه کسی برنده شد؟",
+  "tr": "ki barande shod?",
+  "en": "Who won?",
+  "cat": "smalltalk",
+  "words": [
+   "برنده"
+  ]
+ },
+ {
+  "fa": "می‌بینی چی می‌گم؟",
+  "formal": "می‌بینی چه می‌گویم؟",
+  "tr": "mibini chi migam?",
+  "en": "See what I mean?",
+  "cat": "glue",
+  "words": [
+   "میبینی"
+  ]
+ },
+ {
+  "fa": "زیاد انتظار نداشته باش.",
+  "formal": "زیاد انتظار نداشته باش.",
+  "tr": "ziyaad entezaar nadaashte baash.",
+  "en": "Don't expect too much.",
+  "cat": "opinions",
+  "words": [
+   "نداشته"
+  ]
+ },
+ {
+  "fa": "بررسی می‌کنم و بهتون خبر می‌دم.",
+  "formal": "بررسی می‌کنم و به شما خبر می‌دهم.",
+  "tr": "barresi mikonam-o behetoon khabar midam.",
+  "en": "I'll look into it and get back to you.",
+  "cat": "work",
+  "words": [
+   "بررسی",
+   "بهتون"
+  ]
+ },
+ {
+  "fa": "مسابقه رو دیدی؟",
+  "formal": "مسابقه را دیدی؟",
+  "tr": "mosaabeghe ro didi?",
+  "en": "Did you watch the match?",
+  "cat": "smalltalk",
+  "words": [
+   "مسابقه",
+   "دیدی"
+  ]
+ },
+ {
+  "fa": "مارو هم دعوت کن.",
+  "formal": "ما را هم دعوت کن.",
+  "tr": "maaro ham da'vat kon.",
+  "en": "Invite us too.",
+  "cat": "plans",
+  "words": [
+   "مارو"
+  ]
+ },
+ {
+  "fa": "مارو یادت نره.",
+  "formal": "ما را فراموش نکن.",
+  "tr": "maaro yaadet nare.",
+  "en": "Don't forget about us.",
+  "cat": "taarof",
+  "words": [
+   "مارو"
+  ]
+ },
+ {
+  "fa": "لازم نیست چیزی رو ثابت کنی.",
+  "formal": "لازم نیست چیزی را ثابت کنی.",
+  "tr": "laazem nist chizi ro saabet koni.",
+  "en": "You don't have to prove anything.",
+  "cat": "support",
+  "words": [
+   "ثابت"
+  ]
+ },
+ {
+  "fa": "داداش، چه خبر؟",
+  "formal": "برادر، چه خبر؟",
+  "tr": "daadaash, che khabar?",
+  "en": "Hey bro, what's up?",
+  "cat": "starters",
+  "note": "Also used for male friends.",
+  "words": [
+   "داداش"
+  ]
+ },
+ {
+  "fa": "اون پیرهن سفیده رو نشونم بدین.",
+  "formal": "آن پیراهن سفید را نشانم بدهید.",
+  "tr": "oon pirhan sefide ro neshoonam bedin.",
+  "en": "Show me that white shirt.",
+  "cat": "shopping",
+  "words": [
+   "سفید"
+  ]
+ },
+ {
+  "fa": "درخواستمو قبول کردن.",
+  "formal": "درخواستم را قبول کردند.",
+  "tr": "darkhaastamo ghabool kardan.",
+  "en": "They accepted my application.",
+  "cat": "work",
+  "words": [
+   "درخواست"
+  ]
+ },
+ {
+  "fa": "بابت دیشب ببخشید.",
+  "formal": "بابت دیشب ببخشید.",
+  "tr": "baabat-e dishab bebakhshid.",
+  "en": "Sorry about last night.",
+  "cat": "support",
+  "words": [
+   "بابت"
+  ]
+ },
+ {
+  "fa": "مرسی بابت همه‌چی.",
+  "formal": "متشکرم بابت همه‌چیز.",
+  "tr": "mersi baabat-e hame chi.",
+  "en": "Thanks for everything.",
+  "cat": "taarof",
+  "words": [
+   "بابت"
+  ]
+ },
+ {
+  "fa": "مراسم کِیه؟",
+  "formal": "مراسم کی است؟",
+  "tr": "maraasem keye?",
+  "en": "When's the ceremony?",
+  "cat": "plans",
+  "note": "Weddings, funerals, memorials.",
+  "words": [
+   "مراسم"
+  ]
+ },
+ {
+  "fa": "یه ثانیه صبر کن.",
+  "formal": "یک ثانیه صبر کن.",
+  "tr": "ye saaniye sabr kon.",
+  "en": "Hang on a second.",
+  "cat": "requests",
+  "words": [
+   "ثانیه"
+  ]
+ },
+ {
+  "fa": "اگه تو موقعیت من بودی چی کار می‌کردی؟",
+  "formal": "اگر در موقعیت من بودی چه کار می‌کردی؟",
+  "tr": "age too mogheiyat-e man boodi chi kaar mikardi?",
+  "en": "What would you do in my position?",
+  "cat": "opinions",
+  "words": [
+   "موقعیت"
+  ]
+ },
+ {
+  "fa": "کیفت اون‌جاست.",
+  "formal": "کیفت آن‌جاست.",
+  "tr": "kifet oonjaast.",
+  "en": "Your bag's over there.",
+  "cat": "home",
+  "words": [
+   "اونجاست"
+  ]
+ },
+ {
+  "fa": "سرش خیلی شلوغه.",
+  "formal": "سرش خیلی شلوغ است.",
+  "tr": "sarash kheyli shoologhe.",
+  "en": "He's really busy.",
+  "cat": "work",
+  "words": [
+   "سرش"
+  ]
+ },
+ {
+  "fa": "زود باش وگرنه دیر می‌رسیم.",
+  "formal": "زود باش وگرنه دیر می‌رسیم.",
+  "tr": "zood baash vagarna dir mirasim.",
+  "en": "Hurry up or we'll be late.",
+  "cat": "time",
+  "words": [
+   "وگرنه"
+  ]
+ },
+ {
+  "fa": "می‌بینم که سرت شلوغه.",
+  "formal": "می‌بینم که سرت شلوغ است.",
+  "tr": "mibinam ke saret shoologhe.",
+  "en": "I can see you're busy.",
+  "cat": "work",
+  "words": [
+   "بینم"
+  ]
+ },
+ {
+  "fa": "امیدوارم به موقع برسه.",
+  "formal": "امیدوارم به موقع برسد.",
+  "tr": "omidvaaram be moghe' berese.",
+  "en": "I hope it gets there on time.",
+  "cat": "time",
+  "words": [
+   "برسه"
+  ]
+ },
+ {
+  "fa": "شک دارم بیاد.",
+  "formal": "شک دارم بیاید.",
+  "tr": "shak daaram biyaad.",
+  "en": "I doubt he'll come.",
+  "cat": "opinions",
+  "words": [
+   "شک"
+  ]
+ },
+ {
+  "fa": "سر چی بحث‌تون شد؟",
+  "formal": "سر چه بحث‌تان شد؟",
+  "tr": "sar-e chi bahsetoon shod?",
+  "en": "What did you argue about?",
+  "cat": "problems",
+  "words": [
+   "بحث"
+  ]
+ },
+ {
+  "fa": "الو، صدامو داری؟",
+  "formal": "الو، صدایم را داری؟",
+  "tr": "alo, sedaamo daari?",
+  "en": "Hello, can you hear me?",
+  "cat": "phone",
+  "words": [
+   "الو"
+  ]
+ },
+ {
+  "fa": "امروز خیلی باد میاد.",
+  "formal": "امروز باد زیادی می‌آید.",
+  "tr": "emrooz kheyli baad miyaad.",
+  "en": "It's really windy today.",
+  "cat": "smalltalk",
+  "words": [
+   "باد"
+  ]
+ },
+ {
+  "fa": "هنوز باهاش در ارتباطی؟",
+  "formal": "هنوز با او در ارتباط هستی؟",
+  "tr": "hanooz baahaash dar ertebaati?",
+  "en": "Are you still in touch with her?",
+  "cat": "smalltalk",
+  "words": [
+   "ارتباط"
+  ]
+ },
+ {
+  "fa": "اگه خدا بخواد.",
+  "formal": "اگر خدا بخواهد.",
+  "tr": "age khodaa bekhaad.",
+  "en": "God willing.",
+  "cat": "reactions",
+  "words": [
+   "بخواد"
+  ]
+ },
+ {
+  "fa": "هر وقت بخواد می‌تونه بیاد.",
+  "formal": "هر وقت بخواهد می‌تواند بیاید.",
+  "tr": "har vaght bekhaad mitoone biyaad.",
+  "en": "He can come whenever he wants.",
+  "cat": "plans",
+  "words": [
+   "بخواد"
+  ]
+ },
+ {
+  "fa": "یه مقدار گرونه.",
+  "formal": "کمی گران است.",
+  "tr": "ye meghdaar geroone.",
+  "en": "It's a bit pricey.",
+  "cat": "shopping",
+  "words": [
+   "مقدار"
+  ]
+ },
+ {
+  "fa": "این آهنگ مال کیه؟",
+  "formal": "این آهنگ مال کیست؟",
+  "tr": "in aahang maal-e kiye?",
+  "en": "Who's this song by?",
+  "cat": "smalltalk",
+  "words": [
+   "آهنگ"
+  ]
+ },
+ {
+  "fa": "کِی پخش می‌شه؟",
+  "formal": "کی پخش می‌شود؟",
+  "tr": "key pakhsh mishe?",
+  "en": "When's it on? / When does it air?",
+  "cat": "smalltalk",
+  "note": "For TV shows, matches, episodes.",
+  "words": [
+   "پخش"
+  ]
+ },
+ {
+  "fa": "با این شرایط نمی‌شه.",
+  "formal": "با این شرایط نمی‌شود.",
+  "tr": "baa in sharaayet nemishe.",
+  "en": "It's not possible under these conditions.",
+  "cat": "problems",
+  "words": [
+   "شرایط"
+  ]
+ },
+ {
+  "fa": "اونی که دیروز دیدیم.",
+  "formal": "آن که دیروز دیدیم.",
+  "tr": "ooni ke diruz didim.",
+  "en": "The one we saw yesterday.",
+  "cat": "glue",
+  "words": [
+   "اونی",
+   "دیدیم"
+  ]
+ },
+ {
+  "fa": "بگو بیان تو.",
+  "formal": "بگو بیایند داخل.",
+  "tr": "begoo biyaan too.",
+  "en": "Tell them to come in.",
+  "cat": "home",
+  "words": [
+   "بیان"
+  ]
+ },
+ {
+  "fa": "کِی قراره بیان؟",
+  "formal": "کی قرار است بیایند؟",
+  "tr": "key gharaare biyaan?",
+  "en": "When are they supposed to come?",
+  "cat": "plans",
+  "words": [
+   "بیان"
+  ]
+ },
+ {
+  "fa": "ازشون بپرس.",
+  "formal": "از آن‌ها بپرس.",
+  "tr": "azeshoon bepors.",
+  "en": "Ask them.",
+  "cat": "requests",
+  "words": [
+   "ازشون"
+  ]
+ },
+ {
+  "fa": "یه شلوار جین می‌خوام.",
+  "formal": "یک شلوار جین می‌خواهم.",
+  "tr": "ye shalvaar jin mikhaam.",
+  "en": "I'd like a pair of jeans.",
+  "cat": "shopping",
+  "words": [
+   "جین"
+  ]
+ },
+ {
+  "fa": "یه سؤال شخصی بپرسم؟",
+  "formal": "یک سؤال شخصی بپرسم؟",
+  "tr": "ye so'aal-e shakhsi beporsam?",
+  "en": "Can I ask a personal question?",
+  "cat": "starters",
+  "words": [
+   "شخصی"
+  ]
+ },
+ {
+  "fa": "شکل مامانشه.",
+  "formal": "شبیه مادرش است.",
+  "tr": "shekl-e maamaaneshe.",
+  "en": "She looks like her mom.",
+  "cat": "family",
+  "words": [
+   "شکل"
+  ]
+ },
+ {
+  "fa": "هواپیما تأخیر داره.",
+  "formal": "هواپیما تأخیر دارد.",
+  "tr": "havaapeymaa ta'khir daare.",
+  "en": "The plane is delayed.",
+  "cat": "transport",
+  "words": [
+   "هواپیما"
+  ]
+ },
+ {
+  "fa": "متاسفانه نمی‌تونم بیام.",
+  "formal": "متأسفانه نمی‌توانم بیایم.",
+  "tr": "moteassefaane nemitoonam biyaam.",
+  "en": "Unfortunately I can't come.",
+  "cat": "plans",
+  "words": [
+   "متاسفانه"
+  ]
+ },
+ {
+  "fa": "بدتر شد که!",
+  "formal": "بدتر شد!",
+  "tr": "badtar shod ke!",
+  "en": "Now it's even worse!",
+  "cat": "problems",
+  "words": [
+   "بدتر"
+  ]
+ },
+ {
+  "fa": "از این بدتر نمی‌شه.",
+  "formal": "از این بدتر نمی‌شود.",
+  "tr": "az in badtar nemishe.",
+  "en": "It can't get any worse.",
+  "cat": "reactions",
+  "words": [
+   "بدتر"
+  ]
+ },
+ {
+  "fa": "بدترین روز عمرم بود.",
+  "formal": "بدترین روز عمرم بود.",
+  "tr": "badtarin rooz-e omram bood.",
+  "en": "It was the worst day of my life.",
+  "cat": "feelings",
+  "words": [
+   "بدترین"
+  ]
+ },
+ {
+  "fa": "چه بچه‌ی بامزه‌ایه!",
+  "formal": "چه بچه‌ی بامزه‌ای است!",
+  "tr": "che bachche-ye baamaze-iye!",
+  "en": "What a cute kid!",
+  "cat": "reactions",
+  "words": [
+   "ایه"
+  ]
+ },
+ {
+  "fa": "کمکی از دستم برمیاد؟",
+  "formal": "کمکی از دستم برمی‌آید؟",
+  "tr": "komaki az dastam barmiyaad?",
+  "en": "Is there anything I can do?",
+  "cat": "support",
+  "words": [
+   "کمکی"
+  ]
+ },
+ {
+  "fa": "خبر ندارن.",
+  "formal": "خبر ندارند.",
+  "tr": "khabar nadaaran.",
+  "en": "They don't know about it.",
+  "cat": "glue",
+  "words": [
+   "ندارن"
+  ]
+ },
+ {
+  "fa": "سر چهارراه بپیچ سمت چپ.",
+  "formal": "سر چهارراه به سمت چپ بپیچ.",
+  "tr": "sar-e chaahaar-raah bepich samt-e chap.",
+  "en": "Turn left at the intersection.",
+  "cat": "transport",
+  "words": [
+   "چپ"
+  ]
+ },
+ {
+  "fa": "نگهش دار، لازمش دارم.",
+  "formal": "نگهش دار، لازمش دارم.",
+  "tr": "negahesh daar, laazemesh daaram.",
+  "en": "Keep it, I need it.",
+  "cat": "requests",
+  "words": [
+   "نگهش"
+  ]
+ },
+ {
+  "fa": "رییس امروز نیومده.",
+  "formal": "رئیس امروز نیامده است.",
+  "tr": "ra'is emrooz nayoomade.",
+  "en": "The boss didn't come in today.",
+  "cat": "work",
+  "words": [
+   "رییس"
+  ]
+ },
+ {
+  "fa": "من که چیزی نگفتم!",
+  "formal": "من که چیزی نگفتم!",
+  "tr": "man ke chizi nagoftam!",
+  "en": "I didn't say anything!",
+  "cat": "reactions",
+  "words": [
+   "نگفتم"
+  ]
+ },
+ {
+  "fa": "به خاطر دوستی‌مون چیزی نگفتم.",
+  "formal": "به خاطر دوستی‌مان چیزی نگفتم.",
+  "tr": "be khaater-e doosti-moon chizi nagoftam.",
+  "en": "I kept quiet for the sake of our friendship.",
+  "cat": "feelings",
+  "words": [
+   "دوستی",
+   "نگفتم"
+  ]
+ },
+ {
+  "fa": "برام عکس فرستاده.",
+  "formal": "برایم عکس فرستاده است.",
+  "tr": "baraam aks ferestaade.",
+  "en": "He's sent me a photo.",
+  "cat": "phone",
+  "words": [
+   "فرستاده"
+  ]
+ },
+ {
+  "fa": "نصف شب بیدار شدم.",
+  "formal": "نیمه‌شب بیدار شدم.",
+  "tr": "nesf-e shab bidaar shodam.",
+  "en": "I woke up in the middle of the night.",
+  "cat": "health",
+  "words": [
+   "نصف"
+  ]
+ },
+ {
+  "fa": "نصف نصف حساب کنیم.",
+  "formal": "نصف نصف حساب کنیم.",
+  "tr": "nesf nesf hesaab konim.",
+  "en": "Let's split it half and half.",
+  "cat": "food",
+  "words": [
+   "نصف"
+  ]
+ },
+ {
+  "fa": "این‌جا به دنیا اومدم ولی پدر مادرم ایرانی‌ان.",
+  "formal": "این‌جا به دنیا آمدم ولی پدر و مادرم ایرانی هستند.",
+  "tr": "injaa be donyaa oomadam vali pedar maadaram iraani-an.",
+  "en": "I was born here, but my parents are Iranian.",
+  "cat": "aboutme",
+  "note": "Handy diaspora intro.",
+  "words": [
+   "اومدم"
+  ]
+ },
+ {
+  "fa": "چه غلطی کردی؟",
+  "formal": "چه کار اشتباهی کردی؟",
+  "tr": "che ghalati kardi?",
+  "en": "What the hell did you do?",
+  "cat": "problems",
+  "note": "Rude; only with close people or when angry.",
+  "words": [
+   "غلطی"
+  ]
+ },
+ {
+  "fa": "الان برات میارم.",
+  "formal": "الان برایت می‌آورم.",
+  "tr": "alaan baraat miyaaram.",
+  "en": "I'll bring it to you right now.",
+  "cat": "requests",
+  "words": [
+   "میارم"
+  ]
+ },
+ {
+  "fa": "همین‌طوره.",
+  "formal": "همین‌طور است.",
+  "tr": "hamintore.",
+  "en": "That's right. / That's how it is.",
+  "cat": "reactions",
+  "words": [
+   "همینطوره"
+  ]
+ },
+ {
+  "fa": "همیشه بهونه میاره.",
+  "formal": "همیشه بهانه می‌آورد.",
+  "tr": "hamishe bahoone miyaare.",
+  "en": "He's always making excuses.",
+  "cat": "opinions",
+  "words": [
+   "میاره"
+  ]
+ },
+ {
+  "fa": "ساختمون آسانسور داره؟",
+  "formal": "ساختمان آسانسور دارد؟",
+  "tr": "saakhtemoon aasaansor daare?",
+  "en": "Does the building have an elevator?",
+  "cat": "home",
+  "words": [
+   "ساختمون"
+  ]
+ },
+ {
+  "fa": "یه روز عادی بود.",
+  "formal": "یک روز عادی بود.",
+  "tr": "ye rooz-e aadi bood.",
+  "en": "It was just a normal day.",
+  "cat": "smalltalk",
+  "words": [
+   "عادی"
+  ]
+ },
+ {
+  "fa": "طبق معمول دیر کرد.",
+  "formal": "طبق معمول دیر کرد.",
+  "tr": "tebgh-e ma'mool dir kard.",
+  "en": "As usual, he was late.",
+  "cat": "time",
+  "words": [
+   "طبق"
+  ]
+ },
+ {
+  "fa": "واقعیت اینه که خسته شدم.",
+  "formal": "واقعیت این است که خسته شده‌ام.",
+  "tr": "vaagheiyat ine ke khaste shodam.",
+  "en": "The truth is, I'm tired of it.",
+  "cat": "feelings",
+  "words": [
+   "واقعیت"
+  ]
+ },
+ {
+  "fa": "چیزی می‌خوای بخوری؟",
+  "formal": "چیزی می‌خواهی بخوری؟",
+  "tr": "chizi mikhaay bokhori?",
+  "en": "Do you want something to eat?",
+  "cat": "food",
+  "words": [
+   "بخوری"
+  ]
+ },
+ {
+  "fa": "یه چیزی بخورم، میام.",
+  "formal": "چیزی بخورم، می‌آیم.",
+  "tr": "ye chizi bokhoram, miyaam.",
+  "en": "Let me grab a bite, then I'll come.",
+  "cat": "food",
+  "words": [
+   "بخورم"
+  ]
+ },
+ {
+  "fa": "امروز تخفیف ویژه داریم.",
+  "formal": "امروز تخفیف ویژه داریم.",
+  "tr": "emrooz takhfif-e vizhe daarim.",
+  "en": "We have a special discount today.",
+  "cat": "shopping",
+  "words": [
+   "ویژه"
+  ]
+ },
+ {
+  "fa": "چه جور موسیقی گوش می‌دی؟",
+  "formal": "چه نوع موسیقی گوش می‌دهی؟",
+  "tr": "che jur moosighi goosh midi?",
+  "en": "What kind of music do you listen to?",
+  "cat": "smalltalk",
+  "words": [
+   "موسیقی"
+  ]
+ },
+ {
+  "fa": "رنگ آبی بهت میاد.",
+  "formal": "رنگ آبی به تو می‌آید.",
+  "tr": "rang-e aabi behet miyaad.",
+  "en": "Blue suits you.",
+  "cat": "shopping",
+  "words": [
+   "آبی"
+  ]
+ },
+ {
+  "fa": "مریض شدم، نمی‌تونم بیام.",
+  "formal": "بیمار شده‌ام، نمی‌توانم بیایم.",
+  "tr": "mariz shodam, nemitoonam biyaam.",
+  "en": "I'm sick, I can't come.",
+  "cat": "health",
+  "words": [
+   "مریض"
+  ]
+ },
+ {
+  "fa": "کارمون تموم شد.",
+  "formal": "کارمان تمام شد.",
+  "tr": "kaaremoon tamoom shod.",
+  "en": "We're done.",
+  "cat": "work",
+  "words": [
+   "کارمون"
+  ]
+ },
+ {
+  "fa": "دیشب تونستی بخوابی؟",
+  "formal": "دیشب توانستی بخوابی؟",
+  "tr": "dishab toonesti bekhaabi?",
+  "en": "Did you manage to sleep last night?",
+  "cat": "health",
+  "words": [
+   "تونستی"
+  ]
+ },
+ {
+  "fa": "می‌تونی منو ببری فرودگاه؟",
+  "formal": "می‌توانی مرا به فرودگاه ببری؟",
+  "tr": "mitooni mano bebari foroodgaah?",
+  "en": "Can you take me to the airport?",
+  "cat": "transport",
+  "words": [
+   "ببری"
+  ]
+ },
+ {
+  "fa": "من به این چیزا اعتقاد ندارم.",
+  "formal": "من به این چیزها اعتقاد ندارم.",
+  "tr": "man be in chizaa e'teghaad nadaaram.",
+  "en": "I don't believe in that stuff.",
+  "cat": "opinions",
+  "words": [
+   "اعتقاد"
+  ]
+ },
+ {
+  "fa": "مگه روانی‌ای؟",
+  "formal": "مگر دیوانه هستی؟",
+  "tr": "mage ravaani-i?",
+  "en": "Are you crazy or what?",
+  "cat": "reactions",
+  "note": "Teasing among friends; can be rude.",
+  "words": [
+   "روانی"
+  ]
+ },
+ {
+  "fa": "ولم کن!",
+  "formal": "رهایم کن!",
+  "tr": "velam kon!",
+  "en": "Leave me alone!",
+  "cat": "problems",
+  "words": [
+   "ولم"
+  ]
+ },
+ {
+  "fa": "شما بلیت بگیرین، من الان میام.",
+  "formal": "شما بلیت بگیرید، من الان می‌آیم.",
+  "tr": "shomaa belit begirin, man alaan miyaam.",
+  "en": "You get the tickets, I'll be right there.",
+  "cat": "plans",
+  "words": [
+   "بگیرین"
+  ]
+ },
+ {
+  "fa": "موهامو کوتاه کردم.",
+  "formal": "موهایم را کوتاه کردم.",
+  "tr": "moohaamo kootaah kardam.",
+  "en": "I got my hair cut.",
+  "cat": "aboutme",
+  "words": [
+   "کوتاه"
+  ]
+ },
+ {
+  "fa": "بچه‌هاتون چطورن؟",
+  "formal": "بچه‌هایتان چطورند؟",
+  "tr": "bachche-haatoon chetoran?",
+  "en": "How are your kids?",
+  "cat": "smalltalk",
+  "words": [
+   "هاتون"
+  ]
+ },
+ {
+  "fa": "رسیدن خونه؟",
+  "formal": "به خانه رسیدند؟",
+  "tr": "residan khoone?",
+  "en": "Did they get home?",
+  "cat": "family",
+  "words": [
+   "رسیدن"
+  ]
+ },
+ {
+  "fa": "هرکاری از دستم بربیاد می‌کنم.",
+  "formal": "هر کاری از دستم بربیاید می‌کنم.",
+  "tr": "har kaari az dastam barbiyaad mikonam.",
+  "en": "I'll do whatever I can.",
+  "cat": "support",
+  "words": [
+   "هرکاری"
+  ]
+ },
+ {
+  "fa": "هیچ‌وقت گردن نمی‌گیره.",
+  "formal": "هیچ‌وقت مسئولیت را نمی‌پذیرد.",
+  "tr": "hichvaght gardan nemigire.",
+  "en": "He never takes responsibility.",
+  "cat": "idioms",
+  "note": "Lit. 'doesn't take it on his neck'.",
+  "words": [
+   "گردن"
+  ]
+ },
+ {
+  "fa": "می‌دونید کجاست؟",
+  "formal": "می‌دانید کجاست؟",
+  "tr": "midoonid kojaast?",
+  "en": "Do you know where it is?",
+  "cat": "requests",
+  "note": "Polite/plural.",
+  "words": [
+   "میدونید"
+  ]
+ },
+ {
+  "fa": "غذا رو آوردن.",
+  "formal": "غذا را آوردند.",
+  "tr": "ghazaa ro aavordan.",
+  "en": "The food's here.",
+  "cat": "food",
+  "words": [
+   "آوردن"
+  ]
+ },
+ {
+  "fa": "همین‌جوری پرسیدم.",
+  "formal": "همین‌طوری پرسیدم.",
+  "tr": "hamin-joori porsidam.",
+  "en": "Just asking.",
+  "cat": "glue",
+  "words": [
+   "همینجوری"
+  ]
+ },
+ {
+  "fa": "هنوز مشخص نیست.",
+  "formal": "هنوز مشخص نیست.",
+  "tr": "hanooz moshakhkhas nist.",
+  "en": "It's not clear yet.",
+  "cat": "plans",
+  "words": [
+   "مشخص"
+  ]
+ },
+ {
+  "fa": "یه تیکه کیک می‌خوری؟",
+  "formal": "یک تکه کیک می‌خوری؟",
+  "tr": "ye tikke keyk mikhori?",
+  "en": "Want a piece of cake?",
+  "cat": "food",
+  "words": [
+   "کیک"
+  ]
+ },
+ {
+  "fa": "نمی‌تونم تمرکز کنم.",
+  "formal": "نمی‌توانم تمرکز کنم.",
+  "tr": "nemitoonam tamarkoz konam.",
+  "en": "I can't concentrate.",
+  "cat": "work",
+  "words": [
+   "تمرکز"
+  ]
+ },
+ {
+  "fa": "امشب مرغ داریم.",
+  "formal": "امشب مرغ داریم.",
+  "tr": "emshab morgh daarim.",
+  "en": "We're having chicken tonight.",
+  "cat": "food",
+  "words": [
+   "مرغ"
+  ]
+ },
+ {
+  "fa": "داروهاتو خوردی؟",
+  "formal": "داروهایت را خوردی؟",
+  "tr": "daaroo-haato khordi?",
+  "en": "Did you take your medicine?",
+  "cat": "health",
+  "words": [
+   "دارو"
+  ]
+ },
+ {
+  "fa": "چرا دیروز نبودی؟",
+  "formal": "چرا دیروز نبودی؟",
+  "tr": "cheraa diruz naboodi?",
+  "en": "Why weren't you there yesterday?",
+  "cat": "smalltalk",
+  "words": [
+   "نبودی"
+  ]
+ },
+ {
+  "fa": "این چه کاریه؟",
+  "formal": "این چه کاری است؟",
+  "tr": "in che kaariye?",
+  "en": "Why would you do that?",
+  "cat": "reactions",
+  "note": "Mild reproach; also used in taarof: 'you shouldn't have!'",
+  "words": [
+   "کاریه"
+  ]
+ },
+ {
+  "fa": "مثه همیشه.",
+  "formal": "مثل همیشه.",
+  "tr": "mese hamishe.",
+  "en": "Same as always.",
+  "cat": "reactions",
+  "words": [
+   "مثه"
+  ]
+ },
+ {
+  "fa": "براشون یه کادو گرفتم.",
+  "formal": "برایشان یک هدیه گرفتم.",
+  "tr": "baraashoon ye kaado gereftam.",
+  "en": "I got them a present.",
+  "cat": "family",
+  "words": [
+   "براشون"
+  ]
+ },
+ {
+  "fa": "لباسام کثیف شد.",
+  "formal": "لباس‌هایم کثیف شد.",
+  "tr": "lebaasaam kasif shod.",
+  "en": "My clothes got dirty.",
+  "cat": "home",
+  "words": [
+   "کثیف"
+  ]
+ },
+ {
+  "fa": "ناراحت نمی‌شم، بگو.",
+  "formal": "ناراحت نمی‌شوم، بگو.",
+  "tr": "naaraahat nemisham, begoo.",
+  "en": "Go ahead, I won't be upset.",
+  "cat": "support",
+  "words": [
+   "نمیشم"
+  ]
+ },
+ {
+  "fa": "ماشینو بردن تعمیرگاه.",
+  "formal": "ماشین را به تعمیرگاه بردند.",
+  "tr": "maashino bordan ta'mirgaah.",
+  "en": "They took the car to the mechanic.",
+  "cat": "transport",
+  "words": [
+   "بردن"
+  ]
+ },
+ {
+  "fa": "صفحه‌ی گوشیم شکسته.",
+  "formal": "صفحه‌ی گوشی‌ام شکسته است.",
+  "tr": "safhe-ye gooshim shekaste.",
+  "en": "My phone screen is cracked.",
+  "cat": "problems",
+  "words": [
+   "صفحه",
+   "شکسته"
+  ]
+ },
+ {
+  "fa": "خیلی هیجان‌انگیز بود!",
+  "formal": "خیلی هیجان‌انگیز بود!",
+  "tr": "kheyli hayajaan-angiz bood!",
+  "en": "It was so exciting!",
+  "cat": "reactions",
+  "words": [
+   "انگیز"
+  ]
+ },
+ {
+  "fa": "مدرکت چیه؟",
+  "formal": "مدرک تحصیلی‌ات چیست؟",
+  "tr": "madraket chiye?",
+  "en": "What's your degree?",
+  "cat": "aboutme",
+  "words": [
+   "مدرک"
+  ]
+ },
+ {
+  "fa": "قیمت‌ها خیلی رفته بالا.",
+  "formal": "قیمت‌ها خیلی بالا رفته است.",
+  "tr": "gheymat-haa kheyli rafte baalaa.",
+  "en": "Prices have gone way up.",
+  "cat": "shopping",
+  "words": [
+   "قیمت"
+  ]
+ },
+ {
+  "fa": "چه قشنگ!",
+  "formal": "چه زیبا!",
+  "tr": "che ghashang!",
+  "en": "How pretty!",
+  "cat": "reactions",
+  "words": [
+   "قشنگ"
+  ]
+ },
+ {
+  "fa": "خیلی قشنگه، مبارکه.",
+  "formal": "خیلی زیباست، مبارک است.",
+  "tr": "kheyli ghashange, mobaarake.",
+  "en": "It's lovely, congrats on it.",
+  "cat": "taarof",
+  "note": "Said about someone's new purchase.",
+  "words": [
+   "قشنگه"
+  ]
+ },
+ {
+  "fa": "این روزا خیلی عصبی‌ام.",
+  "formal": "این روزها خیلی عصبی هستم.",
+  "tr": "in roozaa kheyli asabi-am.",
+  "en": "I'm really on edge these days.",
+  "cat": "feelings",
+  "words": [
+   "عصبی"
+  ]
+ },
+ {
+  "fa": "سیب‌زمینی سرخ‌کرده می‌خوای؟",
+  "formal": "سیب‌زمینی سرخ‌کرده می‌خواهی؟",
+  "tr": "sib-zamini sorkh-karde mikhaay?",
+  "en": "Do you want fries?",
+  "cat": "food",
+  "words": [
+   "زمینی"
+  ]
+ },
+ {
+  "fa": "یه مدتی نبودم.",
+  "formal": "مدتی نبودم.",
+  "tr": "ye moddati naboodam.",
+  "en": "I was away for a while.",
+  "cat": "smalltalk",
+  "words": [
+   "مدتی"
+  ]
+ },
+ {
+  "fa": "بذارین کمکتون کنم.",
+  "formal": "بگذارید کمکتان کنم.",
+  "tr": "bezaarin komaketoon konam.",
+  "en": "Let me help you.",
+  "cat": "taarof",
+  "words": [
+   "بذارین"
+  ]
+ },
+ {
+  "fa": "یه سایز بزرگ‌تر دارین؟",
+  "formal": "یک سایز بزرگ‌تر دارید؟",
+  "tr": "ye saayz bozorg-tar daarin?",
+  "en": "Do you have a bigger size?",
+  "cat": "shopping",
+  "words": [
+   "بزرگتر"
+  ]
+ },
+ {
+  "fa": "کجا بودین تا حالا؟",
+  "formal": "تا حالا کجا بودید؟",
+  "tr": "kojaa boodin taa haalaa?",
+  "en": "Where have you been all this time?",
+  "cat": "family",
+  "words": [
+   "بودین"
+  ]
+ },
+ {
+  "fa": "تاحالا رفتی شمال؟",
+  "formal": "تا به حال شمال رفته‌ای؟",
+  "tr": "taa haalaa rafti shomaal?",
+  "en": "Have you ever been up north?",
+  "cat": "smalltalk",
+  "note": "«شمال» = Caspian coast provinces.",
+  "words": [
+   "تاحالا"
+  ]
+ },
+ {
+  "fa": "خیلی خطرناک رانندگی می‌کنه.",
+  "formal": "خیلی خطرناک رانندگی می‌کند.",
+  "tr": "kheyli khatarnaak raanandegi mikone.",
+  "en": "He drives really dangerously.",
+  "cat": "transport",
+  "words": [
+   "خطرناک"
+  ]
+ },
+ {
+  "fa": "فعلاً موجود نداریم.",
+  "formal": "فعلاً موجود نداریم.",
+  "tr": "fe'lan mojood nadaarim.",
+  "en": "We're out of stock right now.",
+  "cat": "shopping",
+  "words": [
+   "موجود"
+  ]
+ },
+ {
+  "fa": "صدامو می‌شنوی؟",
+  "formal": "صدایم را می‌شنوی؟",
+  "tr": "sedaamo mishenavi?",
+  "en": "Can you hear me?",
+  "cat": "phone",
+  "words": [
+   "میشنوی"
+  ]
+ },
+ {
+  "fa": "مامانت چطوره؟",
+  "formal": "مادرت چطور است؟",
+  "tr": "maamaanet chetore?",
+  "en": "How's your mom?",
+  "cat": "family",
+  "words": [
+   "مامانت"
+  ]
+ },
+ {
+  "fa": "بابات خونه‌ست؟",
+  "formal": "پدرت خانه است؟",
+  "tr": "baabaat khoone-ast?",
+  "en": "Is your dad home?",
+  "cat": "family",
+  "words": [
+   "بابات"
+  ]
+ },
+ {
+  "fa": "دیروز تو خیابون دیدمش.",
+  "formal": "دیروز در خیابان دیدمش.",
+  "tr": "diruz too khiyaaboon didamesh.",
+  "en": "I saw him on the street yesterday.",
+  "cat": "smalltalk",
+  "words": [
+   "دیدمش"
+  ]
+ },
+ {
+  "fa": "تابستون می‌ریم دریا.",
+  "formal": "تابستان به دریا می‌رویم.",
+  "tr": "taabestoon mirim daryaa.",
+  "en": "We're going to the seaside this summer.",
+  "cat": "plans",
+  "words": [
+   "دریا"
+  ]
+ },
+ {
+  "fa": "آرزو کن!",
+  "formal": "آرزو کن!",
+  "tr": "aarezoo kon!",
+  "en": "Make a wish!",
+  "cat": "reactions",
+  "note": "Before blowing out birthday candles.",
+  "words": [
+   "آرزو"
+  ]
+ },
+ {
+  "fa": "یاد دوران دانشجویی افتادم.",
+  "formal": "یاد دوران دانشجویی افتادم.",
+  "tr": "yaad-e dowraan-e daaneshjooyi oftaadam.",
+  "en": "It reminded me of my student days.",
+  "cat": "feelings",
+  "words": [
+   "دوران"
+  ]
+ },
+ {
+  "fa": "تازه برگشتم خونه.",
+  "formal": "تازه به خانه برگشته‌ام.",
+  "tr": "taaze bargashtam khoone.",
+  "en": "I just got back home.",
+  "cat": "home",
+  "words": [
+   "برگشتم"
+  ]
+ },
+ {
+  "fa": "راجب چی حرف می‌زنین؟",
+  "formal": "راجع به چه حرف می‌زنید؟",
+  "tr": "raajeb-e chi harf mizanin?",
+  "en": "What are you talking about?",
+  "cat": "glue",
+  "note": "«راجب» is the spoken/chat spelling of «راجع به».",
+  "words": [
+   "راجب"
+  ]
+ },
+ {
+  "fa": "داریم فیلم تماشا می‌کنیم.",
+  "formal": "داریم فیلم تماشا می‌کنیم.",
+  "tr": "daarim film tamaashaa mikonim.",
+  "en": "We're watching a movie.",
+  "cat": "home",
+  "words": [
+   "تماشا"
+  ]
+ },
+ {
+  "fa": "درست کردنش سخت نیست.",
+  "formal": "درست کردنش سخت نیست.",
+  "tr": "dorost kardanesh sakht nist.",
+  "en": "It's not hard to make.",
+  "cat": "food",
+  "words": [
+   "کردنش"
+  ]
+ },
+ {
+  "fa": "می‌تونید کمکم کنید؟",
+  "formal": "می‌توانید کمکم کنید؟",
+  "tr": "mitoonid komakam konid?",
+  "en": "Could you help me?",
+  "cat": "requests",
+  "note": "Polite.",
+  "words": [
+   "تونید"
+  ]
+ },
+ {
+  "fa": "چیز جدیدی نیست.",
+  "formal": "چیز جدیدی نیست.",
+  "tr": "chiz-e jadidi nist.",
+  "en": "Nothing new.",
+  "cat": "smalltalk",
+  "words": [
+   "جدیدی"
+  ]
+ },
+ {
+  "fa": "از آدمایی که دروغ می‌گن بدم میاد.",
+  "formal": "از آدم‌هایی که دروغ می‌گویند بدم می‌آید.",
+  "tr": "az aadamaa'i ke doroogh migan badam miyaad.",
+  "en": "I can't stand people who lie.",
+  "cat": "opinions",
+  "words": [
+   "آدمایی"
+  ]
+ },
+ {
+  "fa": "یه مرتبه برق رفت.",
+  "formal": "ناگهان برق رفت.",
+  "tr": "ye martabe bargh raft.",
+  "en": "Suddenly the power went out.",
+  "cat": "glue",
+  "note": "«یه مرتبه» = all of a sudden.",
+  "words": [
+   "مرتبه"
+  ]
+ },
+ {
+  "fa": "درو بازش کن.",
+  "formal": "در را باز کن.",
+  "tr": "daro baazesh kon.",
+  "en": "Open the door.",
+  "cat": "requests",
+  "words": [
+   "بازش"
+  ]
+ },
+ {
+  "fa": "بریم غذای چینی بخوریم؟",
+  "formal": "برویم غذای چینی بخوریم؟",
+  "tr": "berim ghazaa-ye chini bokhorim?",
+  "en": "Shall we get Chinese food?",
+  "cat": "food",
+  "words": [
+   "چینی"
+  ]
+ },
+ {
+  "fa": "اما و اگه نیار.",
+  "formal": "اما و اگر نیاور.",
+  "tr": "amaa vo age nayaar.",
+  "en": "No ifs or buts.",
+  "cat": "idioms",
+  "note": "Said when someone keeps making excuses.",
+  "words": [
+   "اما"
+  ]
+ },
+ {
+  "fa": "شاید یه کاری داشته.",
+  "formal": "شاید کاری داشته است.",
+  "tr": "shaayad ye kaari daashte.",
+  "en": "Maybe he had something to do.",
+  "cat": "opinions",
+  "words": [
+   "داشته"
+  ]
+ },
+ {
+  "fa": "حتماً دلیلی داشته.",
+  "formal": "حتماً دلیلی داشته است.",
+  "tr": "hatman dalili daashte.",
+  "en": "He must have had a reason.",
+  "cat": "opinions",
+  "words": [
+   "دلیلی",
+   "داشته"
+  ]
+ },
+ {
+  "fa": "آقای رضایی هستن؟",
+  "formal": "آیا آقای رضایی هستند؟",
+  "tr": "aaghaa-ye rezaayi hastan?",
+  "en": "Is Mr. Rezaei in?",
+  "cat": "phone",
+  "note": "Polite plural هستن for one respected person.",
+  "words": [
+   "آقای",
+   "هستن"
+  ]
+ },
+ {
+  "fa": "همه هستن؟",
+  "formal": "همه هستند؟",
+  "tr": "hame hastan?",
+  "en": "Is everyone here?",
+  "cat": "starters",
+  "words": [
+   "هستن"
+  ]
+ },
+ {
+  "fa": "پسر خوبیه.",
+  "formal": "پسر خوبی است.",
+  "tr": "pesar-e khoobiye.",
+  "en": "He's a good guy.",
+  "cat": "opinions",
+  "words": [
+   "پسر"
+  ]
+ },
+ {
+  "fa": "برای چند نفر؟",
+  "formal": "برای چند نفر؟",
+  "tr": "baraa-ye chand nafar?",
+  "en": "For how many people?",
+  "cat": "food",
+  "note": "Typical waiter question at a restaurant.",
+  "words": [
+   "نفر"
+  ]
+ },
+ {
+  "fa": "یه میز برای چهار نفر.",
+  "formal": "یک میز برای چهار نفر.",
+  "tr": "ye miz baraa-ye chaahaar nafar.",
+  "en": "A table for four.",
+  "cat": "food",
+  "words": [
+   "نفر"
+  ]
+ },
+ {
+  "fa": "یه نفر زنگ زده بود.",
+  "formal": "یک نفر زنگ زده بود.",
+  "tr": "ye nafar zang zade bood.",
+  "en": "Someone called.",
+  "cat": "phone",
+  "words": [
+   "نفر",
+   "زده"
+  ]
+ },
+ {
+  "fa": "اصلاً همچین چیزی وجود نداره.",
+  "formal": "اصلاً چنین چیزی وجود ندارد.",
+  "tr": "aslan hamchin chizi vojood nadaare.",
+  "en": "There's no such thing.",
+  "cat": "opinions",
+  "words": [
+   "وجود"
+  ]
+ },
+ {
+  "fa": "کجا می‌خوای بری؟",
+  "formal": "کجا می‌خواهی بروی؟",
+  "tr": "kojaa mikhaay beri?",
+  "en": "Where do you want to go?",
+  "cat": "plans",
+  "words": [
+   "بری"
+  ]
+ },
+ {
+  "fa": "به کمک نیاز داری؟",
+  "formal": "به کمک نیاز داری؟",
+  "tr": "be komak niyaaz daari?",
+  "en": "Do you need help?",
+  "cat": "requests",
+  "words": [
+   "نیاز"
+  ]
+ },
+ {
+  "fa": "یه کم زمان می‌بره.",
+  "formal": "کمی زمان می‌برد.",
+  "tr": "ye kam zamaan mibare.",
+  "en": "It takes a bit of time.",
+  "cat": "time",
+  "words": [
+   "زمان",
+   "میبره"
+  ]
+ },
+ {
+  "fa": "رفیق صمیمیمه.",
+  "formal": "رفیق صمیمی من است.",
+  "tr": "rafigh-e samimime.",
+  "en": "He's my best friend.",
+  "cat": "aboutme",
+  "words": [
+   "رفیق"
+  ]
+ },
+ {
+  "fa": "رفیق نیمه‌راه نباش.",
+  "formal": "رفیق نیمه‌راه نباش.",
+  "tr": "rafigh-e nime-raah nabaash.",
+  "en": "Don't bail on me halfway.",
+  "cat": "idioms",
+  "note": "Lit. 'don't be a halfway friend'.",
+  "words": [
+   "رفیق"
+  ]
+ },
+ {
+  "fa": "احساس می‌کنم یه چیزی درست نیست.",
+  "formal": "احساس می‌کنم چیزی درست نیست.",
+  "tr": "ehsaas mikonam ye chizi dorost nist.",
+  "en": "I feel like something's not right.",
+  "cat": "feelings",
+  "words": [
+   "احساس"
+  ]
+ },
+ {
+  "fa": "حس خوبی بهش ندارم.",
+  "formal": "حس خوبی به آن ندارم.",
+  "tr": "hess-e khoobi behesh nadaaram.",
+  "en": "I don't have a good feeling about it.",
+  "cat": "feelings",
+  "words": [
+   "حس"
+  ]
+ },
+ {
+  "fa": "اصلاً حس رفتن ندارم.",
+  "formal": "اصلاً حس رفتن ندارم.",
+  "tr": "aslan hess-e raftan nadaaram.",
+  "en": "I really don't feel like going.",
+  "cat": "feelings",
+  "words": [
+   "حس"
+  ]
+ },
+ {
+  "fa": "اندازه نیست، کوچیکه.",
+  "formal": "اندازه نیست، کوچک است.",
+  "tr": "andaaze nist, koochike.",
+  "en": "It doesn't fit, it's too small.",
+  "cat": "shopping",
+  "words": [
+   "اندازه"
+  ]
+ },
+ {
+  "fa": "بهت خبر دادن؟",
+  "formal": "آیا به تو خبر دادند؟",
+  "tr": "behet khabar daadan?",
+  "en": "Did they let you know?",
+  "cat": "glue",
+  "words": [
+   "دادن"
+  ]
+ },
+ {
+  "fa": "روز مادر مبارک!",
+  "formal": "روز مادر مبارک!",
+  "tr": "rooz-e maadar mobaarak!",
+  "en": "Happy Mother's Day!",
+  "cat": "family",
+  "words": [
+   "مادر"
+  ]
+ },
+ {
+  "fa": "نمی‌تونی بیای؟",
+  "formal": "نمی‌توانی بیایی؟",
+  "tr": "nemitooni biyaay?",
+  "en": "Can't you come?",
+  "cat": "plans",
+  "words": [
+   "نمیتونی"
+  ]
+ },
+ {
+  "fa": "باک رو پر کن.",
+  "formal": "باک را پر کن.",
+  "tr": "baak ro por kon.",
+  "en": "Fill up the tank.",
+  "cat": "transport",
+  "words": [
+   "پر"
+  ]
+ },
+ {
+  "fa": "منتظر بودم زنگ بزنی.",
+  "formal": "منتظر بودم زنگ بزنی.",
+  "tr": "montazer boodam zang bezani.",
+  "en": "I was waiting for you to call.",
+  "cat": "phone",
+  "words": [
+   "منتظر"
+  ]
+ },
+ {
+  "fa": "منتظر چی هستی؟ برو دیگه!",
+  "formal": "منتظر چه هستی؟ برو دیگر!",
+  "tr": "montazer-e chi hasti? boro dige!",
+  "en": "What are you waiting for? Go!",
+  "cat": "requests",
+  "words": [
+   "منتظر"
+  ]
+ },
+ {
+  "fa": "کی زنگ زده بود؟",
+  "formal": "چه کسی زنگ زده بود؟",
+  "tr": "ki zang zade bood?",
+  "en": "Who called?",
+  "cat": "phone",
+  "words": [
+   "زده"
+  ]
+ },
+ {
+  "fa": "خشکم زده بود.",
+  "formal": "خشکم زده بود.",
+  "tr": "khoshkam zade bood.",
+  "en": "I was frozen in shock.",
+  "cat": "idioms",
+  "note": "Lit. 'I had dried up'.",
+  "words": [
+   "زده"
+  ]
+ },
+ {
+  "fa": "خودشو زده به اون راه.",
+  "formal": "خودش را به آن راه زده است.",
+  "tr": "khodesho zade be oon raah.",
+  "en": "He's playing dumb.",
+  "cat": "idioms",
+  "note": "Lit. 'he's struck himself onto that road'.",
+  "words": [
+   "خودشو",
+   "زده"
+  ]
+ },
+ {
+  "fa": "همینه که هست.",
+  "formal": "همین است که هست.",
+  "tr": "hamine ke hast.",
+  "en": "It is what it is.",
+  "cat": "idioms",
+  "note": "Also 'take it or leave it'.",
+  "words": [
+   "همینه"
+  ]
+ },
+ {
+  "fa": "خیلی خوشحالم که اومدی.",
+  "formal": "خیلی خوشحالم که آمدی.",
+  "tr": "kheyli khoshhaalam ke oomadi.",
+  "en": "I'm so glad you came.",
+  "cat": "feelings",
+  "words": [
+   "خوشحالم"
+  ]
+ },
+ {
+  "fa": "همیشه این کارو می‌کرد.",
+  "formal": "همیشه این کار را می‌کرد.",
+  "tr": "hamishe in kaaro mikard.",
+  "en": "He always used to do that.",
+  "cat": "glue",
+  "words": [
+   "میکرد"
+  ]
+ },
+ {
+  "fa": "یه سوال دارم.",
+  "formal": "یک سؤال دارم.",
+  "tr": "ye so'aal daaram.",
+  "en": "I have a question.",
+  "cat": "requests",
+  "words": [
+   "سوال"
+  ]
+ },
+ {
+  "fa": "نون نداریم.",
+  "formal": "نان نداریم.",
+  "tr": "noon nadaarim.",
+  "en": "We're out of bread.",
+  "cat": "home",
+  "words": [
+   "نداریم"
+  ]
+ },
+ {
+  "fa": "وقت نداریم، عجله کن.",
+  "formal": "وقت نداریم، عجله کن.",
+  "tr": "vaght nadaarim, ajale kon.",
+  "en": "We don't have time, hurry up.",
+  "cat": "time",
+  "words": [
+   "نداریم"
+  ]
+ },
+ {
+  "fa": "به چیزی احتیاج داری؟",
+  "formal": "به چیزی احتیاج داری؟",
+  "tr": "be chizi ehtiyaaj daari?",
+  "en": "Do you need anything?",
+  "cat": "requests",
+  "words": [
+   "احتیاج"
+  ]
+ },
+ {
+  "fa": "نمی‌تونه بیاد.",
+  "formal": "نمی‌تواند بیاید.",
+  "tr": "nemitoone biyaad.",
+  "en": "He can't come.",
+  "cat": "plans",
+  "words": [
+   "نمیتونه"
+  ]
+ },
+ {
+  "fa": "بهش توجه نکن.",
+  "formal": "به او توجه نکن.",
+  "tr": "behesh tavajjoh nakon.",
+  "en": "Don't pay any attention to him.",
+  "cat": "support",
+  "words": [
+   "توجه"
+  ]
+ },
+ {
+  "fa": "چرا این‌قدر داد می‌زنی؟",
+  "formal": "چرا این‌قدر فریاد می‌زنی؟",
+  "tr": "cheraa inghadr daad mizani?",
+  "en": "Why are you yelling so much?",
+  "cat": "problems",
+  "words": [
+   "میزنی"
+  ]
+ },
+ {
+  "fa": "کی بهم سر می‌زنی؟",
+  "formal": "کی به من سر می‌زنی؟",
+  "tr": "key behem sar mizani?",
+  "en": "When are you coming to see me?",
+  "cat": "plans",
+  "words": [
+   "میزنی"
+  ]
+ },
+ {
+  "fa": "کی می‌رسه؟",
+  "formal": "کی می‌رسد؟",
+  "tr": "key mirese?",
+  "en": "When will it get here?",
+  "cat": "time",
+  "words": [
+   "میرسه"
+  ]
+ },
+ {
+  "fa": "این چیزا مهم نیست.",
+  "formal": "این چیزها مهم نیست.",
+  "tr": "in chizaa mohem nist.",
+  "en": "These things don't matter.",
+  "cat": "support",
+  "words": [
+   "چیزا"
+  ]
+ },
+ {
+  "fa": "من از این‌جور چیزا خوشم نمیاد.",
+  "formal": "من از این‌جور چیزها خوشم نمی‌آید.",
+  "tr": "man az injoor chizaa khosham nemiyaad.",
+  "en": "I'm not into that kind of thing.",
+  "cat": "opinions",
+  "words": [
+   "اینجور",
+   "چیزا"
+  ]
+ },
+ {
+  "fa": "پدرت چی کاره‌ست؟",
+  "formal": "پدرت چه کاره است؟",
+  "tr": "pedaret chi kaarast?",
+  "en": "What does your dad do?",
+  "cat": "family",
+  "words": [
+   "پدرت"
+  ]
+ },
+ {
+  "fa": "مادرت چطوره؟",
+  "formal": "مادرت چطور است؟",
+  "tr": "maadaret chetore?",
+  "en": "How's your mother?",
+  "cat": "family",
+  "words": [
+   "مادرت"
+  ]
+ },
+ {
+  "fa": "دختره خیلی بامزه بود.",
+  "formal": "آن دختر خیلی بامزه بود.",
+  "tr": "dokhtare kheyli baamaze bood.",
+  "en": "That girl was really funny.",
+  "cat": "opinions",
+  "note": "ـه here means 'that girl' we talked about.",
+  "words": [
+   "دختره",
+   "بامزه"
+  ]
+ },
+ {
+  "fa": "توش چی هست؟",
+  "formal": "داخلش چه هست؟",
+  "tr": "tush chi hast?",
+  "en": "What's in it?",
+  "cat": "food",
+  "words": [
+   "توش"
+  ]
+ },
+ {
+  "fa": "هیچ راهی نداره؟",
+  "formal": "هیچ راهی ندارد؟",
+  "tr": "hich raahi nadaare?",
+  "en": "Is there no way at all?",
+  "cat": "problems",
+  "words": [
+   "راهی"
+  ]
+ },
+ {
+  "fa": "هر وقت آزاد شدی بهم زنگ بزن.",
+  "formal": "هر وقت آزاد شدی به من زنگ بزن.",
+  "tr": "har vaght aazaad shodi behem zang bezan.",
+  "en": "Call me whenever you're free.",
+  "cat": "phone",
+  "words": [
+   "آزاد"
+  ]
+ },
+ {
+  "fa": "پرواز ساعت چنده؟",
+  "formal": "پرواز ساعت چند است؟",
+  "tr": "parvaaz saa'at chande?",
+  "en": "What time is the flight?",
+  "cat": "transport",
+  "words": [
+   "پرواز"
+  ]
+ },
+ {
+  "fa": "باید وقت بیشتری بذاری.",
+  "formal": "باید وقت بیشتری بگذاری.",
+  "tr": "baayad vaght-e bishtari bezaari.",
+  "en": "You need to put in more time.",
+  "cat": "work",
+  "words": [
+   "بیشتری"
+  ]
+ },
+ {
+  "fa": "خطر نداره؟",
+  "formal": "خطر ندارد؟",
+  "tr": "khatar nadaare?",
+  "en": "Isn't it dangerous?",
+  "cat": "problems",
+  "words": [
+   "خطر"
+  ]
+ },
+ {
+  "fa": "چه عجیب!",
+  "formal": "چه عجیب!",
+  "tr": "che ajib!",
+  "en": "How weird!",
+  "cat": "reactions",
+  "words": [
+   "عجیب"
+  ]
+ },
+ {
+  "fa": "ما بهتون خبر می‌دیم.",
+  "formal": "ما به شما خبر می‌دهیم.",
+  "tr": "maa behetoon khabar midim.",
+  "en": "We'll let you know.",
+  "cat": "work",
+  "words": [
+   "میدیم"
+  ]
+ },
+ {
+  "fa": "تورو خدا بیا.",
+  "formal": "تو را به خدا بیا.",
+  "tr": "to ro khodaa biyaa.",
+  "en": "Please, come!",
+  "cat": "requests",
+  "note": "Pleading; lit. 'by God'.",
+  "words": [
+   "تورو"
+  ]
+ },
+ {
+  "fa": "خودشون می‌دونن.",
+  "formal": "خودشان می‌دانند.",
+  "tr": "khodeshoon midoonan.",
+  "en": "That's up to them.",
+  "cat": "opinions",
+  "words": [
+   "خودشون"
+  ]
+ },
+ {
+  "fa": "اگه بتونه، میاد.",
+  "formal": "اگر بتواند، می‌آید.",
+  "tr": "age betoone, miyaad.",
+  "en": "If he can, he'll come.",
+  "cat": "plans",
+  "words": [
+   "بتونه"
+  ]
+ },
+ {
+  "fa": "چک کن ببین رسیده یا نه.",
+  "formal": "بررسی کن ببین رسیده است یا نه.",
+  "tr": "chek kon bebin reside yaa na.",
+  "en": "Check whether it's arrived.",
+  "cat": "work",
+  "words": [
+   "چک"
+  ]
+ },
+ {
+  "fa": "معنی نداره!",
+  "formal": "معنی ندارد!",
+  "tr": "ma'ni nadaare!",
+  "en": "That's not on! / That makes no sense!",
+  "cat": "reactions",
+  "note": "Scolding: 'there's no excuse for this'.",
+  "words": [
+   "معنی"
+  ]
+ },
+ {
+  "fa": "جشن تولدش کیه؟",
+  "formal": "جشن تولدش کی است؟",
+  "tr": "jashn-e tavalodesh keye?",
+  "en": "When's her birthday party?",
+  "cat": "plans",
+  "words": [
+   "جشن"
+  ]
+ },
+ {
+  "fa": "من این‌جام اگه کاری داشتی.",
+  "formal": "من این‌جا هستم اگر کاری داشتی.",
+  "tr": "man injaam age kaari daashti.",
+  "en": "I'm here if you need anything.",
+  "cat": "support",
+  "words": [
+   "اینجام"
+  ]
+ },
+ {
+  "fa": "خونه نیستن.",
+  "formal": "خانه نیستند.",
+  "tr": "khoone nistan.",
+  "en": "They're not home.",
+  "cat": "phone",
+  "words": [
+   "نیستن"
+  ]
+ },
+ {
+  "fa": "خیلی ساده بگم...",
+  "formal": "خیلی ساده بگویم...",
+  "tr": "kheyli saade begam...",
+  "en": "To put it simply...",
+  "cat": "glue",
+  "words": [
+   "ساده"
+  ]
+ },
+ {
+  "fa": "نذار ببینه.",
+  "formal": "نگذار ببیند.",
+  "tr": "nazaar bebine.",
+  "en": "Don't let him see.",
+  "cat": "requests",
+  "words": [
+   "ببینه"
+  ]
+ },
+ {
+  "fa": "اشتباه بزرگی کردم.",
+  "formal": "اشتباه بزرگی کردم.",
+  "tr": "eshtebaah-e bozorgi kardam.",
+  "en": "I made a big mistake.",
+  "cat": "problems",
+  "words": [
+   "بزرگی"
+  ]
+ },
+ {
+  "fa": "اصلاً ایده ندارم.",
+  "formal": "اصلاً ایده‌ای ندارم.",
+  "tr": "aslan ide nadaaram.",
+  "en": "I have no idea.",
+  "cat": "reactions",
+  "words": [
+   "ایده"
+  ]
+ },
+ {
+  "fa": "خودشه!",
+  "formal": "خودش است!",
+  "tr": "khodeshe!",
+  "en": "That's it! / That's the one!",
+  "cat": "reactions",
+  "words": [
+   "خودشه"
+  ]
+ },
+ {
+  "fa": "فردا می‌رم دفتر.",
+  "formal": "فردا به دفتر می‌روم.",
+  "tr": "fardaa miram daftar.",
+  "en": "I'm going to the office tomorrow.",
+  "cat": "work",
+  "words": [
+   "دفتر"
+  ]
+ },
+ {
+  "fa": "تا حالا این‌طوری نبوده.",
+  "formal": "تا حالا این‌طور نبوده است.",
+  "tr": "taa haalaa intori naboode.",
+  "en": "It's never been like this before.",
+  "cat": "problems",
+  "words": [
+   "نبوده"
+  ]
+ },
+ {
+  "fa": "باید برم اداره.",
+  "formal": "باید به اداره بروم.",
+  "tr": "baayad beram edaare.",
+  "en": "I have to go to the office.",
+  "cat": "work",
+  "note": "اداره: a government or company office.",
+  "words": [
+   "اداره"
+  ]
+ },
+ {
+  "fa": "چی آوردی؟",
+  "formal": "چه آوردی؟",
+  "tr": "chi aavordi?",
+  "en": "What did you bring?",
+  "cat": "home",
+  "words": [
+   "آوردی"
+  ]
+ },
+ {
+  "fa": "مسئله این نیست.",
+  "formal": "مسئله این نیست.",
+  "tr": "mas'ale in nist.",
+  "en": "That's not the point.",
+  "cat": "opinions",
+  "words": [
+   "مسئله"
+  ]
+ },
+ {
+  "fa": "شنیدی چی شد؟",
+  "formal": "شنیدی چه شد؟",
+  "tr": "shenidi chi shod?",
+  "en": "Did you hear what happened?",
+  "cat": "smalltalk",
+  "words": [
+   "شنیدی"
+  ]
+ },
+ {
+  "fa": "محل کارم نزدیکه.",
+  "formal": "محل کارم نزدیک است.",
+  "tr": "mahall-e kaaram nazdike.",
+  "en": "My work is close by.",
+  "cat": "aboutme",
+  "words": [
+   "محل"
+  ]
+ },
+ {
+  "fa": "نمی‌خوای بیای؟",
+  "formal": "نمی‌خواهی بیایی؟",
+  "tr": "nemikhaay biyaay?",
+  "en": "Don't you want to come?",
+  "cat": "plans",
+  "words": [
+   "نمیخوای"
+  ]
+ },
+ {
+  "fa": "یه ذره بیشتر بریز.",
+  "formal": "کمی بیشتر بریز.",
+  "tr": "ye zarre bishtar beriz.",
+  "en": "Pour a little more.",
+  "cat": "food",
+  "words": [
+   "ذره"
+  ]
+ },
+ {
+  "fa": "محض اطلاع",
+  "formal": "محض اطلاع",
+  "tr": "mahz-e ettelaa'",
+  "en": "Just so you know",
+  "cat": "glue",
+  "note": "FYI; often before passing on news.",
+  "words": [
+   "محض"
+  ]
+ },
+ {
+  "fa": "محض رضای خدا یه بار گوش کن.",
+  "formal": "محض رضای خدا یک بار گوش کن.",
+  "tr": "mahz-e rezaa-ye khodaa ye baar goosh kon.",
+  "en": "For God's sake, listen for once.",
+  "cat": "requests",
+  "words": [
+   "محض"
+  ]
+ },
+ {
+  "fa": "بین خودمون می‌مونه.",
+  "formal": "بین خودمان می‌ماند.",
+  "tr": "beyn-e khodemoon mimoone.",
+  "en": "It stays between us.",
+  "cat": "idioms",
+  "words": [
+   "میمونه"
+  ]
+ },
+ {
+  "fa": "دیگه از حد گذشته.",
+  "formal": "دیگر از حد گذشته است.",
+  "tr": "dige az hadd gozashte.",
+  "en": "This has gone too far.",
+  "cat": "problems",
+  "words": [
+   "حد"
+  ]
+ },
+ {
+  "fa": "بیش از حد شلوغه.",
+  "formal": "بیش از حد شلوغ است.",
+  "tr": "bish az hadd shoologhe.",
+  "en": "It's way too crowded.",
+  "cat": "problems",
+  "words": [
+   "بیش",
+   "حد"
+  ]
+ },
+ {
+  "fa": "فک کنم دیر کنه.",
+  "formal": "فکر کنم دیر کند.",
+  "tr": "fek konam dir kone.",
+  "en": "I think he'll be late.",
+  "cat": "opinions",
+  "note": "فک کنم is the chat spelling of فکر کنم.",
+  "words": [
+   "فک"
+  ]
+ },
+ {
+  "fa": "فک نکنم.",
+  "formal": "فکر نکنم.",
+  "tr": "fek nakonam.",
+  "en": "I don't think so.",
+  "cat": "reactions",
+  "words": [
+   "فک"
+  ]
+ },
+ {
+  "fa": "می‌تونی امشب بمونی؟",
+  "formal": "می‌توانی امشب بمانی؟",
+  "tr": "mitooni emshab bemooni?",
+  "en": "Can you stay tonight?",
+  "cat": "plans",
+  "words": [
+   "بمونی"
+  ]
+ },
+ {
+  "fa": "این اطراف داروخونه هست؟",
+  "formal": "این اطراف داروخانه هست؟",
+  "tr": "in atraaf daaroo-khoone hast?",
+  "en": "Is there a pharmacy around here?",
+  "cat": "transport",
+  "words": [
+   "اطراف"
+  ]
+ },
+ {
+  "fa": "چقدر فاصله داره تا این‌جا؟",
+  "formal": "تا این‌جا چقدر فاصله دارد؟",
+  "tr": "cheghadr faasele daare taa injaa?",
+  "en": "How far is it from here?",
+  "cat": "transport",
+  "words": [
+   "فاصله"
+  ]
+ },
+ {
+  "fa": "واسه خودت دردسر درست نکن.",
+  "formal": "برای خودت دردسر درست نکن.",
+  "tr": "vaase khodet dardesar dorost nakon.",
+  "en": "Don't get yourself into trouble.",
+  "cat": "problems",
+  "words": [
+   "دردسر"
+  ]
+ },
+ {
+  "fa": "ببخشید دردسر دادم.",
+  "formal": "ببخشید زحمت دادم.",
+  "tr": "bebakhshid dardesar daadam.",
+  "en": "Sorry for the trouble.",
+  "cat": "taarof",
+  "words": [
+   "دردسر"
+  ]
+ },
+ {
+  "fa": "تاریخ انقضاش کیه؟",
+  "formal": "تاریخ انقضایش کی است؟",
+  "tr": "taarikh-e enghezaash keye?",
+  "en": "When does it expire?",
+  "cat": "shopping",
+  "words": [
+   "تاریخ"
+  ]
+ },
+ {
+  "fa": "اگه بخوام راستشو بگم...",
+  "formal": "اگر بخواهم راستش را بگویم...",
+  "tr": "age bekhaam raastesho begam...",
+  "en": "To be honest...",
+  "cat": "glue",
+  "words": [
+   "بخوام"
+  ]
+ },
+ {
+  "fa": "با هزار سختی پیداش کردم.",
+  "formal": "با هزار سختی پیدایش کردم.",
+  "tr": "baa hezaar sakhti peydaash kardam.",
+  "en": "It was a real struggle to find it.",
+  "cat": "problems",
+  "words": [
+   "سختی"
+  ]
+ },
+ {
+  "fa": "اینو واست گرفتم.",
+  "formal": "این را برایت گرفتم.",
+  "tr": "ino vaaset gereftam.",
+  "en": "I got this for you.",
+  "cat": "home",
+  "words": [
+   "واست"
+  ]
+ },
+ {
+  "fa": "واسم بفرست.",
+  "formal": "برایم بفرست.",
+  "tr": "vaasam befrest.",
+  "en": "Send it to me.",
+  "cat": "phone",
+  "words": [
+   "واسم"
+  ]
+ },
+ {
+  "fa": "ما که بچه نیستیم!",
+  "formal": "ما که بچه نیستیم!",
+  "tr": "maa ke bachche nistim!",
+  "en": "We're not kids!",
+  "cat": "reactions",
+  "words": [
+   "نیستیم"
+  ]
+ },
+ {
+  "fa": "کارت تمومه؟",
+  "formal": "کارت تمام است؟",
+  "tr": "kaaret tamoome?",
+  "en": "Are you done?",
+  "cat": "work",
+  "words": [
+   "تمومه"
+  ]
+ },
+ {
+  "fa": "این‌جا نور کمه.",
+  "formal": "این‌جا نور کم است.",
+  "tr": "injaa noor kame.",
+  "en": "It's too dark in here.",
+  "cat": "home",
+  "words": [
+   "نور"
+  ]
+ },
+ {
+  "fa": "دلیلی نداره نگران باشی.",
+  "formal": "دلیلی ندارد نگران باشی.",
+  "tr": "dalili nadaare negaraan baashi.",
+  "en": "There's no reason to worry.",
+  "cat": "support",
+  "words": [
+   "دلیلی"
+  ]
+ },
+ {
+  "fa": "سلام به همگی!",
+  "formal": "سلام به همگی!",
+  "tr": "salaam be hamegi!",
+  "en": "Hi everyone!",
+  "cat": "starters",
+  "words": [
+   "همگی"
+  ]
+ },
+ {
+  "fa": "چراغ قرمز بود.",
+  "formal": "چراغ قرمز بود.",
+  "tr": "cheraagh ghermez bood.",
+  "en": "The light was red.",
+  "cat": "transport",
+  "words": [
+   "قرمز"
+  ]
+ },
+ {
+  "fa": "آدما عوض نمی‌شن.",
+  "formal": "آدم‌ها عوض نمی‌شوند.",
+  "tr": "aadamaa avaz nemishan.",
+  "en": "People don't change.",
+  "cat": "opinions",
+  "words": [
+   "آدما"
+  ]
+ },
+ {
+  "fa": "باهاشون حرف زدی؟",
+  "formal": "با آن‌ها حرف زدی؟",
+  "tr": "baahaashoon harf zadi?",
+  "en": "Did you talk to them?",
+  "cat": "glue",
+  "words": [
+   "باهاشون"
+  ]
+ },
+ {
+  "fa": "حدود ساعت پنج می‌رسم.",
+  "formal": "حدود ساعت پنج می‌رسم.",
+  "tr": "hodood-e saa'at-e panj miresam.",
+  "en": "I'll get there around five.",
+  "cat": "time",
+  "words": [
+   "حدود"
+  ]
+ },
+ {
+  "fa": "هتل رزرو کردی؟",
+  "formal": "هتل رزرو کردی؟",
+  "tr": "hotel rezerv kardi?",
+  "en": "Did you book a hotel?",
+  "cat": "plans",
+  "words": [
+   "هتل"
+  ]
+ },
+ {
+  "fa": "ازتون یه خواهش دارم.",
+  "formal": "از شما یک خواهش دارم.",
+  "tr": "azetoon ye khaahesh daaram.",
+  "en": "I have a favor to ask you.",
+  "cat": "requests",
+  "words": [
+   "ازتون"
+  ]
+ },
+ {
+  "fa": "انگار با دیوار حرف می‌زنم.",
+  "formal": "انگار با دیوار حرف می‌زنم.",
+  "tr": "engaar baa divaar harf mizanam.",
+  "en": "It's like talking to a wall.",
+  "cat": "idioms",
+  "words": [
+   "دیوار"
+  ]
+ },
+ {
+  "fa": "وقت غذا خوردن نداشتم.",
+  "formal": "وقت غذا خوردن نداشتم.",
+  "tr": "vaght-e ghazaa khordan nadaashtam.",
+  "en": "I didn't have time to eat.",
+  "cat": "food",
+  "words": [
+   "خوردن"
+  ]
+ },
+ {
+  "fa": "عزیز دلم",
+  "formal": "عزیز دلم",
+  "tr": "aziz-e delam",
+  "en": "My dear / sweetheart",
+  "cat": "family",
+  "note": "Affectionate; to children, partners, close friends.",
+  "words": [
+   "عزیز"
+  ]
+ },
+ {
+  "fa": "امید داشته باش، درست می‌شه.",
+  "formal": "امید داشته باش، درست می‌شود.",
+  "tr": "omid daashte baash, dorost mishe.",
+  "en": "Don't lose hope, it'll work out.",
+  "cat": "support",
+  "words": [
+   "امید"
+  ]
+ },
+ {
+  "fa": "بذار برن.",
+  "formal": "بگذار بروند.",
+  "tr": "bezaar beran.",
+  "en": "Let them go.",
+  "cat": "glue",
+  "words": [
+   "برن"
+  ]
+ },
+ {
+  "fa": "اشتباهی زنگ زدم.",
+  "formal": "اشتباهی زنگ زدم.",
+  "tr": "eshtebaahi zang zadam.",
+  "en": "I called by mistake.",
+  "cat": "phone",
+  "note": "Also 'wrong number'.",
+  "words": [
+   "اشتباهی"
+  ]
+ },
+ {
+  "fa": "کلید رو جا گذاشتم.",
+  "formal": "کلید را جا گذاشتم.",
+  "tr": "kelid ro jaa gozaashtam.",
+  "en": "I left the key behind.",
+  "cat": "home",
+  "words": [
+   "کلید"
+  ]
+ },
+ {
+  "fa": "نکنه اتفاقی بیفته.",
+  "formal": "نکند اتفاقی بیفتد.",
+  "tr": "nakone ettefaaghi biofte.",
+  "en": "What if something happens?",
+  "cat": "feelings",
+  "words": [
+   "بیفته"
+  ]
+ },
+ {
+  "fa": "بگو نونم بیاره.",
+  "formal": "بگو نان هم بیاورد.",
+  "tr": "begoo noonam biyaare.",
+  "en": "Tell him to bring bread too.",
+  "cat": "home",
+  "words": [
+   "بیاره"
+  ]
+ },
+ {
+  "fa": "برامون یه چایی بریز.",
+  "formal": "برایمان یک چای بریز.",
+  "tr": "baraamoon ye chaayi beriz.",
+  "en": "Pour us some tea.",
+  "cat": "food",
+  "words": [
+   "برامون"
+  ]
+ },
+ {
+  "fa": "باید یه وکیل بگیری.",
+  "formal": "باید یک وکیل بگیری.",
+  "tr": "baayad ye vakil begiri.",
+  "en": "You need to get a lawyer.",
+  "cat": "problems",
+  "words": [
+   "وکیل"
+  ]
+ },
+ {
+  "fa": "بالای یخچاله.",
+  "formal": "بالای یخچال است.",
+  "tr": "baalaa-ye yakhchaale.",
+  "en": "It's on top of the fridge.",
+  "cat": "home",
+  "words": [
+   "بالای"
+  ]
+ },
+ {
+  "fa": "ظاهرا جلسه کنسل شده.",
+  "formal": "ظاهراً جلسه لغو شده است.",
+  "tr": "zaaheran jalase kansel shode.",
+  "en": "Apparently the meeting's been cancelled.",
+  "cat": "work",
+  "words": [
+   "ظاهرا"
+  ]
+ },
+ {
+  "fa": "دوستش دارم.",
+  "formal": "او را دوست دارم.",
+  "tr": "doostesh daaram.",
+  "en": "I love her / I like it.",
+  "cat": "feelings",
+  "words": [
+   "دوستش"
+  ]
+ },
+ {
+  "fa": "بهتری؟",
+  "formal": "حالت بهتر است؟",
+  "tr": "behtari?",
+  "en": "Are you feeling better?",
+  "cat": "health",
+  "words": [
+   "بهتری"
+  ]
+ },
+ {
+  "fa": "محکم بگیرش.",
+  "formal": "محکم بگیرش.",
+  "tr": "mohkam begiresh.",
+  "en": "Hold it tight.",
+  "cat": "requests",
+  "words": [
+   "محکم"
+  ]
+ },
+ {
+  "fa": "باید برم بانک.",
+  "formal": "باید به بانک بروم.",
+  "tr": "baayad beram baank.",
+  "en": "I have to go to the bank.",
+  "cat": "plans",
+  "words": [
+   "بانک"
+  ]
+ },
+ {
+  "fa": "یه کم نمک اضافه کن.",
+  "formal": "کمی نمک اضافه کن.",
+  "tr": "ye kam namak ezaafe kon.",
+  "en": "Add a little salt.",
+  "cat": "food",
+  "words": [
+   "اضافه"
+  ]
+ },
+ {
+  "fa": "وسیله داری؟",
+  "formal": "وسیله داری؟",
+  "tr": "vasile daari?",
+  "en": "Do you have a ride?",
+  "cat": "transport",
+  "note": "وسیله here means a car or way to get there.",
+  "words": [
+   "وسیله"
+  ]
+ },
+ {
+  "fa": "امروز هوا چهل درجه بود.",
+  "formal": "امروز هوا چهل درجه بود.",
+  "tr": "emrooz havaa chehel daraje bood.",
+  "en": "It was forty degrees today.",
+  "cat": "smalltalk",
+  "words": [
+   "درجه"
+  ]
+ },
+ {
+  "fa": "کی قراره برگردی؟",
+  "formal": "کی قرار است برگردی؟",
+  "tr": "key gharaare bargardi?",
+  "en": "When are you supposed to be back?",
+  "cat": "plans",
+  "words": [
+   "برگردی"
+  ]
+ },
+ {
+  "fa": "بهتره برگردیم.",
+  "formal": "بهتر است برگردیم.",
+  "tr": "behtare bargardim.",
+  "en": "We'd better head back.",
+  "cat": "plans",
+  "words": [
+   "برگردیم"
+  ]
+ },
+ {
+  "fa": "اهمیتی نداره.",
+  "formal": "اهمیتی ندارد.",
+  "tr": "ahamiyyati nadaare.",
+  "en": "It doesn't matter.",
+  "cat": "reactions",
+  "words": [
+   "اهمیتی"
+  ]
+ },
+ {
+  "fa": "موقعی که رسیدی زنگ بزن.",
+  "formal": "وقتی رسیدی زنگ بزن.",
+  "tr": "mowghe'i ke residi zang bezan.",
+  "en": "Call me when you get there.",
+  "cat": "phone",
+  "words": [
+   "موقعی"
+  ]
+ },
+ {
+  "fa": "اصلاً انگیزه ندارم.",
+  "formal": "اصلاً انگیزه ندارم.",
+  "tr": "aslan angize nadaaram.",
+  "en": "I have zero motivation.",
+  "cat": "feelings",
+  "words": [
+   "انگیزه"
+  ]
+ },
+ {
+  "fa": "یه نفرو می‌شناسم که...",
+  "formal": "کسی را می‌شناسم که...",
+  "tr": "ye nafaro mishenaasam ke...",
+  "en": "I know someone who...",
+  "cat": "glue",
+  "words": [
+   "میشناسم"
+  ]
+ },
+ {
+  "fa": "گمونم یادش رفته.",
+  "formal": "گمانم یادش رفته است.",
+  "tr": "gamoonam yaadesh rafte.",
+  "en": "I guess he forgot.",
+  "cat": "opinions",
+  "words": [
+   "گمونم"
+  ]
+ },
+ {
+  "fa": "بالاخره خلاص شدم!",
+  "formal": "بالاخره خلاص شدم!",
+  "tr": "baalaakhare khalaas shodam!",
+  "en": "Finally, I'm done with it!",
+  "cat": "feelings",
+  "words": [
+   "خلاص"
+  ]
+ },
+ {
+  "fa": "نتونستم بیام، ببخشید.",
+  "formal": "نتوانستم بیایم، ببخشید.",
+  "tr": "natoonestam biyaam, bebakhshid.",
+  "en": "Sorry, I couldn't make it.",
+  "cat": "problems",
+  "words": [
+   "نتونستم"
+  ]
+ },
+ {
+  "fa": "اسمتونو بگید لطفاً.",
+  "formal": "لطفاً اسمتان را بگویید.",
+  "tr": "esmetoono begid lotfan.",
+  "en": "Your name, please.",
+  "cat": "requests",
+  "words": [
+   "بگید"
+  ]
+ },
+ {
+  "fa": "هیچ کاری نکرد.",
+  "formal": "هیچ کاری نکرد.",
+  "tr": "hich kaari nakard.",
+  "en": "He didn't do a thing.",
+  "cat": "problems",
+  "words": [
+   "نکرد"
+  ]
+ },
+ {
+  "fa": "وسایل رو بذار تو ماشین.",
+  "formal": "وسایل را در ماشین بگذار.",
+  "tr": "vasaayel ro bezaar tu maashin.",
+  "en": "Put the stuff in the car.",
+  "cat": "home",
+  "words": [
+   "وسایل"
+  ]
+ },
+ {
+  "fa": "بچه که بودیم این کارو می‌کردیم.",
+  "formal": "وقتی بچه بودیم این کار را می‌کردیم.",
+  "tr": "bachche ke boodim in kaaro mikardim.",
+  "en": "We used to do this as kids.",
+  "cat": "aboutme",
+  "words": [
+   "میکردیم"
+  ]
+ },
+ {
+  "fa": "تا حالا ندیدم.",
+  "formal": "تا حالا ندیده‌ام.",
+  "tr": "taa haalaa nadidam.",
+  "en": "I've never seen it.",
+  "cat": "glue",
+  "words": [
+   "ندیدم"
+  ]
+ },
+ {
+  "fa": "می‌خوام بفهمم چی شده.",
+  "formal": "می‌خواهم بفهمم چه شده است.",
+  "tr": "mikhaam befahmam chi shode.",
+  "en": "I want to find out what happened.",
+  "cat": "problems",
+  "words": [
+   "بفهمم"
+  ]
+ },
+ {
+  "fa": "این چیزو از کجا خریدی؟",
+  "formal": "این چیز را از کجا خریدی؟",
+  "tr": "in chizo az kojaa kharidi?",
+  "en": "Where'd you buy this thing?",
+  "cat": "shopping",
+  "words": [
+   "چیزو"
+  ]
+ },
+ {
+  "fa": "چیزی لازمه بیاریم؟",
+  "formal": "چیزی لازم است بیاوریم؟",
+  "tr": "chizi laazeme biyaarim?",
+  "en": "Should we bring anything?",
+  "cat": "plans",
+  "words": [
+   "بیاریم"
+  ]
+ },
+ {
+  "fa": "کی اینو آورد؟",
+  "formal": "چه کسی این را آورد؟",
+  "tr": "ki ino aavord?",
+  "en": "Who brought this?",
+  "cat": "home",
+  "words": [
+   "آورد"
+  ]
+ },
+ {
+  "fa": "یه رستوران خوب سراغ داری؟",
+  "formal": "یک رستوران خوب سراغ داری؟",
+  "tr": "ye restooraan-e khoob soraagh daari?",
+  "en": "Know any good restaurants?",
+  "cat": "food",
+  "words": [
+   "رستوران"
+  ]
+ },
+ {
+  "fa": "تویی؟ نشناختمت.",
+  "formal": "تو هستی؟ نشناختمت.",
+  "tr": "toyi? nashnaakhtamet.",
+  "en": "Is that you? I didn't recognise you.",
+  "cat": "phone",
+  "words": [
+   "تویی"
+  ]
+ },
+ {
+  "fa": "این برای فروش نیست.",
+  "formal": "این برای فروش نیست.",
+  "tr": "in baraa-ye foroosh nist.",
+  "en": "This isn't for sale.",
+  "cat": "shopping",
+  "words": [
+   "فروش"
+  ]
+ },
+ {
+  "fa": "خیلی خرج برداشت.",
+  "formal": "خیلی خرج برداشت.",
+  "tr": "kheyli kharj bardaasht.",
+  "en": "It ended up costing a lot.",
+  "cat": "shopping",
+  "words": [
+   "خرج"
+  ]
+ },
+ {
+  "fa": "من خودم کلی مشکلات دارم.",
+  "formal": "من خودم کلی مشکلات دارم.",
+  "tr": "man khodam kolli moshkelaat daaram.",
+  "en": "I've got plenty of problems of my own.",
+  "cat": "problems",
+  "words": [
+   "مشکلات"
+  ]
+ },
+ {
+  "fa": "یه کم آرامش می‌خوام.",
+  "formal": "کمی آرامش می‌خواهم.",
+  "tr": "ye kam aaraamesh mikhaam.",
+  "en": "I just want some peace and quiet.",
+  "cat": "feelings",
+  "words": [
+   "آرامش"
+  ]
+ },
+ {
+  "fa": "لو نده!",
+  "formal": "لو نده!",
+  "tr": "low nade!",
+  "en": "Don't give it away!",
+  "cat": "requests",
+  "note": "Don't reveal a secret or surprise.",
+  "words": [
+   "لو"
+  ]
+ },
+ {
+  "fa": "دلم برای همتون تنگ شده.",
+  "formal": "دلم برای همه‌تان تنگ شده است.",
+  "tr": "delam baraa-ye hamatoon tang shode.",
+  "en": "I miss you all.",
+  "cat": "feelings",
+  "words": [
+   "همتون"
+  ]
+ },
+ {
+  "fa": "قضیه خیلی پیچیده شده.",
+  "formal": "قضیه خیلی پیچیده شده است.",
+  "tr": "ghaziye kheyli pichide shode.",
+  "en": "It's gotten really complicated.",
+  "cat": "problems",
+  "words": [
+   "پیچیده"
+  ]
+ },
+ {
+  "fa": "به کسی نمی‌گم.",
+  "formal": "به کسی نمی‌گویم.",
+  "tr": "be kasi nemigam.",
+  "en": "I won't tell anyone.",
+  "cat": "support",
+  "words": [
+   "نمیگم"
+  ]
+ },
+ {
+  "fa": "اونایی که دیروز خریدیم کجان؟",
+  "formal": "آن‌هایی که دیروز خریدیم کجا هستند؟",
+  "tr": "oonaayi ke diruz kharidim kojaan?",
+  "en": "Where are the ones we bought yesterday?",
+  "cat": "home",
+  "words": [
+   "اونایی"
+  ]
+ },
+ {
+  "fa": "بیا دنبالم.",
+  "formal": "بیا دنبالم.",
+  "tr": "biyaa donbaalam.",
+  "en": "Come pick me up.",
+  "cat": "transport",
+  "words": [
+   "دنبالم"
+  ]
+ },
+ {
+  "fa": "این‌جا امنه؟",
+  "formal": "این‌جا امن است؟",
+  "tr": "injaa amne?",
+  "en": "Is it safe here?",
+  "cat": "problems",
+  "words": [
+   "امنه"
+  ]
+ },
+ {
+  "fa": "چند تا زبان بلدی؟",
+  "formal": "چند زبان بلدی؟",
+  "tr": "chand taa zabaan baladi?",
+  "en": "How many languages do you speak?",
+  "cat": "aboutme",
+  "words": [
+   "زبان"
+  ]
+ },
+ {
+  "fa": "زبان فرانسه می‌خونم.",
+  "formal": "زبان فرانسه می‌خوانم.",
+  "tr": "zabaan-e faraanse mikhoonam.",
+  "en": "I'm learning French.",
+  "cat": "aboutme",
+  "words": [
+   "زبان",
+   "فرانسه"
+  ]
+ },
+ {
+  "fa": "هرچیزی لازم داشتی بگو.",
+  "formal": "هر چیزی لازم داشتی بگو.",
+  "tr": "har chizi laazem daashti begoo.",
+  "en": "Just say if you need anything.",
+  "cat": "support",
+  "words": [
+   "هرچیزی"
+  ]
+ },
+ {
+  "fa": "خونه‌شون جنوب شهره.",
+  "formal": "خانه‌شان جنوب شهر است.",
+  "tr": "khoone-shoon jonoob-e shahre.",
+  "en": "They live in the south of the city.",
+  "cat": "smalltalk",
+  "words": [
+   "جنوب"
+  ]
+ },
+ {
+  "fa": "فایده نداره.",
+  "formal": "فایده ندارد.",
+  "tr": "faayede nadaare.",
+  "en": "It's no use.",
+  "cat": "reactions",
+  "words": [
+   "فایده"
+  ]
+ },
+ {
+  "fa": "از کار اخراج شد.",
+  "formal": "از کار اخراج شد.",
+  "tr": "az kaar ekhraaj shod.",
+  "en": "He got fired.",
+  "cat": "work",
+  "words": [
+   "اخراج"
+  ]
+ },
+ {
+  "fa": "یادمه وقتی بچه بودم...",
+  "formal": "یادم است وقتی بچه بودم...",
+  "tr": "yaadame vaghti bachche boodam...",
+  "en": "I remember when I was a kid...",
+  "cat": "aboutme",
+  "words": [
+   "یادمه"
+  ]
+ },
+ {
+  "fa": "باهاتون تماس می‌گیرم.",
+  "formal": "با شما تماس می‌گیرم.",
+  "tr": "baahaatoon tamaas migiram.",
+  "en": "I'll get in touch with you.",
+  "cat": "phone",
+  "words": [
+   "باهاتون"
+  ]
+ },
+ {
+  "fa": "بالاخره تونست کار پیدا کنه.",
+  "formal": "بالاخره توانست کار پیدا کند.",
+  "tr": "baalaakhare toonest kaar peydaa kone.",
+  "en": "He finally managed to find a job.",
+  "cat": "work",
+  "words": [
+   "تونست"
+  ]
+ },
+ {
+  "fa": "بچه‌ها رو هم ببریم؟",
+  "formal": "بچه‌ها را هم ببریم؟",
+  "tr": "bachchehaa ro ham bebarim?",
+  "en": "Should we take the kids too?",
+  "cat": "family",
+  "words": [
+   "ببریم"
+  ]
+ },
+ {
+  "fa": "هیچ‌کدوم رو دوست ندارم.",
+  "formal": "هیچ‌کدام را دوست ندارم.",
+  "tr": "hichkodoom ro doost nadaaram.",
+  "en": "I don't like either of them.",
+  "cat": "opinions",
+  "words": [
+   "هیچکدوم"
+  ]
+ },
+ {
+  "fa": "همونی که بهت گفتم.",
+  "formal": "همانی که به تو گفتم.",
+  "tr": "hamooni ke behet goftam.",
+  "en": "The one I told you about.",
+  "cat": "glue",
+  "words": [
+   "همونی"
+  ]
+ },
+ {
+  "fa": "چه خوشگله!",
+  "formal": "چه زیباست!",
+  "tr": "che khoshgele!",
+  "en": "It's so pretty!",
+  "cat": "reactions",
+  "words": [
+   "خوشگله"
+  ]
+ },
+ {
+  "fa": "باید بفهمیم چی کار کنیم.",
+  "formal": "باید بفهمیم چه کار کنیم.",
+  "tr": "baayad befahmim chi kaar konim.",
+  "en": "We need to figure out what to do.",
+  "cat": "plans",
+  "words": [
+   "بفهمیم"
+  ]
+ },
+ {
+  "fa": "بعداً دربارش حرف می‌زنیم.",
+  "formal": "بعداً درباره‌اش حرف می‌زنیم.",
+  "tr": "ba'dan darbaarash harf mizanim.",
+  "en": "We'll talk about it later.",
+  "cat": "plans",
+  "words": [
+   "دربارش"
+  ]
+ },
+ {
+  "fa": "دیشب کلی حرف زدیم.",
+  "formal": "دیشب کلی حرف زدیم.",
+  "tr": "dishab kolli harf zadim.",
+  "en": "We talked a lot last night.",
+  "cat": "smalltalk",
+  "words": [
+   "زدیم"
+  ]
+ },
+ {
+  "fa": "معلم زبانم خیلی خوبه.",
+  "formal": "معلم زبانم خیلی خوب است.",
+  "tr": "mo'allem-e zabaanam kheyli khoobe.",
+  "en": "My language teacher is really good.",
+  "cat": "aboutme",
+  "words": [
+   "معلم"
+  ]
+ },
+ {
+  "fa": "دخترت چند سالشه؟",
+  "formal": "دخترت چند سالش است؟",
+  "tr": "dokhtaret chand saaleshe?",
+  "en": "How old is your daughter?",
+  "cat": "family",
+  "words": [
+   "دخترت"
+  ]
+ },
+ {
+  "fa": "حامله شده.",
+  "formal": "باردار شده است.",
+  "tr": "haamele shode.",
+  "en": "She's pregnant.",
+  "cat": "family",
+  "words": [
+   "حامله"
+  ]
+ },
+ {
+  "fa": "می‌خوام ببینمش.",
+  "formal": "می‌خواهم ببینمش.",
+  "tr": "mikhaam bebinamesh.",
+  "en": "I want to see him.",
+  "cat": "plans",
+  "words": [
+   "ببینمش"
+  ]
+ },
+ {
+  "fa": "فراموشش کن.",
+  "formal": "فراموشش کن.",
+  "tr": "faraamooshesh kon.",
+  "en": "Forget about it.",
+  "cat": "support",
+  "words": [
+   "فراموشش"
+  ]
+ },
+ {
+  "fa": "رمزو اشتباه وارد کردم.",
+  "formal": "رمز را اشتباه وارد کردم.",
+  "tr": "ramzo eshtebaah vaared kardam.",
+  "en": "I entered the password wrong.",
+  "cat": "phone",
+  "words": [
+   "وارد"
+  ]
+ },
+ {
+  "fa": "هی، چه خبر؟",
+  "formal": "هی، چه خبر؟",
+  "tr": "hey, che khabar?",
+  "en": "Hey, what's up?",
+  "cat": "starters",
+  "words": [
+   "هی"
+  ]
+ },
+ {
+  "fa": "هی می‌گه نمی‌تونم.",
+  "formal": "مدام می‌گوید نمی‌توانم.",
+  "tr": "hey mige nemitoonam.",
+  "en": "He keeps saying he can't.",
+  "cat": "glue",
+  "note": "«هی» before a verb = 'keeps doing'.",
+  "words": [
+   "هی"
+  ]
+ },
+ {
+  "fa": "در این مورد باهاش حرف زدم.",
+  "formal": "در این مورد با او صحبت کردم.",
+  "tr": "dar in mored baahaash harf zadam.",
+  "en": "I talked to him about this.",
+  "cat": "glue",
+  "words": [
+   "مورد"
+  ]
+ },
+ {
+  "fa": "از اول همین‌جوری بوده.",
+  "formal": "از اول همین‌طور بوده است.",
+  "tr": "az avval hamin-joori boode.",
+  "en": "It's always been like this.",
+  "cat": "opinions",
+  "words": [
+   "بوده"
+  ]
+ },
+ {
+  "fa": "آدم خسته می‌شه دیگه.",
+  "formal": "آدم خسته می‌شود دیگر.",
+  "tr": "aadam khaste mishe dige.",
+  "en": "You get tired, you know.",
+  "cat": "feelings",
+  "note": "«آدم» = generic 'one/you'.",
+  "words": [
+   "آدم"
+  ]
+ },
+ {
+  "fa": "آدم خوبیه، بهش اعتماد دارم.",
+  "formal": "آدم خوبی است، به او اعتماد دارم.",
+  "tr": "aadam-e khoobiye, behesh e'temaad daaram.",
+  "en": "He's a good guy, I trust him.",
+  "cat": "opinions",
+  "words": [
+   "آدم"
+  ]
+ },
+ {
+  "fa": "عزیزم، کجایی؟",
+  "formal": "عزیزم، کجایی؟",
+  "tr": "azizam, kojaa'i?",
+  "en": "Where are you, dear?",
+  "cat": "phone",
+  "words": [
+   "عزیزم"
+  ]
+ },
+ {
+  "fa": "مرسی عزیزم، لطف داری.",
+  "formal": "ممنون عزیزم، لطف داری.",
+  "tr": "mersi azizam, lotf daari.",
+  "en": "Thanks dear, that's sweet of you.",
+  "cat": "taarof",
+  "words": [
+   "عزیزم"
+  ]
+ },
+ {
+  "fa": "ساعت هشت باید اون‌جا باشم.",
+  "formal": "ساعت هشت باید آن‌جا باشم.",
+  "tr": "saa'at-e hasht baayad oonjaa baasham.",
+  "en": "I have to be there at eight.",
+  "cat": "plans",
+  "words": [
+   "باشم"
+  ]
+ },
+ {
+  "fa": "مردم چی می‌گن؟",
+  "formal": "مردم چه می‌گویند؟",
+  "tr": "mardom chi migan?",
+  "en": "What will people say?",
+  "cat": "opinions",
+  "note": "Classic worry about appearances.",
+  "words": [
+   "مردم"
+  ]
+ },
+ {
+  "fa": "اسم این به فارسی چیه؟",
+  "formal": "اسم این به فارسی چیست؟",
+  "tr": "esm-e in be faarsi chiye?",
+  "en": "What's this called in Persian?",
+  "cat": "starters",
+  "words": [
+   "اسم"
+  ]
+ },
+ {
+  "fa": "زن و بچه داره.",
+  "formal": "زن و بچه دارد.",
+  "tr": "zan o bachche daare.",
+  "en": "He's got a wife and kids.",
+  "cat": "family",
+  "words": [
+   "زن"
+  ]
+ },
+ {
+  "fa": "زن داداشم امروز میاد.",
+  "formal": "زن برادرم امروز می‌آید.",
+  "tr": "zan-daadaasham emrooz miaad.",
+  "en": "My sister-in-law is coming today.",
+  "cat": "family",
+  "note": "«زن داداش» = brother's wife.",
+  "words": [
+   "زن"
+  ]
+ },
+ {
+  "fa": "ترافیک باعث شد دیر برسم.",
+  "formal": "ترافیک باعث شد دیر برسم.",
+  "tr": "teraafik baa'es shod dir beresam.",
+  "en": "The traffic made me late.",
+  "cat": "problems",
+  "words": [
+   "باعث"
+  ]
+ },
+ {
+  "fa": "این‌کارو نکن، تو رو خدا.",
+  "formal": "این کار را نکن، تو را به خدا.",
+  "tr": "in kaaro nakon, to ro khodaa.",
+  "en": "Please, don't do that.",
+  "cat": "requests",
+  "words": [
+   "اینکارو"
+  ]
+ },
+ {
+  "fa": "بذار بره، کاریش نداشته باش.",
+  "formal": "بگذار برود، کاری به کارش نداشته باش.",
+  "tr": "bezaar bere, kaarish nadaashte baash.",
+  "en": "Let him go, leave him alone.",
+  "cat": "requests",
+  "words": [
+   "بره"
+  ]
+ },
+ {
+  "fa": "پولو بهش دادی؟",
+  "formal": "پول را به او دادی؟",
+  "tr": "poolo behesh daadi?",
+  "en": "Did you give him the money?",
+  "cat": "glue",
+  "words": [
+   "دادی"
+  ]
+ },
+ {
+  "fa": "فردا می‌تونیم همدیگه رو ببینیم؟",
+  "formal": "فردا می‌توانیم همدیگر را ببینیم؟",
+  "tr": "fardaa mitoonim hamdige ro bebinim?",
+  "en": "Can we meet up tomorrow?",
+  "cat": "plans",
+  "words": [
+   "میتونیم"
+  ]
+ },
+ {
+  "fa": "می‌خوام دکتر بشم.",
+  "formal": "می‌خواهم دکتر بشوم.",
+  "tr": "mikhaam doktor besham.",
+  "en": "I want to become a doctor.",
+  "cat": "aboutme",
+  "words": [
+   "بشم"
+  ]
+ },
+ {
+  "fa": "اگه وقت نداری، اشکال نداره.",
+  "formal": "اگر وقت نداری، اشکالی ندارد.",
+  "tr": "age vaght nadaari, eshkaal nadaare.",
+  "en": "If you don't have time, no worries.",
+  "cat": "taarof",
+  "words": [
+   "نداری"
+  ]
+ },
+ {
+  "fa": "خیلی شبیه باباشه.",
+  "formal": "خیلی شبیه پدرش است.",
+  "tr": "kheyli shabih-e baabaashe.",
+  "en": "He looks a lot like his dad.",
+  "cat": "family",
+  "words": [
+   "شبیه"
+  ]
+ },
+ {
+  "fa": "براش یه کادو خریدم.",
+  "formal": "برایش یک هدیه خریدم.",
+  "tr": "baraash ye kaado kharidam.",
+  "en": "I bought him a present.",
+  "cat": "shopping",
+  "words": [
+   "براش"
+  ]
+ },
+ {
+  "fa": "مشکل واقعی اینه که وقت نداریم.",
+  "formal": "مشکل واقعی این است که وقت نداریم.",
+  "tr": "moshkel-e vaaghe'i ine ke vaght nadaarim.",
+  "en": "The real problem is we don't have time.",
+  "cat": "opinions",
+  "words": [
+   "واقعی"
+  ]
+ },
+ {
+  "fa": "یه زمانی این‌جا زندگی می‌کردیم.",
+  "formal": "زمانی این‌جا زندگی می‌کردیم.",
+  "tr": "ye zamaani injaa zendegi mikardim.",
+  "en": "We used to live here once.",
+  "cat": "aboutme",
+  "words": [
+   "زمانی"
+  ]
+ },
+ {
+  "fa": "کلیدت این‌جاست، رو میز.",
+  "formal": "کلیدت این‌جاست، روی میز.",
+  "tr": "kilidet injaast, roo miz.",
+  "en": "Your key's here, on the table.",
+  "cat": "home",
+  "words": [
+   "اینجاست"
+  ]
+ },
+ {
+  "fa": "بچه‌ها رو بردم مدرسه.",
+  "formal": "بچه‌ها را به مدرسه بردم.",
+  "tr": "bachche-haa ro bordam madrese.",
+  "en": "I took the kids to school.",
+  "cat": "family",
+  "words": [
+   "مدرسه"
+  ]
+ },
+ {
+  "fa": "اونم میاد؟",
+  "formal": "او هم می‌آید؟",
+  "tr": "oonam miaad?",
+  "en": "Is he coming too?",
+  "cat": "plans",
+  "words": [
+   "اونم"
+  ]
+ },
+ {
+  "fa": "مطمئنم درست می‌شه.",
+  "formal": "مطمئنم درست می‌شود.",
+  "tr": "motma'ennam dorost mishe.",
+  "en": "I'm sure it'll work out.",
+  "cat": "support",
+  "words": [
+   "مطمئنم"
+  ]
+ },
+ {
+  "fa": "جدا؟ باورم نمی‌شه!",
+  "formal": "جداً؟ باورم نمی‌شود!",
+  "tr": "jedan? baavaram nemishe!",
+  "en": "Seriously? I can't believe it!",
+  "cat": "reactions",
+  "note": "«جدا؟» = 'really?'",
+  "words": [
+   "جدا"
+  ]
+ },
+ {
+  "fa": "این همون چیزیه که می‌خواست.",
+  "formal": "این همان چیزی است که می‌خواست.",
+  "tr": "in hamoon chiziye ke mikhaast.",
+  "en": "That's exactly what he wanted.",
+  "cat": "glue",
+  "words": [
+   "چیزیه",
+   "میخواست"
+  ]
+ },
+ {
+  "fa": "کنترل تلویزیون کجاست؟",
+  "formal": "کنترل تلویزیون کجاست؟",
+  "tr": "kontorol-e televiziyon kojaast?",
+  "en": "Where's the TV remote?",
+  "cat": "home",
+  "words": [
+   "کنترل"
+  ]
+ },
+ {
+  "fa": "درک می‌کنم چی می‌گی.",
+  "formal": "درک می‌کنم چه می‌گویی.",
+  "tr": "dark mikonam chi migi.",
+  "en": "I understand what you're saying.",
+  "cat": "support",
+  "words": [
+   "درک"
+  ]
+ },
+ {
+  "fa": "دوتا چایی لطفاً.",
+  "formal": "دو تا چای لطفاً.",
+  "tr": "do taa chaayi lotfan.",
+  "en": "Two teas, please.",
+  "cat": "food",
+  "words": [
+   "دوتا"
+  ]
+ },
+ {
+  "fa": "می‌خوام بدونم چی شده.",
+  "formal": "می‌خواهم بدانم چه شده.",
+  "tr": "mikhaam bedoonam chi shode.",
+  "en": "I want to know what happened.",
+  "cat": "requests",
+  "words": [
+   "بدونم"
+  ]
+ },
+ {
+  "fa": "حداقل یه زنگ می‌زدی!",
+  "formal": "حداقل یک زنگ می‌زدی!",
+  "tr": "hadde-aghal ye zang mizadi!",
+  "en": "You could at least have called!",
+  "cat": "problems",
+  "words": [
+   "حداقل"
+  ]
+ },
+ {
+  "fa": "تو آینده می‌خوای چی کاره بشی؟",
+  "formal": "در آینده می‌خواهی چه کاره شوی؟",
+  "tr": "too aayande mikhaay chi kaare beshi?",
+  "en": "What do you want to be in the future?",
+  "cat": "smalltalk",
+  "words": [
+   "آینده"
+  ]
+ },
+ {
+  "fa": "شما چی پیشنهاد می‌کنید؟",
+  "formal": "شما چه پیشنهاد می‌کنید؟",
+  "tr": "shomaa chi pishnahaad mikonid?",
+  "en": "What do you recommend?",
+  "cat": "food",
+  "note": "Ask a waiter or shopkeeper.",
+  "words": [
+   "پیشنهاد"
+  ]
+ },
+ {
+  "fa": "باید زودتر آماده بشیم.",
+  "formal": "باید زودتر آماده بشویم.",
+  "tr": "baayad zoodtar aamaade beshim.",
+  "en": "We need to get ready sooner.",
+  "cat": "plans",
+  "words": [
+   "بشیم"
+  ]
+ },
+ {
+  "fa": "بهش بگو بهم زنگ بزنه.",
+  "formal": "به او بگو به من زنگ بزند.",
+  "tr": "behesh begoo behem zang bezane.",
+  "en": "Tell him to call me.",
+  "cat": "phone",
+  "words": [
+   "بزنه"
+  ]
+ },
+ {
+  "fa": "رفتار زشتی بود.",
+  "formal": "رفتار زشتی بود.",
+  "tr": "raftaar-e zeshti bood.",
+  "en": "That was rude.",
+  "cat": "opinions",
+  "words": [
+   "رفتار"
+  ]
+ },
+ {
+  "fa": "مواظب خودتون باشین.",
+  "formal": "مواظب خودتان باشید.",
+  "tr": "movaazeb-e khodetoon baashin.",
+  "en": "Take care of yourselves.",
+  "cat": "support",
+  "words": [
+   "باشین"
+  ]
+ },
+ {
+  "fa": "به فوتبال علاقه داری؟",
+  "formal": "به فوتبال علاقه داری؟",
+  "tr": "be footbaal alaaghe daari?",
+  "en": "Are you into football?",
+  "cat": "smalltalk",
+  "words": [
+   "علاقه"
+  ]
+ },
+ {
+  "fa": "می‌بینی؟ گفتم که!",
+  "formal": "می‌بینی؟ گفتم که!",
+  "tr": "mibini? goftam ke!",
+  "en": "See? I told you!",
+  "cat": "reactions",
+  "words": [
+   "بینی"
+  ]
+ },
+ {
+  "fa": "باشه، فعلاً خداحافظ.",
+  "formal": "باشه، فعلاً خداحافظ.",
+  "tr": "baashe, fe'lan khodaahaafez.",
+  "en": "Okay, bye for now.",
+  "cat": "phone",
+  "words": [
+   "خداحافظ"
+  ]
+ },
+ {
+  "fa": "این‌جا چی نوشته؟",
+  "formal": "این‌جا چه نوشته است؟",
+  "tr": "injaa chi neveshte?",
+  "en": "What does it say here?",
+  "cat": "requests",
+  "words": [
+   "نوشته"
+  ]
+ },
+ {
+  "fa": "از کدوم کشور اومدی؟",
+  "formal": "از کدام کشور آمده‌ای؟",
+  "tr": "az kodoom keshvar oomadi?",
+  "en": "Which country are you from?",
+  "cat": "smalltalk",
+  "words": [
+   "کشور"
+  ]
+ },
+ {
+  "fa": "زودباش، دیرمون شد!",
+  "formal": "زود باش، دیرمان شد!",
+  "tr": "zood baash, diremoon shod!",
+  "en": "Hurry up, we're late!",
+  "cat": "time",
+  "words": [
+   "زودباش"
+  ]
+ },
+ {
+  "fa": "اصلاً براش اهمیت نداره.",
+  "formal": "اصلاً برایش اهمیت ندارد.",
+  "tr": "aslan baraash ahammiyat nadaare.",
+  "en": "He doesn't care at all.",
+  "cat": "opinions",
+  "words": [
+   "اهمیت",
+   "براش"
+  ]
+ },
+ {
+  "fa": "تو هم همراه ما میای؟",
+  "formal": "تو هم همراه ما می‌آیی؟",
+  "tr": "to ham hamraah-e maa miaay?",
+  "en": "Are you coming with us too?",
+  "cat": "plans",
+  "words": [
+   "همراه"
+  ]
+ },
+ {
+  "fa": "دست نزن، داغه!",
+  "formal": "دست نزن، داغ است!",
+  "tr": "dast nazan, daaghe!",
+  "en": "Don't touch, it's hot!",
+  "cat": "home",
+  "words": [
+   "نزن"
+  ]
+ },
+ {
+  "fa": "فشار کار خیلی زیاده.",
+  "formal": "فشار کار خیلی زیاد است.",
+  "tr": "feshaar-e kaar kheyli ziyaade.",
+  "en": "The work pressure is huge.",
+  "cat": "work",
+  "words": [
+   "فشار"
+  ]
+ },
+ {
+  "fa": "فشار خونش بالاست.",
+  "formal": "فشار خونش بالاست.",
+  "tr": "feshaar-e khoonesh baalaast.",
+  "en": "His blood pressure is high.",
+  "cat": "health",
+  "words": [
+   "فشار"
+  ]
+ },
+ {
+  "fa": "این‌جا قهوه هم می‌دن؟",
+  "formal": "این‌جا قهوه هم می‌دهند؟",
+  "tr": "injaa ghahve ham midan?",
+  "en": "Do they serve coffee here too?",
+  "cat": "food",
+  "words": [
+   "میدن"
+  ]
+ },
+ {
+  "fa": "اصلاً انتظار نداشتم.",
+  "formal": "اصلاً انتظار نداشتم.",
+  "tr": "aslan entezaar nadaashtam.",
+  "en": "I really didn't expect that.",
+  "cat": "reactions",
+  "words": [
+   "انتظار"
+  ]
+ },
+ {
+  "fa": "اینو چجوری درست کردی؟",
+  "formal": "این را چگونه درست کردی؟",
+  "tr": "ino chejoori dorost kardi?",
+  "en": "How did you make this?",
+  "cat": "food",
+  "words": [
+   "چجوری"
+  ]
+ },
+ {
+  "fa": "مشکلت حل شد؟",
+  "formal": "مشکلت حل شد؟",
+  "tr": "moshkelet hal shod?",
+  "en": "Did your problem get sorted?",
+  "cat": "problems",
+  "words": [
+   "حل"
+  ]
+ },
+ {
+  "fa": "اون‌وقت تو چی گفتی؟",
+  "formal": "آن‌وقت تو چه گفتی؟",
+  "tr": "oon vaght to chi gofti?",
+  "en": "And then what did you say?",
+  "cat": "glue",
+  "words": [
+   "اونوقت"
+  ]
+ },
+ {
+  "fa": "کاش می‌شد بیشتر بمونم.",
+  "formal": "کاش می‌شد بیشتر بمانم.",
+  "tr": "kaash mishod bishtar bemoonam.",
+  "en": "I wish I could stay longer.",
+  "cat": "feelings",
+  "words": [
+   "میشد"
+  ]
+ },
+ {
+  "fa": "درمورد چی حرف می‌زنی؟",
+  "formal": "درباره‌ی چه حرف می‌زنی؟",
+  "tr": "dar mored-e chi harf mizani?",
+  "en": "What are you talking about?",
+  "cat": "glue",
+  "words": [
+   "درمورد"
+  ]
+ },
+ {
+  "fa": "تنهایی رفتی؟",
+  "formal": "تنهایی رفتی؟",
+  "tr": "tanhaayi rafti?",
+  "en": "Did you go on your own?",
+  "cat": "smalltalk",
+  "words": [
+   "تنهایی"
+  ]
+ },
+ {
+  "fa": "صدمه ندیدی؟",
+  "formal": "آسیب ندیدی؟",
+  "tr": "sadame nadidi?",
+  "en": "You didn't get hurt?",
+  "cat": "support",
+  "words": [
+   "صدمه"
+  ]
+ },
+ {
+  "fa": "همین کافیه، مرسی.",
+  "formal": "همین کافی است، ممنون.",
+  "tr": "hamin kaafiye, mersi.",
+  "en": "That's enough, thanks.",
+  "cat": "food",
+  "words": [
+   "کافیه"
+  ]
+ },
+ {
+  "fa": "جز تو کسی رو ندارم.",
+  "formal": "جز تو کسی را ندارم.",
+  "tr": "joz to kasi ro nadaaram.",
+  "en": "I've got no one but you.",
+  "cat": "feelings",
+  "words": [
+   "جز"
+  ]
+ },
+ {
+  "fa": "سر خیابون اصلی پیاده‌ام کنید.",
+  "formal": "سر خیابان اصلی پیاده‌ام کنید.",
+  "tr": "sar-e khiyaaboon-e asli piyaade-am konid.",
+  "en": "Drop me off at the main road.",
+  "cat": "transport",
+  "words": [
+   "اصلی"
+  ]
+ },
+ {
+  "fa": "کارش خیلی خوبه.",
+  "formal": "کارش خیلی خوب است.",
+  "tr": "kaaresh kheyli khoobe.",
+  "en": "He's really good at what he does.",
+  "cat": "work",
+  "words": [
+   "کارش"
+  ]
+ },
+ {
+  "fa": "طبقه‌ی دوم، واحد سه.",
+  "formal": "طبقه‌ی دوم، واحد سه.",
+  "tr": "tabaghe-ye dovvom, vaahed-e se.",
+  "en": "Second floor, unit three.",
+  "cat": "home",
+  "words": [
+   "دوم",
+   "واحد"
+  ]
+ },
+ {
+  "fa": "وضعیت خیلی خرابه.",
+  "formal": "وضعیت خیلی خراب است.",
+  "tr": "vaz'iyat kheyli kharaabe.",
+  "en": "Things are really bad.",
+  "cat": "problems",
+  "words": [
+   "وضعیت"
+  ]
+ },
+ {
+  "fa": "بهترین روز زندگیم بود.",
+  "formal": "بهترین روز زندگی‌ام بود.",
+  "tr": "behtarin rooz-e zendegim bood.",
+  "en": "It was the best day of my life.",
+  "cat": "feelings",
+  "words": [
+   "زندگیم"
+  ]
+ },
+ {
+  "fa": "به‌زودی می‌بینمت.",
+  "formal": "به‌زودی می‌بینمت.",
+  "tr": "be zoodi mibinamet.",
+  "en": "See you soon.",
+  "cat": "time",
+  "words": [
+   "زودی"
+  ]
+ },
+ {
+  "fa": "برا چی؟",
+  "formal": "برای چه؟",
+  "tr": "baraa chi?",
+  "en": "What for?",
+  "cat": "glue",
+  "words": [
+   "برا"
+  ]
+ },
+ {
+  "fa": "امکان داره یه لحظه بیاید؟",
+  "formal": "امکان دارد یک لحظه بیایید؟",
+  "tr": "emkaan daare ye lahze biyaayd?",
+  "en": "Could you come over for a sec?",
+  "cat": "requests",
+  "words": [
+   "امکان"
+  ]
+ },
+ {
+  "fa": "چه کار احمقانه‌ای!",
+  "formal": "چه کار احمقانه‌ای!",
+  "tr": "che kaar-e ahmaghaane'i!",
+  "en": "What a stupid thing to do!",
+  "cat": "reactions",
+  "words": [
+   "احمقانه"
+  ]
+ },
+ {
+  "fa": "از کله‌ی سحر بیدارم.",
+  "formal": "از سحر بیدارم.",
+  "tr": "az kalle-ye sahar bidaaram.",
+  "en": "I've been up since the crack of dawn.",
+  "cat": "idioms",
+  "note": "Lit. 'since the head of dawn'.",
+  "words": [
+   "کله"
+  ]
+ },
+ {
+  "fa": "قیمتش دو برابر شده.",
+  "formal": "قیمتش دو برابر شده است.",
+  "tr": "gheymatesh do baraabar shode.",
+  "en": "Its price has doubled.",
+  "cat": "shopping",
+  "words": [
+   "برابر"
+  ]
+ },
+ {
+  "fa": "همه رو اشتباهی پاک کردم.",
+  "formal": "همه را اشتباهی پاک کردم.",
+  "tr": "hame ro eshtebaahi paak kardam.",
+  "en": "I deleted them all by mistake.",
+  "cat": "problems",
+  "words": [
+   "پاک"
+  ]
+ },
+ {
+  "fa": "آدمای این‌جا خیلی مهربونن.",
+  "formal": "آدم‌های این‌جا خیلی مهربان‌اند.",
+  "tr": "aadamaa-ye injaa kheyli mehraboonan.",
+  "en": "People here are really kind.",
+  "cat": "opinions",
+  "words": [
+   "آدمای"
+  ]
+ },
+ {
+  "fa": "از دست من کاری ساخته نیست.",
+  "formal": "از دست من کاری ساخته نیست.",
+  "tr": "az dast-e man kaari saakhte nist.",
+  "en": "There's nothing I can do.",
+  "cat": "idioms",
+  "words": [
+   "ساخته"
+  ]
+ },
+ {
+  "fa": "بالاخره تونستم بخوابم.",
+  "formal": "بالاخره توانستم بخوابم.",
+  "tr": "baalaakhare toonestam bekhaabam.",
+  "en": "I finally managed to get some sleep.",
+  "cat": "health",
+  "words": [
+   "تونستم"
+  ]
+ },
+ {
+  "fa": "زیر تخت قایم شده بود.",
+  "formal": "زیر تخت پنهان شده بود.",
+  "tr": "zir-e takht ghaayem shode bood.",
+  "en": "He was hiding under the bed.",
+  "cat": "home",
+  "words": [
+   "تخت",
+   "قایم"
+  ]
+ },
+ {
+  "fa": "دیگه تحمل ندارم.",
+  "formal": "دیگر تحمل ندارم.",
+  "tr": "dige tahammol nadaaram.",
+  "en": "I can't take it anymore.",
+  "cat": "feelings",
+  "words": [
+   "تحمل"
+  ]
+ },
+ {
+  "fa": "دوربین گوشیم خرابه.",
+  "formal": "دوربین گوشی‌ام خراب است.",
+  "tr": "doorbin-e gooshim kharaabe.",
+  "en": "My phone camera's broken.",
+  "cat": "phone",
+  "words": [
+   "دوربین"
+  ]
+ },
+ {
+  "fa": "همه‌جا دنبالش گشتم.",
+  "formal": "همه‌جا دنبالش گشتم.",
+  "tr": "hame jaa dombaalesh gashtam.",
+  "en": "I looked everywhere for it.",
+  "cat": "problems",
+  "words": [
+   "دنبالش"
+  ]
+ },
+ {
+  "fa": "مقصر اونه، نه من.",
+  "formal": "مقصر اوست، نه من.",
+  "tr": "moghasser oone, na man.",
+  "en": "It's his fault, not mine.",
+  "cat": "problems",
+  "words": [
+   "اونه"
+  ]
+ },
+ {
+  "fa": "سرعت اینترنت خیلی پایینه.",
+  "formal": "سرعت اینترنت خیلی پایین است.",
+  "tr": "sor'at-e internet kheyli paayine.",
+  "en": "The internet's really slow.",
+  "cat": "problems",
+  "words": [
+   "سرعت"
+  ]
+ },
+ {
+  "fa": "دخترم کلاس اوله.",
+  "formal": "دخترم کلاس اول است.",
+  "tr": "dokhtaram kelaas avvale.",
+  "en": "My daughter's in first grade.",
+  "cat": "family",
+  "words": [
+   "دخترم"
+  ]
+ },
+ {
+  "fa": "نیومدم، چون‌که خیلی خسته بودم.",
+  "formal": "نیامدم، چون خیلی خسته بودم.",
+  "tr": "nayoomadam, choon ke kheyli khaste boodam.",
+  "en": "I didn't come because I was really tired.",
+  "cat": "glue",
+  "words": [
+   "چونکه"
+  ]
+ },
+ {
+  "fa": "باید برگردم خونه.",
+  "formal": "باید به خانه برگردم.",
+  "tr": "baayad bargardam khoone.",
+  "en": "I have to go back home.",
+  "cat": "plans",
+  "words": [
+   "برگردم"
+  ]
+ },
+ {
+  "fa": "آقایون، بفرمایید.",
+  "formal": "آقایان، بفرمایید.",
+  "tr": "aaghaayoon, befarmaayid.",
+  "en": "Gentlemen, please, go ahead.",
+  "cat": "taarof",
+  "words": [
+   "آقایون"
+  ]
+ },
+ {
+  "fa": "برم یه سیگار بکشم.",
+  "formal": "بروم یک سیگار بکشم.",
+  "tr": "beram ye sigaar bekesham.",
+  "en": "I'm going out for a smoke.",
+  "cat": "plans",
+  "words": [
+   "بکشم"
+  ]
+ },
+ {
+  "fa": "خودش خواسته.",
+  "formal": "خودش خواسته است.",
+  "tr": "khodesh khaaste.",
+  "en": "He asked for it.",
+  "cat": "opinions",
+  "note": "Also 'it was his own choice'.",
+  "words": [
+   "خواسته"
+  ]
+ },
+ {
+  "fa": "جاش این‌جا نیست.",
+  "formal": "جایش این‌جا نیست.",
+  "tr": "jaash injaa nist.",
+  "en": "It doesn't go here.",
+  "cat": "home",
+  "words": [
+   "جاش"
+  ]
+ },
+ {
+  "fa": "لازمه منم بیام؟",
+  "formal": "لازم است من هم بیایم؟",
+  "tr": "laazeme manam biyaam?",
+  "en": "Do I need to come too?",
+  "cat": "plans",
+  "words": [
+   "لازمه"
+  ]
+ },
+ {
+  "fa": "یه کیلو گوشت چرخ‌کرده می‌خوام.",
+  "formal": "یک کیلو گوشت چرخ‌کرده می‌خواهم.",
+  "tr": "ye kilo goosht-e charkh-karde mikhaam.",
+  "en": "A kilo of ground meat, please.",
+  "cat": "shopping",
+  "words": [
+   "گوشت"
+  ]
+ },
+ {
+  "fa": "حرفاش روم تاثیر گذاشت.",
+  "formal": "حرف‌هایش روی من تأثیر گذاشت.",
+  "tr": "harfaash room ta'sir gozaasht.",
+  "en": "What he said really affected me.",
+  "cat": "feelings",
+  "words": [
+   "تاثیر"
+  ]
+ },
+ {
+  "fa": "قصد ندارم برم.",
+  "formal": "قصد ندارم بروم.",
+  "tr": "ghasd nadaaram beram.",
+  "en": "I don't intend to go.",
+  "cat": "plans",
+  "words": [
+   "قصد"
+  ]
+ },
+ {
+  "fa": "دانشگاه می‌ری یا کار می‌کنی؟",
+  "formal": "دانشگاه می‌روی یا کار می‌کنی؟",
+  "tr": "daaneshgaah miri yaa kaar mikoni?",
+  "en": "Are you at uni or working?",
+  "cat": "smalltalk",
+  "words": [
+   "دانشگاه"
+  ]
+ },
+ {
+  "fa": "رسیدی یه تک بزن.",
+  "formal": "رسیدی یک تک بزن.",
+  "tr": "residi ye tak bezan.",
+  "en": "Give me a missed call when you get there.",
+  "cat": "phone",
+  "note": "«تک» = a quick ring to signal.",
+  "words": [
+   "تک"
+  ]
+ },
+ {
+  "fa": "واو، چه خوشگله!",
+  "formal": "وای، چه زیباست!",
+  "tr": "vaav, che khoshgele!",
+  "en": "Wow, it's so pretty!",
+  "cat": "reactions",
+  "words": [
+   "واو"
+  ]
+ },
+ {
+  "fa": "قرصه اثر نکرد.",
+  "formal": "قرص اثر نکرد.",
+  "tr": "ghorse asar nakard.",
+  "en": "The pill didn't work.",
+  "cat": "health",
+  "words": [
+   "اثر"
+  ]
+ },
+ {
+  "fa": "از ترس نزدیک بود سکته کنم.",
+  "formal": "از ترس نزدیک بود سکته کنم.",
+  "tr": "az tars nazdik bood sekte konam.",
+  "en": "I almost had a heart attack, I was so scared.",
+  "cat": "feelings",
+  "words": [
+   "ترس"
+  ]
+ },
+ {
+  "fa": "جوون که بودیم، کلی سفر می‌رفتیم.",
+  "formal": "جوان که بودیم، خیلی سفر می‌رفتیم.",
+  "tr": "javoon ke boodim, kolli safar miraftim.",
+  "en": "When we were young, we travelled a lot.",
+  "cat": "aboutme",
+  "words": [
+   "جوون"
+  ]
+ },
+ {
+  "fa": "شب می‌ریم خونه‌ی عمو اینا.",
+  "formal": "شب به خانه‌ی عمو و خانواده‌اش می‌رویم.",
+  "tr": "shab mirim khoone-ye amoo inaa.",
+  "en": "Tonight we're going to my uncle's.",
+  "cat": "family",
+  "note": "«اینا» after a name = 'and family'.",
+  "words": [
+   "عمو"
+  ]
+ },
+ {
+  "fa": "اینا کجا می‌رن؟",
+  "formal": "این‌ها کجا می‌روند؟",
+  "tr": "inaa kojaa miran?",
+  "en": "Where are they off to?",
+  "cat": "glue",
+  "words": [
+   "میرن"
+  ]
+ },
+ {
+  "fa": "اون پسره کی بود؟",
+  "formal": "آن پسر که بود؟",
+  "tr": "oon pesare ki bood?",
+  "en": "Who was that guy?",
+  "cat": "smalltalk",
+  "words": [
+   "پسره"
+  ]
+ },
+ {
+  "fa": "یه گاف گنده دادم.",
+  "formal": "یک اشتباه بزرگ کردم.",
+  "tr": "ye gaaf-e gonde daadam.",
+  "en": "I made a huge blunder.",
+  "cat": "idioms",
+  "words": [
+   "گنده"
+  ]
+ },
+ {
+  "fa": "این همیشه برای من اتفاق میفته.",
+  "formal": "این همیشه برای من اتفاق می‌افتد.",
+  "tr": "in hamishe baraa-ye man ettefaagh miofte.",
+  "en": "This always happens to me.",
+  "cat": "problems",
+  "words": [
+   "میفته"
+  ]
+ },
+ {
+  "fa": "بفرمایید، خدمت شما.",
+  "formal": "بفرمایید، خدمت شما.",
+  "tr": "befarmaayid, khedmat-e shomaa.",
+  "en": "Here you are.",
+  "cat": "taarof",
+  "note": "Polite when handing something over.",
+  "words": [
+   "خدمت"
+  ]
+ },
+ {
+  "fa": "تا میدون آزادی چقدر می‌شه؟",
+  "formal": "تا میدان آزادی چقدر می‌شود؟",
+  "tr": "taa meydoon-e aazaadi cheghadr mishe?",
+  "en": "How much to Azadi Square?",
+  "cat": "transport",
+  "words": [
+   "آزادی"
+  ]
+ },
+ {
+  "fa": "آشغال‌ها رو ببر بیرون.",
+  "formal": "آشغال‌ها را بیرون ببر.",
+  "tr": "aashghaal-haa ro bebar biroon.",
+  "en": "Take the trash out.",
+  "cat": "home",
+  "words": [
+   "آشغال"
+  ]
+ },
+ {
+  "fa": "اونا هم می‌تونن بیان؟",
+  "formal": "آن‌ها هم می‌توانند بیایند؟",
+  "tr": "oonaa ham mitoonan biyaan?",
+  "en": "Can they come too?",
+  "cat": "plans",
+  "words": [
+   "میتونن"
+  ]
+ },
+ {
+  "fa": "چه بلایی سرت اومده؟",
+  "formal": "چه بلایی سرت آمده؟",
+  "tr": "che balaa'i saret oomade?",
+  "en": "What on earth happened to you?",
+  "cat": "reactions",
+  "words": [
+   "بلایی"
+  ]
+ },
+ {
+  "fa": "دخترا هنوز آماده نشدن.",
+  "formal": "دخترها هنوز آماده نشده‌اند.",
+  "tr": "dokhtaraa hanooz aamaade nashodan.",
+  "en": "The girls aren't ready yet.",
+  "cat": "family",
+  "words": [
+   "دخترا"
+  ]
+ },
+ {
+  "fa": "از این کار متنفرم.",
+  "formal": "از این کار متنفرم.",
+  "tr": "az in kaar motenafferam.",
+  "en": "I hate doing this.",
+  "cat": "feelings",
+  "words": [
+   "متنفرم"
+  ]
+ },
+ {
+  "fa": "کار خاصی نمی‌کنم.",
+  "formal": "کار خاصی نمی‌کنم.",
+  "tr": "kaar-e khaasi nemikonam.",
+  "en": "Nothing special, really.",
+  "cat": "smalltalk",
+  "note": "Answer to «چی کار می‌کنی؟»",
+  "words": [
+   "خاصی"
+  ]
+ },
+ {
+  "fa": "فکر کنم خوشش اومد.",
+  "formal": "فکر کنم خوشش آمد.",
+  "tr": "fekr konam khoshesh oomad.",
+  "en": "I think he liked it.",
+  "cat": "opinions",
+  "words": [
+   "خوشش"
+  ]
+ },
+ {
+  "fa": "بزرگ‌ترین اشتباهم بود.",
+  "formal": "بزرگ‌ترین اشتباهم بود.",
+  "tr": "bozorg-tarin eshtebaaham bood.",
+  "en": "It was my biggest mistake.",
+  "cat": "feelings",
+  "words": [
+   "بزرگترین"
+  ]
+ },
+ {
+  "fa": "گند زدم.",
+  "formal": "خراب کردم.",
+  "tr": "gand zadam.",
+  "en": "I screwed up.",
+  "cat": "problems",
+  "note": "Slangy but very common.",
+  "words": [
+   "گند"
+  ]
+ },
+ {
+  "fa": "چی می‌خواستی بگی؟",
+  "formal": "چه می‌خواستی بگویی؟",
+  "tr": "chi mikhaasti begi?",
+  "en": "What were you going to say?",
+  "cat": "glue",
+  "words": [
+   "میخواستی"
+  ]
+ },
+ {
+  "fa": "خیلی عجیبه، نه؟",
+  "formal": "خیلی عجیب است، نه؟",
+  "tr": "kheyli ajibe, na?",
+  "en": "That's really weird, isn't it?",
+  "cat": "reactions",
+  "words": [
+   "عجیبه"
+  ]
+ },
+ {
+  "fa": "تو زندگیت چی می‌خوای؟",
+  "formal": "در زندگی‌ات چه می‌خواهی؟",
+  "tr": "too zendegit chi mikhaay?",
+  "en": "What do you want out of life?",
+  "cat": "opinions",
+  "words": [
+   "زندگیت"
+  ]
+ },
+ {
+  "fa": "ببخشید، این صندلی خالیه؟",
+  "formal": "ببخشید، این صندلی خالی است؟",
+  "tr": "bebakhshid, in sandali khaaliye?",
+  "en": "Excuse me, is this seat free?",
+  "cat": "transport",
+  "words": [
+   "صندلی"
+  ]
+ },
+ {
+  "fa": "بچه‌هامون با هم دوستن.",
+  "formal": "بچه‌هایمان با هم دوست هستند.",
+  "tr": "bachche-haamoon baa ham doostan.",
+  "en": "Our kids are friends.",
+  "cat": "family",
+  "words": [
+   "هامون"
+  ]
+ },
+ {
+  "fa": "بچه‌هاشون رو هم آوردن.",
+  "formal": "بچه‌هایشان را هم آوردند.",
+  "tr": "bachche-haashoon ro ham aavordan.",
+  "en": "They brought their kids too.",
+  "cat": "family",
+  "words": [
+   "هاشون"
+  ]
+ },
+ {
+  "fa": "رانندگی بلدی؟",
+  "formal": "رانندگی بلدی؟",
+  "tr": "raanandegi baladi?",
+  "en": "Can you drive?",
+  "cat": "transport",
+  "words": [
+   "رانندگی"
+  ]
+ },
+ {
+  "fa": "دوستان، یه لحظه گوش کنین.",
+  "formal": "دوستان، یک لحظه گوش کنید.",
+  "tr": "doostaan, ye lahze goosh konin.",
+  "en": "Guys, listen for a sec.",
+  "cat": "work",
+  "note": "Addressing a group, e.g. at work.",
+  "words": [
+   "دوستان"
+  ]
+ },
+ {
+  "fa": "خیلی بد برخورد کرد.",
+  "formal": "خیلی بد برخورد کرد.",
+  "tr": "kheyli bad barkhord kard.",
+  "en": "He was really rude about it.",
+  "cat": "problems",
+  "words": [
+   "برخورد"
+  ]
+ },
+ {
+  "fa": "یه سرماخوردگی شدید گرفتم.",
+  "formal": "یک سرماخوردگی شدید گرفته‌ام.",
+  "tr": "ye sarmaa-khordegi-ye shadid gereftam.",
+  "en": "I've caught a bad cold.",
+  "cat": "health",
+  "words": [
+   "شدید"
+  ]
+ },
+ {
+  "fa": "مغز آدم سوت می‌کشه!",
+  "formal": "مغز آدم سوت می‌کشد!",
+  "tr": "maghz-e aadam soot mikeshe!",
+  "en": "It blows your mind!",
+  "cat": "idioms",
+  "note": "Lit. 'your brain whistles'.",
+  "words": [
+   "مغز",
+   "آدم"
+  ]
+ },
+ {
+  "fa": "بیا، بگیرش.",
+  "formal": "بیا، بگیرش.",
+  "tr": "biyaa, begiresh.",
+  "en": "Here, take it.",
+  "cat": "requests",
+  "words": [
+   "بگیرش"
+  ]
+ },
+ {
+  "fa": "بلیتامونو گرفتیم.",
+  "formal": "بلیت‌هایمان را گرفتیم.",
+  "tr": "belitaamoono gereftim.",
+  "en": "We've got our tickets.",
+  "cat": "plans",
+  "words": [
+   "گرفتیم"
+  ]
+ },
+ {
+  "fa": "چی بهش بگیم؟",
+  "formal": "چه به او بگوییم؟",
+  "tr": "chi behesh begim?",
+  "en": "What should we tell him?",
+  "cat": "glue",
+  "words": [
+   "بگیم"
+  ]
+ },
+ {
+  "fa": "بعضی وقتا می‌رم باشگاه.",
+  "formal": "بعضی وقت‌ها به باشگاه می‌روم.",
+  "tr": "ba'zi vaghtaa miram baashgaah.",
+  "en": "Sometimes I go to the gym.",
+  "cat": "aboutme",
+  "words": [
+   "وقتا"
+  ]
+ },
+ {
+  "fa": "صبر کن خوابش ببره.",
+  "formal": "صبر کن خوابش ببرد.",
+  "tr": "sabr kon khaabesh bebare.",
+  "en": "Wait till he falls asleep.",
+  "cat": "family",
+  "words": [
+   "ببره"
+  ]
+ },
+ {
+  "fa": "بذار یه چیزی بخوره.",
+  "formal": "بگذار چیزی بخورد.",
+  "tr": "bezaar ye chizi bokhore.",
+  "en": "Let him eat something.",
+  "cat": "food",
+  "words": [
+   "بخوره"
+  ]
+ },
+ {
+  "fa": "شوهر خواهرم مهندسه.",
+  "formal": "شوهر خواهرم مهندس است.",
+  "tr": "shohar-khaaharam mohandese.",
+  "en": "My sister's husband is an engineer.",
+  "cat": "family",
+  "words": [
+   "شوهر"
+  ]
+ },
+ {
+  "fa": "یخ کردم!",
+  "formal": "یخ کردم!",
+  "tr": "yakh kardam!",
+  "en": "I'm freezing!",
+  "cat": "feelings",
+  "words": [
+   "یخ"
+  ]
+ },
+ {
+  "fa": "یه کم احساسی شدم.",
+  "formal": "کمی احساساتی شدم.",
+  "tr": "ye kam ehsaasi shodam.",
+  "en": "I got a bit emotional.",
+  "cat": "feelings",
+  "words": [
+   "احساسی"
+  ]
+ },
+ {
+  "fa": "آخر هفته بریم ساحل؟",
+  "formal": "آخر هفته به ساحل برویم؟",
+  "tr": "aakhar-e hafte berim saahel?",
+  "en": "Shall we go to the beach this weekend?",
+  "cat": "plans",
+  "words": [
+   "ساحل"
+  ]
+ },
+ {
+  "fa": "ببخشید، می‌تونید کمکم کنید؟",
+  "formal": "ببخشید، می‌توانید به من کمک کنید؟",
+  "tr": "bebakhshid, mitoonid komakam konid?",
+  "en": "Excuse me, could you help me?",
+  "cat": "requests",
+  "words": [
+   "میتونید"
+  ]
+ },
+ {
+  "fa": "کم‌کم عادت کردم.",
+  "formal": "کم‌کم عادت کردم.",
+  "tr": "kam-kam aadat kardam.",
+  "en": "I've gradually got used to it.",
+  "cat": "feelings",
+  "words": [
+   "عادت"
+  ]
+ },
+ {
+  "fa": "می‌تونم اینو ببرم؟",
+  "formal": "می‌توانم این را ببرم؟",
+  "tr": "mitoonam ino bebaram?",
+  "en": "Can I take this?",
+  "cat": "requests",
+  "words": [
+   "ببرم"
+  ]
+ },
+ {
+  "fa": "تا برگرده صبر می‌کنم.",
+  "formal": "تا برگردد صبر می‌کنم.",
+  "tr": "taa bargarde sabr mikonam.",
+  "en": "I'll wait till he gets back.",
+  "cat": "time",
+  "words": [
+   "برگرده"
+  ]
+ },
+ {
+  "fa": "ذهنم درگیر این قضیه‌ست.",
+  "formal": "ذهنم درگیر این قضیه است.",
+  "tr": "zehnam dargir-e in ghaziye-ast.",
+  "en": "I can't stop thinking about this.",
+  "cat": "feelings",
+  "words": [
+   "درگیر"
+  ]
+ },
+ {
+  "fa": "اوکی، پس فردا می‌بینمت.",
+  "formal": "باشد، پس فردا می‌بینمت.",
+  "tr": "okey, pas fardaa mibinamet.",
+  "en": "Okay, see you tomorrow then.",
+  "cat": "phone",
+  "words": [
+   "اوکی"
+  ]
+ },
+ {
+  "fa": "یه شونه تخم‌مرغ بدید.",
+  "formal": "یک شانه تخم‌مرغ بدهید.",
+  "tr": "ye shoone tokhm-e morgh bedid.",
+  "en": "A tray of eggs, please.",
+  "cat": "shopping",
+  "words": [
+   "تخم"
+  ]
+ },
+ {
+  "fa": "راس ساعت هشت اون‌جا باش.",
+  "formal": "رأس ساعت هشت آن‌جا باش.",
+  "tr": "raas-e saa'at-e hasht oonjaa baash.",
+  "en": "Be there at eight sharp.",
+  "cat": "time",
+  "words": [
+   "راس"
+  ]
+ },
+ {
+  "fa": "این‌جا رو امضا کنید.",
+  "formal": "این‌جا را امضا کنید.",
+  "tr": "injaa ro emzaa konid.",
+  "en": "Sign here, please.",
+  "cat": "work",
+  "words": [
+   "امضا"
+  ]
+ },
+ {
+  "fa": "باید اول عضو بشی.",
+  "formal": "باید اول عضو شوی.",
+  "tr": "baayad avval ozv beshi.",
+  "en": "You have to sign up first.",
+  "cat": "requests",
+  "words": [
+   "عضو"
+  ]
+ },
+ {
+  "fa": "طبقه‌ی سوم زندگی می‌کنیم.",
+  "formal": "در طبقه‌ی سوم زندگی می‌کنیم.",
+  "tr": "tabaghe-ye sevvom zendegi mikonim.",
+  "en": "We live on the third floor.",
+  "cat": "home",
+  "words": [
+   "سوم"
+  ]
+ },
+ {
+  "fa": "مصرف بنزینش خیلی بالاست.",
+  "formal": "مصرف بنزینش خیلی بالاست.",
+  "tr": "masraf-e benzinesh kheyli baalaast.",
+  "en": "It uses a lot of petrol.",
+  "cat": "transport",
+  "words": [
+   "مصرف"
+  ]
+ },
+ {
+  "fa": "بذارید این دفعه من حساب کنم.",
+  "formal": "بگذارید این دفعه من حساب کنم.",
+  "tr": "bezaarid in daf'e man hesaab konam.",
+  "en": "Let me pay this time.",
+  "cat": "taarof",
+  "words": [
+   "بذارید"
+  ]
+ },
+ {
+  "fa": "ما که نمی‌دونیم.",
+  "formal": "ما که نمی‌دانیم.",
+  "tr": "maa ke nemidoonim.",
+  "en": "How would we know?",
+  "cat": "reactions",
+  "words": [
+   "دونیم"
+  ]
+ },
+ {
+  "fa": "باید برنامه‌ریزی کنیم.",
+  "formal": "باید برنامه‌ریزی کنیم.",
+  "tr": "baayad barnaame-rizi konim.",
+  "en": "We need to plan this.",
+  "cat": "plans",
+  "words": [
+   "ریزی"
+  ]
+ },
+ {
+  "fa": "تازه استخدام شدم.",
+  "formal": "تازه استخدام شده‌ام.",
+  "tr": "taaze estekhdaam shodam.",
+  "en": "I just got hired.",
+  "cat": "work",
+  "words": [
+   "استخدام"
+  ]
+ },
+ {
+  "fa": "شایدم نیاد.",
+  "formal": "شاید هم نیاید.",
+  "tr": "shaayadam nayaad.",
+  "en": "Or maybe he won't come.",
+  "cat": "glue",
+  "words": [
+   "شایدم"
+  ]
+ },
+ {
+  "fa": "چهره‌اش خیلی آشناست.",
+  "formal": "چهره‌اش خیلی آشناست.",
+  "tr": "chehre-ash kheyli aashenaast.",
+  "en": "Her face looks really familiar.",
+  "cat": "smalltalk",
+  "words": [
+   "چهره"
+  ]
+ },
+ {
+  "fa": "اصلاً نا ندارم.",
+  "formal": "اصلاً توان ندارم.",
+  "tr": "aslan naa nadaaram.",
+  "en": "I've got no energy at all.",
+  "cat": "health",
+  "words": [
+   "نا"
+  ]
+ },
+ {
+  "fa": "یه روز قرار بذاریم.",
+  "formal": "یک روز قرار بگذاریم.",
+  "tr": "ye rooz gharaar bezaarim.",
+  "en": "Let's set a day to meet.",
+  "cat": "plans",
+  "words": [
+   "بذاریم"
+  ]
+ },
+ {
+  "fa": "جرات نداره بهش بگه.",
+  "formal": "جرئت ندارد به او بگوید.",
+  "tr": "jor'at nadaare behesh bege.",
+  "en": "He doesn't dare tell her.",
+  "cat": "opinions",
+  "words": [
+   "جرات"
+  ]
+ },
+ {
+  "fa": "کلاس خصوصی می‌ره.",
+  "formal": "کلاس خصوصی می‌رود.",
+  "tr": "kelaas-e khosoosi mire.",
+  "en": "She takes private lessons.",
+  "cat": "aboutme",
+  "words": [
+   "خصوصی"
+  ]
+ },
+ {
+  "fa": "دیر وقته، برو بخواب.",
+  "formal": "دیر وقت است، برو بخواب.",
+  "tr": "dir vaghte, boro bekhaab.",
+  "en": "It's late, go to bed.",
+  "cat": "home",
+  "words": [
+   "بخواب"
+  ]
+ },
+ {
+  "fa": "فردا جشن تولد دخترمه.",
+  "formal": "فردا جشن تولد دخترم است.",
+  "tr": "fardaa jashn-e tavallod-e dokhtarame.",
+  "en": "Tomorrow's my daughter's birthday party.",
+  "cat": "family",
+  "words": [
+   "تولد"
+  ]
+ },
+ {
+  "fa": "پولی همراهم نیست.",
+  "formal": "پولی همراهم نیست.",
+  "tr": "pooli hamraaham nist.",
+  "en": "I don't have any money on me.",
+  "cat": "shopping",
+  "words": [
+   "پولی"
+  ]
+ },
+ {
+  "fa": "خودشون باید تصمیم بگیرن.",
+  "formal": "خودشان باید تصمیم بگیرند.",
+  "tr": "khodeshoon baayad tasmim begiran.",
+  "en": "They have to decide for themselves.",
+  "cat": "opinions",
+  "words": [
+   "بگیرن"
+  ]
+ },
+ {
+  "fa": "قبلاً زیاد این‌جا میومد.",
+  "formal": "قبلاً زیاد این‌جا می‌آمد.",
+  "tr": "ghablan ziyaad injaa miyoomad.",
+  "en": "He used to come here a lot.",
+  "cat": "time",
+  "words": [
+   "میومد"
+  ]
+ },
+ {
+  "fa": "می‌تونی اینو برداری؟",
+  "formal": "می‌توانی این را برداری؟",
+  "tr": "mitooni ino bardaari?",
+  "en": "Can you pick this up?",
+  "cat": "requests",
+  "words": [
+   "برداری"
+  ]
+ },
+ {
+  "fa": "احتمال داره دیر برسم.",
+  "formal": "احتمال دارد دیر برسم.",
+  "tr": "ehtemaal daare dir beresam.",
+  "en": "I might be late.",
+  "cat": "time",
+  "words": [
+   "احتمال"
+  ]
+ },
+ {
+  "fa": "یه کم سریع‌تر برید، دیرم شده.",
+  "formal": "کمی سریع‌تر بروید، دیرم شده است.",
+  "tr": "ye kam sari'tar berid, diram shode.",
+  "en": "Go a bit faster, I'm late.",
+  "cat": "transport",
+  "note": "To a taxi driver.",
+  "words": [
+   "سریعتر"
+  ]
+ },
+ {
+  "fa": "این کت چنده؟",
+  "formal": "این کت چند است؟",
+  "tr": "in kot chande?",
+  "en": "How much is this jacket?",
+  "cat": "shopping",
+  "words": [
+   "کت"
+  ]
+ },
+ {
+  "fa": "نذار بفهمه.",
+  "formal": "نگذار بفهمد.",
+  "tr": "nazaar befahme.",
+  "en": "Don't let him find out.",
+  "cat": "requests",
+  "words": [
+   "بفهمه"
+  ]
+ },
+ {
+  "fa": "با پسرا رفتیم بیرون.",
+  "formal": "با پسرها بیرون رفتیم.",
+  "tr": "baa pesaraa raftim biroon.",
+  "en": "I went out with the guys.",
+  "cat": "smalltalk",
+  "words": [
+   "پسرا"
+  ]
+ },
+ {
+  "fa": "شلوارم پاره شد.",
+  "formal": "شلوارم پاره شد.",
+  "tr": "shalvaaram paare shod.",
+  "en": "My trousers ripped.",
+  "cat": "problems",
+  "words": [
+   "پاره"
+  ]
+ },
+ {
+  "fa": "طبیعی رفتار کن.",
+  "formal": "طبیعی رفتار کن.",
+  "tr": "tabi'i raftaar kon.",
+  "en": "Act natural.",
+  "cat": "requests",
+  "words": [
+   "طبیعی",
+   "رفتار"
+  ]
+ },
+ {
+  "fa": "دیشب دزد اومده بود خونه‌شون.",
+  "formal": "دیشب دزد به خانه‌شان آمده بود.",
+  "tr": "dishab dozd oomade bood khoone-shoon.",
+  "en": "Their house got burgled last night.",
+  "cat": "problems",
+  "words": [
+   "دزد"
+  ]
+ },
+ {
+  "fa": "یه عالمه کار دارم.",
+  "formal": "کلی کار دارم.",
+  "tr": "ye aalame kaar daaram.",
+  "en": "I've got loads to do.",
+  "cat": "work",
+  "words": [
+   "عالمه"
+  ]
+ },
+ {
+  "fa": "برات آرزوی موفقیت می‌کنم.",
+  "formal": "برایت آرزوی موفقیت می‌کنم.",
+  "tr": "baraat aarezoo-ye movaffaghiyat mikonam.",
+  "en": "I wish you all the best.",
+  "cat": "support",
+  "words": [
+   "موفقیت"
+  ]
+ },
+ {
+  "fa": "هرکسی یه نظری داره.",
+  "formal": "هرکسی نظری دارد.",
+  "tr": "har kasi ye nazari daare.",
+  "en": "Everyone's got an opinion.",
+  "cat": "opinions",
+  "words": [
+   "هرکسی"
+  ]
+ },
+ {
+  "fa": "منظور من این نبود.",
+  "formal": "منظور من این نبود.",
+  "tr": "manzoor-e man in nabood.",
+  "en": "That's not what I meant.",
+  "cat": "glue",
+  "words": [
+   "منظور"
+  ]
+ },
+ {
+  "fa": "ببخشید، می‌دونین بانک کجاست؟",
+  "formal": "ببخشید، می‌دانید بانک کجاست؟",
+  "tr": "bebakhshid, midoonin baank kojaast?",
+  "en": "Excuse me, do you know where the bank is?",
+  "cat": "transport",
+  "words": [
+   "میدونین"
+  ]
+ },
+ {
+  "fa": "ماشینش تو تصادف داغون شد.",
+  "formal": "ماشینش در تصادف داغان شد.",
+  "tr": "maashinesh too tasaadof daaghoon shod.",
+  "en": "His car got wrecked in the crash.",
+  "cat": "problems",
+  "words": [
+   "داغون"
+  ]
+ },
+ {
+  "fa": "دارن در می‌زنن، باز کن.",
+  "formal": "دارند در می‌زنند، باز کن.",
+  "tr": "daaran dar mizanan, baaz kon.",
+  "en": "Someone's knocking, get the door.",
+  "cat": "home",
+  "words": [
+   "میزنن"
+  ]
+ },
+ {
+  "fa": "چراغ سبز شد، برو.",
+  "formal": "چراغ سبز شد، برو.",
+  "tr": "cheraagh sabz shod, boro.",
+  "en": "The light's green, go.",
+  "cat": "transport",
+  "words": [
+   "سبز"
+  ]
+ },
+ {
+  "fa": "شبکه‌ی سه فوتبال داره.",
+  "formal": "شبکه‌ی سه فوتبال پخش می‌کند.",
+  "tr": "shabake-ye se footbaal daare.",
+  "en": "Channel 3 has the football on.",
+  "cat": "home",
+  "words": [
+   "شبکه"
+  ]
+ },
+ {
+  "fa": "مخصوصاً تو!",
+  "formal": "مخصوصاً تو!",
+  "tr": "makhsoosan to!",
+  "en": "Especially you!",
+  "cat": "reactions",
+  "words": [
+   "مخصوصا"
+  ]
+ },
+ {
+  "fa": "فقط لباس مارک می‌پوشه.",
+  "formal": "فقط لباس مارک می‌پوشد.",
+  "tr": "faghat lebaas-e maark mipooshe.",
+  "en": "She only wears designer clothes.",
+  "cat": "shopping",
+  "words": [
+   "مارک"
+  ]
+ },
+ {
+  "fa": "کارت ملی‌تون لطفاً.",
+  "formal": "کارت ملی‌تان لطفاً.",
+  "tr": "kaart-e melli-toon lotfan.",
+  "en": "Your national ID card, please.",
+  "cat": "work",
+  "note": "Asked at banks, offices, etc.",
+  "words": [
+   "ملی"
+  ]
+ },
+ {
+  "fa": "از نگهبان بپرس.",
+  "formal": "از نگهبان بپرس.",
+  "tr": "az negahbaan bepors.",
+  "en": "Ask the security guard.",
+  "cat": "transport",
+  "words": [
+   "نگهبان"
+  ]
+ },
+ {
+  "fa": "چون خسته بودم نیومدم.",
+  "formal": "چون خسته بودم نیامدم.",
+  "tr": "chon khaste boodam nayoomadam.",
+  "en": "I didn't come because I was tired.",
+  "cat": "glue",
+  "words": [
+   "چون"
+  ]
+ },
+ {
+  "fa": "حتی یه زنگ هم نزد.",
+  "formal": "حتی یک زنگ هم نزد.",
+  "tr": "hattaa ye zang ham nazad.",
+  "en": "He didn't even call once.",
+  "cat": "problems",
+  "words": [
+   "حتی"
+  ]
+ },
+ {
+  "fa": "باید یه کاری کنن.",
+  "formal": "باید یک کاری بکنند.",
+  "tr": "baayad ye kaari konan.",
+  "en": "They need to do something about it.",
+  "cat": "opinions",
+  "words": [
+   "کنن"
+  ]
+ },
+ {
+  "fa": "خانم، ببخشید، این چنده؟",
+  "formal": "خانم، ببخشید، این چند است؟",
+  "tr": "khaanoom, bebakhshid, in chande?",
+  "en": "Excuse me, ma'am, how much is this?",
+  "cat": "shopping",
+  "words": [
+   "خانم"
+  ]
+ },
+ {
+  "fa": "به خاطر من نگران نباش.",
+  "formal": "به خاطر من نگران نباش.",
+  "tr": "be khaater-e man negaraan nabaash.",
+  "en": "Don't worry on my account.",
+  "cat": "support",
+  "words": [
+   "خاطر",
+   "بخاطر"
+  ]
+ },
+ {
+  "fa": "به خاطر ترافیک دیر رسیدم.",
+  "formal": "به خاطر ترافیک دیر رسیدم.",
+  "tr": "be khaater-e teraafik dir residam.",
+  "en": "I was late because of the traffic.",
+  "cat": "transport",
+  "words": [
+   "بخاطر",
+   "خاطر"
+  ]
+ },
+ {
+  "fa": "می‌تونی از ماشین من استفاده کنی.",
+  "formal": "می‌توانی از ماشین من استفاده کنی.",
+  "tr": "mitooni az maashin-e man estefaade koni.",
+  "en": "You can use my car.",
+  "cat": "requests",
+  "words": [
+   "استفاده"
+  ]
+ },
+ {
+  "fa": "دارن چی کار می‌کنن؟",
+  "formal": "دارند چه کار می‌کنند؟",
+  "tr": "daaran chi kaar mikonan?",
+  "en": "What are they doing?",
+  "cat": "glue",
+  "words": [
+   "میکنن"
+  ]
+ },
+ {
+  "fa": "نشون بده ببینم.",
+  "formal": "نشان بده ببینم.",
+  "tr": "neshoon bede bebinam.",
+  "en": "Show me, let me see.",
+  "cat": "requests",
+  "words": [
+   "نشون"
+  ]
+ },
+ {
+  "fa": "کارو تموم کردی؟",
+  "formal": "کار را تمام کردی؟",
+  "tr": "kaaro tamoom kardi?",
+  "en": "Did you finish the job?",
+  "cat": "work",
+  "words": [
+   "کارو"
+  ]
+ },
+ {
+  "fa": "آقا، همین سمت راست نگه دارید.",
+  "formal": "آقا، همین سمت راست نگه دارید.",
+  "tr": "aaghaa, hamin samt-e raast negah daarin.",
+  "en": "Just pull over on the right here, please.",
+  "cat": "transport",
+  "note": "Said to a taxi driver.",
+  "words": [
+   "آقا",
+   "سمت"
+  ]
+ },
+ {
+  "fa": "باهات حرف دارم.",
+  "formal": "با تو حرف دارم.",
+  "tr": "baahaat harf daaram.",
+  "en": "I need to talk to you.",
+  "cat": "starters",
+  "note": "Can sound serious, like 'we need to talk'.",
+  "words": [
+   "باهات"
+  ]
+ },
+ {
+  "fa": "ماه دیگه می‌رم مسافرت.",
+  "formal": "ماه دیگر به مسافرت می‌روم.",
+  "tr": "maah-e dige miram mosaaferat.",
+  "en": "I'm going on a trip next month.",
+  "cat": "plans",
+  "words": [
+   "ماه"
+  ]
+ },
+ {
+  "fa": "امیدوارم زود خوب بشی.",
+  "formal": "امیدوارم زود خوب شوی.",
+  "tr": "omidvaaram zood khoob beshi.",
+  "en": "I hope you get better soon.",
+  "cat": "health",
+  "words": [
+   "بشی"
+  ]
+ },
+ {
+  "fa": "بریم فیلم ببینیم؟",
+  "formal": "برویم فیلم ببینیم؟",
+  "tr": "berim film bebinim?",
+  "en": "Shall we go see a movie?",
+  "cat": "plans",
+  "words": [
+   "فیلم"
+  ]
+ },
+ {
+  "fa": "کلی عشق کردیم.",
+  "formal": "خیلی لذت بردیم.",
+  "tr": "kolli eshgh kardim.",
+  "en": "We had a blast.",
+  "cat": "reactions",
+  "note": "Slang: «عشق کردن» = to really enjoy.",
+  "words": [
+   "عشق"
+  ]
+ },
+ {
+  "fa": "غیر از این راهی نداریم.",
+  "formal": "غیر از این راهی نداریم.",
+  "tr": "gheyr az in raahi nadaarim.",
+  "en": "We have no other option.",
+  "cat": "problems",
+  "words": [
+   "غیر"
+  ]
+ },
+ {
+  "fa": "به اندازه کافی خوردم.",
+  "formal": "به اندازه‌ی کافی خوردم.",
+  "tr": "be andaaze-ye kaafi khordam.",
+  "en": "I've had enough to eat.",
+  "cat": "food",
+  "note": "Polite way to decline more food.",
+  "words": [
+   "کافی"
+  ]
+ },
+ {
+  "fa": "احتمالاً دیر می‌رسم.",
+  "formal": "احتمالاً دیر می‌رسم.",
+  "tr": "ehtemaalan dir miresam.",
+  "en": "I'll probably be late.",
+  "cat": "time",
+  "words": [
+   "احتمالا"
+  ]
+ },
+ {
+  "fa": "هنوز درست نشده.",
+  "formal": "هنوز درست نشده است.",
+  "tr": "hanooz dorost nashode.",
+  "en": "It still hasn't been fixed.",
+  "cat": "problems",
+  "words": [
+   "نشده"
+  ]
+ },
+ {
+  "fa": "دیشب بازی تیم ملی رو دیدی؟",
+  "formal": "دیشب بازی تیم ملی را دیدی؟",
+  "tr": "dishab baazi-ye tim-e melli ro didi?",
+  "en": "Did you watch the national team's game last night?",
+  "cat": "smalltalk",
+  "words": [
+   "تیم"
+  ]
+ },
+ {
+  "fa": "سیگار رو ترک کردم.",
+  "formal": "سیگار را ترک کردم.",
+  "tr": "sigaar ro tark kardam.",
+  "en": "I quit smoking.",
+  "cat": "health",
+  "words": [
+   "ترک",
+   "سیگار"
+  ]
+ },
+ {
+  "fa": "خارج زندگی می‌کنه.",
+  "formal": "در خارج زندگی می‌کند.",
+  "tr": "khaarej zendegi mikone.",
+  "en": "He lives abroad.",
+  "cat": "family",
+  "note": "«خارج» alone means abroad.",
+  "words": [
+   "خارج"
+  ]
+ },
+ {
+  "fa": "ورزش برای بدن خوبه.",
+  "formal": "ورزش برای بدن خوب است.",
+  "tr": "varzesh baraa-ye badan khoobe.",
+  "en": "Exercise is good for your body.",
+  "cat": "health",
+  "words": [
+   "بدن"
+  ]
+ },
+ {
+  "fa": "این دلیل نمی‌شه.",
+  "formal": "این دلیل نمی‌شود.",
+  "tr": "in dalil nemishe.",
+  "en": "That's no excuse.",
+  "cat": "opinions",
+  "note": "Lit. 'this doesn't make a reason'.",
+  "words": [
+   "دلیل"
+  ]
+ },
+ {
+  "fa": "هیچ‌کس جواب نداد.",
+  "formal": "هیچ‌کس جواب نداد.",
+  "tr": "hichkas javaab nadaad.",
+  "en": "Nobody picked up.",
+  "cat": "phone",
+  "words": [
+   "هیچکس"
+  ]
+ },
+ {
+  "fa": "این کتاب رو خوندی؟",
+  "formal": "این کتاب را خواندی؟",
+  "tr": "in ketaab ro khoondi?",
+  "en": "Have you read this book?",
+  "cat": "smalltalk",
+  "words": [
+   "کتاب"
+  ]
+ },
+ {
+  "fa": "داشتن دعوا می‌کردن.",
+  "formal": "داشتند دعوا می‌کردند.",
+  "tr": "daashtan da'vaa mikardan.",
+  "en": "They were fighting.",
+  "cat": "family",
+  "words": [
+   "داشتن",
+   "میکردن"
+  ]
+ },
+ {
+  "fa": "بلیت‌ها رو گرفتن؟",
+  "formal": "بلیت‌ها را گرفتند؟",
+  "tr": "belit-haa ro gereftan?",
+  "en": "Did they get the tickets?",
+  "cat": "plans",
+  "words": [
+   "گرفتن"
+  ]
+ },
+ {
+  "fa": "صدا قطع و وصل می‌شه.",
+  "formal": "صدا قطع و وصل می‌شود.",
+  "tr": "sedaa ghat' o vasl mishe.",
+  "en": "The sound keeps cutting out.",
+  "cat": "phone",
+  "words": [
+   "صدا"
+  ]
+ },
+ {
+  "fa": "دوستت هم بیاد.",
+  "formal": "دوستت هم بیاید.",
+  "tr": "doostet ham biyaad.",
+  "en": "Your friend can come too.",
+  "cat": "plans",
+  "words": [
+   "دوستت"
+  ]
+ },
+ {
+  "fa": "منم دوستت دارم.",
+  "formal": "من هم دوستت دارم.",
+  "tr": "manam doostet daaram.",
+  "en": "I love you too.",
+  "cat": "feelings",
+  "words": [
+   "دوستت"
+  ]
+ },
+ {
+  "fa": "شماها کی میاین؟",
+  "formal": "شما کی می‌آیید؟",
+  "tr": "shomaa-haa key miyaayn?",
+  "en": "When are you guys coming?",
+  "cat": "plans",
+  "note": "«شماها» = you all, informal plural.",
+  "words": [
+   "شماها"
+  ]
+ },
+ {
+  "fa": "نفر بعدی کیه؟",
+  "formal": "نفر بعدی کیست؟",
+  "tr": "nafar-e ba'di kiye?",
+  "en": "Who's next?",
+  "cat": "glue",
+  "words": [
+   "بعدی"
+  ]
+ },
+ {
+  "fa": "از جات تکون نخور.",
+  "formal": "از جایت تکان نخور.",
+  "tr": "az jaat tekoon nakhor.",
+  "en": "Don't move from your spot.",
+  "cat": "requests",
+  "words": [
+   "تکون"
+  ]
+ },
+ {
+  "fa": "بالاخره رسیدی!",
+  "formal": "بالاخره رسیدی!",
+  "tr": "baalaakhare residi!",
+  "en": "You finally made it!",
+  "cat": "reactions",
+  "words": [
+   "بالاخره"
+  ]
+ },
+ {
+  "fa": "قسمت بعدی رو دیدی؟",
+  "formal": "قسمت بعدی را دیدی؟",
+  "tr": "ghesmat-e ba'di ro didi?",
+  "en": "Have you watched the next episode?",
+  "cat": "smalltalk",
+  "words": [
+   "قسمت",
+   "بعدی"
+  ]
+ },
+ {
+  "fa": "قسمت نبود.",
+  "formal": "قسمت نبود.",
+  "tr": "ghesmat nabood.",
+  "en": "It wasn't meant to be.",
+  "cat": "idioms",
+  "note": "«قسمت» = fate, destiny here.",
+  "words": [
+   "قسمت"
+  ]
+ },
+ {
+  "fa": "کامل توضیح بده.",
+  "formal": "کامل توضیح بده.",
+  "tr": "kaamel tozih bede.",
+  "en": "Explain it fully.",
+  "cat": "requests",
+  "words": [
+   "کامل"
+  ]
+ },
+ {
+  "fa": "پا شو دیگه!",
+  "formal": "برخیز دیگر!",
+  "tr": "paa sho dige!",
+  "en": "Get up already!",
+  "cat": "requests",
+  "words": [
+   "پا"
+  ]
+ },
+ {
+  "fa": "یه دوست قدیمی رو دیدم.",
+  "formal": "یک دوست قدیمی را دیدم.",
+  "tr": "ye doost-e ghadimi ro didam.",
+  "en": "I ran into an old friend.",
+  "cat": "smalltalk",
+  "words": [
+   "قدیمی"
+  ]
+ },
+ {
+  "fa": "منو مسخره می‌کنی؟",
+  "formal": "مرا مسخره می‌کنی؟",
+  "tr": "mano maskhare mikoni?",
+  "en": "Are you making fun of me?",
+  "cat": "feelings",
+  "words": [
+   "مسخره"
+  ]
+ },
+ {
+  "fa": "فرصت نکردم.",
+  "formal": "فرصت نکردم.",
+  "tr": "forsat nakardam.",
+  "en": "I didn't get a chance.",
+  "cat": "work",
+  "note": "Common excuse for not doing something.",
+  "words": [
+   "فرصت"
+  ]
+ },
+ {
+  "fa": "صبر کن بچه‌ها آماده بشن.",
+  "formal": "صبر کن بچه‌ها آماده شوند.",
+  "tr": "sabr kon bachche-haa aamaade beshan.",
+  "en": "Wait for the kids to get ready.",
+  "cat": "family",
+  "words": [
+   "بشن"
+  ]
+ },
+ {
+  "fa": "اون زنی که دیروز اومد کی بود؟",
+  "formal": "آن زنی که دیروز آمد که بود؟",
+  "tr": "oon zani ke dirooz oomad ki bood?",
+  "en": "Who was that woman who came yesterday?",
+  "cat": "glue",
+  "words": [
+   "زنی"
+  ]
+ },
+ {
+  "fa": "از جون من چی می‌خوان؟",
+  "formal": "از جان من چه می‌خواهند؟",
+  "tr": "az joon-e man chi mikhaan?",
+  "en": "What do they want from me?!",
+  "cat": "problems",
+  "note": "Exasperated.",
+  "words": [
+   "میخوان",
+   "خوان"
+  ]
+ },
+ {
+  "fa": "باید ببریمش بیمارستان.",
+  "formal": "باید او را به بیمارستان ببریم.",
+  "tr": "baayad bebarimesh bimaarestaan.",
+  "en": "We have to take him to the hospital.",
+  "cat": "health",
+  "words": [
+   "بیمارستان"
+  ]
+ },
+ {
+  "fa": "گزارش رو تا فردا می‌فرستم.",
+  "formal": "گزارش را تا فردا می‌فرستم.",
+  "tr": "gozaaresh ro taa fardaa miferestam.",
+  "en": "I'll send the report by tomorrow.",
+  "cat": "work",
+  "words": [
+   "گزارش"
+  ]
+ },
+ {
+  "fa": "چه خبره این‌جا؟",
+  "formal": "این‌جا چه خبر است؟",
+  "tr": "che khabare injaa?",
+  "en": "What's going on here?",
+  "cat": "reactions",
+  "words": [
+   "خبره"
+  ]
+ },
+ {
+  "fa": "چندتا می‌خوای؟",
+  "formal": "چند تا می‌خواهی؟",
+  "tr": "chand-taa mikhaay?",
+  "en": "How many do you want?",
+  "cat": "shopping",
+  "words": [
+   "چندتا"
+  ]
+ },
+ {
+  "fa": "اگه بتونی بیای خیلی خوب می‌شه.",
+  "formal": "اگر بتوانی بیایی خیلی خوب می‌شود.",
+  "tr": "age betooni biyaay kheyli khoob mishe.",
+  "en": "It'd be great if you could come.",
+  "cat": "requests",
+  "words": [
+   "بتونی"
+  ]
+ },
+ {
+  "fa": "سر خیابون منتظرتم.",
+  "formal": "سر خیابان منتظرت هستم.",
+  "tr": "sar-e khiyaaboon montazeretam.",
+  "en": "I'm waiting for you at the top of the street.",
+  "cat": "transport",
+  "words": [
+   "خیابون"
+  ]
+ },
+ {
+  "fa": "یه نفس راحت کشیدم.",
+  "formal": "یک نفس راحت کشیدم.",
+  "tr": "ye nafas-e raahat keshidam.",
+  "en": "I breathed a sigh of relief.",
+  "cat": "feelings",
+  "words": [
+   "نفس"
+  ]
+ },
+ {
+  "fa": "ارزش نداره.",
+  "formal": "ارزش ندارد.",
+  "tr": "arzesh nadaare.",
+  "en": "It's not worth it.",
+  "cat": "opinions",
+  "words": [
+   "ارزش"
+  ]
+ },
+ {
+  "fa": "شرط می‌بندم یادش رفته.",
+  "formal": "شرط می‌بندم یادش رفته است.",
+  "tr": "shart mibandam yaadesh rafte.",
+  "en": "I bet he forgot.",
+  "cat": "opinions",
+  "words": [
+   "شرط"
+  ]
+ },
+ {
+  "fa": "هر چی بگه قبول دارم.",
+  "formal": "هر چه بگوید قبول دارم.",
+  "tr": "har chi bege ghabool daaram.",
+  "en": "Whatever he says, I'll go with it.",
+  "cat": "opinions",
+  "words": [
+   "بگه"
+  ]
+ },
+ {
+  "fa": "امشب نمی‌تونیم بیایم.",
+  "formal": "امشب نمی‌توانیم بیاییم.",
+  "tr": "emshab nemitoonim biyaaym.",
+  "en": "We can't come tonight.",
+  "cat": "plans",
+  "words": [
+   "نمیتونیم"
+  ]
+ },
+ {
+  "fa": "طبقه چندم می‌شینید؟",
+  "formal": "در طبقه‌ی چندم زندگی می‌کنید؟",
+  "tr": "tabaghe-ye chandom mishinin?",
+  "en": "What floor do you live on?",
+  "cat": "home",
+  "note": "«نشستن» = to live (somewhere) in Tehrani.",
+  "words": [
+   "طبقه"
+  ]
+ },
+ {
+  "fa": "ایشون همکارم هستن.",
+  "formal": "ایشان همکارم هستند.",
+  "tr": "ishoon hamkaaram hastan.",
+  "en": "This is my colleague.",
+  "cat": "work",
+  "note": "Polite 'he/she' for introducing someone.",
+  "words": [
+   "ایشون"
+  ]
+ },
+ {
+  "fa": "داری به من تیکه می‌ندازی؟",
+  "formal": "داری به من کنایه می‌زنی؟",
+  "tr": "daari be man tike mindaazi?",
+  "en": "Are you taking a dig at me?",
+  "cat": "idioms",
+  "note": "«تیکه انداختن» = make a snide remark.",
+  "words": [
+   "تیکه"
+  ]
+ },
+ {
+  "fa": "یه تیکه کیک برام بذار.",
+  "formal": "یک تکه کیک برایم بگذار.",
+  "tr": "ye tike keyk baraam bezaar.",
+  "en": "Save me a piece of cake.",
+  "cat": "food",
+  "words": [
+   "تیکه"
+  ]
+ },
+ {
+  "fa": "تمومش کن دیگه!",
+  "formal": "تمامش کن دیگر!",
+  "tr": "tamoomesh kon dige!",
+  "en": "Cut it out already!",
+  "cat": "reactions",
+  "words": [
+   "تمومش"
+  ]
+ },
+ {
+  "fa": "قسم می‌خورم راست می‌گم.",
+  "formal": "قسم می‌خورم راست می‌گویم.",
+  "tr": "ghasam mikhoram raast migam.",
+  "en": "I swear I'm telling the truth.",
+  "cat": "opinions",
+  "words": [
+   "قسم"
+  ]
+ },
+ {
+  "fa": "بریم یه قدم بزنیم؟",
+  "formal": "برویم کمی قدم بزنیم؟",
+  "tr": "berim ye ghadam bezanim?",
+  "en": "Shall we go for a walk?",
+  "cat": "plans",
+  "words": [
+   "قدم"
+  ]
+ },
+ {
+  "fa": "جریان چیه؟",
+  "formal": "جریان چیست؟",
+  "tr": "jaryaan chiye?",
+  "en": "What's the story?",
+  "cat": "glue",
+  "note": "Asking what's going on.",
+  "words": [
+   "جریان"
+  ]
+ },
+ {
+  "fa": "براتون چایی بیارم؟",
+  "formal": "برایتان چای بیاورم؟",
+  "tr": "baraatoon chaayi biyaaram?",
+  "en": "Can I get you some tea?",
+  "cat": "taarof",
+  "words": [
+   "براتون"
+  ]
+ },
+ {
+  "fa": "پیامم بهت رسیده؟",
+  "formal": "پیامم به تو رسیده است؟",
+  "tr": "payaamam behet reside?",
+  "en": "Did you get my message?",
+  "cat": "phone",
+  "words": [
+   "رسیده"
+  ]
+ },
+ {
+  "fa": "ما هم کم کم بلند می‌شیم.",
+  "formal": "ما هم کم‌کم بلند می‌شویم.",
+  "tr": "maa ham kam-kam boland mishim.",
+  "en": "We'll be heading off soon too.",
+  "cat": "taarof",
+  "note": "Polite signal that guests are about to leave.",
+  "words": [
+   "میشیم"
+  ]
+ },
+ {
+  "fa": "چرا خبرم نکردی؟",
+  "formal": "چرا به من خبر ندادی؟",
+  "tr": "cheraa khabaram nakardi?",
+  "en": "Why didn't you let me know?",
+  "cat": "problems",
+  "words": [
+   "نکردی"
+  ]
+ },
+ {
+  "fa": "نیازی نیست.",
+  "formal": "نیازی نیست.",
+  "tr": "niyaazi nist.",
+  "en": "There's no need.",
+  "cat": "taarof",
+  "words": [
+   "نیازی"
+  ]
+ },
+ {
+  "fa": "همون‌طور که گفتم…",
+  "formal": "همان‌طور که گفتم…",
+  "tr": "hamoon-toor ke goftam…",
+  "en": "As I said…",
+  "cat": "glue",
+  "words": [
+   "همونطور"
+  ]
+ },
+ {
+  "fa": "به نظرت احترام می‌ذارم ولی…",
+  "formal": "به نظرت احترام می‌گذارم ولی…",
+  "tr": "be nazaret ehteraam mizaaram vali…",
+  "en": "I respect your opinion, but…",
+  "cat": "opinions",
+  "words": [
+   "احترام"
+  ]
+ },
+ {
+  "fa": "نتیجه کنکور اومد؟",
+  "formal": "نتیجه‌ی کنکور آمد؟",
+  "tr": "natije-ye konkoor oomad?",
+  "en": "Are the entrance exam results out?",
+  "cat": "smalltalk",
+  "words": [
+   "نتیجه"
+  ]
+ },
+ {
+  "fa": "یه لحظه ساکت باشید.",
+  "formal": "یک لحظه ساکت باشید.",
+  "tr": "ye lahze saaket baashin.",
+  "en": "Be quiet for a second, everyone.",
+  "cat": "requests",
+  "words": [
+   "ساکت"
+  ]
+ },
+ {
+  "fa": "از این نوع چیزا خوشم نمیاد.",
+  "formal": "از این نوع چیزها خوشم نمی‌آید.",
+  "tr": "az in no' chizaa khosham nemiyaad.",
+  "en": "I'm not into this kind of thing.",
+  "cat": "opinions",
+  "words": [
+   "نوع"
+  ]
+ },
+ {
+  "fa": "تیر ماه می‌ریم شمال.",
+  "formal": "تیرماه به شمال می‌رویم.",
+  "tr": "tir-maah mirim shomaal.",
+  "en": "We're going up north in Tir.",
+  "cat": "plans",
+  "note": "Tir: Iranian month, late June to late July.",
+  "words": [
+   "تیر",
+   "ماه"
+  ]
+ },
+ {
+  "fa": "همشون رفتن.",
+  "formal": "همه‌شان رفتند.",
+  "tr": "hamashoon raftan.",
+  "en": "They've all left.",
+  "cat": "glue",
+  "words": [
+   "همشون"
+  ]
+ },
+ {
+  "fa": "حسابی خسته‌ام.",
+  "formal": "حسابی خسته هستم.",
+  "tr": "hesaabi khaste-am.",
+  "en": "I'm really tired.",
+  "cat": "feelings",
+  "words": [
+   "حسابی"
+  ]
+ },
+ {
+  "fa": "مرد حسابی، چرا زنگ نزدی؟",
+  "formal": "مرد حسابی، چرا تلفن نکردی؟",
+  "tr": "mard-e hesaabi, cheraa zang nazadi?",
+  "en": "Man, why didn't you call?!",
+  "cat": "reactions",
+  "note": "Exasperated, friendly scolding.",
+  "words": [
+   "مرد",
+   "حسابی"
+  ]
+ },
+ {
+  "fa": "چیزای لازم رو خریدی؟",
+  "formal": "چیزهای لازم را خریدی؟",
+  "tr": "chizaa-ye laazem ro kharidi?",
+  "en": "Did you buy the stuff we need?",
+  "cat": "shopping",
+  "words": [
+   "چیزای"
+  ]
+ },
+ {
+  "fa": "یه جای امن بذارش.",
+  "formal": "آن را یک جای امن بگذار.",
+  "tr": "ye jaa-ye amn bezaaresh.",
+  "en": "Put it somewhere safe.",
+  "cat": "home",
+  "words": [
+   "امن"
+  ]
+ },
+ {
+  "fa": "امشب ماهی داریم.",
+  "formal": "امشب ماهی داریم.",
+  "tr": "emshab maahi daarim.",
+  "en": "We're having fish tonight.",
+  "cat": "food",
+  "words": [
+   "ماهی"
+  ]
+ },
+ {
+  "fa": "نسبت به پارسال گرون‌تر شده.",
+  "formal": "نسبت به پارسال گران‌تر شده است.",
+  "tr": "nesbat be paarsaal geroon-tar shode.",
+  "en": "It's pricier than last year.",
+  "cat": "shopping",
+  "words": [
+   "نسبت"
+  ]
+ },
+ {
+  "fa": "جاده خیلی شلوغ بود.",
+  "formal": "جاده خیلی شلوغ بود.",
+  "tr": "jaadde kheyli sholoogh bood.",
+  "en": "The road was really busy.",
+  "cat": "transport",
+  "words": [
+   "جاده"
+  ]
+ },
+ {
+  "fa": "ببینید، مسئله اینه که…",
+  "formal": "ببینید، مسئله این است که…",
+  "tr": "bebinin, mas'ale ine ke…",
+  "en": "Look, the thing is…",
+  "cat": "glue",
+  "words": [
+   "ببینید"
+  ]
+ },
+ {
+  "fa": "خودمو رسوندم.",
+  "formal": "خودم را رساندم.",
+  "tr": "khodamo resoondam.",
+  "en": "I got there as fast as I could.",
+  "cat": "transport",
+  "words": [
+   "خودمو"
+  ]
+ },
+ {
+  "fa": "کمتر شکر بریز.",
+  "formal": "کمتر شکر بریز.",
+  "tr": "kamtar shekar beriz.",
+  "en": "Put in less sugar.",
+  "cat": "food",
+  "words": [
+   "کمتر"
+  ]
+ },
+ {
+  "fa": "بجنب دیگه، دیر شد!",
+  "formal": "بجنب دیگر، دیر شد!",
+  "tr": "bejomb dige, dir shod!",
+  "en": "Hurry up, we're late!",
+  "cat": "time",
+  "words": [
+   "بجنب"
+  ]
+ },
+ {
+  "fa": "به تو ربطی نداره.",
+  "formal": "به تو ربطی ندارد.",
+  "tr": "be to rabti nadaare.",
+  "en": "It's none of your business.",
+  "cat": "reactions",
+  "note": "Blunt.",
+  "words": [
+   "ربطی"
+  ]
+ },
+ {
+  "fa": "لیست خرید رو برام بفرست.",
+  "formal": "لیست خرید را برایم بفرست.",
+  "tr": "list-e kharid ro baraam befrest.",
+  "en": "Send me the shopping list.",
+  "cat": "shopping",
+  "words": [
+   "لیست"
+  ]
+ },
+ {
+  "fa": "جعبه دستمال کاغذی کجاست؟",
+  "formal": "جعبه‌ی دستمال کاغذی کجاست؟",
+  "tr": "ja'be-ye dastmaal kaaghazi kojaast?",
+  "en": "Where's the tissue box?",
+  "cat": "home",
+  "words": [
+   "جعبه"
+  ]
+ },
+ {
+  "fa": "بیست دقیقه دیگه می‌رسم.",
+  "formal": "بیست دقیقه‌ی دیگر می‌رسم.",
+  "tr": "bist daghighe-ye dige miresam.",
+  "en": "I'll be there in twenty minutes.",
+  "cat": "time",
+  "words": [
+   "بیست"
+  ]
+ },
+ {
+  "fa": "نمی‌دونی چقدر خوشحالم!",
+  "formal": "نمی‌دانی چقدر خوشحالم!",
+  "tr": "nemidooni cheghadr khoshhaalam!",
+  "en": "You have no idea how happy I am!",
+  "cat": "feelings",
+  "words": [
+   "نمیدونی"
+  ]
+ },
+ {
+  "fa": "نباید تنهاش بذاری.",
+  "formal": "نباید او را تنها بگذاری.",
+  "tr": "nabaayad tanhaash bezaari.",
+  "en": "You shouldn't leave him alone.",
+  "cat": "support",
+  "words": [
+   "بذاری"
+  ]
+ },
+ {
+  "fa": "هممون می‌دونیم چی شد.",
+  "formal": "همه‌مان می‌دانیم چه شد.",
+  "tr": "hamamoon midoonim chi shod.",
+  "en": "We all know what happened.",
+  "cat": "glue",
+  "words": [
+   "هممون",
+   "میدونیم"
+  ]
+ },
+ {
+  "fa": "اتاقتو تمیز کن.",
+  "formal": "اتاقت را تمیز کن.",
+  "tr": "otaaghet-o tamiz kon.",
+  "en": "Clean your room.",
+  "cat": "home",
+  "words": [
+   "تمیز"
+  ]
+ },
+ {
+  "fa": "دلم آتیش گرفت.",
+  "formal": "دلم سوخت.",
+  "tr": "delam aatish gereft.",
+  "en": "It broke my heart.",
+  "cat": "idioms",
+  "note": "Lit. 'my heart caught fire'; strong pity.",
+  "words": [
+   "آتیش"
+  ]
+ },
+ {
+  "fa": "امشب چی کار می‌کنین؟",
+  "formal": "امشب چه کار می‌کنید؟",
+  "tr": "emshab chi kaar mikonin?",
+  "en": "What are you guys doing tonight?",
+  "cat": "plans",
+  "words": [
+   "میکنین"
+  ]
+ },
+ {
+  "fa": "درد سینه داره.",
+  "formal": "درد سینه دارد.",
+  "tr": "dard-e sine daare.",
+  "en": "He has chest pain.",
+  "cat": "health",
+  "words": [
+   "سینه"
+  ]
+ },
+ {
+  "fa": "دنبال شغل می‌گردم.",
+  "formal": "دنبال شغل می‌گردم.",
+  "tr": "donbaal-e shoghl migardam.",
+  "en": "I'm looking for a job.",
+  "cat": "work",
+  "words": [
+   "شغل"
+  ]
+ },
+ {
+  "fa": "برای کسایی که دیر میان صبر نمی‌کنیم.",
+  "formal": "برای کسانی که دیر می‌آیند صبر نمی‌کنیم.",
+  "tr": "baraa-ye kasaayi ke dir miyaan sabr nemikonim.",
+  "en": "We're not waiting for people who come late.",
+  "cat": "plans",
+  "words": [
+   "کسایی"
+  ]
+ },
+ {
+  "fa": "اینو کجا بذارم؟",
+  "formal": "این را کجا بگذارم؟",
+  "tr": "ino kojaa bezaaram?",
+  "en": "Where should I put this?",
+  "cat": "home",
+  "words": [
+   "بذارم"
+  ]
+ },
+ {
+  "fa": "کرم برای پوست خشک دارید؟",
+  "formal": "کرم برای پوست خشک دارید؟",
+  "tr": "kerem baraa-ye poost-e khoshk daarin?",
+  "en": "Do you have cream for dry skin?",
+  "cat": "shopping",
+  "words": [
+   "پوست"
+  ]
+ },
+ {
+  "fa": "هیچ حسی بهش ندارم.",
+  "formal": "هیچ حسی به او ندارم.",
+  "tr": "hich hessi behesh nadaaram.",
+  "en": "I don't feel anything for him.",
+  "cat": "feelings",
+  "words": [
+   "حسی"
+  ]
+ },
+ {
+  "fa": "یادت می‌مونه؟",
+  "formal": "یادت می‌ماند؟",
+  "tr": "yaadet mimoone?",
+  "en": "Will you remember?",
+  "cat": "glue",
+  "words": [
+   "مونه"
+  ]
+ },
+ {
+  "fa": "با همسر و بچه‌هاش اومد.",
+  "formal": "با همسر و بچه‌هایش آمد.",
+  "tr": "baa hamsar o bachche-haash oomad.",
+  "en": "He came with his wife and kids.",
+  "cat": "family",
+  "note": "«همسر» is the polite word for spouse.",
+  "words": [
+   "همسر"
+  ]
+ },
+ {
+  "fa": "تو این فیلم نقش کیو بازی می‌کنه؟",
+  "formal": "در این فیلم نقش چه کسی را بازی می‌کند؟",
+  "tr": "too in film naghsh-e kio baazi mikone?",
+  "en": "Who does he play in this movie?",
+  "cat": "smalltalk",
+  "words": [
+   "نقش",
+   "فیلم"
+  ]
+ },
+ {
+  "fa": "خیلی هیجان دارم!",
+  "formal": "خیلی هیجان دارم!",
+  "tr": "kheyli hayajaan daaram!",
+  "en": "I'm so excited!",
+  "cat": "feelings",
+  "words": [
+   "هیجان"
+  ]
+ },
+ {
+  "fa": "مسئول این قسمت کیه؟",
+  "formal": "مسئول این قسمت کیست؟",
+  "tr": "mas'ool-e in ghesmat kiye?",
+  "en": "Who's in charge of this section?",
+  "cat": "work",
+  "words": [
+   "مسئول",
+   "قسمت"
+  ]
+ },
+ {
+  "fa": "این گرما منو کشت.",
+  "formal": "این گرما مرا کشت.",
+  "tr": "in garmaa mano kosht.",
+  "en": "This heat is killing me.",
+  "cat": "reactions",
+  "words": [
+   "کشت"
+  ]
+ },
+ {
+  "fa": "بابا دراز کشیده، آروم.",
+  "formal": "بابا دراز کشیده است، آرام.",
+  "tr": "baabaa deraaz keshide, aaroom.",
+  "en": "Dad's lying down, keep it down.",
+  "cat": "family",
+  "words": [
+   "کشیده"
+  ]
+ },
+ {
+  "fa": "اینو به عنوان هدیه برات گرفتم.",
+  "formal": "این را به عنوان هدیه برایت گرفتم.",
+  "tr": "ino be onvaan-e hediye baraat gereftam.",
+  "en": "I got this for you as a gift.",
+  "cat": "shopping",
+  "words": [
+   "بعنوان"
+  ]
+ },
+ {
+  "fa": "باشه بابا، تسلیم!",
+  "formal": "باشه، تسلیم!",
+  "tr": "baashe baabaa, taslim!",
+  "en": "Okay, okay, I give up!",
+  "cat": "reactions",
+  "note": "Playful surrender in an argument.",
+  "words": [
+   "تسلیم"
+  ]
+ },
+ {
+  "fa": "اسمت یادم رفت، ببخشید.",
+  "formal": "اسمت را فراموش کردم، ببخشید.",
+  "tr": "esmet yaadam raft, bebakhshid.",
+  "en": "Sorry, I forgot your name.",
+  "cat": "smalltalk",
+  "words": [
+   "اسمت"
+  ]
+ },
+ {
+  "fa": "هر روز این اتفاق می‌افته.",
+  "formal": "هر روز این اتفاق می‌افتد.",
+  "tr": "har rooz in ettefaagh miofte.",
+  "en": "This happens every day.",
+  "cat": "problems",
+  "words": [
+   "افته"
+  ]
+ },
+ {
+  "fa": "من چایی می‌خورم.",
+  "formal": "من چای می‌خورم.",
+  "tr": "man chaayi mikhoram.",
+  "en": "I'll have tea.",
+  "cat": "food",
+  "words": [
+   "میخورم"
+  ]
+ },
+ {
+  "fa": "یه دسته گل گرفتم.",
+  "formal": "یک دسته گل گرفتم.",
+  "tr": "ye daste gol gereftam.",
+  "en": "I got a bunch of flowers.",
+  "cat": "shopping",
+  "words": [
+   "دسته"
+  ]
+ },
+ {
+  "fa": "مجبورم برم.",
+  "formal": "مجبورم بروم.",
+  "tr": "majbooram beram.",
+  "en": "I have to go.",
+  "cat": "plans",
+  "words": [
+   "مجبورم"
+  ]
+ },
+ {
+  "fa": "دیگه سن و سالی ازش گذشته.",
+  "formal": "دیگر سن و سالی از او گذشته است.",
+  "tr": "dige sen o saali azash gozashte.",
+  "en": "He's getting on in years.",
+  "cat": "idioms",
+  "words": [
+   "سن"
+  ]
+ },
+ {
+  "fa": "برادرم خارج درس می‌خونه.",
+  "formal": "برادرم در خارج درس می‌خواند.",
+  "tr": "baraadaram khaarej dars mikhoone.",
+  "en": "My brother's studying abroad.",
+  "cat": "family",
+  "words": [
+   "برادرم",
+   "خارج"
+  ]
+ },
+ {
+  "fa": "باید با مدیر حرف بزنم.",
+  "formal": "باید با مدیر صحبت کنم.",
+  "tr": "baayad baa modir harf bezanam.",
+  "en": "I need to speak to the manager.",
+  "cat": "shopping",
+  "words": [
+   "مدیر"
+  ]
+ },
+ {
+  "fa": "جالبه، نمی‌دونستم.",
+  "formal": "جالب است، نمی‌دانستم.",
+  "tr": "jaalebe, nemidoonestam.",
+  "en": "Interesting, I didn't know that.",
+  "cat": "reactions",
+  "words": [
+   "جالبه"
+  ]
+ },
+ {
+  "fa": "یه بخشی از پولو دادم.",
+  "formal": "بخشی از پول را دادم.",
+  "tr": "ye bakhshi az poolo daadam.",
+  "en": "I paid part of the money.",
+  "cat": "shopping",
+  "words": [
+   "بخشی"
+  ]
+ },
+ {
+  "fa": "عین باباشه.",
+  "formal": "عین پدرش است.",
+  "tr": "eyn-e baabaashe.",
+  "en": "He's just like his dad.",
+  "cat": "family",
+  "words": [
+   "عین"
+  ]
+ },
+ {
+  "fa": "نقاشی بلدی؟",
+  "formal": "نقاشی بلدی؟",
+  "tr": "naghghaashi baladi?",
+  "en": "Can you draw?",
+  "cat": "aboutme",
+  "words": [
+   "نقاشی"
+  ]
+ },
+ {
+  "fa": "براش پیغام گذاشتم.",
+  "formal": "برایش پیغام گذاشتم.",
+  "tr": "baraash peyghaam gozaashtam.",
+  "en": "I left him a message.",
+  "cat": "phone",
+  "words": [
+   "پیغام"
+  ]
+ },
+ {
+  "fa": "کاش می‌تونستم بیام.",
+  "formal": "کاش می‌توانستم بیایم.",
+  "tr": "kaash mitoonestam biyaam.",
+  "en": "I wish I could come.",
+  "cat": "feelings",
+  "words": [
+   "میتونستم"
+  ]
+ },
+ {
+  "fa": "نباید کسی بدونه.",
+  "formal": "نباید کسی بداند.",
+  "tr": "nabaayad kasi bedoone.",
+  "en": "Nobody can know.",
+  "cat": "glue",
+  "words": [
+   "بدونه"
+  ]
+ },
+ {
+  "fa": "گناه داره!",
+  "formal": "گناه دارد!",
+  "tr": "gonaah daare!",
+  "en": "Poor thing!",
+  "cat": "reactions",
+  "note": "Pity for a person or animal.",
+  "words": [
+   "گناه"
+  ]
+ },
+ {
+  "fa": "آدمی نیست که دروغ بگه.",
+  "formal": "آدمی نیست که دروغ بگوید.",
+  "tr": "aadami nist ke doroogh bege.",
+  "en": "He's not the kind of person who lies.",
+  "cat": "opinions",
+  "words": [
+   "آدمی",
+   "بگه"
+  ]
+ },
+ {
+  "fa": "قراره بهم زنگ بزنن.",
+  "formal": "قرار است به من زنگ بزنند.",
+  "tr": "gharaare behem zang bezanan.",
+  "en": "They're supposed to call me.",
+  "cat": "phone",
+  "words": [
+   "بزنن"
+  ]
+ },
+ {
+  "fa": "صاحب این ماشین کیه؟",
+  "formal": "صاحب این ماشین کیست؟",
+  "tr": "saahab-e in maashin kiye?",
+  "en": "Whose car is this?",
+  "cat": "problems",
+  "words": [
+   "صاحب"
+  ]
+ },
+ {
+  "fa": "مادرش مریضه.",
+  "formal": "مادرش مریض است.",
+  "tr": "maadaresh marize.",
+  "en": "Her mom is sick.",
+  "cat": "family",
+  "words": [
+   "مادرش"
+  ]
+ },
+ {
+  "fa": "خیلی باهوش و زرنگه.",
+  "formal": "خیلی باهوش و زرنگ است.",
+  "tr": "kheyli baahoosh o zerange.",
+  "en": "He's really smart and sharp.",
+  "cat": "opinions",
+  "words": [
+   "باهوش"
+  ]
+ },
+ {
+  "fa": "ماجرا رو برام تعریف کن.",
+  "formal": "ماجرا را برایم تعریف کن.",
+  "tr": "maajaraa ro baraam ta'rif kon.",
+  "en": "Tell me the whole story.",
+  "cat": "starters",
+  "words": [
+   "ماجرا"
+  ]
+ },
+ {
+  "fa": "همون دختری که بهت گفتم.",
+  "formal": "همان دختری که به تو گفتم.",
+  "tr": "hamoon dokhtari ke behet goftam.",
+  "en": "The girl I told you about.",
+  "cat": "glue",
+  "words": [
+   "دختری"
+  ]
+ },
+ {
+  "fa": "مغازه تا چند بازه؟",
+  "formal": "مغازه تا ساعت چند باز است؟",
+  "tr": "maghaaze taa chand baaze?",
+  "en": "Until what time is the shop open?",
+  "cat": "shopping",
+  "words": [
+   "مغازه"
+  ]
+ },
+ {
+  "fa": "زیرنویس فارسی داره؟",
+  "formal": "زیرنویس فارسی دارد؟",
+  "tr": "zirnevis-e faarsi daare?",
+  "en": "Does it have Persian subtitles?",
+  "cat": "smalltalk",
+  "words": [
+   "زیرنویس"
+  ]
+ },
+ {
+  "fa": "چرا قیافه گرفتی؟",
+  "formal": "چرا اخم کرده‌ای؟",
+  "tr": "cheraa ghiyaafe gerefti?",
+  "en": "Why are you sulking?",
+  "cat": "feelings",
+  "note": "«قیافه گرفتن» = to sulk or act aloof.",
+  "words": [
+   "قیافه"
+  ]
+ },
+ {
+  "fa": "تلویزیون چی داره؟",
+  "formal": "تلویزیون چه برنامه‌ای دارد؟",
+  "tr": "televiziyoon chi daare?",
+  "en": "What's on TV?",
+  "cat": "home",
+  "words": [
+   "تلویزیون"
+  ]
+ },
+ {
+  "fa": "سرویس بهداشتی کجاست؟",
+  "formal": "سرویس بهداشتی کجاست؟",
+  "tr": "servis-e behdaashti kojaast?",
+  "en": "Where's the restroom?",
+  "cat": "requests",
+  "words": [
+   "سرویس"
+  ]
+ },
+ {
+  "fa": "سفارشمو ثبت کردم.",
+  "formal": "سفارشم را ثبت کردم.",
+  "tr": "sefaareshamo sabt kardam.",
+  "en": "I placed my order.",
+  "cat": "shopping",
+  "words": [
+   "ثبت"
+  ]
+ },
+ {
+  "fa": "نمی‌خوام بشنوم!",
+  "formal": "نمی‌خواهم بشنوم!",
+  "tr": "nemikhaam beshnavam!",
+  "en": "I don't want to hear it!",
+  "cat": "reactions",
+  "words": [
+   "بشنوم"
+  ]
+ },
+ {
+  "fa": "بلیت رفت و برگشت گرفتی؟",
+  "formal": "بلیت رفت و برگشت گرفتی؟",
+  "tr": "belit-e raft o bargasht gerefti?",
+  "en": "Did you get a round-trip ticket?",
+  "cat": "transport",
+  "words": [
+   "برگشت"
+  ]
+ },
+ {
+  "fa": "یه هدیه مناسب پیدا نکردم.",
+  "formal": "یک هدیه‌ی مناسب پیدا نکردم.",
+  "tr": "ye hediye-ye monaaseb peydaa nakardam.",
+  "en": "I couldn't find a suitable gift.",
+  "cat": "shopping",
+  "words": [
+   "مناسب"
+  ]
+ },
+ {
+  "fa": "از طریق اینستا پیداش کردم.",
+  "formal": "از طریق اینستاگرام پیدایش کردم.",
+  "tr": "az tarigh-e instaa peydaash kardam.",
+  "en": "I found him through Instagram.",
+  "cat": "smalltalk",
+  "words": [
+   "طریق"
+  ]
+ },
+ {
+  "fa": "می‌تونن فردا بیان؟",
+  "formal": "می‌توانند فردا بیایند؟",
+  "tr": "mitoonan fardaa biyaan?",
+  "en": "Can they come tomorrow?",
+  "cat": "plans",
+  "words": [
+   "تونن"
+  ]
+ },
+ {
+  "fa": "این شیر بو می‌ده.",
+  "formal": "این شیر بو می‌دهد.",
+  "tr": "in shir boo mide.",
+  "en": "This milk smells off.",
+  "cat": "food",
+  "note": "«بو دادن» = to smell bad.",
+  "words": [
+   "بو"
+  ]
+ },
+ {
+  "fa": "گاهی اوقات بهمون سر می‌زنه.",
+  "formal": "گاهی اوقات به ما سر می‌زند.",
+  "tr": "gaahi oghaat behemoon sar mizane.",
+  "en": "He drops by to see us sometimes.",
+  "cat": "family",
+  "words": [
+   "گاهی",
+   "اوقات"
+  ]
+ },
+ {
+  "fa": "نون و کره بیار.",
+  "formal": "نان و کره بیاور.",
+  "tr": "noon o kare biyaar.",
+  "en": "Bring the bread and butter.",
+  "cat": "food",
+  "words": [
+   "کره"
+  ]
+ },
+ {
+  "fa": "تازه از سفر برگشته.",
+  "formal": "تازه از سفر برگشته است.",
+  "tr": "taaze az safar bargashte.",
+  "en": "He's just back from a trip.",
+  "cat": "smalltalk",
+  "words": [
+   "برگشته"
+  ]
+ },
+ {
+  "fa": "با یه شرکت همکاری می‌کنم.",
+  "formal": "با یک شرکت همکاری می‌کنم.",
+  "tr": "baa ye sherkat hamkaari mikonam.",
+  "en": "I work with a company (freelance / on projects).",
+  "cat": "work",
+  "words": [
+   "همکاری"
+  ]
+ },
+ {
+  "fa": "به ایمیلم دسترسی ندارم.",
+  "formal": "به ایمیلم دسترسی ندارم.",
+  "tr": "be imeylam dastresi nadaaram.",
+  "en": "I can't get into my email.",
+  "cat": "work",
+  "words": [
+   "دسترسی"
+  ]
+ },
+ {
+  "fa": "بدو بیا!",
+  "formal": "بدو بیا!",
+  "tr": "bodo biyaa!",
+  "en": "Come quick!",
+  "cat": "requests",
+  "words": [
+   "بدو"
+  ]
+ },
+ {
+  "fa": "امروز اصلاً انرژی ندارم.",
+  "formal": "امروز اصلاً انرژی ندارم.",
+  "tr": "emrooz aslan enerzhi nadaaram.",
+  "en": "I have zero energy today.",
+  "cat": "feelings",
+  "words": [
+   "انرژی"
+  ]
+ },
+ {
+  "fa": "مدل موهاتو عوض کردی؟",
+  "formal": "مدل موهایت را عوض کردی؟",
+  "tr": "model-e moohaato avaz kardi?",
+  "en": "Did you change your hairstyle?",
+  "cat": "smalltalk",
+  "words": [
+   "مدل"
+  ]
+ },
+ {
+  "fa": "پسرت چند سالشه؟",
+  "formal": "پسرت چند سالش است؟",
+  "tr": "pesaret chand saaleshe?",
+  "en": "How old is your son?",
+  "cat": "family",
+  "words": [
+   "پسرت"
+  ]
+ },
+ {
+  "fa": "امیدوارم بفهمی چی می‌گم.",
+  "formal": "امیدوارم بفهمی چه می‌گویم.",
+  "tr": "omidvaaram befahmi chi migam.",
+  "en": "I hope you get what I'm saying.",
+  "cat": "opinions",
+  "words": [
+   "بفهمی"
+  ]
+ },
+ {
+  "fa": "امیدوار باش!",
+  "formal": "امیدوار باش!",
+  "tr": "omidvaar baash!",
+  "en": "Stay hopeful!",
+  "cat": "support",
+  "words": [
+   "امیدوار"
+  ]
+ },
+ {
+  "fa": "پولم به این نمی‌رسه.",
+  "formal": "پولم به این نمی‌رسد.",
+  "tr": "poolam be in nemirese.",
+  "en": "I can't afford this.",
+  "cat": "shopping",
+  "words": [
+   "رسه"
+  ]
+ },
+ {
+  "fa": "با پست برات می‌فرستم.",
+  "formal": "با پست برایت می‌فرستم.",
+  "tr": "baa post baraat miferestam.",
+  "en": "I'll mail it to you.",
+  "cat": "shopping",
+  "words": [
+   "پست"
+  ]
+ },
+ {
+  "fa": "امشب همین‌جا بمونیم.",
+  "formal": "امشب همین‌جا بمانیم.",
+  "tr": "emshab hamin-jaa bemoonim.",
+  "en": "Let's stay right here tonight.",
+  "cat": "plans",
+  "words": [
+   "بمونیم"
+  ]
+ },
+ {
+  "fa": "گمشو بابا!",
+  "formal": "گم شو!",
+  "tr": "gomsho baabaa!",
+  "en": "Get outta here!",
+  "cat": "reactions",
+  "note": "Rude, but jokey between close friends.",
+  "words": [
+   "گمشو"
+  ]
+ },
+ {
+  "fa": "اولش ترسیدم.",
+  "formal": "اولش ترسیدم.",
+  "tr": "avvalesh tarsidam.",
+  "en": "At first I was scared.",
+  "cat": "feelings",
+  "words": [
+   "اولش"
+  ]
+ },
+ {
+  "fa": "خیلی تعجب کردم!",
+  "formal": "خیلی تعجب کردم!",
+  "tr": "kheyli ta'ajjob kardam!",
+  "en": "I was really surprised!",
+  "cat": "reactions",
+  "words": [
+   "تعجب"
+  ]
+ },
+ {
+  "fa": "فصل جدیدش اومده.",
+  "formal": "فصل جدیدش آمده است.",
+  "tr": "fasl-e jadidesh oomade.",
+  "en": "The new season is out.",
+  "cat": "smalltalk",
+  "words": [
+   "فصل"
+  ]
+ },
+ {
+  "fa": "نرو، بمون.",
+  "formal": "نرو، بمان.",
+  "tr": "naro, bemoon.",
+  "en": "Don't go, stay.",
+  "cat": "requests",
+  "words": [
+   "نرو"
+  ]
+ },
+ {
+  "fa": "بچه‌ها کجان؟",
+  "formal": "بچه‌ها کجا هستند؟",
+  "tr": "bachche-haa kojaan?",
+  "en": "Where is everyone?",
+  "cat": "glue",
+  "note": "«بچه_ها» often means 'the guys', not kids.",
+  "words": [
+   "کجان"
+  ]
+ },
+ {
+  "fa": "من مسئولیت قبول نمی‌کنم.",
+  "formal": "من مسئولیت قبول نمی‌کنم.",
+  "tr": "man mas'ooliyat ghabool nemikonam.",
+  "en": "I'm not taking responsibility for that.",
+  "cat": "work",
+  "words": [
+   "مسئولیت"
+  ]
+ },
+ {
+  "fa": "کار مهمی داشتی؟",
+  "formal": "کار مهمی داشتی؟",
+  "tr": "kaar-e mohemmi daashti?",
+  "en": "Was it something important?",
+  "cat": "phone",
+  "note": "Asked when returning a missed call.",
+  "words": [
+   "مهمی"
+  ]
+ },
+ {
+  "fa": "این برام بزرگه.",
+  "formal": "این برایم بزرگ است.",
+  "tr": "in baraam bozorge.",
+  "en": "This is too big for me.",
+  "cat": "shopping",
+  "words": [
+   "بزرگه"
+  ]
+ },
+ {
+  "fa": "انگشت به دهن موندم.",
+  "formal": "انگشت به دهان ماندم.",
+  "tr": "angosht be dahan moondam.",
+  "en": "I was stunned.",
+  "cat": "idioms",
+  "note": "Lit. 'I stayed with my finger in my mouth'.",
+  "words": [
+   "انگشت"
+  ]
+ },
+ {
+  "fa": "قلبم وایستاد!",
+  "formal": "قلبم ایستاد!",
+  "tr": "ghalbam vaaysaad!",
+  "en": "My heart stopped!",
+  "cat": "reactions",
+  "note": "After a scare.",
+  "words": [
+   "قلبم"
+  ]
+ },
+ {
+  "fa": "وایستا ببینم!",
+  "formal": "بایست ببینم!",
+  "tr": "vaaysaa bebinam!",
+  "en": "Hold on a sec!",
+  "cat": "reactions",
+  "words": [
+   "وایستا"
+  ]
+ },
+ {
+  "fa": "غذای مخصوص امروز چیه؟",
+  "formal": "غذای مخصوص امروز چیست؟",
+  "tr": "ghazaa-ye makhsoos-e emrooz chiye?",
+  "en": "What's today's special?",
+  "cat": "food",
+  "words": [
+   "مخصوص"
+  ]
+ },
+ {
+  "fa": "هیچ‌کس نمی‌دونه.",
+  "formal": "هیچ‌کس نمی‌داند.",
+  "tr": "hichkas nemidoone.",
+  "en": "Nobody knows.",
+  "cat": "glue",
+  "words": [
+   "نمیدونه",
+   "هیچکس"
+  ]
+ },
+ {
+  "fa": "جای نگرانی نیست.",
+  "formal": "جای نگرانی نیست.",
+  "tr": "jaa-ye negaraani nist.",
+  "en": "There's nothing to worry about.",
+  "cat": "support",
+  "words": [
+   "نگرانی"
+  ]
+ },
+ {
+  "fa": "امروز چه کارایی کردی؟",
+  "formal": "امروز چه کارهایی کردی؟",
+  "tr": "emrooz che kaaraayi kardi?",
+  "en": "What did you get up to today?",
+  "cat": "smalltalk",
+  "words": [
+   "کارایی"
+  ]
+ },
+ {
+  "fa": "آسون نیست.",
+  "formal": "آسان نیست.",
+  "tr": "aasoon nist.",
+  "en": "It's not easy.",
+  "cat": "opinions",
+  "words": [
+   "آسون"
+  ]
+ },
+ {
+  "fa": "همه‌جا آب ریخته.",
+  "formal": "همه‌جا آب ریخته است.",
+  "tr": "hame-jaa aab rikhte.",
+  "en": "There's water spilled everywhere.",
+  "cat": "home",
+  "words": [
+   "ریخته"
+  ]
+ }
+]

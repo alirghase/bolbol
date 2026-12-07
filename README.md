@@ -1,6 +1,6 @@
 # Persian 1000 · هزار جمله
 
-A small, mobile-first web app that does one thing: it grows your **spoken Tehrani Persian** one phrase at a time. It starts with 1,000 everyday phrases and adds 100 more every Sunday, chosen from what you have already mastered.
+A small, mobile-first web app that does one thing: it grows your **spoken Tehrani Persian** one phrase at a time. It starts with 1,000 everyday phrases plus a [core set](CORE.md) of 754 built around the most frequent spoken words, and adds 100 more every Sunday, chosen from what you have already mastered.
 
 **Open the app: https://alirghase.github.io/persian-1000/**
 
@@ -44,6 +44,9 @@ The batch's `focus` line says what the week targets, and the app shows it in the
 | `weeks/` | Weekly batches of 100 (`wNNN.json`), their list (`index.json`) and corrections (`fixes.json`) |
 | `glossary.json` | About 8,000 Persian word forms with short English meanings, used for the word-by-word view and the word web. Built by `tools/build_glossary.py` from the knowledge base of the retired Farsi Sentence Vault app (topic words, 105 conjugated verbs, pronoun tables, and the word breakdowns of its 1,830 sentences) |
 | `sw.js`, `manifest.webmanifest` | Offline cache and home-screen settings |
+| `core.json`, `CORE.md` | The core set: 754 phrases built around the most frequent spoken words the deck was missing, and how coverage is measured |
+| `exports/` | `core.csv` (the core set with Finglish) and `anki-all.tsv` (the whole deck for Anki) |
+| `tools/coverage.py`, `tools/build_core.py` | Measure the deck's coverage of spoken Persian against a subtitle frequency list; build the core set and exports |
 | `phrases/`, `tools/build_base.py` | Source batches for the first 1,000, writing guidelines (`BRIEF.md`) and the build script |
 | `partner/` | A note on using a Claude voice chat as a speaking partner (outside the app) |
 | `screens/` | Screenshots |
