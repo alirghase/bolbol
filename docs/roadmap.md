@@ -60,6 +60,7 @@ Exit: the learner records a real friend session on 12–14 Dec and gets a useful
 
 - [~] P1-12 Engine (`core/fa/verbs.ts`) with a golden table of every cell (`__fixtures__/verbs.golden.tsv`) and 40 hand-checked forms. `verbs.json` has 41 verbs (30 simple, 9 compounds, بودن and داشتن), drafted by Claude Code in this session rather than a batch run. **Not yet:** the friend's review (`reviewed` is false on all of them), and the next ~110 verbs.
 - [x] P1-13 Verb Ladder: Today's ladder, Mixed (60% due, 25% weak, 15% new), Contrast, Error replay (verb errors from Debrief/Daftar), One verb; self-graded with time to reveal, optional Web Speech check; FSRS per cell; rung unlock at 80% and median < 1.5 s; `verbs.medianMs`/`verbs.accuracy` overall and per tense. Answers are read aloud with the device's Persian voice until Azure TTS lands (P1-07).
+- [x] (7 Dec) **Verb Coach** inside Verb Ladder (D-32): the learner's coach prompt, one question at a time across seven exercise types, typed (script or Finglish) or spoken, the rule and prefix + stem + ending when wrong, harder after 3 right, easier with a hint after 2 wrong, a summary every 10; misses review the verb cell's FSRS card and go to the error log.
 
 ### 1c · Daftar + Use-It (week 4, 28 Dec – 3 Jan)
 

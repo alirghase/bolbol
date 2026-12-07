@@ -81,6 +81,20 @@ The output is validated by the engine (re-conjugate and compare with Claude's ex
 - Audio: the device's Persian voice (Web Speech) until Azure TTS with cache (P1-07). Where a device has no Persian voice, answers are silent.
 - Error replay picks up errors at once, not only the next day.
 
+## Coach (added 7 Dec 2026)
+
+A back-and-forth coach inside Verbs (`#/tool/verb-ladder/coach`), built from the learner's own coach prompt (kept as written in `coach-prompts.ts`).
+
+- **Start:** a quick mixed drill, one of the eight core verbs (رسیدن، گرفتن، اومدن، تونستن، پیدا کردن، نشون دادن، استراحت کردن، پرسیدن), or one of nine patterns (past, present, negatives, subjunctive, subjunctive triggers, can + subjunctive, compounds, object ـش, spoken vs written). Where the engine can ask the first question, it does, so a session starts with no wait.
+- **One question at a time**, rotating seven exercise types (conjugate, fill the blank, English → Persian, Persian → English, spot the mistake, switch the person, change it). Answers typed in Persian or Finglish, or said (browser speech recognition, fa-IR). Enter checks; *Don't know* shows the answer.
+- **Feedback:** right → a few words and one related example; wrong → the right form (spoken, Finglish, English, written form), the one rule, and the parts (ب + رس + یم = برسیم). An answer that matches an accepted one is marked right on the device at once.
+- **Adapting:** the app tracks streaks and tells Claude: 3 right in a row on a pattern → harder; 2 wrong in a row → easier with a hint; every 10 questions → a summary. Misses from this session and the last 14 days (Coach and Ladder) are sent as weak spots.
+- **Grounding:** for single-form questions the engine's forms are accepted too, and lead if Claude's answer isn't one the engine knows.
+- **Where mistakes go:** each answer with a known verb cell reviews that cell's FSRS card (wrong → Again, right → Good) with `tool: 'verb-coach'`, so it is due again soon in Mixed and Today's ladder; Coach reviews don't count toward the Ladder's speed rungs. Wrong production answers add an `errors` row (source `verb-coach`), which Error replay picks up. Metric: `verbs.coachAccuracy` per session; 15+ answers tick habit 2.
+- **Model:** a new `coach` route, Claude Haiku 5.5 at low effort (D-32), with the Persian pack and the coach prompt cached. Roughly $0.002 a question.
+- **Deviation:** Finglish shows by default in the Coach (the learner's prompt asks for it on every line); it has its own toggle.
+- Added verbs: پیدا کردن، نشان دادن (spoken نشون دادن, via a new `compound.spokenNonVerbal`) and استراحت کردن.
+
 ## Later
 
 - Compound-verb mode: pick the right light verb (عکس گرفتن، زنگ زدن، تصمیم گرفتن).

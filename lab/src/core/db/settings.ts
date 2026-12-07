@@ -2,7 +2,7 @@ import type { ErrorType } from '../fa/taxonomy';
 import type { FamilyId } from '../milestones/defs';
 import type { NotifySettings } from '../notify/ntfy';
 
-export type Route = 'correct' | 'generate' | 'converse' | 'extract' | 'gloss';
+export type Route = 'correct' | 'generate' | 'converse' | 'extract' | 'gloss' | 'coach';
 
 export type KeyName = 'anthropic' | 'openai' | 'azureSpeech';
 
