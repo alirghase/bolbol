@@ -116,6 +116,13 @@ export interface ContentRow {
   audio?: AudioRef | { cacheKey: string };
   coverage?: { at: number; knownShare: number; unknownKeys: string[] };
   status: 'new' | 'started' | 'done'; rating?: 1 | 2 | 3 | 4 | 5;
+  /** Graded Reader stories: aligned paragraphs in both registers, questions and target words. */
+  paragraphs?: { spoken: string; formal: string; en?: string }[];
+  questions?: { q: string; a: string }[];
+  targets?: string[];
+  theme?: string;
+  origin?: 'library' | 'generated';
+  createdAt?: number;
 }
 
 export interface ApiLogRow {

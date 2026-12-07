@@ -1,0 +1,44 @@
+{
+ "id": "a2-video-call",
+ "level": "A2",
+ "theme": "family",
+ "title": "The video call",
+ "titleFa": "تماس تصویری",
+ "targets": [
+  "مادربزرگ",
+  "قول",
+  "تمرین"
+ ],
+ "paragraphs": [
+  {
+   "spoken": "سارا تو لندن زندگی می‌کنه. هر یکشنبه به مادربزرگش تو شیراز زنگ می‌زنه. مادربزرگش انگلیسی بلد نیست، برای همین سارا باید فارسی حرف بزنه. این براش یه تمرین خوبه.",
+   "formal": "سارا در لندن زندگی می‌کند. هر یکشنبه به مادربزرگش در شیراز زنگ می‌زند. مادربزرگش انگلیسی بلد نیست، برای همین سارا باید فارسی حرف بزند. این برای او تمرین خوبی است.",
+   "en": "Sara lives in London. Every Sunday she calls her grandmother in Shiraz. Her grandmother doesn't speak English, so Sara has to speak Persian. It's good practice for her."
+  },
+  {
+   "spoken": "این هفته سارا یه چیز جدید یاد گرفته بود. گفت: «مامان‌بزرگ، دلم برات تنگ شده.» مادربزرگش یه لحظه ساکت شد. بعد اشک تو چشماش جمع شد و گفت: «قربونت برم، چقدر خوب فارسی حرف می‌زنی!»",
+   "formal": "این هفته سارا یک چیز جدید یاد گرفته بود. گفت: «مادربزرگ، دلم برایت تنگ شده است.» مادربزرگش یک لحظه ساکت شد. سپس اشک در چشمانش جمع شد و گفت: «قربانت بروم، چقدر خوب فارسی حرف می‌زنی!»",
+   "en": "This week Sara had learned something new. She said, \"Grandma, I miss you.\" Her grandmother went quiet for a moment. Then tears filled her eyes and she said, \"Bless you, how well you speak Persian!\""
+  },
+  {
+   "spoken": "آخر تماس، سارا یه قول داد: «بهار میام شیراز.» مادربزرگش خندید و گفت: «قول؟ باشه. پس تا بهار هر روز فارسی تمرین کن، که اینجا همه‌چی رو بفهمی.»",
+   "formal": "در پایان تماس، سارا قولی داد: «بهار به شیراز می‌آیم.» مادربزرگش خندید و گفت: «قول؟ باشد. پس تا بهار هر روز فارسی تمرین کن، تا اینجا همه‌چیز را بفهمی.»",
+   "en": "At the end of the call, Sara made a promise: \"I'll come to Shiraz in the spring.\" Her grandmother laughed and said, \"A promise? All right. Then practise Persian every day until spring, so you understand everything here.\""
+  }
+ ],
+ "questions": [
+  {
+   "q": "سارا کی به مادربزرگش زنگ می‌زنه؟",
+   "a": "هر یکشنبه."
+  },
+  {
+   "q": "چرا اشک تو چشمای مادربزرگ جمع شد؟",
+   "a": "چون سارا به فارسی گفت دلم برات تنگ شده."
+  },
+  {
+   "q": "سارا چه قولی داد؟",
+   "a": "قول داد بهار بره شیراز."
+  }
+ ],
+ "note": "Written for Bolbol (original, not copied). Waiting for a native speaker's check."
+}

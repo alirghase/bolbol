@@ -366,3 +366,11 @@ th, td { padding: 8px 6px; border-block-end: 1px solid var(--hairline); text-ali
 @keyframes fade { from { opacity: 0; } }
 .read-stats { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.875rem; color: var(--ink-2); }
 .read-stats b { color: var(--ink); font-variant-numeric: tabular-nums; }
+.chip { display: inline-flex; align-items: center; gap: 6px; min-block-size: 44px; padding: 0 14px; border-radius: 999px; border: 0;
+  background: var(--surface-2); color: var(--ink-2); font-size: 0.875rem; font-weight: 600; cursor: pointer;
+  transition: background-color 200ms var(--ease), color 200ms var(--ease); }
+.chip:hover { color: var(--ink); }
+.chip[aria-pressed='true'] { background: var(--accent-soft); color: var(--accent); }
+.para-tools { gap: 6px; margin-block-start: 4px; }
+a.card.hero { color: var(--hero-ink); transition: transform 200ms var(--ease); }
+a.card.hero:hover { transform: translateY(-2px); }

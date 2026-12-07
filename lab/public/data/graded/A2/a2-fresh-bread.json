@@ -1,0 +1,44 @@
+{
+ "id": "a2-fresh-bread",
+ "level": "A2",
+ "theme": "Tehran life",
+ "title": "Fresh bread",
+ "titleFa": "نون تازه",
+ "targets": [
+  "صف",
+  "تعارف",
+  "نونوایی"
+ ],
+ "paragraphs": [
+  {
+   "spoken": "صبح جمعه بود و آرش زود بیدار شد. مامانش گفت: «یه نون سنگک تازه بگیر، مهمون داریم.» آرش لباس پوشید و رفت نونوایی سر کوچه. صف خیلی بلند بود.",
+   "formal": "صبح جمعه بود و آرش زود بیدار شد. مادرش گفت: «یک نان سنگک تازه بگیر، مهمان داریم.» آرش لباس پوشید و به نانوایی سر کوچه رفت. صف بسیار بلند بود.",
+   "en": "It was Friday morning and Arash woke up early. His mum said, \"Get a fresh sangak bread, we have guests.\" Arash got dressed and went to the bakery at the end of the street. The queue was very long."
+  },
+  {
+   "spoken": "جلوی آرش یه پیرمرد وایساده بود. پیرمرد برگشت و گفت: «پسرم، عجله داری؟ بفرما، تو جلوتر برو.» آرش گفت: «نه، خواهش می‌کنم، شما بفرمایین.» چند دقیقه همین‌جوری تعارف کردن.",
+   "formal": "جلوی آرش یک پیرمرد ایستاده بود. پیرمرد برگشت و گفت: «پسرم، عجله داری؟ بفرما، تو جلوتر برو.» آرش گفت: «نه، خواهش می‌کنم، شما بفرمایید.» چند دقیقه همین‌گونه تعارف کردند.",
+   "en": "An old man was standing in front of Arash. He turned and said, \"Son, are you in a hurry? Please, go ahead of me.\" Arash said, \"No, please, after you.\" They went back and forth like this for a few minutes."
+  },
+  {
+   "spoken": "آخرش نونوا خندید و گفت: «تا شما تعارف می‌کنین، نون سرد می‌شه!» همه‌ی صف خندیدن. آرش با دو تا نون داغ از نونوایی برگشت خونه. اون روز صبحونه خیلی خوش گذشت.",
+   "formal": "سرانجام نانوا خندید و گفت: «تا شما تعارف می‌کنید، نان سرد می‌شود!» همه‌ی صف خندیدند. آرش با دو نان داغ از نانوایی به خانه برگشت. آن روز صبحانه بسیار خوش گذشت.",
+   "en": "In the end the baker laughed and said, \"While you two do taarof, the bread is getting cold!\" The whole queue laughed. Arash came home with two hot breads. Breakfast was lovely that day."
+  }
+ ],
+ "questions": [
+  {
+   "q": "آرش برای چی رفت نونوایی؟",
+   "a": "مامانش گفت نون تازه بگیره، چون مهمون داشتن."
+  },
+  {
+   "q": "پیرمرد به آرش چی گفت؟",
+   "a": "گفت عجله داری؟ تو جلوتر برو."
+  },
+  {
+   "q": "نونوا چرا خندید؟",
+   "a": "چون تا اونا تعارف می‌کردن، نون داشت سرد می‌شد."
+  }
+ ],
+ "note": "Written for Bolbol (original, not copied). Waiting for a native speaker's check."
+}

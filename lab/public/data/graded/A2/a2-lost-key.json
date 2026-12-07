@@ -1,0 +1,44 @@
+{
+ "id": "a2-lost-key",
+ "level": "A2",
+ "theme": "folk tale",
+ "title": "The lost key",
+ "titleFa": "کلید گم‌شده",
+ "targets": [
+  "همسایه",
+  "کلید",
+  "یخچال"
+ ],
+ "paragraphs": [
+  {
+   "spoken": "مینا از سر کار برگشت و دم در دنبال کلیدش گشت. تو کیفش نبود. تو جیبش هم نبود. هوا سرد بود و مینا خیلی خسته بود.",
+   "formal": "مینا از سر کار برگشت و کنار در به دنبال کلیدش گشت. در کیفش نبود. در جیبش هم نبود. هوا سرد بود و مینا بسیار خسته بود.",
+   "en": "Mina came back from work and looked for her key at the door. It wasn't in her bag. It wasn't in her pocket either. It was cold and Mina was very tired."
+  },
+  {
+   "spoken": "همسایه‌ش، آقای رضایی، در رو باز کرد و گفت: «چی شده، خانم؟» مینا گفت کلیدش گم شده. آقای رضایی گفت: «نگران نباش. یه کلید یدکی پیش منه.»",
+   "formal": "همسایه‌اش، آقای رضایی، در را باز کرد و گفت: «چه شده، خانم؟» مینا گفت کلیدش گم شده است. آقای رضایی گفت: «نگران نباش. یک کلید یدکی پیش من است.»",
+   "en": "Her neighbour, Mr Rezaei, opened his door and said, \"What's happened?\" Mina said she'd lost her key. Mr Rezaei said, \"Don't worry. I have a spare key.\""
+  },
+  {
+   "spoken": "مینا رفت تو خونه‌ش و در یخچال رو باز کرد تا یه چیزی بخوره. یهو خندید. کلیدش اونجا بود، کنار شیر! صبح، با عجله، شیر رو گذاشته بود تو یخچال، و کلید رو هم. فرداش یه جعبه شیرینی برد برای همسایه‌ش.",
+   "formal": "مینا به خانه‌اش رفت و در یخچال را باز کرد تا چیزی بخورد. ناگهان خندید. کلیدش آنجا بود، کنار شیر! صبح، با عجله، شیر را در یخچال گذاشته بود، و کلید را هم. فردای آن روز یک جعبه شیرینی برای همسایه‌اش برد.",
+   "en": "Mina went into her flat and opened the fridge to eat something. Suddenly she laughed. Her key was there, next to the milk! That morning, in a rush, she had put the milk in the fridge, and the key too. The next day she took a box of pastries to her neighbour."
+  }
+ ],
+ "questions": [
+  {
+   "q": "کلید مینا کجاها نبود؟",
+   "a": "تو کیفش و تو جیبش."
+  },
+  {
+   "q": "آقای رضایی چی گفت؟",
+   "a": "گفت نگران نباش، یه کلید یدکی پیش منه."
+  },
+  {
+   "q": "آخرش کلید کجا بود؟",
+   "a": "تو یخچال، کنار شیر."
+  }
+ ],
+ "note": "Written for Bolbol (original, not copied). Waiting for a native speaker's check."
+}
