@@ -42,12 +42,18 @@ export function loadP1000(): Promise<P1000Phrase[]> {
 }
 
 /**
- * Persian 1000's review state from this browser (same site): id → [box, due, lapses], where box
- * indexes [0,1,3,7,16,35,90,180] days. Empty on another device.
+ * Persian 1000's FSRS state for one phrase (index.html, "scheduling"): stability and difficulty,
+ * state (0 new, 1 learning, 2 review, 3 relearning), reps, lapses, due and last review (epoch ms),
+ * and the last grade (1 Again … 4 Easy). Phrases reviewed before FSRS have none until their next review.
  */
-export function p1000Progress(): Record<string, [number, number, number]> {
+export interface P1000Fsrs { s: number; d: number; t: number; r: number; l: number; ls?: number; sd?: number; due: number; last?: number; g?: number }
+/** [box, due day, lapses, FSRS state?]. box indexes [0,1,3,7,16,35,90,180] days; due day is days since 1970 of the local date. */
+export type P1000Card = [number, number, number, P1000Fsrs?];
+
+/** Persian 1000's review state from this browser (same site). Empty on another device. */
+export function p1000Progress(): Record<string, P1000Card> {
   try {
-    const raw = JSON.parse(localStorage.getItem('p1000-progress') ?? 'null') as { cards?: Record<string, [number, number, number]> } | null;
+    const raw = JSON.parse(localStorage.getItem('p1000-progress') ?? 'null') as { cards?: Record<string, P1000Card> } | null;
     return raw?.cards ?? {};
   } catch {
     return {};

@@ -7,6 +7,7 @@ import { settings } from '../ui/state';
 import { MetricTile } from '../ui/Spark';
 import { SectionList } from './ToolList';
 import { Icon } from '../ui/Icon';
+import { PhraseStats } from './PhraseStats';
 
 /** Me: the few numbers that matter, the habit grid, and settings. */
 export function Progress() {
@@ -44,6 +45,9 @@ export function Progress() {
           ))}
         </div>
       </section>
+
+      <h3 class="section-title">Phrases</h3>
+      <PhraseStats />
 
       <h3 class="section-title">Your numbers</h3>
       <section class="stats">

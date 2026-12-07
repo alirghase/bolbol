@@ -23,7 +23,7 @@ It's free, with no sign-up. On iPhone, open it in Safari, tap Share, then *Add t
 
 ## How it works
 
-- **Study (the main screen).** You see the English and say it out loud in Persian. Reveal the answer, hear it, say it again, then grade yourself (*Again / Hard / Good / Easy*). Spaced repetition (1, 3, 7, 16, 35, 90 and 180 days) decides when you see each phrase again. A daily goal ring and a day streak keep you going.
+- **Study (the main screen).** You see the English and say it out loud in Persian. Reveal the answer, hear it, say it again, then grade yourself (*Again / Hard / Good / Easy*). FSRS spaced repetition (the scheduler Anki uses) decides when you see each phrase again. Due reviews and new phrases come shuffled together, a missed phrase comes back a minute or ten later in the same session, and *Keep going* carries on past today's cards. A daily goal ring and a day streak keep you going.
 - **Explore** (the network icon) has three parts:
   - **Your vocabulary:** how many Persian words you've met and know across all your phrases.
   - **Themes:** a mosaic for each theme, where each square is a phrase coloured by how well you know it. A theme counts as *Mastered* once 80% of its phrases are known.
