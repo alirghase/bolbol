@@ -21,6 +21,7 @@ const P: Record<string, string> = {
   shadow: 'M9 11a3 3 0 1 0 0-6a3 3 0 0 0 0 6zM3 20c0-3 2.7-5 6-5s6 2 6 5M16 5a3 3 0 0 1 0 6M18 15c2 .6 3 2.4 3 5',
   majid: 'M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM10 8l4 2.5L10 13zM8 21h8',
   'clip-miner': 'M6 3v6M3 6h6M14 4l6 6M12 10l-8 8a1.4 1.4 0 0 0 2 2l8-8',
+  mine: 'M4 6h10M4 10h7M4 14h5M15 11a4 4 0 1 0 0 8a4 4 0 0 0 0-8zM18 18l3 3',
   coverage: 'M12 3a9 9 0 1 0 9 9M12 3v9h9a9 9 0 0 0-9-9z',
   listening: 'M4 15v-3a8 8 0 0 1 16 0v3M4 15a2 2 0 0 1 2-2h1v7H6a2 2 0 0 1-2-2zM20 15a2 2 0 0 0-2-2h-1v7h1a2 2 0 0 0 2-2z',
   reader: 'M3 5h6a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H3zM21 5h-6a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h7z',

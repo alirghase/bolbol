@@ -18,7 +18,7 @@ interface Mode {
 
 export const MODES: Mode[] = [
   { id: 'phrases', name: 'Phrases', fa: 'هزار جمله', line: 'Everyday phrases, say and grade', icon: 'phrases', tools: ['phrases'] },
-  { id: 'mining', name: 'Sentence mining', fa: 'شکار جمله', line: 'Catch real lines from Majid and clips', icon: 'clip-miner', tools: ['mine', 'clip-miner', 'majid'] },
+  { id: 'mining', name: 'Sentence mining', fa: 'شکار جمله', line: 'Catch real lines from Majid and clips', icon: 'mine', tools: ['mine', 'clip-miner', 'majid'] },
   { id: 'verbs', name: 'Verbs', fa: 'نردبان فعل', line: 'Fast spoken conjugation', icon: 'verb-ladder', tools: ['verb-ladder'] },
   { id: 'speaking', name: 'Speaking', fa: 'حرف زدن', line: 'Debrief chats and calls', icon: 'speak', tools: ['mirror', 'debrief', 'sara'] },
 ];
