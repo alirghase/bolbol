@@ -55,10 +55,10 @@ z.object({ text: z.string(), changes: z.array(z.object({ from: z.string(), to: z
 
 ## Deviations (7 Dec build)
 
-- The corpus is 60 synthetic pairs (`core/fa/register-corpus.ts`), not 100 friend-checked ones. Exact match: 87% spoken→written, 90% written→spoken. The pairs double as the practice set. They need the friend's check, and 40 more pairs.
+- The corpus is 60 synthetic pairs (`core/fa/register-corpus.ts`), not 100 friend-checked ones. Exact match: 87% spoken→written, 90% written→spoken. The pairs double as the practice set. The learner accepted them on 9 Dec without the friend's check; 40 more pairs still to write.
 - Known gaps the rules leave for Claude on purpose: «تو» as "in" (vs "you"), «اون» as "that" vs "he" in some positions, spoken word order (رفتم خونه → به خانه رفتم), and «رفتن» as "they went" vs the infinitive unless a plural subject comes first.
 - The polish schema also returns an English translation, so a saved pair has its meaning.
 - The `correct` route runs at effort `high` (the route's default), not `medium`.
 - Practice checks against the target or the engine's own output; missed rules are logged as `register.too-casual` (to written) or `register.bookish` (to spoken). Habit 7 ticks after 3 flips.
 - Daftar's formal-rewrite check and auto-detection inside Daftar are not wired yet.
-- `evals/register` not run yet (costs credit; ask first).
+- `evals/register`: 16 property fixtures plus every corpus pair the engine alone misses (pass = the reference or one word from it), run with `ANTHROPIC_API_KEY=… pnpm eval register`. Spend approved on 9 Dec; results go to `lab/evals/register/RESULTS.md`. Not run yet: the cloud session that built it has no Anthropic key.
