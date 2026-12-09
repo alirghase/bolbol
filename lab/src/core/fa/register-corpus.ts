@@ -1,7 +1,7 @@
 /**
  * Spoken/formal sentence pairs, written for Bolbol (synthetic, not copied). They are the engine's
- * exact-match corpus (register.test.ts) and Register Switcher's practice set. Waiting for a native
- * speaker's check before they count as reviewed (docs/tools/17-register-switcher.md).
+ * exact-match corpus (register.test.ts) and Register Switcher's practice set. Accepted as reviewed
+ * by the learner on 9 Dec 2026 without a native speaker's check (docs/tools/17-register-switcher.md).
  */
 export interface RegisterPair { spoken: string; formal: string; en: string }
 
