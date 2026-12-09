@@ -1,8 +1,8 @@
 import { z } from 'zod';
 import { normalise } from '../fa/normalise';
 
-/** Persian 1000 lives in the same repo and site, one folder up from Bolbol (D-02). */
-export const P1000_BASE = '../';
+/** Persian 1000's phrase screen and data are deployed to phrases/ inside Bolbol (D-02). */
+export const P1000_BASE = 'phrases/';
 
 const Phrase = z.object({
   id: z.string(), fa: z.string(), en: z.string(), cat: z.string().optional(),

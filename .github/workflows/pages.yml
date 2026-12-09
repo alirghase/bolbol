@@ -1,5 +1,6 @@
-# Tests and builds the Bolbol portal (lab/), then deploys it with Persian 1000 to GitHub Pages.
-# Persian 1000 stays at the site root; the portal goes to lab/.
+# Tests and builds Bolbol (lab/), then deploys it to GitHub Pages.
+# Bolbol is the site root (/bolbol/); the Persian 1000 phrase screen and its data go to
+# phrases/ inside it, and old-lab/ answers the old /bolbol/lab/ address with a redirect.
 # Needs Settings → Pages → Source: "GitHub Actions".
 name: Build and deploy
 
@@ -38,9 +39,10 @@ jobs:
       - name: Assemble site
         working-directory: .
         run: |
-          mkdir _site
-          rsync -a --exclude .git --exclude .github --exclude lab --exclude _site ./ _site/
-          cp -r lab/dist _site/lab
+          mkdir -p _site/phrases _site/lab
+          cp -r lab/dist/. _site/
+          rsync -a --exclude .git --exclude .github --exclude lab --exclude old-lab --exclude _site ./ _site/phrases/
+          cp old-lab/index.html old-lab/sw.js _site/lab/
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:
