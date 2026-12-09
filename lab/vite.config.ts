@@ -18,7 +18,9 @@ export default defineConfig({
         short_name: 'Bolbol',
         // Its own identity and scope (/bolbol/lab/), so it installs as its own app and is
         // never claimed by Persian 1000 (/bolbol/) or any other app on alirghase.github.io.
-        id: './',
+        // The id must be an absolute path: a relative id resolves against the ORIGIN, not
+        // this folder, so './' meant https://alirghase.github.io/ and collided with Health.
+        id: '/bolbol/lab/',
         start_url: './',
         scope: './',
         display: 'standalone',
