@@ -13,8 +13,11 @@ initSettings().finally(() => {
   watchMilestones();
 });
 
-const update = registerSW({
-  onNeedRefresh() {
-    if (confirm('A new version of Bolbol is ready. Reload now?')) void update(true);
+// autoUpdate: new versions install and take over on their own. Also check hourly,
+// because an installed app can stay open for days without a navigation.
+registerSW({
+  immediate: true,
+  onRegisteredSW(_url, reg) {
+    if (reg) setInterval(() => void reg.update(), 60 * 60 * 1000);
   },
 });
