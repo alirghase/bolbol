@@ -14,8 +14,10 @@ const ROOT = resolve(__dirname, '..', '..');
 const PUBLIC = resolve(__dirname, '..', 'public');
 
 export function evalSettings(): Settings {
-  const key = process.env.ANTHROPIC_API_KEY;
-  if (!key) throw new Error('Set ANTHROPIC_API_KEY to the learner\'s key to run evals (they call the real API and cost credit).');
+  // Claude Code cloud sessions keep ANTHROPIC_API_KEY for themselves and don't pass it to the
+  // shell, so the learner's key can also be saved under BOLBOL_ANTHROPIC_API_KEY.
+  const key = process.env.BOLBOL_ANTHROPIC_API_KEY || process.env.ANTHROPIC_API_KEY;
+  if (!key) throw new Error('Set BOLBOL_ANTHROPIC_API_KEY (or ANTHROPIC_API_KEY) to the learner\'s key to run evals (they call the real API and cost credit).');
   // The app talks to api.anthropic.com directly; don't inherit a proxy base URL from the shell.
   delete process.env.ANTHROPIC_BASE_URL;
   return { ...DEFAULT_SETTINGS, keys: { ...DEFAULT_SETTINGS.keys, anthropic: key } };
