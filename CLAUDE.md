@@ -8,8 +8,8 @@ This repository holds two apps that together make **Bolbol (بلبل)**, one lea
 
 | Part | Where | Served at | What |
 |---|---|---|---|
-| **Persian 1000** (phrase deck) | repo root: `index.html`, `base.json`, `core.json`, `weeks/`, `glossary.json`, `sw.js` | `https://alirghase.github.io/bolbol/` | The original no-build, single-file phrase app with its Sunday job. Keep it no-build and working; the Sunday job commits `weeks/wNNN.json` here. |
-| **Bolbol portal** (the tools) | `lab/` (Vite + Preact + TS) | `https://alirghase.github.io/bolbol/lab/` | The portal with 5 tabs and the 18 tools from `docs/tools/`, added one per PR |
+| **Persian 1000** (phrase deck) | repo root: `index.html`, `base.json`, `core.json`, `weeks/`, `glossary.json`, `sw.js` | `https://alirghase.github.io/bolbol/phrases/` | The original no-build, single-file phrase screen with its Sunday job, now Bolbol's Phrases tool (not installable on its own). Keep it no-build and working; the Sunday job commits `weeks/wNNN.json` here. |
+| **Bolbol portal** (the tools) | `lab/` (Vite + Preact + TS) | `https://alirghase.github.io/bolbol/` (the one installable app; `/bolbol/lab/` redirects here) | The portal with 5 tabs and the 18 tools from `docs/tools/`, added one per PR |
 
 The repository was called `persian-1000` until December 2026 (decisions.md, D-02). Everything below about `src/`, `public/`, `scripts/` and `pnpm` means inside `lab/`.
 
@@ -72,10 +72,10 @@ lab/bridge/      optional Python transcription server
 lab/evals/<slug>/  prompt fixtures + expected outputs
 lab/public/data/ verbs.json, topics.json, graded/ (generated content)
 docs/            specs (repo root)
-.github/workflows/pages.yml  builds lab/ and deploys it with Persian 1000 to GitHub Pages
+.github/workflows/pages.yml  builds lab/ to the site root, Persian 1000 to phrases/, old-lab/ to lab/
 ```
 
-Persian 1000's data is in the same repo, so there is no sync step: the deploy copies the root files next to `lab/`, and Bolbol fetches them from `../base.json`, `../weeks/…`, `../glossary.json` at runtime.
+Persian 1000's data is in the same repo, so there is no sync step: the deploy copies the root files to `phrases/`, and Bolbol fetches them from `phrases/base.json`, `phrases/weeks/…`, `phrases/glossary.json` at runtime.
 
 A tool may import from `core/` and `ui/`, never from another tool. If two tools need the same thing, move it to `core/` or `ui/`.
 

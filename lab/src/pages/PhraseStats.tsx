@@ -59,7 +59,7 @@ export function PhraseStats() {
 
       <div class="row" style={{ justifyContent: 'space-between' }}>
         <div class="small"><b>{s.dueToday}</b> due today <span class="muted">· {s.dueTomorrow} tomorrow</span></div>
-        <a class="btn sm" href="../">Review</a>
+        <a class="btn sm" href="phrases/">Review</a>
       </div>
       <div class="small faint">Young means remembered for under 21 days; mature means 21 days or more.</div>
     </section>
