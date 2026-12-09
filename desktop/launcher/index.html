@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bolbol</title>
+<style>
+  :root { color-scheme: light dark; --bg: #f6efe4; --ink: #2b211b; --muted: #7a6a5c; --accent: #2f6f62; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #1a1613; --ink: #efe4d6; --muted: #a8988a; --accent: #7cc0ae; } }
+  html, body { height: 100%; margin: 0; }
+  body { display: grid; place-items: center; background: var(--bg); color: var(--ink);
+         font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; text-align: center; }
+  main { padding-inline: 24px; max-inline-size: 26rem; }
+  svg { inline-size: 96px; block-size: 96px; }
+  h1 { font: 600 1.6rem/1.2 ui-serif, Georgia, serif; margin: 8px 0 4px; }
+  p { color: var(--muted); margin: 0 0 18px; }
+  .row { display: flex; gap: 10px; justify-content: center; }
+  button { font: inherit; border: 0; border-radius: 999px; padding: 10px 18px; cursor: pointer; }
+  .primary { background: var(--accent); color: var(--bg); }
+  .ghost { background: transparent; color: var(--accent); box-shadow: inset 0 0 0 1.5px var(--accent); }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <svg viewBox="0 0 56 56" aria-hidden="true"><g transform="">
+    <path d="M3 47 Q24 41 53 45" fill="none" stroke="#8a6a4a" stroke-width="2.6" stroke-linecap="round" />
+    <ellipse cx="11" cy="41.5" rx="4" ry="2" transform="rotate(-25 11 41.5)" fill="#8fb38a" />
+    <ellipse cx="46" cy="40.5" rx="4" ry="2" transform="rotate(20 46 40.5)" fill="#8fb38a" />
+    <path d="M38 33 L53 40 L50 43 L37 38 Z" fill="#8f7660" />
+    <ellipse cx="29" cy="33" rx="12.5" ry="10" fill="#b89c80" />
+    <ellipse cx="27" cy="36.5" rx="8" ry="6" fill="#f4e7d4" />
+    <ellipse cx="38.5" cy="39" rx="3.2" ry="2.1" fill="#e9b949" />
+    <path d="M31 30 Q37 28 41 33" fill="none" stroke="#8f7660" stroke-width="1.6" stroke-linecap="round" />
+    <path d="M17 15 L20 9 L23 14 Z" fill="#3f322b" />
+    <circle cx="21" cy="21" r="8" fill="#3f322b" />
+    <ellipse cx="23.5" cy="23.5" rx="3.2" ry="2.3" fill="#fffaf2" />
+    <circle cx="18.6" cy="19.6" r="1.9" fill="#fffaf2" />
+    <circle cx="18.3" cy="19.6" r="1.1" fill="#1b1410" />
+    <path d="M13.6 20.6 L8.8 22 L13.6 23.2 Z" fill="#d99a32" />
+    <path d="M26 42.5 L25 46 M31 42.5 L31 46" stroke="#8a6a4a" stroke-width="1.4" stroke-linecap="round" />
+  </g></svg>
+  <h1>Bolbol <span lang="fa" dir="rtl">بلبل</span></h1>
+  <p id="msg">Opening…</p>
+  <div class="row" id="actions" hidden>
+    <button class="primary" id="retry">Try again</button>
+    <button class="ghost" id="anyway">Open anyway</button>
+  </div>
+</main>
+<script>
+  // The app shows the live site, so every update to Bolbol reaches it with no new download.
+  const LIVE = 'https://alirghase.github.io/bolbol/lab/';
+  const msg = document.getElementById('msg');
+  const actions = document.getElementById('actions');
+
+  async function reachable() {
+    const ctrl = new AbortController();
+    const t = setTimeout(() => ctrl.abort(), 6000);
+    try {
+      await fetch(LIVE + 'manifest.webmanifest', { mode: 'no-cors', cache: 'no-store', signal: ctrl.signal });
+      return true;
+    } catch { return false; } finally { clearTimeout(t); }
+  }
+
+  async function go() {
+    actions.hidden = true;
+    msg.textContent = 'Opening…';
+    if (await reachable()) { location.replace(LIVE); return; }
+    msg.textContent = "You're offline. Bolbol opens from the internet; if you've used it on this Mac before, Open anyway may still work.";
+    actions.hidden = false;
+  }
+
+  document.getElementById('retry').onclick = go;
+  document.getElementById('anyway').onclick = () => location.replace(LIVE);
+  addEventListener('online', go);
+  go();
+</script>
+</body>
+</html>
