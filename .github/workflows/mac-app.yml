@@ -1,0 +1,69 @@
+# Builds Bolbol.app (desktop/, a Tauri shell around the live site) and publishes
+# Bolbol.dmg on the "mac-app" release, so this link always gives the newest build:
+#   https://github.com/alirghase/bolbol/releases/latest/download/Bolbol.dmg
+# The app loads the live site, so ordinary Bolbol changes need no new build;
+# this only runs when desktop/ changes (or by hand).
+name: Mac app
+
+on:
+  push:
+    branches: [main]
+    paths: ['desktop/**', '.github/workflows/mac-app.yml']
+  pull_request:
+    paths: ['desktop/**', '.github/workflows/mac-app.yml']
+  workflow_dispatch:
+
+concurrency:
+  group: mac-app-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-latest
+    permissions:
+      contents: write
+    defaults:
+      run:
+        working-directory: desktop
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          package_json_file: desktop/package.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: desktop/pnpm-lock.yaml
+      - name: Rust for Apple Silicon and Intel
+        run: rustup target add aarch64-apple-darwin x86_64-apple-darwin
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            desktop/src-tauri/target
+          key: mac-cargo-${{ hashFiles('desktop/src-tauri/Cargo.lock') }}
+      - run: pnpm install --frozen-lockfile
+      - name: Build Bolbol.app and Bolbol.dmg (universal, ad-hoc signed)
+        run: pnpm tauri build --target universal-apple-darwin
+      - name: Check the bundle
+        run: |
+          APP=src-tauri/target/universal-apple-darwin/release/bundle/macos/Bolbol.app
+          /usr/libexec/PlistBuddy -c 'Print :NSMicrophoneUsageDescription' "$APP/Contents/Info.plist"
+          codesign -d --entitlements - "$APP" | grep -q audio-input
+          lipo -archs "$APP/Contents/MacOS/bolbol"
+          cp src-tauri/target/universal-apple-darwin/release/bundle/dmg/*.dmg "$RUNNER_TEMP/Bolbol.dmg"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Bolbol.dmg
+          path: ${{ runner.temp }}/Bolbol.dmg
+      - name: Publish the download
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete mac-app --cleanup-tag --yes || true
+          gh release create mac-app "$RUNNER_TEMP/Bolbol.dmg" --latest \
+            --title "Bolbol for Mac" \
+            --notes "Download Bolbol.dmg, open it and drag Bolbol into Applications. The first time, macOS asks you to allow it in System Settings → Privacy & Security → Open Anyway (the app isn't notarised by Apple). It loads the live Bolbol site, so it stays up to date by itself. Built from ${GITHUB_SHA::7}."

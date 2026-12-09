@@ -1,0 +1,14 @@
+{
+  "name": "bolbol-desktop",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "icons": "tauri icon app-icon.png",
+    "build": "tauri build",
+    "tauri": "tauri"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  },
+  "packageManager": "pnpm@10.28.0"
+}
