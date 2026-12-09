@@ -9,11 +9,16 @@ export default defineConfig({
   plugins: [
     preact(),
     VitePWA({
-      registerType: 'prompt',
+      // autoUpdate: a new deploy activates on its own and the page reloads, so the
+      // installed Mac/iPhone app never sits on an old build waiting for a prompt.
+      registerType: 'autoUpdate',
       includeAssets: ['icon.png'],
       manifest: {
         name: 'Bolbol · بلبل',
         short_name: 'Bolbol',
+        // Its own identity and scope (/bolbol/lab/), so it installs as its own app and is
+        // never claimed by Persian 1000 (/bolbol/) or any other app on alirghase.github.io.
+        id: './',
         start_url: './',
         scope: './',
         display: 'standalone',
