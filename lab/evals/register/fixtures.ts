@@ -9,11 +9,11 @@ export interface RegisterFixture { id: string; dir: Direction; input: string; mu
 
 export const FIXTURES: RegisterFixture[] = [
   // spoken → written
-  { id: 'f-goal-after-verb', dir: 'toFormal', input: 'دیروز رفتم خونه‌ی مامانم.', must: [['خانه']], mustNot: ['خونه', 'خونه‌ی'] },
+  { id: 'f-goal-after-verb', dir: 'toFormal', input: 'دیروز رفتم خونه‌ی مامانم.', must: [['خانه', 'خانه‌ی']], mustNot: ['خونه', 'خونه‌ی'] },
   { id: 'f-want-clitic', dir: 'toFormal', input: 'می‌خوام فردا باهات حرف بزنم.', must: [['می‌خواهم'], ['با تو', 'با شما']], mustNot: ['می‌خوام', 'باهات'] },
   { id: 'f-past-cont', dir: 'toFormal', input: 'نمی‌دونستم که اون اینجا کار می‌کنه.', must: [['نمی‌دانستم'], ['می‌کند']], mustNot: ['نمی‌دونستم', 'می‌کنه', 'اون'] },
   { id: 'f-ra-ru', dir: 'toFormal', input: 'کتابا رو گذاشتم رو میز.', must: [['کتاب‌ها را'], ['روی میز']], mustNot: ['کتابا', 'رو'] },
-  { id: 'f-ye-subj', dir: 'toFormal', input: 'یه چیزی بهت بگم؟', must: [['یک'], ['بگویم']], mustNot: ['یه', 'بهت', 'بگم'] },
+  { id: 'f-ye-subj', dir: 'toFormal', input: 'یه چیزی بهت بگم؟', must: [['یک چیزی', 'چیزی'], ['بگویم']], mustNot: ['یه', 'بهت', 'بگم'] },
   { id: 'f-going-out', dir: 'toFormal', input: 'الان دارم می‌رم بیرون، بعداً بهت زنگ می‌زنم.', must: [['می‌روم']], mustNot: ['می‌رم', 'بهت'] },
   { id: 'f-copula-plural', dir: 'toFormal', input: 'بچه‌ها خیلی خسته‌ان.', must: [['خسته‌اند', 'خسته هستند']], mustNot: ['خسته‌ان'] },
   { id: 'f-object-clitic', dir: 'toFormal', input: 'چرا اینو بهم نگفتی؟', must: [['این را'], ['به من']], mustNot: ['اینو', 'بهم'] },

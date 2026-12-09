@@ -12,6 +12,21 @@ import { FIXTURES } from './fixtures';
  */
 
 const words = (s: string) => tokenise(s).filter((t) => t.isPersian).map((t) => key(t.text));
+
+/**
+ * Spelling variants that are both standard, folded to one form before comparing to a corpus
+ * reference: «تو است» = «توست» (است after a long vowel) and «کیفم رو» = «کیفمو» (spoken رو after a consonant).
+ */
+function canonical(ws: string[]): string[] {
+  const out: string[] = [];
+  for (const w of ws) {
+    const prev = out[out.length - 1];
+    if (prev && w === 'است' && /[اوی]$/.test(prev)) out[out.length - 1] = `${prev}ست`;
+    else if (prev && w === 'رو' && !/[اوه]$/.test(prev)) out[out.length - 1] = `${prev}و`;
+    else out.push(w);
+  }
+  return out;
+}
 const padded = (s: string) => ` ${words(s).join(' ')} `;
 const hasWords = (text: string, w: string) => padded(text).includes(` ${words(w).join(' ')} `);
 
@@ -57,7 +72,7 @@ it('polishes the engine draft into the target register', async () => {
       if (words(draft.text).join(' ') === words(ref).join(' ')) continue;
       corpus++;
       const out = await polish(src, dir, draft, settings);
-      const dist = tokenDistance(words(out.text), words(ref));
+      const dist = tokenDistance(canonical(words(out.text)), canonical(words(ref)));
       if (dist === 0) exact++;
       const notes: string[] = [];
       if (dist > 1) notes.push(`${dist} words from «${ref}», got «${out.text}»`);
