@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { normalise } from '../fa';
-import { INTENSIVE, LIGHT, PLACEMENT, WEEKS, speakShare, total, weekFor } from './plan';
+import { INTENSIVE, LIGHT, MISSIONS, PLACEMENT, WEEKS, speakShare, total, weekFor } from './plan';
+import { SCENARIOS } from '../../tools/sara/prompts';
 
 describe('personal plan', () => {
   it('has 26 consecutive Monday weeks ending in the re-sit week', () => {
@@ -39,10 +40,16 @@ describe('personal plan', () => {
     expect(PLACEMENT.results.map((r) => r.skill)).toEqual(['Speaking', 'Listening', 'Reading', 'Writing']);
   });
 
-  it('keeps the intensive day at 2–2.5 hours, mostly speaking, with a 1-hour fallback', () => {
-    expect(total(INTENSIVE)).toBeGreaterThanOrEqual(120);
-    expect(total(INTENSIVE)).toBeLessThanOrEqual(150);
+  it('keeps the full day at 2 hours, mostly speaking, and the 1-hour day as its first blocks', () => {
+    expect(total(INTENSIVE)).toBe(120);
     expect(speakShare(INTENSIVE)).toBeGreaterThanOrEqual(0.55);
     expect(total(LIGHT)).toBe(60);
+    expect(LIGHT).toEqual(INTENSIVE.slice(0, LIGHT.length));
+    expect(INTENSIVE[0]!.what).toBe('Daily Three');
+  });
+
+  it('points every early mission at two real Sara scenarios', () => {
+    const ids = SCENARIOS.map((s) => s.id);
+    for (const m of Object.values(MISSIONS)) for (const id of m.sara) expect(ids).toContain(id);
   });
 });

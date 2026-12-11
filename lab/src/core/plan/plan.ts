@@ -52,33 +52,56 @@ export const PHASES = [
 export interface Block { mins: number; what: string; how: string; /** Counts as speaking output. */ speak?: boolean }
 
 /**
- * Intensive track (chosen 11 Dec 2026, goal: B2 speaking by 9 June): about 2¼ hours a day, roughly
- * 60% of it speaking out loud, Persian only from Monday 14 Dec.
+ * The missions plan (adopted 11 Dec 2026 after the tutor tournament, D-40;
+ * doc https://claude.ai/artifact/V3C6YX57PXJnRgrdRL3RPo). Blocks run in order of value: stop anywhere
+ * and the most valuable part is done. 2 hours = all blocks; 1 hour = the first three (LIGHT); 30 minutes =
+ * Daily Three plus a shorter mission; 10 minutes = the Daily Three alone. Block names start with the kind
+ * dayFor() matches (Daily Three, Mission, Memorise, Listen, Talk, Write).
  */
 export const INTENSIVE: Block[] = [
-  { mins: 15, what: 'Memorise', how: 'Phrase deck due cards, then Verb Coach on this week\'s structure.' },
-  { mins: 20, what: 'Shadow and record', how: 'Shadow one minute of this week\'s listening at full speed, then record a 4-3-2 monologue in Fluency Mirror.', speak: true },
-  { mins: 30, what: 'Friend chat, Persian only', how: 'Today\'s topic. Use this week\'s structure at least 3 times. No English: ask یعنی چی؟ or چطوری میگن…؟ instead.', speak: true },
-  { mins: 10, what: 'Debrief', how: 'Paste or record the chat in Debrief; add its top 3 fixes to your cards.' },
-  { mins: 30, what: 'Drill with Claude or Sara, Persian only', how: 'Ask for this week\'s drill in the project chat, or do a Sara role play on the week\'s topic.', speak: true },
-  { mins: 20, what: 'Listen at full speed', how: 'This week\'s listening at B2 speed: once without text, once with, then re-listen without.' },
-  { mins: 10, what: 'Write', how: 'Daftar: 5 sentences with the structure, Persian keyboard, half-spaces.' },
+  { mins: 8, what: 'Daily Three', how: 'Fluency Mirror, free talk: 3 minutes on this week\'s mission topic, read your top 3 fixes, then tell it again. Your score: words a minute, errors a minute, English words.', speak: true },
+  { mins: 29, what: 'Mission', how: 'Sara role-play: rehearse this week\'s mission (help allowed, 12 min), say each of Sara\'s fixes 3 times (5 min), then the hard run: a sibling scene with a surprise, no English (12 min).', speak: true },
+  { mins: 23, what: 'Memorise', how: 'Verb Coach on your #1 error (8 min), then the Phrase deck: due cards plus 10 new core phrases, out loud (15 min).' },
+  { mins: 20, what: 'Listen', how: 'This week\'s dialogue: no text first, answer the detail questions, then shadow 4 lines.' },
+  { mins: 30, what: 'Talk', how: 'Persian only; stuck? ask "yani chi?". After a friend call, a 3-minute spoken retell in Debrief. No friend: rerun an old mission with Sara (10 min), then free chat with Sara.', speak: true },
+  { mins: 10, what: 'Write', how: 'Daftar: the mission as a WhatsApp message (a formal email from April).' },
 ];
 
-/** Weekly fixtures on the intensive track. */
+/** Weekly and monthly fixtures. */
 export const WEEKLY: { what: string; how: string; link?: Link }[] = [
-  { what: 'Long friend chat, 45 min (Wednesday and Saturday)', how: 'Your friend is your tutor: the whole chat in Persian, on the week\'s theme. Record it (with her OK) or note your key sentences, then run it through Debrief so Claude gives the corrections a tutor would.' },
-  { what: 'Sunday review, 30 min', how: 'Record a 3-minute monologue on the week\'s theme, compare with last Sunday\'s, and pick next week\'s top 5 errors.' },
+  { what: 'Sunday, 45 min', how: 'A Daily Three on a topic you haven\'t seen, one Majid episode at normal speed with no subtitles plus a 2-minute spoken retell, and next week\'s mission card.' },
+  { what: 'The 9th of each month, 60 min', how: 'Daily Three on an unseen topic, an unseen "boss" mission, one B2 listening with detail questions, a Daftar task, and Then vs Now: your 12 Dec recording next to today\'s. Fail one: a 7-day repair week and a retest on the 16th.' },
+  { what: 'Friend days', how: 'Once a week she can play the hard run from a role card (a Live star). Calls are never recorded; retell them in Debrief. Nothing waits for a human.' },
 ];
 
-/** Fallback when a day is short: the original hour. */
-export const LIGHT: Block[] = [
-  { mins: 10, what: 'Memorise', how: 'Phrase deck due cards, then Verb Coach on this week\'s structure.' },
-  { mins: 15, what: 'Converse', how: 'Chat with your friend on today\'s topic, Persian only. Debrief it after.', speak: true },
-  { mins: 15, what: 'Listen', how: 'This week\'s listening, once without text, once with.' },
-  { mins: 10, what: 'Write', how: 'Daftar: 3–5 sentences using the structure.' },
-  { mins: 10, what: 'Drill', how: 'This week\'s drill with Claude or Sara.', speak: true },
-];
+/** The 1-hour day: the first three blocks of the 2-hour day. */
+export const LIGHT: Block[] = INTENSIVE.slice(0, 3);
+
+/** Ramp (missions plan): minutes a day by plan week, moving up only after 5 of 7 days on target. */
+export const RAMP = [
+  { fromWeek: 1, mins: 60 },
+  { fromWeek: 2, mins: 90 },
+  { fromWeek: 3, mins: 120, note: '120 on 5 days, 60 on 2' },
+] as const;
+
+export const RAMP_RULES = [
+  'Move up only after 5 of 7 days on target.',
+  'Missed a day: the next day is 30 minutes. Never make up lost time.',
+  'Missed two in a row: drop one level for the rest of the week.',
+  'Christmas Eve to Boxing Day: 30-minute days.',
+  'Month 1 is graded on the habit: 20 of 27 days logged and 120 minutes reached once by 9 Jan.',
+] as const;
+
+/** This week's mission: rehearse the first scene, then the hard run is a sibling scene with a surprise. */
+export interface Mission { rehearse: string; hard: string; sara: [string, string] }
+
+/** Missions for the weeks before build 3 adds the Family Map; Sara scenario ids in `sara`. */
+export const MISSIONS: Record<number, Mission> = {
+  1: { rehearse: 'Call your aunt', hard: 'Call Grandma', sara: ['aunt', 'grandma'] },
+  2: { rehearse: 'A family gathering', hard: 'Describe your Yalda table to an older relative', sara: ['relatives', 'eid'] },
+  3: { rehearse: 'Order at a restaurant for three', hard: 'Haggle in the bazaar', sara: ['restaurant', 'bazaar'] },
+  4: { rehearse: 'Taarof at a mehmooni', hard: 'A Nowruz visit to an older relative', sara: ['mehmooni', 'eid'] },
+};
 
 export const total = (b: Block[]): number => b.reduce((a, x) => a + x.mins, 0);
 export const speakShare = (b: Block[]): number => b.filter((x) => x.speak).reduce((a, x) => a + x.mins, 0) / total(b);
@@ -266,10 +289,10 @@ const LISTEN_TOOLS = ['listening', 'clip-miner'];
 /** The block kinds, matched by the start of each block's name so the lists in this file can be reworded. */
 const KINDS: { re: RegExp; habit: DayBlock['habit'] }[] = [
   { re: /^Memorise/, habit: 2 },
-  { re: /^Shadow/, habit: 4 },
-  { re: /^(Friend chat|Converse)/, habit: 5 },
+  { re: /^(Shadow|Daily Three)/, habit: 4 },
+  { re: /^(Friend chat|Converse|Talk)/, habit: 5 },
   { re: /^Debrief/, habit: 9 },
-  { re: /^Drill/, habit: 10 },
+  { re: /^(Drill|Mission)/, habit: 10 },
   { re: /^Listen/, habit: 6 },
   { re: /^Write/, habit: 7 },
 ];
@@ -290,9 +313,13 @@ export function dayFor(date: string, track: Track = 'intensive'): DayBlock[] {
       case 2: return { ...base, tool: 'phrases', detail: b.how };
       case 4: return { ...base, tool: 'mirror', detail: b.how };
       // The friend is a bonus, not a dependency: Sara stands in when they can't talk.
-      case 5: return { ...base, tool: 'debrief', detail: `${live ? `Today: ${week!.topics[live.day]}. ${b.how.replace(/^Today's topic\. /, '')}` : b.how} Friend not free? Do it with Sara.` };
+      case 5: return { ...base, tool: 'debrief', detail: `${live ? `Today: ${week!.topics[live.day]}. ${b.how.replace(/^Today's topic\. /, '')}` : b.how}${/Sara/.test(b.how) ? '' : ' Friend not free? Do it with Sara.'}` };
       case 9: return { ...base, tool: 'debrief', detail: b.how };
-      case 10: return { ...base, tool: week && SPEAK_TOOLS.includes(week.tool) ? week.tool : 'sara', detail: week ? `${week.drill.what} ${b.how}` : b.how };
+      case 10: {
+        const m = week ? MISSIONS[week.n] : undefined;
+        if (/^Mission/.test(b.what)) return { ...base, tool: 'sara', detail: `${m ? `This week: ${m.rehearse}, then the hard run: ${m.hard}. ` : ''}${week ? `Press on: ${week.drill.what} ` : ''}${b.how}` };
+        return { ...base, tool: week && SPEAK_TOOLS.includes(week.tool) ? week.tool : 'sara', detail: week ? `${week.drill.what} ${b.how}` : b.how };
+      }
       case 6: return { ...base, tool: week && LISTEN_TOOLS.includes(week.tool) ? week.tool : 'listening', detail: week ? week.listen : b.how };
       case 7: return { ...base, tool: week?.tool === 'register' ? 'register' : 'daftar', detail: week ? week.write : b.how };
     }
