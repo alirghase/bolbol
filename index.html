@@ -760,7 +760,13 @@ async function boot(){
   route();
   merge(loadLocal());
   const dbP=startDb(),wkP=loadWeeks(),fsP=initFsrs();loadAudioIds();
-  try{if('serviceWorker' in navigator&&window.top===window&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
+  /* An installed app resumes the old page from memory, so updates never showed. On return to the app, check for a
+     new deploy; when the new service worker takes over, reload once to load it. */
+  try{if('serviceWorker' in navigator&&window.top===window&&(location.protocol==='https:'||location.hostname==='localhost')){
+    const had=!!navigator.serviceWorker.controller;let reloaded=false;
+    navigator.serviceWorker.register('sw.js').then(reg=>{document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')reg.update().catch(()=>{})})}).catch(()=>{});
+    navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!reloaded){reloaded=true;location.reload()}});
+  }}catch(e){}
   try{const r=await fetch('base.json');if(!r.ok)throw 0;base=await r.json()}
   catch(e){$('#study').innerHTML='<p class="msg">Couldn’t load the phrases. Check your connection and reopen the page.</p>'}
   await fsP;

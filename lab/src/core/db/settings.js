@@ -1,0 +1,17 @@
+export const DEFAULT_SETTINGS = {
+    keys: {},
+    transcriber: 'openai',
+    bridgeUrl: 'http://localhost:8765',
+    models: {},
+    ttsVoice: 'browser',
+    redactNames: [],
+    consents: [],
+    dailyNew: 20,
+    weeklyFocus: [],
+    showFinglish: false,
+    monthlyBudgetUsd: 100,
+    saraCapUsd: 20,
+    saraAutoSend: true,
+    creditCycleDay: 26,
+    timezone: 'Europe/London',
+};
