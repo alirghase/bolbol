@@ -1,4 +1,5 @@
 import { db, londonDate, recordMetric, setHabit, ulid, type ErrorRow, type SessionRow, type Settings } from '../../core/db';
+import { focusFor } from '../../core/plan/focus';
 import { key, normalise } from '../../core/fa';
 import { parse, type ConverseMessage } from '../../core/claude/client';
 import { clampSeverity, type CardDraft } from '../../core/claude/schemas';
@@ -290,7 +291,7 @@ export async function analyse(st: SaraState, settings: Settings): Promise<SaraSt
   const known = (await db.cards.where('source.tool').equals('sara').toArray()).slice(-60).map((c) => c.fa);
   const r = await parse({
     route: 'correct', tool: 'sara', system: ANALYSE_SYSTEM, schema: AnalysisOut, settings,
-    input: `<weekly_focus>${settings.weeklyFocus.join(', ')}</weekly_focus>\n<known_phrases>${known.join(' / ')}</known_phrases>\n<chat>\n${lines.join('\n')}\n</chat>`,
+    input: `<weekly_focus>${focusFor(londonDate(), settings.weeklyFocus).join('; ')}</weekly_focus>\n<known_phrases>${known.join(' / ')}</known_phrases>\n<chat>\n${lines.join('\n')}\n</chat>`,
   });
   const keys = await existingKeys();
   const result: AnalysisOut = {

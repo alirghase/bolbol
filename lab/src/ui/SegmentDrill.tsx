@@ -4,6 +4,7 @@ import { MISS_TAGS, check, type MissTag, type Quick, type SegResult } from '../c
 import { FaText } from './FaText';
 import { Icon } from './Icon';
 import { WordAlign } from './WordAlign';
+import { Shadow } from './Shadow';
 import type { SegmentPlayer } from './player';
 import { settings } from './state';
 
@@ -23,6 +24,8 @@ export function SegmentDrill(props: {
   results: SegResult[];
   onResult: (r: SegResult) => Promise<void>;
   onDone: () => void;
+  /** Which tool is drilling, for the shadowing count. */
+  tool?: 'listening' | 'clip-miner';
 }) {
   const { segments, player, known, glosses, results } = props;
   const at = Math.min(results.length, segments.length - 1);
@@ -134,6 +137,8 @@ export function SegmentDrill(props: {
                 ))}
               </div>
             )}
+
+            <Shadow key={at} play={() => player.play(seg.start, seg.end, false)} tool={props.tool ?? 'listening'} />
 
             <button class="btn ghost" aria-pressed={shown.starred} onClick={() => setShown({ ...shown, starred: !shown.starred })}
               style={shown.starred ? { background: 'var(--accent-soft)', color: 'var(--accent)' } : undefined}>

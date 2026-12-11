@@ -289,7 +289,8 @@ export function dayFor(date: string, track: Track = 'intensive'): DayBlock[] {
     switch (habit) {
       case 2: return { ...base, tool: 'phrases', detail: b.how };
       case 4: return { ...base, tool: 'mirror', detail: b.how };
-      case 5: return { ...base, tool: 'debrief', detail: live ? `Today: ${week!.topics[live.day]}. ${b.how.replace(/^Today's topic\. /, '')}` : b.how };
+      // The friend is a bonus, not a dependency: Sara stands in when they can't talk.
+      case 5: return { ...base, tool: 'debrief', detail: `${live ? `Today: ${week!.topics[live.day]}. ${b.how.replace(/^Today's topic\. /, '')}` : b.how} Friend not free? Do it with Sara.` };
       case 9: return { ...base, tool: 'debrief', detail: b.how };
       case 10: return { ...base, tool: week && SPEAK_TOOLS.includes(week.tool) ? week.tool : 'sara', detail: week ? `${week.drill.what} ${b.how}` : b.how };
       case 6: return { ...base, tool: week && LISTEN_TOOLS.includes(week.tool) ? week.tool : 'listening', detail: week ? week.listen : b.how };

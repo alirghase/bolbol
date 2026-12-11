@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
+import { focusFor } from '../../core/plan/focus';
+import { londonDate } from '../../core/db';
 import { db, recordMetric, type SessionRow } from '../../core/db';
 import { converse, ClaudeError } from '../../core/claude/client';
 import { availableTranscribers, startRecording, type Recording, type Transcriber } from '../../core/speech';
@@ -241,7 +243,7 @@ function Chat({ id }: { id: string }) {
     try {
       const r = await converse({
         tool: 'sara', settings: settings.value, system: SARA_SYSTEM,
-        context: buildContext(s, ph, settings.value.weeklyFocus), messages: buildMessages(s),
+        context: buildContext(s, ph, focusFor(londonDate(), settings.value.weeklyFocus)), messages: buildMessages(s),
         onText: (_d, soFar) => {
           firstText ??= performance.now() - t0;
           setStreaming(display(soFar, s.redactions));

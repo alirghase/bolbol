@@ -256,7 +256,7 @@ function Drill({ s, onChange }: { s: SessionRow; onChange: (s: SessionRow) => vo
   return (
     <>
       {st.approxTimes && <div class="banner">Segment times are estimated (your transcriber gives no word times), so a segment may start a word early or late.</div>}
-      <SegmentDrill
+      <SegmentDrill tool="clip-miner"
         segments={st.segments}
         player={player}
         known={known}

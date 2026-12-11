@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'preact/hooks';
 import { loadP1000, p1000Progress } from '../core/srs/p1000';
+import { PhraseAudio } from './PhraseAudio';
 import { deckStats, isCore, type DeckStats } from '../core/srs/p1000-stats';
 
 const BANDS = [
@@ -84,6 +85,7 @@ export function PhraseStats() {
         <div class="small"><b>{s.dueToday}</b> due today <span class="muted">· {s.dueTomorrow} tomorrow</span></div>
         <a class="btn sm" href="phrases/">Review</a>
       </div>
+      <PhraseAudio />
       <div class="small faint">Young means remembered for under 21 days; mature means 21 days or more.</div>
     </section>
   );

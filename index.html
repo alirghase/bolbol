@@ -71,6 +71,7 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch}
 .show{width:100%;min-height:56px;border:2px solid var(--tqd);--ledge:var(--tqd);border-radius:18px;background:var(--tq);color:var(--on);font-size:19px;font-weight:900;margin-bottom:4px}
 .grades{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 .grades button{min-height:62px;border-radius:16px;border:2px solid;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2;font-weight:900;font-size:16px;margin-bottom:4px}
+.swipe{text-align:center;font-size:12px;color:var(--mut);font-weight:700;margin-top:2px}
 .grades small{font-weight:700;font-size:13px;opacity:.85}
 .grades .g0{background:var(--pink);border-color:var(--redl);--ledge:var(--redl);color:var(--red)}
 .grades .g1{background:var(--saft);border-color:var(--sfl);--ledge:var(--sfl);color:var(--sfk)}
@@ -508,8 +509,13 @@ function feedbackIssueUrl(){
 /* ---------- speech ---------- */
 function findVoice(){try{faVoice=speechSynthesis.getVoices().find(v=>/^fa/i.test(v.lang))||null}catch(e){faVoice=null}}
 try{findVoice();speechSynthesis.onvoiceschanged=()=>{findVoice();renderStudy()}}catch(e){}
-const canSpeak=()=>!!tts||!!faVoice;
-async function speak(text){
+/* Offline voices: Bolbol (Me → Phrases → Offline audio) caches an Azure mp3 per phrase at audio/<id>.mp3 in Cache Storage. */
+let audioIds=new Set(),player=null;
+async function loadAudioIds(){try{if(!window.caches)return;const c=await caches.open('bolbol-phrase-audio');audioIds=new Set((await c.keys()).map(r=>decodeURIComponent((r.url.split('/audio/')[1]||'').replace(/\.mp3$/,''))).filter(Boolean));if(audioIds.size)renderStudy()}catch(e){}}
+async function playCached(id){try{if(!audioIds.has(id))return false;const c=await caches.open('bolbol-phrase-audio');const r=await c.match(new URL('audio/'+encodeURIComponent(id)+'.mp3',location.href).href);if(!r)return false;const url=URL.createObjectURL(await r.blob());if(player){player.pause();URL.revokeObjectURL(player.src)}player=new Audio(url);player.playbackRate=1;await player.play();return true}catch(e){return false}}
+const canSpeak=()=>!!tts||!!faVoice||audioIds.size>0;
+async function speak(text,id){
+  if(id&&await playCached(id))return;
   if(tts){try{await tts.speak(text,{language:'fa'});return}catch(e){if(e&&e.code==='not_granted'){tts=null;renderStudy()}if(!faVoice){if(e&&e.code==='rate_limited')toast('One moment, then try again.');return}}}
   if(faVoice){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.voice=faVoice;u.lang=faVoice.lang;u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
 }
@@ -554,10 +560,10 @@ function renderStudy(anim){
   const gl=['Again','Hard','Good','Easy'].map((n,g)=>`<button class="g${g}" data-g="${g}">${n}<small>${outs?fmtIv(outs[g].due-Date.now()):fmtGap(next(c,g)[1]-t)}</small></button>`).join('');
   const k=counts(),left=`<div class="left" aria-label="Left in this session"><span class="n" title="New">${k.n} new</span><span class="l" title="Learning">${k.l} learning</span><span class="r" title="To review">${k.r} to review</span></div>`;
   el.innerHTML=`${left}<div class="card${anim?' in':''}"><div class="meta"><span>${esc(catName(p.cat))}${combo>=3?` · <span class="combo">Combo ${combo}</span>`:''}</span>${boxes}</div>
-  <div class="front" id="front">${fe?`<div class="q">${esc(p.en)}</div>`:`<div class="q fa" lang="fa">${esc(p.fa)}</div>`}${revealed?'':`<div class="hint">${fe?'Say it out loud in Persian, then tap to check.':'Read it aloud. What does it mean? Tap to check.'}</div>`}</div>
+  <div class="front" id="front">${fe?`<div class="q">${esc(p.en)}</div>`:`<div class="q fa" lang="fa">${esc(p.fa)}</div>`}${revealed?'':`<div class="hint">${fe?'Say it out loud in Persian, then tap or swipe to check.':'Read it aloud. What does it mean? Tap to check.'}</div>`}</div>
   ${revealed?`<div class="ans">${fe?`<div class="fa big" lang="fa">${esc(p.fa)}</div>`:`<div class="en">${esc(p.en)}</div>`}<div class="say">${canSpeak()?'Now say it again, copying the voice.':'Now say it again out loud.'}</div>${wmapHtml(p)}${extraHtml(p)}${toolsHtml(p)}</div>`:''}</div>
-  <div class="act">${revealed?`<div class="grades">${gl}</div>`:'<button class="show" id="showBtn">Show answer</button>'}</div>`;
-  if(revealed&&S.settings.auto&&canSpeak())speak(p.fa);
+  <div class="act">${revealed?`<div class="grades">${gl}</div>${'ontouchstart' in window?'<div class="swipe">Swipe right for Good, left for Again</div>':''}`:'<button class="show" id="showBtn">Show answer</button>'}</div>`;
+  if(revealed&&S.settings.auto&&canSpeak())speak(p.fa,p.id);
 }
 function reveal(){if(cur&&!revealed){revealed=true;renderStudy()}}
 
@@ -657,7 +663,7 @@ document.addEventListener('click',e=>{
   const b=e.target.closest('button,#front');if(!b)return;
   if(b.id==='front'||b.id==='showBtn')return reveal();
   if(b.dataset.g)return grade(+b.dataset.g);
-  if(b.dataset.say){const p=byId.get(b.dataset.say);if(p)speak(p.fa);return}
+  if(b.dataset.say){const p=byId.get(b.dataset.say);if(p)speak(p.fa,p.id);return}
   if(b.dataset.rep)return openReport(b.dataset.rep);
   if(b.dataset.web){location.hash='#web-'+encodeURIComponent(b.dataset.web);return}
   if(b.dataset.word){$('#q').value=b.dataset.word;$('#cat').value='';location.hash='#explore';setTimeout(()=>{renderBrowse(true);$('#phrasesH').scrollIntoView({block:'start'})},0);return}
@@ -674,6 +680,14 @@ $('#sNew').addEventListener('change',e=>{S.settings.newPerDay=+e.target.value;sa
 $('#sGoal').addEventListener('change',e=>{S.settings.goal=+e.target.value;save();renderFigs()});
 $('#sDir').addEventListener('change',e=>{S.settings.dir=e.target.value;save();renderStudy()});
 $('#sAuto').addEventListener('change',e=>{S.settings.auto=e.target.checked;save()});
+/* One-handed flicking on a phone: swipe the card. Before the answer, any swipe shows it; after, right = Good, left = Again. */
+(()=>{let x0=null,y0=0;const st=$('#study');if(!st)return;
+  st.addEventListener('touchstart',e=>{if(e.target.closest('button,a,input,select,textarea'))return;const t=e.touches[0];x0=t.clientX;y0=t.clientY},{passive:true});
+  st.addEventListener('touchend',e=>{if(x0===null)return;const t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;x0=null;
+    if(Math.abs(dx)<60||Math.abs(dx)<Math.abs(dy)*1.5||!cur)return;
+    try{navigator.vibrate&&navigator.vibrate(15)}catch(_){}
+    if(!revealed)return reveal();grade(dx>0?2:0)},{passive:true});
+})();
 document.addEventListener('keydown',e=>{
   if(view!=='review'||e.target.closest('input,select,textarea')||$('#dlg').classList.contains('on'))return;
   if((e.key===' '||e.key==='Enter')&&!revealed&&cur){e.preventDefault();reveal()}
@@ -725,7 +739,7 @@ async function startDb(){
 async function boot(){
   route();
   merge(loadLocal());
-  const dbP=startDb(),wkP=loadWeeks(),fsP=initFsrs();
+  const dbP=startDb(),wkP=loadWeeks(),fsP=initFsrs();loadAudioIds();
   try{if('serviceWorker' in navigator&&window.top===window&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
   try{const r=await fetch('base.json');if(!r.ok)throw 0;base=await r.json()}
   catch(e){$('#study').innerHTML='<p class="msg">Couldn’t load the phrases. Check your connection and reopen the page.</p>'}

@@ -1,4 +1,5 @@
 import { db, DEFAULT_SETTINGS, londonDate, recordMetric, setHabit, ulid, type ErrorRow, type SessionRow, type Settings, type TranscriptRow } from '../../core/db';
+import { focusFor } from '../../core/plan/focus';
 import { tokenise, wordCount } from '../../core/fa';
 import { parse } from '../../core/claude/client';
 import { clampSeverity, type CardDraft } from '../../core/claude/schemas';
@@ -238,7 +239,7 @@ export async function analyseStep(s: SessionRow, settings: Settings): Promise<Se
   const kind = st.kind ?? 'audio';
   const input = [
     `<kind>${kind === 'chat' ? 'text chat' : kind === 'retell' ? 'retelling of a call' : 'recorded conversation'}</kind>`,
-    `<weekly_focus>${settings.weeklyFocus.join(', ') || 'none set'}</weekly_focus>`,
+    `<weekly_focus>${focusFor(londonDate(), settings.weeklyFocus).join('; ')}</weekly_focus>`,
     `<phrases_of_the_day>none yet</phrases_of_the_day>`,
     `<known_phrases>\n${known.join('\n')}\n</known_phrases>`,
     `<marked_moments>${st.marks.map((m) => mmss(m)).join(', ') || 'none'}</marked_moments>`,
