@@ -216,3 +216,39 @@ export function weekFor(date: string): { week: PlanWeek; day: number; upcoming: 
   const week = WEEKS[i];
   return week ? { week, day: d % 7, upcoming: false } : null;
 }
+
+/** One block of the daily hour, stored as the habit number the tools already tick (no migration). */
+export interface HourBlock {
+  habit: 2 | 4 | 5 | 6 | 7;
+  mins: number;
+  what: string;
+  /** This week's version of the block: today's topic, the week's listening or writing task. */
+  detail: string;
+  /** Tool slug the Start button opens. */
+  tool: string;
+}
+
+const SPEAK_TOOLS = ['sara', 'mirror', 'verb-ladder'];
+const LISTEN_TOOLS = ['listening', 'clip-miner'];
+
+/**
+ * The plan's daily hour for a London date (DAILY, made specific to the week). Before week 1 and after
+ * week 26 it falls back to the generic lines. Order is the plan's order: Memorise, Converse, Listen, Write, Drill.
+ */
+export function hourFor(date: string): HourBlock[] {
+  const w = weekFor(date);
+  const live = w && !w.upcoming ? w : null;
+  const week = live?.week;
+  const [mem, conv, lis, wri, dri] = DAILY;
+  return [
+    { habit: 2, mins: mem.mins, what: mem.what, detail: mem.how, tool: 'phrases' },
+    { habit: 5, mins: conv.mins, what: conv.what, tool: 'debrief',
+      detail: live ? `Today: ${week!.topics[live.day]}. Use this week's structure 3 times, then debrief.` : conv.how },
+    { habit: 6, mins: lis.mins, what: lis.what, tool: week && LISTEN_TOOLS.includes(week.tool) ? week.tool : 'listening',
+      detail: week ? week.listen : lis.how },
+    { habit: 7, mins: wri.mins, what: wri.what, tool: week?.tool === 'register' ? 'register' : 'daftar',
+      detail: week ? week.write : wri.how },
+    { habit: 4, mins: dri.mins, what: dri.what, tool: week && SPEAK_TOOLS.includes(week.tool) ? week.tool : 'sara',
+      detail: week ? `Out loud: ${week.drill.what}` : dri.how },
+  ];
+}

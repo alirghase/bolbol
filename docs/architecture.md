@@ -153,3 +153,13 @@ Each step is resumable: if the tab closes after step 2, reopening the session co
 | Sara Voice: end of learner speech → first audio of reply | < 3.5 s (p50) |
 | Daftar: submit → corrections shown | < 15 s for 8 sentences |
 | Debrief: 25-minute recording → review screen | < 4 min with OpenAI/Azure ASR |
+
+## Notes for a second language later (not built)
+
+Bolbol stays Persian-only (CLAUDE.md). The learner plans French after Persian, so these choices keep a future fork cheap without adding any language abstraction now:
+
+- **Already language-neutral, copy as is:** `core/db` (tables, repositories, export), `core/srs` (FSRS wrapper), `core/claude` (client, routing, budget, cost log), `core/speech` (recorder, transcriber interface, TTS cache), `core/metrics`, `core/milestones`, `core/notify`, the UI shell and design system.
+- **Persian by design, rewrite per language:** `core/fa/` (normaliser, tokeniser, verbs, register), `core/claude/persian-pack.md`, every tool's `prompts.ts`, the error taxonomy's language-specific types (ezafe, ZWNJ, taarof), `lab/public/data/`.
+- **Data, not code:** the personal plan (`core/plan/plan.ts`: placement results, weeks, daily hour) and the focus errors (`core/plan/focus.ts`) are plain data a second app would replace wholesale. Keep them that way: no Persian logic inside plan rendering.
+- **The method transfers whole:** placement exam → focused weekly structure → daily hour (memorise, converse + debrief, listen, write, drill) → errors counted against the exam. That loop, not the code, is the reusable part.
+- **When the time comes:** fork the repo (or copy `lab/` beside it) and swap the Persian folders, rather than abstracting this one.
