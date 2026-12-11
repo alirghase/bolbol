@@ -8,6 +8,7 @@ import { MetricTile } from '../ui/Spark';
 import { SectionList } from './ToolList';
 import { Icon } from '../ui/Icon';
 import { PhraseStats } from './PhraseStats';
+import { LevelCard } from './Plan';
 
 /** Me: the few numbers that matter, the habit grid, and settings. */
 export function Progress() {
@@ -31,6 +32,8 @@ export function Progress() {
 
   return (
     <>
+      <LevelCard />
+
       <section class="card stack">
         <div class="row" style={{ justifyContent: 'space-between' }}>
           <h3 style={{ margin: 0 }}>Last 2 weeks</h3>
