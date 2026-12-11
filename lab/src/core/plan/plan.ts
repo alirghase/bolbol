@@ -49,14 +49,39 @@ export const PHASES = [
   { n: 4, name: 'Exam conditions', weeks: '21–26', aim: '30-minute conversations, a 3-minute family story, a phone call, the full re-sit.' },
 ] as const;
 
-export const DAILY = [
+export interface Block { mins: number; what: string; how: string; /** Counts as speaking output. */ speak?: boolean }
+
+/**
+ * Intensive track (chosen 11 Dec 2026, goal: B2 speaking by 9 June): about 2¼ hours a day, roughly
+ * 60% of it speaking out loud, Persian only from Monday 14 Dec.
+ */
+export const INTENSIVE: Block[] = [
+  { mins: 15, what: 'Memorise', how: 'Phrase deck due cards, then Verb Coach on this week\'s structure.' },
+  { mins: 20, what: 'Shadow and record', how: 'Shadow one minute of this week\'s listening at full speed, then record a 4-3-2 monologue in Fluency Mirror.', speak: true },
+  { mins: 30, what: 'Friend chat, Persian only', how: 'Today\'s topic. Use this week\'s structure at least 3 times. No English: ask یعنی چی؟ or چطوری میگن…؟ instead.', speak: true },
+  { mins: 10, what: 'Debrief', how: 'Paste or record the chat in Debrief; add its top 3 fixes to your cards.' },
+  { mins: 30, what: 'Drill with Claude or Sara, Persian only', how: 'Ask for this week\'s drill in the project chat, or do a Sara role play on the week\'s topic.', speak: true },
+  { mins: 20, what: 'Listen at full speed', how: 'This week\'s listening at B2 speed: once without text, once with, then re-listen without.' },
+  { mins: 10, what: 'Write', how: 'Daftar: 5 sentences with the structure, Persian keyboard, half-spaces.' },
+];
+
+/** Weekly fixtures on the intensive track. */
+export const WEEKLY: { what: string; how: string; link?: Link }[] = [
+  { what: 'Long friend chat, 45 min (Wednesday and Saturday)', how: 'Your friend is your tutor: the whole chat in Persian, on the week\'s theme. Record it (with her OK) or note your key sentences, then run it through Debrief so Claude gives the corrections a tutor would.' },
+  { what: 'Sunday review, 30 min', how: 'Record a 3-minute monologue on the week\'s theme, compare with last Sunday\'s, and pick next week\'s top 5 errors.' },
+];
+
+/** Fallback when a day is short: the original hour. */
+export const LIGHT: Block[] = [
   { mins: 10, what: 'Memorise', how: 'Phrase deck due cards, then Verb Coach on this week\'s structure.' },
-  { mins: 15, what: 'Converse', how: 'Chat with your friend on today\'s topic. Use this week\'s structure 3 times. Debrief it after.' },
+  { mins: 15, what: 'Converse', how: 'Chat with your friend on today\'s topic, Persian only. Debrief it after.', speak: true },
   { mins: 15, what: 'Listen', how: 'This week\'s listening, once without text, once with.' },
-  { mins: 10, what: 'Write', how: 'Daftar: 3–5 sentences using the structure, on the Persian keyboard with half-spaces.' },
-  { mins: 10, what: 'Drill with Claude', how: 'Ask for this week\'s drill in the project chat, or do it with Sara Voice.' },
-] as const;
-export const OPTIONAL = 'Optional 30 minutes: one Majid lesson, or a Graded Reader story, or a Sara role play.';
+  { mins: 10, what: 'Write', how: 'Daftar: 3–5 sentences using the structure.' },
+  { mins: 10, what: 'Drill', how: 'This week\'s drill with Claude or Sara.', speak: true },
+];
+
+export const total = (b: Block[]): number => b.reduce((a, x) => a + x.mins, 0);
+export const speakShare = (b: Block[]): number => b.filter((x) => x.speak).reduce((a, x) => a + x.mins, 0) / total(b);
 
 const R = {
   majid: { label: "Majid's Persian Learning", href: 'https://www.youtube.com/results?search_query=persian+learning+majid' },
@@ -217,38 +242,58 @@ export function weekFor(date: string): { week: PlanWeek; day: number; upcoming: 
   return week ? { week, day: d % 7, upcoming: false } : null;
 }
 
-/** One block of the daily hour, stored as the habit number the tools already tick (no migration). */
-export interface HourBlock {
-  habit: 2 | 4 | 5 | 6 | 7;
+/** Which daily list to follow: the intensive track, or the light hour on a short day. */
+export type Track = 'intensive' | 'light';
+
+/**
+ * One block of the day, stored as a habit number so tools can tick it (no migration: `done` is keyed by number).
+ * 2 memorise, 4 shadow/monologue (Fluency Mirror), 5 friend chat (Debrief), 6 listen, 7 write, 9 debrief, 10 drill (Sara, Verb Coach).
+ */
+export interface DayBlock {
+  habit: 2 | 4 | 5 | 6 | 7 | 9 | 10;
   mins: number;
   what: string;
   /** This week's version of the block: today's topic, the week's listening or writing task. */
   detail: string;
   /** Tool slug the Start button opens. */
   tool: string;
+  speak?: boolean;
 }
 
 const SPEAK_TOOLS = ['sara', 'mirror', 'verb-ladder'];
 const LISTEN_TOOLS = ['listening', 'clip-miner'];
 
+/** The block kinds, matched by the start of each block's name so the lists in this file can be reworded. */
+const KINDS: { re: RegExp; habit: DayBlock['habit'] }[] = [
+  { re: /^Memorise/, habit: 2 },
+  { re: /^Shadow/, habit: 4 },
+  { re: /^(Friend chat|Converse)/, habit: 5 },
+  { re: /^Debrief/, habit: 9 },
+  { re: /^Drill/, habit: 10 },
+  { re: /^Listen/, habit: 6 },
+  { re: /^Write/, habit: 7 },
+];
+
 /**
- * The plan's daily hour for a London date (DAILY, made specific to the week). Before week 1 and after
- * week 26 it falls back to the generic lines. Order is the plan's order: Memorise, Converse, Listen, Write, Drill.
+ * The day's blocks for a London date, filled in from this week (today's friend topic, the week's listening,
+ * writing and tool). Before week 1 and after week 26 the generic lines stay.
  */
-export function hourFor(date: string): HourBlock[] {
+export function dayFor(date: string, track: Track = 'intensive'): DayBlock[] {
   const w = weekFor(date);
   const live = w && !w.upcoming ? w : null;
   const week = live?.week;
-  const [mem, conv, lis, wri, dri] = DAILY;
-  return [
-    { habit: 2, mins: mem.mins, what: mem.what, detail: mem.how, tool: 'phrases' },
-    { habit: 5, mins: conv.mins, what: conv.what, tool: 'debrief',
-      detail: live ? `Today: ${week!.topics[live.day]}. Use this week's structure 3 times, then debrief.` : conv.how },
-    { habit: 6, mins: lis.mins, what: lis.what, tool: week && LISTEN_TOOLS.includes(week.tool) ? week.tool : 'listening',
-      detail: week ? week.listen : lis.how },
-    { habit: 7, mins: wri.mins, what: wri.what, tool: week?.tool === 'register' ? 'register' : 'daftar',
-      detail: week ? week.write : wri.how },
-    { habit: 4, mins: dri.mins, what: dri.what, tool: week && SPEAK_TOOLS.includes(week.tool) ? week.tool : 'sara',
-      detail: week ? `Out loud: ${week.drill.what}` : dri.how },
-  ];
+  return (track === 'light' ? LIGHT : INTENSIVE).map((b) => {
+    const habit = KINDS.find((k) => k.re.test(b.what))?.habit;
+    if (!habit) throw new Error(`No habit for block "${b.what}"`);
+    const base = { habit, mins: b.mins, what: b.what, speak: b.speak };
+    switch (habit) {
+      case 2: return { ...base, tool: 'phrases', detail: b.how };
+      case 4: return { ...base, tool: 'mirror', detail: b.how };
+      case 5: return { ...base, tool: 'debrief', detail: live ? `Today: ${week!.topics[live.day]}. ${b.how.replace(/^Today's topic\. /, '')}` : b.how };
+      case 9: return { ...base, tool: 'debrief', detail: b.how };
+      case 10: return { ...base, tool: week && SPEAK_TOOLS.includes(week.tool) ? week.tool : 'sara', detail: week ? `${week.drill.what} ${b.how}` : b.how };
+      case 6: return { ...base, tool: week && LISTEN_TOOLS.includes(week.tool) ? week.tool : 'listening', detail: week ? week.listen : b.how };
+      case 7: return { ...base, tool: week?.tool === 'register' ? 'register' : 'daftar', detail: week ? week.write : b.how };
+    }
+  });
 }

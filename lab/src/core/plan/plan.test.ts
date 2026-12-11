@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { normalise } from '../fa';
-import { PLACEMENT, WEEKS, weekFor } from './plan';
+import { INTENSIVE, LIGHT, PLACEMENT, WEEKS, speakShare, total, weekFor } from './plan';
 
 describe('personal plan', () => {
   it('has 26 consecutive Monday weeks ending in the re-sit week', () => {
@@ -37,5 +37,12 @@ describe('personal plan', () => {
 
   it('records the four skills from the placement exam', () => {
     expect(PLACEMENT.results.map((r) => r.skill)).toEqual(['Speaking', 'Listening', 'Reading', 'Writing']);
+  });
+
+  it('keeps the intensive day at 2–2.5 hours, mostly speaking, with a 1-hour fallback', () => {
+    expect(total(INTENSIVE)).toBeGreaterThanOrEqual(120);
+    expect(total(INTENSIVE)).toBeLessThanOrEqual(150);
+    expect(speakShare(INTENSIVE)).toBeGreaterThanOrEqual(0.55);
+    expect(total(LIGHT)).toBe(60);
   });
 });

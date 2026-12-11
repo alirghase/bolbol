@@ -2,7 +2,7 @@ import { useEffect, useState } from 'preact/hooks';
 import { db, londonDate, metricSeries, type HabitDayRow } from '../core/db';
 import { spendThisCycle, type Spend } from '../core/claude/budget';
 import { lastDates, streak } from '../core/metrics/streak';
-import { hourFor } from '../core/plan/plan';
+import { dayFor } from '../core/plan/plan';
 import { settings } from '../ui/state';
 import { MetricTile } from '../ui/Spark';
 import { SectionList } from './ToolList';
@@ -41,9 +41,9 @@ export function Progress() {
           {s.days ? <span class="small streak"><Icon name="flame" size={16} />{s.days} day{s.days === 1 ? '' : 's'}</span> : null}
         </div>
         <div class="habit-grid" role="table" aria-label="Your daily hour over the last 14 days">
-          {hourFor(today).map((h) => (
+          {dayFor(today).map((h) => (
             <div class="hg-row" role="row" key={h.habit}>
-              <span class="hg-name small" role="rowheader">{h.what === 'Drill with Claude' ? 'Drill' : h.what}</span>
+              <span class="hg-name small" role="rowheader">{h.what.split(/[ ,]/)[0]}</span>
               {dates.map((d) => <span key={d} role="cell" class={byDate.get(d)?.[h.habit] ? 'on' : ''} title={`${d} ${h.what}`} />)}
             </div>
           ))}

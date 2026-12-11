@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import { db, habitDay, londonDate, setHabit, type HabitNo } from '../core/db';
 import { lastDates, streak } from '../core/metrics/streak';
-import { hourFor, type HourBlock } from '../core/plan/plan';
+import { dayFor, total, INTENSIVE, LIGHT, type DayBlock, type Track } from '../core/plan/plan';
 import { toolBySlug } from '../tools/registry';
 import { Mixed } from '../ui/Mixed';
 import { Icon } from '../ui/Icon';
@@ -11,7 +11,7 @@ import { Modes } from './Modes';
 import { SetupNudge } from './KeySetup';
 import { WeekCard } from './Plan';
 
-function hrefOf(b: HourBlock): string {
+function hrefOf(b: DayBlock): string {
   const t = toolBySlug(b.tool);
   return t?.href ?? `#/tool/${b.tool}`;
 }
@@ -20,6 +20,14 @@ export function Today() {
   const date = londonDate();
   const [done, setDone] = useState<Partial<Record<HabitNo, number>>>({});
   const [days, setDays] = useState<string[]>([]);
+  // A short day switches to the light hour, for today only (26-week plan: the hour is the fallback).
+  const shortKey = `bolbol.short.${date}`;
+  const [track, setTrack] = useState<Track>(() => (localStorage.getItem(shortKey) ? 'light' : 'intensive'));
+  const switchTrack = () => {
+    const t: Track = track === 'light' ? 'intensive' : 'light';
+    if (t === 'light') localStorage.setItem(shortKey, '1'); else localStorage.removeItem(shortKey);
+    setTrack(t);
+  };
   const load = async () => {
     setDone((await habitDay(date)).done);
     setDays((await db.habits.toArray()).filter((d) => Object.keys(d.done).length).map((d) => d.date));
@@ -31,8 +39,8 @@ export function Today() {
     await load();
   };
 
-  // The plan's daily hour (26-week plan): five blocks, this week's version of each.
-  const hour = hourFor(date);
+  // The plan's day (26-week plan): this week's version of each block.
+  const hour = dayFor(date, track);
   const count = hour.filter((b) => done[b.habit]).length;
   const s = streak(days, date);
   const next = hour.find((b) => !done[b.habit]);
@@ -50,7 +58,7 @@ export function Today() {
           <div class="today-head">
             <Ring value={count} max={hour.length} />
             <div class="grow">
-              <div class="headline">{count === hour.length ? 'Your hour is done. Lovely.' : count ? `${count} of ${hour.length} done today` : 'Your hour: nothing yet'}</div>
+              <div class="headline">{count === hour.length ? 'All done today. Lovely.' : count ? `${count} of ${hour.length} done today` : 'Nothing yet today'}</div>
               <div class="small muted">
                 {s.days ? <span class="streak"><Icon name="flame" size={16} />{s.days}-day streak</span> : 'Start a streak today'}
                 {s.missedYesterday && s.days > (count ? 1 : 0) ? '. You missed yesterday: never miss twice.' : ''}
@@ -63,7 +71,10 @@ export function Today() {
           {next && <UpNext b={next} onDone={() => toggle(next.habit)} />}
         </section>
 
-        <h3 class="section-title">Your daily hour <span class="faint">one block at a time</span></h3>
+        <div class="row" style={{ justifyContent: 'space-between', alignItems: 'baseline' }}>
+          <h3 class="section-title">{track === 'light' ? 'Short day' : 'Your day'} <span class="faint">{total(track === 'light' ? LIGHT : INTENSIVE)} min</span></h3>
+          <button class="btn ghost sm" onClick={switchTrack}>{track === 'light' ? 'Back to the full day' : 'Short day? 1 hour'}</button>
+        </div>
         <section class="card list">
           {hour.map((b) => (
             <div class={`habit${done[b.habit] ? ' done' : ''}`} key={b.habit}>
@@ -90,8 +101,8 @@ export function Today() {
   );
 }
 
-/** The next block of the hour, as one line with a small Start and Done (the modes above are the big buttons). */
-function UpNext({ b, onDone }: { b: HourBlock; onDone: () => void }) {
+/** The next block of the day, as one line with a small Start and Done (the modes above are the big buttons). */
+function UpNext({ b, onDone }: { b: DayBlock; onDone: () => void }) {
   return (
     <div class="up-next">
       <div class="grow">

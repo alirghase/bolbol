@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import { db, londonDate } from '../core/db';
 import { focusCounts, type FocusCount } from '../core/plan/focus';
-import { DAILY, OPTIONAL, PHASES, PLACEMENT, WEEKS, weekFor, type PlanWeek } from '../core/plan/plan';
+import { INTENSIVE, LIGHT, PHASES, PLACEMENT, WEEKLY, WEEKS, speakShare, total, weekFor, type Block, type PlanWeek } from '../core/plan/plan';
 import { toolBySlug } from '../tools/registry';
 import { FaText } from '../ui/FaText';
 import { Icon } from '../ui/Icon';
@@ -112,6 +112,14 @@ export function FocusCard() {
   );
 }
 
+function Blocks({ list }: { list: Block[] }) {
+  return (
+    <ul class="plan-daily">
+      {list.map((d) => <li key={d.what}><b>{d.mins} min · {d.what}.</b> <Mixed text={d.how} /></li>)}
+    </ul>
+  );
+}
+
 /** #/plan: the whole plan, this week open. */
 export function PlanPage() {
   const now = weekFor(londonDate());
@@ -119,11 +127,17 @@ export function PlanPage() {
     <div class="stack">
       <LevelCard />
       <section class="card stack">
-        <h3 style={{ margin: 0 }}>Every day, one hour</h3>
+        <h3 style={{ margin: 0 }}>Every day: intensive track, {total(INTENSIVE)} min</h3>
+        <div class="small muted">Persian only from Monday 14 Dec. {Math.round(speakShare(INTENSIVE) * 100)}% of the time is you speaking.</div>
+        <Blocks list={INTENSIVE} />
+        <div class="small faint">Every week</div>
         <ul class="plan-daily">
-          {DAILY.map((d) => <li key={d.what}><b>{d.mins} min · {d.what}.</b> {d.how}</li>)}
+          {WEEKLY.map((w) => <li key={w.what}><b>{w.what}.</b> <Mixed text={w.how} />{w.link && <> <a href={w.link.href} target="_blank" rel="noopener">{w.link.label}</a></>}</li>)}
         </ul>
-        <div class="small muted">{OPTIONAL}</div>
+        <details>
+          <summary class="small"><b>Short day? The {total(LIGHT)}-minute fallback</b></summary>
+          <Blocks list={LIGHT} />
+        </details>
       </section>
       {PHASES.map((p) => (
         <section class="stack" key={p.n}>

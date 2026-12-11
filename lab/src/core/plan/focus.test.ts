@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { normalise } from '../fa';
 import { ERROR_TYPES } from '../fa/taxonomy';
 import { FOCUS_ERRORS, focusCounts } from './focus';
-import { hourFor } from './plan';
+import { INTENSIVE, LIGHT, dayFor } from './plan';
 
 const DAY = 86_400_000;
 const NOW = Date.parse('2027-01-20T12:00:00Z');
@@ -30,23 +30,28 @@ describe('focus errors', () => {
   });
 });
 
-describe('daily hour', () => {
-  it('follows the plan order and the tools already tick these habits', () => {
-    expect(hourFor('2026-12-16').map((b) => [b.what, b.habit])).toEqual([
-      ['Memorise', 2], ['Converse', 5], ['Listen', 6], ['Write', 7], ['Drill with Claude', 4],
-    ]);
+describe('day blocks', () => {
+  it('gives every intensive and light block its own habit number', () => {
+    for (const track of ['intensive', 'light'] as const) {
+      const d = dayFor('2026-12-16', track);
+      expect(d).toHaveLength((track === 'light' ? LIGHT : INTENSIVE).length);
+      expect(new Set(d.map((b) => b.habit)).size).toBe(d.length);
+    }
+    expect(dayFor('2026-12-16', 'light').map((b) => b.habit)).toEqual([2, 5, 6, 7, 10]);
   });
 
   it("uses this week's topic, listening, writing and tool once the plan has started", () => {
-    const h = hourFor('2026-12-16'); // week 1, Wednesday
-    expect(h[1]!.detail).toContain('Chores you have to do this week');
-    expect(h[2]!.detail).toMatch(/Graded Listening/);
-    expect(h[3]!.detail).toMatch(/Five sentences/);
-    expect(h[4]!.tool).toBe('verb-ladder');
+    const d = dayFor('2026-12-16'); // week 1, Wednesday
+    const by = (h: number) => d.find((b) => b.habit === h)!;
+    expect(by(5).detail).toContain('Chores you have to do this week');
+    expect(by(6).detail).toMatch(/Graded Listening/);
+    expect(by(7).detail).toMatch(/Five sentences/);
+    expect(by(10).tool).toBe('verb-ladder');
+    expect(by(4).tool).toBe('mirror');
   });
 
-  it('falls back to the generic lines before week 1', () => {
-    const h = hourFor('2026-12-11');
-    expect(h[1]!.detail).toMatch(/today's topic/);
+  it('keeps the generic lines before week 1', () => {
+    const d = dayFor('2026-12-11');
+    expect(d.find((b) => b.habit === 5)!.detail).not.toMatch(/^Today:/);
   });
 });

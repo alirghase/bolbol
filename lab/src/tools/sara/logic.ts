@@ -339,7 +339,7 @@ export async function saveStep(sessionId: string, st: SaraState, accepted: CardD
     await recordMetric('speech.englishPerMin', m.englishPerMin, { ...opts, tags: { source: 'sara' } });
     if (m.selfCorrectRate !== undefined) await recordMetric('sara.selfCorrectRate', m.selfCorrectRate, opts);
     if (m.latencyP50 !== undefined) await recordMetric('sara.latencyP50', m.latencyP50, opts);
-    await setHabit(5, true, londonDate(now));
+    await setHabit(10, true, londonDate(now)); // Sara is the plan's drill block; the friend chat is 5
     await db.sessions.update(sessionId, { status: 'done', wordCount: st.turns.filter((t) => t.who === 'me').reduce((n, t) => n + t.text.split(/\s+/).length, 0) });
   });
   const lines = st.turns.filter((t) => t.who === 'me').map((t) => t.text);
