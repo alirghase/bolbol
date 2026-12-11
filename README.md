@@ -2,7 +2,7 @@
 
 Bolbol (*nightingale*) is one learner's Persian "everything app", built brick by brick toward fluent spoken Tehrani Persian by June 2027. It has two parts:
 
-- **Persian 1000**, the phrase deck below, which is Bolbol's Phrases screen: **https://alirghase.github.io/bolbol/phrases/**
+- **The phrase deck** (once called Persian 1000), which is Bolbol's Phrases screen: **https://alirghase.github.io/bolbol/phrases/**
 - **The Bolbol portal**, where the 18 tools from [`docs/tools/`](docs/tools/) are added one at a time (Conversation Debrief, Verb Ladder, Daftar, Use-It Tracker first). Install it from **https://alirghase.github.io/bolbol/**; it is the only app here.
 
 The portal's specs are in [`docs/`](docs/) and the instructions for Claude Code in [`CLAUDE.md`](CLAUDE.md). This repository was called `persian-1000` until December 2026.

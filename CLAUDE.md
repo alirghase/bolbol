@@ -8,7 +8,7 @@ This repository holds two apps that together make **Bolbol (بلبل)**, one lea
 
 | Part | Where | Served at | What |
 |---|---|---|---|
-| **Persian 1000** (phrase deck) | repo root: `index.html`, `base.json`, `core.json`, `weeks/`, `glossary.json`, `sw.js` | `https://alirghase.github.io/bolbol/phrases/` | The original no-build, single-file phrase screen with its Sunday job, now Bolbol's Phrases tool (not installable on its own). Keep it no-build and working; the Sunday job commits `weeks/wNNN.json` here. |
+| **Phrase deck** (was Persian 1000) | repo root: `index.html`, `base.json`, `core.json`, `weeks/`, `glossary.json`, `sw.js` | `https://alirghase.github.io/bolbol/phrases/` | The original no-build, single-file phrase screen with its Sunday job, now Bolbol's Phrases tool (not installable on its own). Keep it no-build and working; the Sunday job commits `weeks/wNNN.json` here. |
 | **Bolbol portal** (the tools) | `lab/` (Vite + Preact + TS) | `https://alirghase.github.io/bolbol/` (the one installable app; `/bolbol/lab/` redirects here) | The portal with 5 tabs and the 18 tools from `docs/tools/`, added one per PR |
 
 The repository was called `persian-1000` until December 2026 (decisions.md, D-02). Everything below about `src/`, `public/`, `scripts/` and `pnpm` means inside `lab/`.
