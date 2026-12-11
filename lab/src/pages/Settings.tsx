@@ -5,6 +5,8 @@ import { db, deleteEverything, exportAll, importAll, type ExportFile } from '../
 import { spendThisCycle, toolSpendThisCycle, type Spend } from '../core/claude/budget';
 import { KeySetup } from './KeySetup';
 import { Icon } from '../ui/Icon';
+import { SyncCard } from './SyncCard';
+import { syncStatus } from '../core/sync';
 
 function Field({ label, hint, children }: { label: string; hint?: string; children: preact.ComponentChildren }) {
   return (
@@ -169,9 +171,15 @@ export function SettingsPage({ focus }: { focus?: string }) {
         </label>
       </section>
 
+      <SyncCard />
+
       <section class="card stack">
         <h2>Your data</h2>
-        <p class="small muted" style={{ margin: 0 }}>Everything lives on this device. Export a backup now and then.</p>
+        <p class="small muted" style={{ margin: 0 }}>
+          {syncStatus.value.state === 'off'
+            ? 'Everything lives on this device. Turn on Sync above, or export a backup now and then.'
+            : 'A copy is kept in your sync account. Delete everything clears this device only; it fills again at the next sync unless you sign out first.'}
+        </p>
         <div class="row">
           <button class="btn" onClick={doExport}>Export</button>
           <label class="btn ghost">

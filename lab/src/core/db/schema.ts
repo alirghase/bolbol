@@ -4,11 +4,15 @@ import type {
   SessionRow, TranscriptRow, TtsCacheRow, UsageDayRow,
 } from './types';
 import type { Settings } from './settings';
+import { outboxMiddleware, type OutboxRow } from './outbox';
 
 /** Recorded or uploaded audio, kept on this device only (privacy rule 1). */
 export interface AudioRow { sessionId: string; blob: Blob; mime: string; at: number; marks: number[] }
 
 export interface SettingsRow { key: 'settings'; value: Settings }
+
+/** Sync bookkeeping on this device: the pull cursor, the last sync, whether local data was offered up. */
+export interface SyncMetaRow { key: string; value: unknown }
 
 export class LabDB extends Dexie {
   cards!: EntityTable<CardRow, 'id'>;
@@ -26,6 +30,8 @@ export class LabDB extends Dexie {
   settings!: EntityTable<SettingsRow, 'key'>;
   audio!: EntityTable<AudioRow, 'sessionId'>;
   glosses!: EntityTable<GlossRow, 'key'>;
+  outbox!: EntityTable<OutboxRow, 'k'>;
+  syncMeta!: EntityTable<SyncMetaRow, 'key'>;
 
   constructor(name = 'bolbol') {
     super(name);
@@ -50,10 +56,18 @@ export class LabDB extends Dexie {
     // Version 3: cached word glosses for the readers (docs/tools/14-popup-reader.md). Kept apart from
     // the lexicon because a looked-up word is not a known word.
     this.version(3).stores({ glosses: 'key, at' });
+    // Version 4: sync between devices (docs/core/sync.md, D-38). outbox queues local changes; syncMeta
+    // holds the pull cursor. Neither is synced or exported.
+    this.version(4).stores({ outbox: 'k, mt', syncMeta: 'key' });
   }
 }
 
+/** The app's database. Every write to a synced table is queued in `outbox` (core/db/outbox.ts). */
 export const db = new LabDB();
+db.use(outboxMiddleware);
+
+/** The same database without change tracking: only the sync engine writes through it (pulled rows). */
+export const rawDb = new LabDB();
 
 /** Tables included in Export (everything except settings keys and audio blobs). */
 export const EXPORT_TABLES = [

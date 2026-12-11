@@ -11,6 +11,7 @@ import { Celebrate } from './ui/Celebrate';
 import { FaText } from './ui/FaText';
 import { Icon } from './ui/Icon';
 import { Bird } from './ui/Bird';
+import { syncTick } from './core/sync';
 
 function resolve(path: string): { tab: Tab; title: string; fa?: string; body: preact.JSX.Element } {
   const [, a = 'today', b = '', ...rest] = path.split('/');
@@ -57,7 +58,8 @@ export function App() {
         </div>
         {tab === 'today' && title === 'Bolbol' && <p>{greeting()}</p>}
       </header>
-      <main key={route.value} class={tab === 'today' && !back ? 'wide' : undefined}>{body}</main>
+      {/* Home screens re-read after a sync brings changes; a tool mid-session is left alone. */}
+      <main key={parts[1] === 'tool' || parts[1] === 'settings' ? route.value : `${route.value}#${syncTick.value}`} class={tab === 'today' && !back ? 'wide' : undefined}>{body}</main>
       <nav class="tabs" aria-label="Main">
         <div class="inner">
           {TABS.map((t) => (

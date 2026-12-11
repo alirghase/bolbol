@@ -2,7 +2,7 @@
 
 ## Shape
 
-Bolbol is a static, local-first PWA. There is no server of ours in the main path.
+Bolbol is a static, local-first PWA. There is no server of ours in the main path; the only backend is an optional sync store (the learner's Supabase project, `docs/core/sync.md`).
 
 ```
 ┌──────────────────────────── Browser (PWA) ─────────────────────────────┐

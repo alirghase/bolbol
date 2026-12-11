@@ -218,3 +218,7 @@ interface TtsCacheRow { key: string /* sha256(voice|rate|ssml) */; blob: Blob; v
 - Settings → **Export**: one JSON file with every table except `settings.keys` and audio. Optional "include audio" builds a zip.
 - **Import** merges by id (newer `updatedAt` wins).
 - **Anki export**: cards as TSV in the Persian 1000 column order (English, Persian, Formal, Finglish, Note, Id, Tags).
+
+## Sync tables (D-38)
+
+Version 4 adds `outbox` (`k` = `table:id`, `mt`, `del?`: local changes waiting to be pushed) and `syncMeta` (pull cursor, last sync, phrase-screen snapshot). Neither is synced or exported. Which tables sync: `SYNC_TABLES` in `core/db/outbox.ts`; how: `docs/core/sync.md`.

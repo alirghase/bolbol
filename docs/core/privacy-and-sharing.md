@@ -7,7 +7,8 @@
 3. **Names are redacted** before any text leaves the device: `settings.redactNames` (friend, family) are replaced with placeholders («[دوست]», «[مامان]», `[P1]`), plus regexes for phone numbers and emails. The mapping stays local and is restored in the UI. Redaction is unit-tested with Persian names in all their written forms (with/without ZWNJ, with clitics: سارا، سارارو، ساراست).
 4. **Keys** are stored in IndexedDB on the device and sent only to their own provider. Settings has "forget all keys". No analytics, no telemetry, no third-party scripts.
 5. **Retention**: audio older than 30 days is deleted automatically unless starred (Settings, default on). Transcripts and errors are kept; they're small and they're the learning record.
-6. **Export/delete**: Settings → Export everything (JSON/zip); Delete everything (clears IndexedDB and OPFS, with a typed confirmation).
+6. **Sync** (D-38, `docs/core/sync.md`): when the learner signs in, learning records (cards, errors, session text, transcripts with names already replaced, settings without keys) are copied to the learner's own Supabase project so their devices match and their tutor can read progress. Audio, keys and the redaction mapping never sync. Friend consent covers "sent as text to Claude"; the synced copy is the learner's private store, readable only by their account and the project owner.
+7. **Export/delete**: Settings → Export everything (JSON/zip); Delete everything (clears IndexedDB and OPFS, with a typed confirmation).
 
 ## Consent from the people you record
 
