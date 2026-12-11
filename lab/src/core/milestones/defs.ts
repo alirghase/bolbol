@@ -50,7 +50,7 @@ export const FAMILIES: Family[] = [
     ]),
   },
   {
-    id: 'phrases', name: 'Phrases known', blurb: 'Persian 1000 phrases you have recalled at least once and are past the learning steps.',
+    id: 'phrases', name: 'Phrases known', blurb: 'Phrase deck phrases you have recalled at least once and are past the learning steps.',
     steps: steps('phrases', [
       [100, '100 phrases known', 'Your first hundred everyday phrases.'],
       [250, '250 phrases known', 'A quarter of the way to a thousand.'],

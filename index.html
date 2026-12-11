@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#f6efe4">
-<meta name="description" content="Learn spoken Tehrani Persian: 1000 everyday phrases, plus 100 new every Sunday chosen from what you have mastered.">
+<meta name="description" content="Bolbol phrase deck: over 2,000 everyday spoken Tehrani phrases, plus 100 new every Sunday chosen from what you have mastered.">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="icon" href="icon.png">
-<title>Persian 1000</title>
+<title>Phrase deck · Bolbol</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..700,100&family=Inter:wght@400..700&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -213,7 +213,7 @@ h2.h,.done h2,.vocab b{font-weight:700}
 <header>
   <svg class="pat" aria-hidden="true"><defs><pattern id="g" width="56" height="56" patternUnits="userSpaceOnUse"><g fill="none" stroke="#fff" stroke-width="1.6"><rect x="14" y="14" width="28" height="28"/><rect x="14" y="14" width="28" height="28" transform="rotate(45 28 28)"/><circle cx="28" cy="28" r="6"/><path d="M0 0L8 8M56 0L48 8M0 56L8 48M56 56L48 48"/></g></pattern></defs><rect width="100%" height="100%" fill="url(#g)"/></svg>
   <div class="hrow">
-    <a class="logo" href="#review"><b lang="fa">هزار جمله</b><span>Persian 1000</span></a>
+    <a class="logo" href="#review"><b lang="fa">جمله‌ها</b><span>Phrase deck</span></a>
     <div class="hbtns">
       <a class="hb" href="#explore" data-v="explore" aria-label="Explore phrases and words"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><circle cx="4.5" cy="5.5" r="2"/><circle cx="19.5" cy="5.5" r="2"/><circle cx="5.5" cy="19" r="2"/><circle cx="18.5" cy="18.5" r="2"/><path d="M6 7l3.6 3M18 7l-3.6 3M7 17.6l2.8-3.3M17 17l-2.6-2.8"/></svg></a>
       <a class="hb" href="#settings" data-v="settings" aria-label="Progress and settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></a>
@@ -275,7 +275,7 @@ const dayStr=n=>new Date(n*864e5).toISOString().slice(0,10);
 const parseDay=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(s||'');return m?Math.floor(Date.UTC(+m[1],m[2]-1,+m[3])/864e5):0};
 const INT=[0,1,3,7,16,35,90,180];
 /* Shown in Settings so the learner (and Claude) can see which build is running. Bump with sw.js's V. */
-const BUILD='11 Dec 2026 (v16)';
+const BUILD='11 Dec 2026 (v17)';
 /* Check for updates: fetch the newest service worker, drop the offline copies and reload from the network. */
 async function forceUpdate(){
   try{const reg=await navigator.serviceWorker?.getRegistration();if(reg)await reg.update()}catch(e){}
