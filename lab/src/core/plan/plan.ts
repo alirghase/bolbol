@@ -49,14 +49,39 @@ export const PHASES = [
   { n: 4, name: 'Exam conditions', weeks: '21–26', aim: '30-minute conversations, a 3-minute family story, a phone call, the full re-sit.' },
 ] as const;
 
-export const DAILY = [
+export interface Block { mins: number; what: string; how: string; /** Counts as speaking output. */ speak?: boolean }
+
+/**
+ * Intensive track (chosen 11 Dec 2026, goal: B2 speaking by 9 June): about 2¼ hours a day, roughly
+ * 60% of it speaking out loud, Persian only from Monday 14 Dec.
+ */
+export const INTENSIVE: Block[] = [
+  { mins: 15, what: 'Memorise', how: 'Phrase deck due cards, then Verb Coach on this week\'s structure.' },
+  { mins: 20, what: 'Shadow and record', how: 'Shadow one minute of this week\'s listening at full speed, then record a 4-3-2 monologue in Fluency Mirror.', speak: true },
+  { mins: 30, what: 'Friend chat, Persian only', how: 'Today\'s topic. Use this week\'s structure at least 3 times. No English: ask یعنی چی؟ or چطوری میگن…؟ instead.', speak: true },
+  { mins: 10, what: 'Debrief', how: 'Paste or record the chat in Debrief; add its top 3 fixes to your cards.' },
+  { mins: 30, what: 'Drill with Claude or Sara, Persian only', how: 'Ask for this week\'s drill in the project chat, or do a Sara role play on the week\'s topic.', speak: true },
+  { mins: 20, what: 'Listen at full speed', how: 'This week\'s listening at B2 speed: once without text, once with, then re-listen without.' },
+  { mins: 10, what: 'Write', how: 'Daftar: 5 sentences with the structure, Persian keyboard, half-spaces.' },
+];
+
+/** Weekly fixtures on the intensive track. */
+export const WEEKLY: { what: string; how: string; link?: Link }[] = [
+  { what: 'Long friend chat, 45 min (Wednesday and Saturday)', how: 'Your friend is your tutor: the whole chat in Persian, on the week\'s theme. Record it (with her OK) or note your key sentences, then run it through Debrief so Claude gives the corrections a tutor would.' },
+  { what: 'Sunday review, 30 min', how: 'Record a 3-minute monologue on the week\'s theme, compare with last Sunday\'s, and pick next week\'s top 5 errors.' },
+];
+
+/** Fallback when a day is short: the original hour. */
+export const LIGHT: Block[] = [
   { mins: 10, what: 'Memorise', how: 'Phrase deck due cards, then Verb Coach on this week\'s structure.' },
-  { mins: 15, what: 'Converse', how: 'Chat with your friend on today\'s topic. Use this week\'s structure 3 times. Debrief it after.' },
+  { mins: 15, what: 'Converse', how: 'Chat with your friend on today\'s topic, Persian only. Debrief it after.', speak: true },
   { mins: 15, what: 'Listen', how: 'This week\'s listening, once without text, once with.' },
-  { mins: 10, what: 'Write', how: 'Daftar: 3–5 sentences using the structure, on the Persian keyboard with half-spaces.' },
-  { mins: 10, what: 'Drill with Claude', how: 'Ask for this week\'s drill in the project chat, or do it with Sara Voice.' },
-] as const;
-export const OPTIONAL = 'Optional 30 minutes: one Majid lesson, or a Graded Reader story, or a Sara role play.';
+  { mins: 10, what: 'Write', how: 'Daftar: 3–5 sentences using the structure.' },
+  { mins: 10, what: 'Drill', how: 'This week\'s drill with Claude or Sara.', speak: true },
+];
+
+export const total = (b: Block[]): number => b.reduce((a, x) => a + x.mins, 0);
+export const speakShare = (b: Block[]): number => b.filter((x) => x.speak).reduce((a, x) => a + x.mins, 0) / total(b);
 
 const R = {
   majid: { label: "Majid's Persian Learning", href: 'https://www.youtube.com/results?search_query=persian+learning+majid' },
