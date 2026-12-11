@@ -6,6 +6,7 @@ import { ToolPage } from './pages/ToolPage';
 import { SettingsPage } from './pages/Settings';
 import { Progress } from './pages/Progress';
 import { MilestonesPage } from './pages/Milestones';
+import { PlanPage } from './pages/Plan';
 import { Celebrate } from './ui/Celebrate';
 import { FaText } from './ui/FaText';
 import { Icon } from './ui/Icon';
@@ -19,6 +20,7 @@ function resolve(path: string): { tab: Tab; title: string; fa?: string; body: pr
     return { tab: tabOf(t), title: t?.name ?? 'Not found', fa: t?.fa, body: <ToolPage slug={b} sub={c} /> };
   }
   if (a === 'milestones') return { tab: 'me', title: 'Milestones', fa: 'دستاوردها', body: <MilestonesPage /> };
+  if (a === 'plan') return { tab: 'me', title: 'Your plan', fa: 'برنامه', body: <PlanPage /> };
   if (a === 'settings') return { tab: 'me', title: 'Settings', fa: 'تنظیمات', body: <SettingsPage focus={b} /> };
   // Old links (#/study, #/speak, #/listen, #/progress) still land somewhere sensible.
   const alias: Record<string, Tab> = { study: 'practice', speak: 'practice', listen: 'practice', progress: 'me' };
@@ -37,7 +39,7 @@ function greeting(): string {
 export function App() {
   const { tab, title, fa, body } = resolve(route.value);
   const parts = route.value.split('/');
-  const back = parts[1] === 'tool' ? (parts[3] ? `#/tool/${parts[2]}` : `#/${tab}`) : parts[1] === 'settings' || parts[1] === 'milestones' ? '#/me' : undefined;
+  const back = parts[1] === 'tool' ? (parts[3] ? `#/tool/${parts[2]}` : `#/${tab}`) : parts[1] === 'settings' || parts[1] === 'milestones' || parts[1] === 'plan' ? '#/me' : undefined;
   return (
     <div class="app">
       <header class={`top${back ? ' sub' : ''}`}>

@@ -458,3 +458,14 @@ a.card.hero:hover { transform: translateY(-2px); }
 .ps-last .tone-warning { background: var(--warning-soft); color: var(--warning); }
 .ps-last .tone-accent { background: var(--accent-soft); color: var(--accent); }
 .ps-last .tone-success { background: var(--success-soft); color: var(--success); }
+
+/* Personal plan (pages/Plan.tsx) */
+.plan-drill { display: grid; gap: 4px; padding: 12px 14px; border-radius: 14px; background: var(--surface-2); }
+.plan-fa { font-size: 1.125rem; line-height: 1.9; }
+.plan-daily, .plan-topics { margin: 0; padding-inline-start: 1.2em; display: grid; gap: 6px; }
+.plan-topics { list-style: none; padding-inline-start: 0; }
+.plan-topics .faint { display: inline-block; inline-size: 2.6em; }
+.plan-item summary { cursor: pointer; font-weight: 600; min-block-size: 28px; }
+.levels { inline-size: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.levels th { text-align: start; font-size: 0.75rem; font-weight: 600; color: var(--ink-3); padding-block: 4px; }
+.levels td { padding-block: 8px; border-block-start: 1px solid var(--line, var(--surface-2)); }
