@@ -1,5 +1,5 @@
 import { db, DEFAULT_SETTINGS, londonDate, recordMetric, setHabit, ulid, type ErrorRow, type SessionRow, type Settings } from '../../core/db';
-import { focusFor } from '../../core/plan/focus';
+import { learnerFocus } from '../../core/plan/learner';
 import { normalise } from '../../core/fa';
 import { parse } from '../../core/claude/client';
 import { clampSeverity, type CardDraft } from '../../core/claude/schemas';
@@ -167,7 +167,7 @@ export async function analyseStep(s: SessionRow, settings: Settings): Promise<Se
   if (!all.trim()) return put(s, { ...st, error: 'Nothing was heard in the recording. Try again closer to the microphone.' });
   const known = await knownPhrases(all, 150);
   try {
-    const r = await parse({ route: 'correct', tool: 'mirror', settings, system: MIRROR_SYSTEM, schema: MirrorOut, input: analysisInput(st, known, focusFor(londonDate(), settings.weeklyFocus)) });
+    const r = await parse({ route: 'correct', tool: 'mirror', settings, system: MIRROR_SYSTEM, schema: MirrorOut, input: analysisInput(st, known, (await learnerFocus(settings, londonDate()))) });
     const result: MirrorOut = {
       ...r.data,
       fixes: r.data.fixes.slice(0, 3),

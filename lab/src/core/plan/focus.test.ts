@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { normalise } from '../fa';
 import { ERROR_TYPES } from '../fa/taxonomy';
-import { FOCUS_ERRORS, focusCounts, focusFor } from './focus';
+import { FOCUS_ERRORS, MIN_RECENT_ERRORS, focusCounts, focusFor, learnerContext, type ContextError } from './focus';
+import type { ErrorType } from '../fa/taxonomy';
 import { INTENSIVE, LIGHT, dayFor } from './plan';
 
 const DAY = 86_400_000;
@@ -63,5 +64,58 @@ describe('focus for the correcting tools', () => {
     expect(f.slice(1)).toHaveLength(FOCUS_ERRORS.length);
     expect(focusFor('2026-12-11')).toHaveLength(FOCUS_ERRORS.length); // before week 1
     expect(focusFor('2026-12-16', ['ezafe.missing'])).toEqual(['ezafe.missing']);
+  });
+});
+
+describe('learnerContext: the learner\'s own errors steer the prompts', () => {
+  const err = (type: ErrorType, daysAgo: number, wrong = 'x', right = 'y', extra: Partial<ContextError> = {}): ContextError =>
+    ({ type, at: NOW - daysAgo * DAY, wrong, right, ...extra });
+
+  it('puts the top 3 recent types first, each with my latest wrong → right, most frequent first', () => {
+    const rows = [
+      err('verb.subjunctive', 1, 'می‌خوام می‌رم', 'می‌خوام برم'),
+      err('verb.subjunctive', 5, 'old', 'old'),
+      err('verb.subjunctive', 6),
+      err('ezafe.missing', 2, 'خوب دوستم', 'دوستِ خوبم'),
+      err('ezafe.missing', 3),
+      err('preposition', 1, 'به لندن', 'تو لندن'),
+      err('word.order', 2),
+    ];
+    const c = learnerContext('2027-01-20', rows, NOW);
+    const mine = c.filter((l) => l.startsWith('my recent error'));
+    expect(mine).toHaveLength(3);
+    expect(mine[0]).toContain('verb.subjunctive (3×');
+    expect(mine[0]).toContain('«می‌خوام می‌رم», right is «می‌خوام برم»');
+    expect(mine[1]).toContain('ezafe.missing (2×');
+    expect(mine[2]).toContain('preposition'); // ties broken by most recent
+    expect(c.join('\n')).not.toContain('word.order');
+  });
+
+  it('ignores disputed, retired and old rows, and lists graduated types', () => {
+    const rows = [
+      err('verb.subjunctive', 1, 'a', 'b', { disputed: true }),
+      err('ezafe.missing', 30),
+      err('preposition', 2, 'a', 'b', { retiredAt: NOW - DAY }),
+    ];
+    const c = learnerContext('2027-01-20', rows, NOW);
+    expect(c.some((l) => l.startsWith('my recent error'))).toBe(false);
+    expect(c).toContain("graduated, keep using naturally but don't drill: preposition");
+  });
+
+  it("falls back to the exam's errors while there is little evidence, without repeating a listed type", () => {
+    const c = learnerContext('2026-12-16', [err('verb.subjunctive', 1)], NOW);
+    expect(c[0]).toMatch(/^this week's structure: Subjunctive/);
+    expect(c.filter((l) => l.includes('verb.subjunctive'))).toHaveLength(1);
+    expect(c.length).toBe(1 + 1 + FOCUS_ERRORS.length - 1);
+  });
+
+  it('drops the exam list once there are enough recent errors', () => {
+    const rows = Array.from({ length: MIN_RECENT_ERRORS }, (_, i) => err('word.order', i % 10));
+    const c = learnerContext('2027-01-20', rows, NOW);
+    expect(c.some((l) => FOCUS_ERRORS.some((f) => l.endsWith(f.label)))).toBe(false);
+  });
+
+  it('keeps the Settings override above everything', () => {
+    expect(learnerContext('2026-12-16', [err('verb.subjunctive', 1)], NOW, ['ezafe.missing'])).toEqual(['ezafe.missing']);
   });
 });

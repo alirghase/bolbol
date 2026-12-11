@@ -31,6 +31,48 @@ export function focusCounts(errors: Pick<ErrorRow, 'type' | 'at' | 'disputed'>[]
   });
 }
 
+/** An error row as learnerContext needs it (works on synced rows too). */
+export type ContextError = Pick<ErrorRow, 'type' | 'at' | 'wrong' | 'right' | 'disputed' | 'retiredAt'>;
+
+/** Below this many recent errors the exam's list still fills the gaps (too little evidence yet). */
+export const MIN_RECENT_ERRORS = 10;
+
+/**
+ * What the correcting tools press on, from the learner's own errors (adopted plan, 11 Dec 2026, build 1):
+ * the Settings override if set; else this week's structure, then the top 3 error types of the last
+ * `days` days (not disputed, not retired), each with one of the learner's own wrong → right pairs, then
+ * structures that graduated (keep using, don't drill). While there are fewer than MIN_RECENT_ERRORS
+ * recent errors, the placement exam's focus errors fill in, minus types already listed.
+ * Pure: the caller loads the rows and redacts names (core/plan/learner.ts).
+ */
+export function learnerContext(date: string, errors: readonly ContextError[], now: number, override: readonly string[] = [], days = 14): string[] {
+  if (override.length) return [...override];
+  const cut = now - days * DAY;
+  const w = weekFor(date);
+  const out: string[] = [];
+  if (w && !w.upcoming) out.push(`this week's structure: ${w.week.title} (${w.week.drill.what} e.g. ${w.week.drill.spoken})`);
+
+  const recent = errors.filter((e) => !e.disputed && !e.retiredAt && e.at > cut && e.at <= now);
+  const byType = new Map<ErrorType, ContextError[]>();
+  for (const e of recent) byType.set(e.type, [...(byType.get(e.type) ?? []), e]);
+  const top = [...byType.entries()]
+    .sort((a, b) => b[1].length - a[1].length || Math.max(...b[1].map((e) => e.at)) - Math.max(...a[1].map((e) => e.at)))
+    .slice(0, 3);
+  for (const [type, rows] of top) {
+    const latest = rows.reduce((a, b) => (b.at > a.at ? b : a));
+    out.push(`my recent error, ${type} (${rows.length}× in ${days} days): I said «${latest.wrong}», right is «${latest.right}»`);
+  }
+
+  const listed = new Set(top.map(([t]) => t));
+  const graduated = [...new Set(errors.filter((e) => e.retiredAt && e.retiredAt <= now).map((e) => e.type))].filter((t) => !listed.has(t));
+  if (graduated.length) out.push(`graduated, keep using naturally but don't drill: ${graduated.join(', ')}`);
+
+  if (recent.length < MIN_RECENT_ERRORS) {
+    for (const f of FOCUS_ERRORS) if (!f.types.some((t) => listed.has(t))) out.push(`${f.types.join('/')}: ${f.label}`);
+  }
+  return out;
+}
+
 /**
  * What the correcting tools (Sara, Debrief, Daftar, Fluency Mirror) should press on: the learner's own
  * Settings choice if they set one, otherwise this week's structure from the plan plus the exam's errors.
