@@ -5,9 +5,7 @@ import { dayFor, total, INTENSIVE, LIGHT, type DayBlock, type Track } from '../c
 import { toolBySlug } from '../tools/registry';
 import { Mixed } from '../ui/Mixed';
 import { Icon } from '../ui/Icon';
-import { UseItCard } from '../ui/UseItCard';
 import { RelistenCard } from '../ui/RelistenCard';
-import { Modes } from './Modes';
 import { SetupNudge } from './KeySetup';
 import { WeekCard } from './Plan';
 
@@ -49,8 +47,6 @@ export function Today() {
 
   return (
     <>
-      <Modes />
-
       <div class="today-grid">
         <div class="col">
         <h3 class="section-title">Today</h3>
@@ -93,7 +89,6 @@ export function Today() {
         <div class="col">
         <WeekCard />
         <SetupNudge />
-        <UseItCard onChange={load} />
         <RelistenCard />
         </div>
       </div>
@@ -101,7 +96,7 @@ export function Today() {
   );
 }
 
-/** The next block of the day, as one line with a small Start and Done (the modes above are the big buttons). */
+/** The next block of the day, as one line with a small Start and Done . */
 function UpNext({ b, onDone }: { b: DayBlock; onDone: () => void }) {
   return (
     <div class="up-next">
