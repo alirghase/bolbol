@@ -4,7 +4,7 @@ import { Mixed } from '../../ui/Mixed';
 import { MetricTile } from '../../ui/Spark';
 import { Icon } from '../../ui/Icon';
 import { metricSeries, type MetricRow, type ReviewRow } from '../../core/db';
-import { FORM_INFO, PERSON_INFO, accepts, formsOf, verbById, type Form, type Verb } from '../../core/fa/verbs';
+import { FORM_INFO, PERSON_INFO, accepts, formsOf, paradigm, verbById, type Form, type Verb } from '../../core/fa/verbs';
 import {
   Queue, SESSION_MS, activeVerbs, buildErrorReplay, buildSession, makeItem, openRungs, recordAnswer, saveSession, verbReviews,
   type Answer, type Item, type Mode, type Summary,
@@ -328,6 +328,17 @@ function Drill({ ids, prefs, onEnd }: { ids: string[]; prefs: Prefs; onEnd: (ans
             {current.variants.length > 0 && <div class="small muted">also fine: <FaText>{current.variants.join('، ')}</FaText></div>}
             {heard && <div class="small">Heard: <FaText>{heard.text || '…'}</FaText> {heard.ok ? '✓' : '✗'}</div>}
             <div class="small muted">{sec(revealMs)}{revealMs > 2000 ? ' · slow' : ''}</div>
+            <table class="vl-table" aria-label={`${f.label} of ${current.verb.en}, every person`}>
+              <tbody>
+                {paradigm(current.verb, current.form).map((r) => (
+                  <tr key={r.person} class={r.person === current.person ? 'on' : ''}>
+                    <td>{PERSON_INFO[r.person].en}</td>
+                    <td><FaText>{PERSON_INFO[r.person].faSpoken} {r.spoken}</FaText></td>
+                    <td class="muted"><FaText>{r.formal}</FaText></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
         )}
       </div>

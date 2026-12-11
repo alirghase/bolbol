@@ -1,3 +1,8 @@
 node_modules/
 dist/
 *.local
+# tsc output: Vite resolves .js before .ts, so stray emitted files would shadow the source.
+src/**/*.js
+evals/**/*.js
+vite.config.js
+*.tsbuildinfo

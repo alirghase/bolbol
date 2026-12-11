@@ -46,8 +46,8 @@ export const FORMS = [
 export type Form = (typeof FORMS)[number];
 
 export const FORM_INFO: Record<Form, { label: string; fa: string; rule: string }> = {
-  present: { label: 'Present', fa: 'حال', rule: 'Present: می + present stem + ending. Spoken "he/she" ends in ه (می‌ره).' },
-  past: { label: 'Past', fa: 'گذشته', rule: 'Past: past stem + ending. "He/she" has no ending (رفت).' },
+  present: { label: 'Present', fa: 'حال', rule: 'Present: می + present stem + the person ending (see the table).' },
+  past: { label: 'Past', fa: 'گذشته', rule: 'Past: past stem + the person ending; "he/she" has none (see the table).' },
   subjunctive: { label: 'Subjunctive', fa: 'التزامی', rule: 'After باید، می‌خوام، شاید: ب + present stem + ending (برم). Compounds with کردن drop the ب (کار کنم).' },
   presProg: { label: 'Right now', fa: 'حال استمراری', rule: 'Right now: دارم، داری، داره… + the present form (دارم می‌رم).' },
   presPerfect: { label: 'Present perfect', fa: 'ماضی نقلی', rule: 'Have done: past stem + ه + ‌م، ‌ی، –، ‌یم، ‌ین، ‌ن (رفته‌م). Formal: ‌ام، ‌ای، است… (رفته‌ام).' },
@@ -64,7 +64,7 @@ export const PERSON_INFO: Record<Person, { en: string; fa: string; faSpoken: str
   '2s': { en: 'you', fa: 'تو', faSpoken: 'تو' },
   '3s': { en: 'he/she', fa: 'او', faSpoken: 'اون' },
   '1p': { en: 'we', fa: 'ما', faSpoken: 'ما' },
-  '2p': { en: 'you (pl.)', fa: 'شما', faSpoken: 'شما' },
+  '2p': { en: 'you (plural/polite)', fa: 'شما', faSpoken: 'شما' },
   '3p': { en: 'they', fa: 'آن‌ها', faSpoken: 'اونا' },
 };
 
@@ -208,6 +208,11 @@ function build(v: Verb, f: Form, p: Person, r: Register, alt = false): string {
   return `${nv} ${lf}`;
 }
 
+/** Every person of one form, for the table shown after each answer (spoken, formal). */
+export function paradigm(v: Verb, f: Form): { person: Person; spoken: string; formal: string }[] {
+  return personsOf(f).map((person) => ({ person, ...conjugate(v, f, person) }));
+}
+
 /** Spoken and formal form of one cell, plus other spellings a Tehrani might also say or write. */
 export function conjugate(v: Verb, f: Form, p: Person): Conj {
   const spoken = build(v, f, p, 'spoken');
@@ -264,7 +269,8 @@ export function identify(text: string): { verb: Verb; form: Form; person: Person
 
 const BE_PRESENT = ['am', 'are', 'is', 'are', 'are', 'are'];
 const BE_PAST = ['was', 'were', 'was', 'were', 'were', 'were'];
-const SUBJ = ['I', 'You', 'He/she', 'We', 'You all', 'They'];
+// شما is plural and also the polite "you" to one person, so "You all" alone misleads.
+const SUBJ = ['I', 'You', 'He/she', 'We', 'You (plural/polite)', 'They'];
 
 function third(base: string): string {
   const [w = '', ...rest] = base.split(' ');
@@ -285,7 +291,7 @@ export function englishCue(v: Verb, f: Form, p: Person): string {
   const rest = be ? base.slice(2).trim() : '';
   const s3 = p === '3s';
   switch (f) {
-    case 'present': return be ? `${subj} ${BE_PRESENT[i]} ${rest}`.trim() + (rest ? '' : ' (here)') : `${subj} ${s3 ? third(base) : base} (in general)`;
+    case 'present': return be ? `${subj} ${BE_PRESENT[i]} ${rest}`.trim() + (rest ? '' : ' (here)') : `${subj} ${s3 ? third(base) : base} (usually)`;
     case 'negPresent': return be ? `${subj} ${BE_PRESENT[i]} not ${rest}`.trim() + (rest ? '' : ' (here)') : `${subj} ${s3 ? "doesn't" : "don't"} ${base}`;
     case 'past': return `${subj} ${be ? `${BE_PAST[i]} ${rest}`.trim() : v.enPast} (yesterday)`;
     case 'negPast': return be ? `${subj} ${BE_PAST[i]} not ${rest}`.trim() + ' (yesterday)' : `${subj} didn't ${base} (yesterday)`;

@@ -75,3 +75,11 @@
 @keyframes coach-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 @keyframes coach-dot { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .coach-q, .coach-fb, .coach-quick, .coach-dots i { animation: none; } }
+
+/* Drill reveal: the whole form, every person, with the asked one highlighted. */
+.vl-table { inline-size: 100%; border-collapse: collapse; font-size: 0.875rem; margin-block-start: 4px; text-align: start; }
+.vl-table td { padding-block: 3px; padding-inline: 6px; border-block-start: 1px solid var(--line); }
+.vl-table td:nth-child(n + 2) { text-align: end; }
+.vl-table tr.on td { background: var(--accent-soft); font-weight: 650; }
+.vl-table tr.on td:first-child { border-start-start-radius: 8px; border-end-start-radius: 8px; }
+.vl-table tr.on td:last-child { border-start-end-radius: 8px; border-end-end-radius: 8px; }
