@@ -353,7 +353,7 @@ function Drill({ s, player, onChange }: { s: SessionRow; player: Player; onChang
   if (busy) return <p class="muted">Saving…</p>;
   return (
     <>
-      <SegmentDrill segments={segs} player={player} known={known} glosses={glosses} results={st.results}
+      <SegmentDrill tool="listening" segments={segs} player={player} known={known} glosses={glosses} results={st.results}
         onResult={async (r) => { const n = await saveResult(ref.current, r); ref.current = n; onChange(n); }} onDone={finish} />
       <button class="btn ghost" onClick={finish}>Stop here</button>
     </>

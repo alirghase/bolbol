@@ -1,4 +1,5 @@
 import type { ErrorRow } from '../db/types';
+import { weekFor } from './plan';
 import type { ErrorType } from '../fa/taxonomy';
 
 /**
@@ -28,4 +29,18 @@ export function focusCounts(errors: Pick<ErrorRow, 'type' | 'at' | 'disputed'>[]
     const mine = errors.filter((e) => !e.disputed && f.types.includes(e.type) && e.at <= now);
     return { ...f, recent: mine.filter((e) => e.at > cut).length, before: mine.filter((e) => e.at > start && e.at <= cut).length };
   });
+}
+
+/**
+ * What the correcting tools (Sara, Debrief, Daftar, Fluency Mirror) should press on: the learner's own
+ * Settings choice if they set one, otherwise this week's structure from the plan plus the exam's errors.
+ * Goes into <weekly_focus> / <learner_context>, which every prompt already reads.
+ */
+export function focusFor(date: string, override: readonly string[] = []): string[] {
+  if (override.length) return [...override];
+  const w = weekFor(date);
+  const out: string[] = [];
+  if (w && !w.upcoming) out.push(`this week's structure: ${w.week.title} (${w.week.drill.what} e.g. ${w.week.drill.spoken})`);
+  for (const f of FOCUS_ERRORS) out.push(`${f.types.join('/')}: ${f.label}`);
+  return out;
 }

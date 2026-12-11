@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { normalise } from '../fa';
 import { ERROR_TYPES } from '../fa/taxonomy';
-import { FOCUS_ERRORS, focusCounts } from './focus';
+import { FOCUS_ERRORS, focusCounts, focusFor } from './focus';
 import { INTENSIVE, LIGHT, dayFor } from './plan';
 
 const DAY = 86_400_000;
@@ -53,5 +53,15 @@ describe('day blocks', () => {
   it('keeps the generic lines before week 1', () => {
     const d = dayFor('2026-12-11');
     expect(d.find((b) => b.habit === 5)!.detail).not.toMatch(/^Today:/);
+  });
+});
+
+describe('focus for the correcting tools', () => {
+  it("names this week's structure and the exam's errors, unless Settings overrides", () => {
+    const f = focusFor('2026-12-16');
+    expect(f[0]).toMatch(/^this week's structure: Subjunctive/);
+    expect(f.slice(1)).toHaveLength(FOCUS_ERRORS.length);
+    expect(focusFor('2026-12-11')).toHaveLength(FOCUS_ERRORS.length); // before week 1
+    expect(focusFor('2026-12-16', ['ezafe.missing'])).toEqual(['ezafe.missing']);
   });
 });
