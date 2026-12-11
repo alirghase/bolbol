@@ -1,5 +1,5 @@
 import { db, DEFAULT_SETTINGS, londonDate, recordMetric, setHabit, ulid, type ErrorRow, type SessionRow, type Settings } from '../../core/db';
-import { focusFor } from '../../core/plan/focus';
+import { learnerFocus } from '../../core/plan/learner';
 import { key, mostlyLatin, normalise, repair, wordCount, type Repair } from '../../core/fa';
 import { parse } from '../../core/claude/client';
 import { clampSeverity, type CardDraft, type ErrorItem } from '../../core/claude/schemas';
@@ -89,7 +89,7 @@ export async function checkEntry(s: SessionRow, settings: Settings): Promise<Ses
   const known = await knownPhrases(st.repaired, 150);
   const input = [
     `<register>${st.register}</register>`,
-    `<weekly_focus>${focusFor(londonDate(), settings.weeklyFocus).join('; ')}</weekly_focus>`,
+    `<weekly_focus>${(await learnerFocus(settings, londonDate())).join('; ')}</weekly_focus>`,
     `<known_phrases>\n${known.join('\n')}\n</known_phrases>`,
     `<entry>\n${st.repaired}\n</entry>`,
   ].join('\n\n');
