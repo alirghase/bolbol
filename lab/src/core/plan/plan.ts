@@ -9,12 +9,12 @@ export type Skill = 'Speaking' | 'Listening' | 'Reading' | 'Writing';
 
 export interface SkillResult { skill: Skill; now: string; target: string; note: string }
 
-/** Placement exam, marked 11 Dec 2026. Speaking comes from the live re-test (the in-app recording failed). */
+/** Placement exam, marked 11 Dec 2026. Speaking is from the live re-test in chat (the in-app recording failed). */
 export const PLACEMENT = {
   date: '2026-12-11',
   examUrl: 'https://claude.ai/artifact/8SbNzx22juBhH3uYzanu8b',
   results: [
-    { skill: 'Speaking', now: 'A2+', target: 'B2', note: 'Walk-and-talk estimate; live re-test result to follow.' },
+    { skill: 'Speaking', now: 'A2', target: 'B2', note: 'Live re-test: A1–A2 tasks pass; B1 opinion partial, taarof and B2–C1 not yet.' },
     { skill: 'Listening', now: 'B1', target: 'B2+', note: 'All 20 multiple-choice right; B2 and C1 details missed (4/6 each).' },
     { skill: 'Reading', now: 'B1', target: 'B1+', note: 'Formal grammar and paraphrase are the gap (B2 5/12).' },
     { skill: 'Writing', now: 'A2 (not secure)', target: 'B1', note: 'Word order, calques from English, half-spaces and spelling.' },
@@ -78,17 +78,17 @@ export const WEEKS: PlanWeek[] = [
     tool: 'verb-ladder', resource: R.majid },
   { n: 2, start: '2026-12-21', phase: 1, title: 'Ezafe order: noun first, then describer, then owner',
     drill: { what: 'Noun + ـِ + adjective + ـِ + owner. «بهترین دوستم» is fine; «دوستِ خوبم» not «خوب دوستم».', spoken: 'دوستِ صمیمیِ من. ماهیِ سالمونِ کبابی.', formal: 'دوستِ صمیمیِ من. ماهیِ سالمونِ کبابی.', tr: 'doost-e samimi-ye man. mahi-ye salmoon-e kababi.' },
-    topics: ['Yalda night: who, what food, what you did (21 Dec)', 'Describe your best friend', 'Your favourite Persian dish, in detail', 'Your flat: rooms and things in them', 'Your family members and their jobs', 'Your favourite film and its characters', 'Your city: places you like'],
+    topics: ['Yalda night: who, what food, what you did (21 Dec)', 'Describe your best friend', 'Your favourite Persian dish, in detail', 'Your flat: rooms and things in them', 'Your family members and their jobs', 'Taarof at Yalda: offer, refuse, دستتون درد نکنه', 'Your city: places you like'],
     listen: 'Chai and Conversation: one episode; write down five ezafe phrases you hear.', write: 'Describe your room in 6 sentences using ezafe chains.',
-    tool: 'daftar', resource: R.chai, event: 'Yalda night, Mon 21 Dec: read a Hafez fortune (فال حافظ) with family.' },
+    tool: 'daftar', resource: R.chai, event: 'Yalda night, Mon 21 Dec: read a Hafez fortune (فال حافظ) with family, and use the taarof set phrases: بفرمایید، دستتون درد نکنه، قابلی نداره، خسته نباشین (to someone who has worked).' },
   { n: 3, start: '2026-12-28', phase: 1, title: 'Conditionals: real and unreal',
     drill: { what: 'Real: اگه + subjunctive, present. Unreal: اگه + past continuous, past continuous.', spoken: 'اگه وقت داشته باشم، میام. اگه می‌دونستم، بهت می‌گفتم.', formal: 'اگر وقت داشته باشم، می‌آیم. اگر می‌دانستم، به تو می‌گفتم.', tr: 'age vaght dashte basham, miyam. age midoonestam, behet migoftam.' },
     topics: ['If you won the lottery', 'If you lived in Tehran', 'New Year plans: if the weather is good…', 'If you had learned Persian as a child', 'If you could meet any Iranian, past or present', 'If you didn\'t work in tech', 'Resolutions for 2027'],
     listen: 'Pod Persian: an episode on conditional sentences.', write: 'Six "if" sentences: three real, three unreal.',
     tool: 'sara', resource: R.podpersian },
-  { n: 4, start: '2027-01-04', phase: 1, title: 'Review week + numbers, قبل از / بعد از',
-    drill: { what: 'Singular noun after numbers (دو تا شهر). قبل از / بعد از + noun; قبل از اینکه + subjunctive.', spoken: 'دو تا شهر دیدم. قبل از اینکه بری، زنگ بزن.', formal: 'دو شهر دیدم. پیش از آنکه بروی، زنگ بزن.', tr: 'do ta shahr didam. ghabl az inke beri, zang bezan.' },
-    topics: ['Your daily routine, with times', 'Prices of things in London', 'What you did before and after work today', 'How many cousins, aunts, uncles you have', 'A recipe with quantities', 'Mini-test prep: your intro in 2 minutes', 'How the first month went'],
+  { n: 4, start: '2027-01-04', phase: 1, title: 'Review week: where you live (تو) vs where you go (به), numbers',
+    drill: { what: 'Where you are takes تو (not به): تو لیدز زندگی می‌کنم. Where you go needs no به in speech: می‌رم لیدز. Singular noun after numbers.', spoken: 'تو لیدز زندگی می‌کنم. فردا می‌رم لندن. دو تا شهر دیدم.', formal: 'در لیدز زندگی می‌کنم. فردا به لندن می‌روم. دو شهر دیدم.', tr: 'too leeds zendegi mikonam. farda miram london. do ta shahr didam.' },
+    topics: ['Where everyone in your family lives (تو…)', 'Prices of things in London', 'What you did before and after work today', 'How many cousins, aunts, uncles you have', 'A recipe with quantities', 'Mini-test prep: your intro in 2 minutes', 'How the first month went'],
     listen: 'Re-listen to weeks 1–3 dialogues at full speed, no text.', write: 'A 60-word reply to a friend making plans (exam Task 1 again).',
     tool: 'phrases', resource: R.easy, event: 'Mini-test 1, Sat 9 Jan.' },
   { n: 5, start: '2027-01-11', phase: 2, title: 'Telling a story: simple past vs past continuous',
