@@ -318,7 +318,8 @@ export async function saveStep(s: SessionRow, accepted: CardDraft[], settings?: 
       if (kind === 'audio') await recordMetric('speech.talkShare', m.talkShare, opts);
       if (m.wpm !== undefined) await recordMetric('speech.wpm', m.wpm, opts);
     }
-    await setHabit(5, true, londonDate(now));
+    await setHabit(5, true, londonDate(now)); // the chat happened
+    await setHabit(9, true, londonDate(now)); // and it was debriefed (26-week plan)
     await db.sessions.put({ ...s, status: 'done', wordCount: m.learnerWords, metrics: { ...m, wpm: m.wpm ?? -1 }, analysis: { ...st, stage: 'done' }, updatedAt: now });
   });
   // Use-It: today's phrases said or written for real (after the save, so a failure never loses it).

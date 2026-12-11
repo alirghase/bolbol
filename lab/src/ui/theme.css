@@ -469,3 +469,4 @@ a.card.hero:hover { transform: translateY(-2px); }
 .levels { inline-size: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
 .levels th { text-align: start; font-size: 0.75rem; font-weight: 600; color: var(--ink-3); padding-block: 4px; }
 .levels td { padding-block: 8px; border-block-start: 1px solid var(--line, var(--surface-2)); }
+.levels td.good { color: var(--success); }

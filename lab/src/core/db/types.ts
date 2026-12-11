@@ -147,7 +147,7 @@ export interface ApiLogRow {
 export interface TtsCacheRow { key: string; blob: Blob; voice: string; chars: number; at: number }
 
 /** One day of habit ticks (habits 1–8). Kept separate from metrics for fast reads on Today. */
-export interface HabitDayRow { date: string; done: Partial<Record<1 | 2 | 3 | 4 | 5 | 6 | 7 | 8, number>> }
+export interface HabitDayRow { date: string; done: Partial<Record<1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10, number>> }
 
 /** A word's gloss, cached per written form (fa.key) so a second lookup is instant and offline. */
 export interface GlossRow {

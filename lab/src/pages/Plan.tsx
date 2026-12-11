@@ -1,4 +1,6 @@
-import { londonDate } from '../core/db';
+import { useEffect, useState } from 'preact/hooks';
+import { db, londonDate } from '../core/db';
+import { focusCounts, type FocusCount } from '../core/plan/focus';
 import { INTENSIVE, LIGHT, PHASES, PLACEMENT, WEEKLY, WEEKS, speakShare, total, weekFor, type Block, type PlanWeek } from '../core/plan/plan';
 import { toolBySlug } from '../tools/registry';
 import { FaText } from '../ui/FaText';
@@ -71,6 +73,41 @@ export function LevelCard() {
         </tbody>
       </table>
       <a class="btn ghost sm" href="#/plan" style={{ justifySelf: 'start' }}>Your 26-week plan</a>
+    </section>
+  );
+}
+
+/**
+ * Me: the speaking errors the placement exam found, counted from Debrief, Daftar, Fluency Mirror and
+ * Verb Coach over the last two weeks against the two before. Down is good.
+ */
+export function FocusCard() {
+  const [rows, setRows] = useState<FocusCount[] | null>(null);
+  useEffect(() => {
+    const since = Date.now() - 28 * 86_400_000;
+    db.errors.where('at').above(since).toArray().then((es) => setRows(focusCounts(es, Date.now())));
+  }, []);
+  if (!rows) return null;
+  const any = rows.some((r) => r.recent || r.before);
+  return (
+    <section class="card stack" aria-label="Speaking errors to fix">
+      <div>
+        <h3 style={{ margin: 0 }}>Errors to fix</h3>
+        <div class="small muted">From the placement exam. Last 2 weeks, with the 2 weeks before.</div>
+      </div>
+      <table class="levels">
+        <thead><tr><th>Error</th><th>Now</th><th>Before</th></tr></thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr key={r.id}>
+              <td><Mixed text={r.label} />{r.week ? <span class="small faint"> · week {r.week}</span> : null}</td>
+              <td class={r.recent < r.before ? 'good' : ''}><b>{r.recent}</b></td>
+              <td>{r.before}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      {!any && <div class="small faint">Debrief a chat or write in Daftar and the counts start here.</div>}
     </section>
   );
 }

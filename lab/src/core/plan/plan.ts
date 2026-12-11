@@ -241,3 +241,59 @@ export function weekFor(date: string): { week: PlanWeek; day: number; upcoming: 
   const week = WEEKS[i];
   return week ? { week, day: d % 7, upcoming: false } : null;
 }
+
+/** Which daily list to follow: the intensive track, or the light hour on a short day. */
+export type Track = 'intensive' | 'light';
+
+/**
+ * One block of the day, stored as a habit number so tools can tick it (no migration: `done` is keyed by number).
+ * 2 memorise, 4 shadow/monologue (Fluency Mirror), 5 friend chat (Debrief), 6 listen, 7 write, 9 debrief, 10 drill (Sara, Verb Coach).
+ */
+export interface DayBlock {
+  habit: 2 | 4 | 5 | 6 | 7 | 9 | 10;
+  mins: number;
+  what: string;
+  /** This week's version of the block: today's topic, the week's listening or writing task. */
+  detail: string;
+  /** Tool slug the Start button opens. */
+  tool: string;
+  speak?: boolean;
+}
+
+const SPEAK_TOOLS = ['sara', 'mirror', 'verb-ladder'];
+const LISTEN_TOOLS = ['listening', 'clip-miner'];
+
+/** The block kinds, matched by the start of each block's name so the lists in this file can be reworded. */
+const KINDS: { re: RegExp; habit: DayBlock['habit'] }[] = [
+  { re: /^Memorise/, habit: 2 },
+  { re: /^Shadow/, habit: 4 },
+  { re: /^(Friend chat|Converse)/, habit: 5 },
+  { re: /^Debrief/, habit: 9 },
+  { re: /^Drill/, habit: 10 },
+  { re: /^Listen/, habit: 6 },
+  { re: /^Write/, habit: 7 },
+];
+
+/**
+ * The day's blocks for a London date, filled in from this week (today's friend topic, the week's listening,
+ * writing and tool). Before week 1 and after week 26 the generic lines stay.
+ */
+export function dayFor(date: string, track: Track = 'intensive'): DayBlock[] {
+  const w = weekFor(date);
+  const live = w && !w.upcoming ? w : null;
+  const week = live?.week;
+  return (track === 'light' ? LIGHT : INTENSIVE).map((b) => {
+    const habit = KINDS.find((k) => k.re.test(b.what))?.habit;
+    if (!habit) throw new Error(`No habit for block "${b.what}"`);
+    const base = { habit, mins: b.mins, what: b.what, speak: b.speak };
+    switch (habit) {
+      case 2: return { ...base, tool: 'phrases', detail: b.how };
+      case 4: return { ...base, tool: 'mirror', detail: b.how };
+      case 5: return { ...base, tool: 'debrief', detail: live ? `Today: ${week!.topics[live.day]}. ${b.how.replace(/^Today's topic\. /, '')}` : b.how };
+      case 9: return { ...base, tool: 'debrief', detail: b.how };
+      case 10: return { ...base, tool: week && SPEAK_TOOLS.includes(week.tool) ? week.tool : 'sara', detail: week ? `${week.drill.what} ${b.how}` : b.how };
+      case 6: return { ...base, tool: week && LISTEN_TOOLS.includes(week.tool) ? week.tool : 'listening', detail: week ? week.listen : b.how };
+      case 7: return { ...base, tool: week?.tool === 'register' ? 'register' : 'daftar', detail: week ? week.write : b.how };
+    }
+  });
+}

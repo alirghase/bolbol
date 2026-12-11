@@ -34,7 +34,8 @@ export async function metricSeries(name: string, sinceMs = 0): Promise<MetricRow
 
 // ---------- habits ----------
 
-export type HabitNo = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8;
+/** 1–8: the first plan's habits; 9 debrief and 10 drill: the 26-week plan's blocks (core/plan/plan.ts dayFor). */
+export type HabitNo = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10;
 
 export async function habitDay(date = londonDate()) {
   return (await db.habits.get(date)) ?? { date, done: {} };

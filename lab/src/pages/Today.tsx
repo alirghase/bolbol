@@ -1,7 +1,9 @@
 import { useEffect, useState } from 'preact/hooks';
 import { db, habitDay, londonDate, setHabit, type HabitNo } from '../core/db';
 import { lastDates, streak } from '../core/metrics/streak';
-import { HABITS, toolBySlug, type Habit, type ToolInfo } from '../tools/registry';
+import { dayFor, total, INTENSIVE, LIGHT, type DayBlock, type Track } from '../core/plan/plan';
+import { toolBySlug } from '../tools/registry';
+import { Mixed } from '../ui/Mixed';
 import { Icon } from '../ui/Icon';
 import { UseItCard } from '../ui/UseItCard';
 import { RelistenCard } from '../ui/RelistenCard';
@@ -9,21 +11,23 @@ import { Modes } from './Modes';
 import { SetupNudge } from './KeySetup';
 import { WeekCard } from './Plan';
 
-/** The habit order that fits the time of day (fluency plan: reviews in the morning, journal at night). */
-function order(hour: number): HabitNo[] {
-  if (hour < 12) return [2, 1, 3, 6, 4, 5, 8, 7];
-  if (hour < 18) return [2, 5, 3, 6, 1, 4, 8, 7];
-  return [2, 7, 3, 5, 8, 6, 4, 1];
-}
-
-function startOf(h: Habit): ToolInfo | undefined {
-  return h.tools.map((s) => toolBySlug(s)).find((t) => t?.status === 'ready');
+function hrefOf(b: DayBlock): string {
+  const t = toolBySlug(b.tool);
+  return t?.href ?? `#/tool/${b.tool}`;
 }
 
 export function Today() {
   const date = londonDate();
   const [done, setDone] = useState<Partial<Record<HabitNo, number>>>({});
   const [days, setDays] = useState<string[]>([]);
+  // A short day switches to the light hour, for today only (26-week plan: the hour is the fallback).
+  const shortKey = `bolbol.short.${date}`;
+  const [track, setTrack] = useState<Track>(() => (localStorage.getItem(shortKey) ? 'light' : 'intensive'));
+  const switchTrack = () => {
+    const t: Track = track === 'light' ? 'intensive' : 'light';
+    if (t === 'light') localStorage.setItem(shortKey, '1'); else localStorage.removeItem(shortKey);
+    setTrack(t);
+  };
   const load = async () => {
     setDone((await habitDay(date)).done);
     setDays((await db.habits.toArray()).filter((d) => Object.keys(d.done).length).map((d) => d.date));
@@ -35,10 +39,11 @@ export function Today() {
     await load();
   };
 
-  const hour = Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', hour: 'numeric', hour12: false }).format(new Date()));
-  const count = Object.keys(done).length;
+  // The plan's day (26-week plan): this week's version of each block.
+  const hour = dayFor(date, track);
+  const count = hour.filter((b) => done[b.habit]).length;
   const s = streak(days, date);
-  const next = order(hour).map((n) => HABITS.find((h) => h.n === n)!).find((h) => !done[h.n]);
+  const next = hour.find((b) => !done[b.habit]);
   const week = lastDates(date, 7);
   const daySet = new Set(days);
 
@@ -51,9 +56,9 @@ export function Today() {
         <h3 class="section-title">Today</h3>
         <section class="card stack" style={{ gap: 16 }}>
           <div class="today-head">
-            <Ring value={count} max={8} />
+            <Ring value={count} max={hour.length} />
             <div class="grow">
-              <div class="headline">{count === 8 ? 'All 8 done. Lovely.' : count ? `${count} of 8 habits today` : 'Nothing yet today'}</div>
+              <div class="headline">{count === hour.length ? 'All done today. Lovely.' : count ? `${count} of ${hour.length} done today` : 'Nothing yet today'}</div>
               <div class="small muted">
                 {s.days ? <span class="streak"><Icon name="flame" size={16} />{s.days}-day streak</span> : 'Start a streak today'}
                 {s.missedYesterday && s.days > (count ? 1 : 0) ? '. You missed yesterday: never miss twice.' : ''}
@@ -63,53 +68,50 @@ export function Today() {
               </div>
             </div>
           </div>
-          {next && <UpNext h={next} onDone={() => toggle(next.n)} />}
+          {next && <UpNext b={next} onDone={() => toggle(next.habit)} />}
         </section>
 
+        <div class="row" style={{ justifyContent: 'space-between', alignItems: 'baseline' }}>
+          <h3 class="section-title">{track === 'light' ? 'Short day' : 'Your day'} <span class="faint">{total(track === 'light' ? LIGHT : INTENSIVE)} min</span></h3>
+          <button class="btn ghost sm" onClick={switchTrack}>{track === 'light' ? 'Back to the full day' : 'Short day? 1 hour'}</button>
+        </div>
+        <section class="card list">
+          {hour.map((b) => (
+            <div class={`habit${done[b.habit] ? ' done' : ''}`} key={b.habit}>
+              <button class="tick" aria-label={`${b.what}: ${done[b.habit] ? 'done' : 'not done'}`} aria-pressed={!!done[b.habit]} onClick={() => toggle(b.habit)}>
+                {done[b.habit] && <Icon name="check" size={16} />}
+              </button>
+              <div class="grow" onClick={() => toggle(b.habit)}>
+                <div class="name">{b.what} <span class="small faint">{b.mins} min</span></div>
+                <div class="small muted"><Mixed text={b.detail} /></div>
+              </div>
+              <a class="open" href={hrefOf(b)} aria-label={`Open ${toolBySlug(b.tool)?.name ?? b.what}`}><Icon name={b.tool} size={20} /></a>
+            </div>
+          ))}
+        </section>
+        </div>
+        <div class="col">
         <WeekCard />
         <SetupNudge />
         <UseItCard onChange={load} />
         <RelistenCard />
-        </div>
-        <div class="col">
-        <h3 class="section-title">Daily habits <span class="faint">the minimum counts</span></h3>
-        <section class="card list">
-          {HABITS.map((h) => {
-            const t = startOf(h);
-            return (
-              <div class={`habit${done[h.n] ? ' done' : ''}`} key={h.n}>
-                <button class="tick" aria-label={`${h.name}: ${done[h.n] ? 'done' : 'not done'}`} aria-pressed={!!done[h.n]} onClick={() => toggle(h.n)}>
-                  {done[h.n] && <Icon name="check" size={16} />}
-                </button>
-                <div class="grow" onClick={() => toggle(h.n)}>
-                  <div class="name">{h.name}</div>
-                  <div class="small muted">{h.min}</div>
-                </div>
-                {t && <a class="open" href={t.href ?? `#/tool/${t.slug}`} aria-label={`Open ${t.name}`}><Icon name={t.slug} size={20} /></a>}
-              </div>
-            );
-          })}
-        </section>
         </div>
       </div>
     </>
   );
 }
 
-/** The next habit, as one line with a small Start and Done (the modes above are the big buttons). */
-function UpNext({ h, onDone }: { h: Habit; onDone: () => void }) {
-  const t = startOf(h);
+/** The next block of the day, as one line with a small Start and Done (the modes above are the big buttons). */
+function UpNext({ b, onDone }: { b: DayBlock; onDone: () => void }) {
   return (
     <div class="up-next">
       <div class="grow">
-        <div class="overline">Up next</div>
-        <div class="name">{h.name}</div>
-        <div class="small muted">{h.min}</div>
+        <div class="overline">Up next · {b.mins} min</div>
+        <div class="name">{b.what}</div>
       </div>
       <div class="row" style={{ flexWrap: 'nowrap', gap: 8 }}>
         <button class="btn ghost sm" onClick={onDone}>Done</button>
-        {t ? <a class="btn sm" href={t.href ?? `#/tool/${t.slug}`}>Start</a>
-          : h.link ? <a class="btn sm" href={h.link.href} target="_blank" rel="noopener">Open</a> : null}
+        <a class="btn sm" href={hrefOf(b)}>Start</a>
       </div>
     </div>
   );

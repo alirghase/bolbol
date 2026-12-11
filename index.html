@@ -251,7 +251,7 @@ h2.h,.done h2,.vocab b{font-weight:700}
       <div class="set">
         <label for="sNew">New phrases per day<select id="sNew"><option>5</option><option>10</option><option>15</option><option>20</option><option>30</option></select></label>
         <label for="sGoal">Daily goal (cards)<select id="sGoal"><option>20</option><option>30</option><option>50</option><option>80</option></select></label>
-        <label for="sDir">Card direction<select id="sDir"><option value="en-fa">English → Persian</option><option value="fa-en">Persian → English</option><option value="mix">Mixed</option></select></label>
+        <label for="sDir">Card direction<select id="sDir"><option value="en-fa">English → Persian (recommended)</option><option value="fa-en">Persian → English</option><option value="mix">Mixed</option></select></label>
         <label for="sAuto" id="autoRow">Read Persian aloud on reveal<input type="checkbox" id="sAuto"></label>
         <label>Start over<button class="btn danger" id="reset">Reset progress</button></label>
       </div>
@@ -335,7 +335,10 @@ const fmtDue=d=>{const n=d-dayNum();return n<=0?'today':n===1?'tomorrow':'in '+f
 /* tiers: 0 not started, 1 learning (box 0-1), 2 getting there (2-3), 3 known (4-5), 4 mastered (6-7) */
 const tier=id=>{const c=S.cards[id];if(!c)return 0;const b=c[0];return b<=1?1:b<=3?2:b<=5?3:4};
 const known=id=>{const c=S.cards[id];return!!c&&c[0]>=4};
-function dirOf(p){const d=S.settings.dir;if(d!=='mix')return d;let h=0;for(const ch of p.id)h=h*31+ch.charCodeAt(0)|0;return h&1?'fa-en':'en-fa'}
+/* English → Persian is the default: production is the bottleneck. A card you keep failing (3+ lapses) and are relearning
+   shows Persian first until it's back in review, so you rebuild recognition before producing it again. */
+function struggling(c){if(!c||(c[2]|0)<3)return false;const f=c[3];return f?(f.t===1||f.t===3):c[0]<=1}
+function dirOf(p){const d=S.settings.dir;if(d==='en-fa'&&struggling(S.cards[p.id]))return'fa-en';if(d!=='mix')return d;let h=0;for(const ch of p.id)h=h*31+ch.charCodeAt(0)|0;return h&1?'fa-en':'en-fa'}
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a}
 
 /* New phrases in deck order: the base/weekly batches and the core set taken in turn. */

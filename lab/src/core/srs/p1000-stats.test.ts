@@ -25,3 +25,10 @@ describe('deckStats', () => {
     expect(s.last).toEqual({ again: 1, hard: 1, good: 1, easy: 1 });
   });
 });
+
+describe('core set', () => {
+  it('recognises core ids only', async () => {
+    const { isCore } = await import('./p1000-stats');
+    expect(['c-0001', 'c-0754', 'b-001', 'w001-01'].map(isCore)).toEqual([true, true, false, false]);
+  });
+});
