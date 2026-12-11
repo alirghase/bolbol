@@ -125,7 +125,7 @@ describe('identify and cell ids', () => {
 describe('English cues', () => {
   it('include person and time so the answer is unique', () => {
     expect(englishCue(v('raftan'), 'past', '1p')).toBe('We went (yesterday)');
-    expect(englishCue(v('raftan'), 'present', '3s')).toBe('He/she goes (in general)');
+    expect(englishCue(v('raftan'), 'present', '3s')).toBe('He/she goes (usually)');
     expect(englishCue(v('khordan'), 'presProg', '2s')).toBe('You are eating right now');
     expect(englishCue(v('tavanestan'), 'negPresent', '1s')).toBe('I am not able to');
     expect(englishCue(v('raftan'), 'imperative', '2p')).toBe('Go! (to a group, or politely)');
