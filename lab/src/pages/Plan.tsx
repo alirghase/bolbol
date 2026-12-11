@@ -72,7 +72,7 @@ export function LevelCard() {
           ))}
         </tbody>
       </table>
-      <a class="btn ghost sm" href="#/plan" style={{ justifySelf: 'start' }}>Your 26-week plan</a>
+      <a class="btn ghost sm" href="#/plan" style={{ justifySelf: 'start' }}>Your 6-month plan</a>
     </section>
   );
 }
@@ -127,15 +127,15 @@ export function PlanPage() {
     <div class="stack">
       <LevelCard />
       <section class="card stack">
-        <h3 style={{ margin: 0 }}>Every day: intensive track, {total(INTENSIVE)} min</h3>
-        <div class="small muted">Persian only from Monday 14 Dec. {Math.round(speakShare(INTENSIVE) * 100)}% of the time is you speaking.</div>
+        <h3 style={{ margin: 0 }}>Every day: up to {total(INTENSIVE)} min, in order of value</h3>
+        <div class="small muted">Persian only. Stop anywhere and the most valuable part is done. {Math.round(speakShare(INTENSIVE) * 100)}% of the time is you speaking.</div>
         <Blocks list={INTENSIVE} />
         <div class="small faint">Every week</div>
         <ul class="plan-daily">
           {WEEKLY.map((w) => <li key={w.what}><b>{w.what}.</b> <Mixed text={w.how} />{w.link && <> <a href={w.link.href} target="_blank" rel="noopener">{w.link.label}</a></>}</li>)}
         </ul>
         <details>
-          <summary class="small"><b>Short day? The {total(LIGHT)}-minute fallback</b></summary>
+          <summary class="small"><b>Short day? The {total(LIGHT)}-minute version (30 min: Daily Three plus a shorter mission; 10 min: Daily Three)</b></summary>
           <Blocks list={LIGHT} />
         </details>
       </section>

@@ -13,6 +13,16 @@ Built in the order of the fluency plan's build order, so each tool is ready when
 
 If time runs short, the first four tools (Debrief, Verb Ladder, Daftar, Use-It) carry most of the value. Everything after Phase 2 is "as time allows" and should never cost a speaking session.
 
+
+## Missions plan builds (adopted 11 Dec 2026, D-40)
+
+The tutor-tournament plan ([doc](https://claude.ai/artifact/V3C6YX57PXJnRgrdRL3RPo)) replaces the 26-week intensive day. Four builds, then a freeze until the learner has 30 logged days.
+
+- [x] B1 `learnerContext()`: the learner's own recent errors steer Sara, Debrief, Daftar and Mirror (PR 36). Today's day blocks follow the missions plan (Daily Three, Mission, Memorise, Listen, Talk, Write).
+- [ ] B2 Daily Three in Mirror, Week 0 calibration, pass marks as a line from the learner's baseline, one test calendar on the 9th (by Sun 20 Dec)
+- [ ] B3 Missions in Sara: Family Map (relations only), hidden-twist hard run, +1/+3/+8-week reruns, split after two fails (by Sun 3 Jan)
+- [ ] B4 Start on Today: rounds in order of value, each still its own game, earned 60 → 90 → 120 ramp (by Sun 17 Jan)
+
 ---
 
 ## Phase 1 · Foundations (7 Dec – 3 Jan)

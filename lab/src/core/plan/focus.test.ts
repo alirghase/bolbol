@@ -38,7 +38,8 @@ describe('day blocks', () => {
       expect(d).toHaveLength((track === 'light' ? LIGHT : INTENSIVE).length);
       expect(new Set(d.map((b) => b.habit)).size).toBe(d.length);
     }
-    expect(dayFor('2026-12-16', 'light').map((b) => b.habit)).toEqual([2, 5, 6, 7, 10]);
+    expect(dayFor('2026-12-16', 'light').map((b) => b.habit)).toEqual([4, 10, 2]);
+    expect(dayFor('2026-12-16').map((b) => b.habit)).toEqual([4, 10, 2, 6, 5, 7]);
   });
 
   it("uses this week's topic, listening, writing and tool once the plan has started", () => {
@@ -47,7 +48,8 @@ describe('day blocks', () => {
     expect(by(5).detail).toContain('Chores you have to do this week');
     expect(by(6).detail).toMatch(/Graded Listening/);
     expect(by(7).detail).toMatch(/Five sentences/);
-    expect(by(10).tool).toBe('verb-ladder');
+    expect(by(10).tool).toBe('sara');
+    expect(by(10).detail).toMatch(/^This week: Call your aunt, then the hard run: Call Grandma/);
     expect(by(4).tool).toBe('mirror');
   });
 
