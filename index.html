@@ -71,6 +71,7 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch}
 .show{width:100%;min-height:56px;border:2px solid var(--tqd);--ledge:var(--tqd);border-radius:18px;background:var(--tq);color:var(--on);font-size:19px;font-weight:900;margin-bottom:4px}
 .grades{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 .grades button{min-height:62px;border-radius:16px;border:2px solid;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2;font-weight:900;font-size:16px;margin-bottom:4px}
+.wm.idiom{border-style:dashed}
 .swipe{text-align:center;font-size:12px;color:var(--mut);font-weight:700;margin-top:2px}
 .grades small{font-weight:700;font-size:13px;opacity:.85}
 .grades .g0{background:var(--pink);border-color:var(--redl);--ledge:var(--redl);color:var(--red)}
@@ -431,11 +432,20 @@ function gloss(w){
   for(const suf of ['شون','تون','مون','رو','و','م','ت','ش','ه','ی'])if(k.endsWith(suf)&&k.length-suf.length>=2&&GL[k.slice(0,-suf.length)])return GL[k.slice(0,-suf.length)];
   return '';
 }
+/* Idioms and set phrases (idioms.json, keys built like the glossary's): one chip for «یه کاری» = "something",
+   not «یه» + «کاری» = "a work". Tries 4, 3 then 2 words before falling back to word-by-word. */
+let IDI={};
 function wmapHtml(p){
   if(!GL)return '';
   const ts=clean(p.fa).split(/[\s.,،!?؟«»"…:؛()\/]+/).filter(Boolean);
   if(ts.length<2)return '';
-  return `<div class="wmap" aria-label="Word by word">${ts.map(t=>{const g=gloss(t);return `<button class="wm" data-word="${esc(t)}"><span class="fa" lang="fa">${esc(t)}</span><small>${esc(g||'·')}</small></button>`}).join('')}</div>`;
+  const chips=[];
+  for(let i=0;i<ts.length;){
+    let hit=null;
+    for(let n=Math.min(4,ts.length-i);n>=2&&!hit;n--){const w=ts.slice(i,i+n).join(' '),g=IDI[gkey(w)];if(g)hit=[w,g,n]}
+    if(hit){chips.push([hit[0],hit[1],true]);i+=hit[2]}else{chips.push([ts[i],gloss(ts[i]),false]);i++}
+  }
+  return `<div class="wmap" aria-label="Word by word">${chips.map(([t,g,idiom])=>`<button class="wm${idiom?' idiom':''}" data-word="${esc(t)}"><span class="fa" lang="fa">${esc(t)}</span><small>${esc(g||'·')}</small></button>`).join('')}</div>`;
 }
 let W=new Map(),PW=new Map();
 function indexWords(){
@@ -749,6 +759,7 @@ async function boot(){
   sendFeedback();
   wkP.then(()=>{if(fileDocs.length)refresh(false)});
   getJSON('glossary.json').then(g=>{if(g&&typeof g==='object'){GL=g;if(view==='web')renderWeb(webId)}});
+  getJSON('idioms.json').then(g=>{if(g&&typeof g==='object'){IDI=g;renderStudy()}});
 }
 boot();
 }
