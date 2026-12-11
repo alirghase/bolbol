@@ -39,7 +39,7 @@ describe('chips.json', () => {
 
   it('spells each phrase exactly, in order', () => {
     const bad = phrases.filter((p) => chips[p.id]).filter((p) =>
-      chips[p.id].flatMap(([fa]) => words(fa)).map(key).join(' ') !== words(p.fa).map(key).join(' '));
+      (chips[p.id] ?? []).flatMap(([fa]) => words(fa)).map(key).join(' ') !== words(p.fa).map(key).join(' '));
     expect(bad.map((p) => p.id)).toEqual([]);
   });
 
@@ -52,7 +52,7 @@ describe('chips.json', () => {
     const bad: string[] = [];
     for (const [id, cs] of Object.entries(chips)) {
       cs.forEach(([fa], i) => {
-        if (i > 0 && LIGHT.test(key(fa)) && !/^(که|و|اگه|وقتی|تا)$/.test(key(cs[i - 1][0]))) bad.push(`${id}: ${cs[i - 1][0]} | ${fa}`);
+        if (i > 0 && LIGHT.test(key(fa)) && !/^(که|و|اگه|وقتی|تا)$/.test(key(cs[i - 1]?.[0] ?? ''))) bad.push(`${id}: ${cs[i - 1]?.[0]} | ${fa}`);
       });
     }
     // A handful are genuine (a verb on its own, e.g. «خیلی خسته شدم» chips «خسته شدم» anyway); allow 2%.
@@ -62,7 +62,7 @@ describe('chips.json', () => {
   it('reads «در این مورد باهاش حرف زدم» right', () => {
     const p = phrases.find((x) => key(x.fa).startsWith(key('در این مورد باهاش حرف زدم')));
     expect(p).toBeDefined();
-    const cs = chips[p!.id];
+    const cs = chips[p!.id] ?? [];
     expect(cs.some(([fa]) => key(fa) === key('حرف زدم'))).toBe(true);
     expect(cs.find(([fa]) => key(fa).startsWith(key('در')))?.[1]).not.toMatch(/door/i);
   });
