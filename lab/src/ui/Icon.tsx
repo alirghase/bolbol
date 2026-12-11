@@ -8,6 +8,7 @@ const P: Record<string, string> = {
   practice: 'M4 19V9M9.33 19V5M14.67 19v-7M20 19V8',
   me: 'M12 12a4 4 0 1 0 0-8a4 4 0 1 0 0 8zM4 20c0-3.3 3.6-6 8-6s8 2.7 8 6',
   key: 'M15 4a5 5 0 1 0 0 10a5 5 0 1 0 0-10zM11.5 12.5L4 20M7 17l2.5 2.5M4.5 19.5l2 2M15 7.5h.01',
+  sync: 'M4 12a8 8 0 0 1 14-5.3L20 8M20 3v5h-5M20 12a8 8 0 0 1-14 5.3L4 16M4 21v-5h5',
   settings: 'M4 7h10M18 7h2M4 17h4M12 17h8M16 5v4M10 15v4',
   // tools
   phrases: 'M7 4h10a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM9 9h6M9 13h4',

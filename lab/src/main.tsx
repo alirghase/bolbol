@@ -5,13 +5,18 @@ import { App } from './app';
 import { initSettings } from './ui/state';
 import { watchMilestones } from './ui/milestones';
 import { applyAppearance } from './ui/appearance';
+import { startAutoSync, syncTick } from './core/sync';
 
 applyAppearance();
 
 initSettings().finally(() => {
   render(<App />, document.getElementById('app')!);
   watchMilestones();
+  startAutoSync();
 });
+
+// Settings can arrive from another device: re-read them after a sync changed something.
+syncTick.subscribe((n) => { if (n) void initSettings(); });
 
 // autoUpdate: new versions install and take over on their own. Also check hourly,
 // because an installed app can stay open for days without a navigation.
