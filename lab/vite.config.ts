@@ -12,7 +12,7 @@ export default defineConfig({
       // autoUpdate: a new deploy activates on its own and the page reloads, so the
       // installed Mac/iPhone app never sits on an old build waiting for a prompt.
       registerType: 'autoUpdate',
-      includeAssets: ['icon.png'],
+      includeAssets: ['icon.png', 'icon-192.png', 'apple-touch-icon.png', 'favicon-32.png', 'icon.svg'],
       manifest: {
         name: 'Bolbol · بلبل',
         short_name: 'Bolbol',
@@ -25,7 +25,12 @@ export default defineConfig({
         display: 'standalone',
         background_color: '#f6efe4',
         theme_color: '#f6efe4',
-        icons: [{ src: 'icon.png', sizes: '512x512', type: 'image/png', purpose: 'any' }],
+        icons: [
+          { src: 'icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+          { src: 'icon.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
+          // Full-bleed with the bird inside the central 70%, so Android's mask doesn't clip it.
+          { src: 'icon.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+        ],
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,png,woff2,json}'],
