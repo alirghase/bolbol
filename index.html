@@ -256,6 +256,7 @@ h2.h,.done h2,.vocab b{font-weight:700}
         <label for="sDir">Card direction<select id="sDir"><option value="en-fa">English → Persian (recommended)</option><option value="fa-en">Persian → English</option><option value="mix">Mixed</option></select></label>
         <label for="sAuto" id="autoRow">Read Persian aloud on reveal<input type="checkbox" id="sAuto"></label>
         <label>Start over<button class="btn danger" id="reset">Reset progress</button></label>
+        <label>App version <span id="ver" style="color:var(--mut);font-size:14px"></span><button class="btn" id="upd">Check for updates</button></label>
       </div>
       <p class="count" id="syncNote">Your progress is saved in this browser.</p>
       <p class="count"><a href="../" style="color:var(--tq)">Back to Bolbol</a> · <a href="https://github.com/alirghase/bolbol" style="color:var(--tq)">About this app</a></p>
@@ -273,6 +274,15 @@ const dayNum=(d=new Date())=>Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.
 const dayStr=n=>new Date(n*864e5).toISOString().slice(0,10);
 const parseDay=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(s||'');return m?Math.floor(Date.UTC(+m[1],m[2]-1,+m[3])/864e5):0};
 const INT=[0,1,3,7,16,35,90,180];
+/* Shown in Settings so the learner (and Claude) can see which build is running. Bump with sw.js's V. */
+const BUILD='11 Dec 2026 (v16)';
+/* Check for updates: fetch the newest service worker, drop the offline copies and reload from the network. */
+async function forceUpdate(){
+  try{const reg=await navigator.serviceWorker?.getRegistration();if(reg)await reg.update()}catch(e){}
+  try{for(const k of await caches.keys())if(k.startsWith('p1000-'))await caches.delete(k)}catch(e){}
+  try{await fetch('./',{cache:'reload'});await fetch('index.html',{cache:'reload'})}catch(e){}
+  location.reload();
+}
 const CATS={starters:'Sentence starters',aboutme:'About me',stories:'Telling stories',followups:'Follow-up questions',banter:'Banter & humour',reactions:'Reactions',glue:'Conversation glue',smalltalk:'Small talk',opinions:'Opinions',plans:'Plans & invites',requests:'Requests',taarof:'Taarof & politeness',food:'Food & eating',shopping:'Shopping',transport:'Getting around',time:'Time & plans',feelings:'Feelings',family:'Family & friends',work:'Work & study',phone:'Phone & texting',health:'Health',home:'Home & routine',problems:'Problems & sorry',idioms:'Idioms',support:'Support & wishes'};
 const catName=c=>CATS[c]||(c?c[0].toUpperCase()+c.slice(1):'Other');
 const KEY='p1000-progress',REPO='https://github.com/alirghase/bolbol';
@@ -648,6 +658,7 @@ function renderSettings(){
    ${canWrite?'<p style="color:var(--pik);font-weight:800">✓ Sent automatically from this version.</p>':`<a class="btn solid" href="${esc(feedbackIssueUrl())}" target="_blank" rel="noopener">Send my progress to Claude</a><p style="color:var(--mut);font-size:14px">Opens a short GitHub report. Send it once a week, before Sunday morning.</p>`}`;
   $('#sNew').value=String(S.settings.newPerDay);$('#sGoal').value=String(S.settings.goal||30);$('#sDir').value=S.settings.dir;$('#sAuto').checked=!!S.settings.auto;
   $('#autoRow').hidden=!canSpeak();
+  $('#ver').textContent=`${BUILD} · word chips for ${Object.keys(CH).length} phrases`;
 }
 function syncNote(){$('#syncNote').textContent=canWrite?'Your progress syncs to your Claude account.':'Your progress is saved in this browser.';if(view==='settings')renderSettings()}
 function renderAll(){renderFigs();renderNews();renderStudy();fillCats();if(view==='explore')renderExplore();if(view==='settings')renderSettings();if(view==='web')renderWeb(webId)}
@@ -692,6 +703,7 @@ document.addEventListener('click',e=>{
   if(b.id==='keepGo'){if(!keepGoing(10,10))toast('Nothing more to review yet.');renderStudy(true);renderFigs();return}
   if(b.dataset.open){const li=b.parentElement,ex=li.querySelector('.bd');if(ex){ex.remove();return}const p=byId.get(b.dataset.open);if(!p)return;const d=document.createElement('div');d.className='bd';d.innerHTML=`<div class="formal">${esc(catName(p.cat))}${S.cards[p.id]?' · next review '+esc(fmtDue(S.cards[p.id][1])):''}</div>`+extraHtml(p)+toolsHtml(p);li.appendChild(d);return}
   if(b.id==='moreBtn'){shown+=40;renderBrowse();return}
+  if(b.id==='upd'){b.disabled=true;b.textContent='Updating…';forceUpdate();return}
   if(b.id==='reset'){if(b.dataset.sure){S={cards:{},settings:S.settings,days:{},intro:{}};extraNew=0;save();buildQueue();renderAll();renderSettings();toast('Progress reset.');delete b.dataset.sure;b.textContent='Reset progress'}else{b.dataset.sure=1;b.textContent='Tap again to confirm';setTimeout(()=>{delete b.dataset.sure;b.textContent='Reset progress'},4000)}}
 });
 let qT;$('#q').addEventListener('input',()=>{clearTimeout(qT);qT=setTimeout(()=>renderBrowse(true),150)});
@@ -776,7 +788,7 @@ async function boot(){
   wkP.then(()=>{if(fileDocs.length)refresh(false)});
   getJSON('glossary.json').then(g=>{if(g&&typeof g==='object'){GL=g;if(view==='web')renderWeb(webId)}});
   getJSON('idioms.json').then(g=>{if(g&&typeof g==='object'){IDI=g;renderStudy()}});
-  getJSON('chips.json').then(g=>{if(g&&typeof g==='object'){CH=g;renderStudy()}});
+  getJSON('chips.json').then(g=>{if(g&&typeof g==='object'){CH=g;renderStudy();if(view==='settings')renderSettings()}});
 }
 boot();
 }
