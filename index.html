@@ -435,15 +435,25 @@ function gloss(w){
 /* Idioms and set phrases (idioms.json, keys built like the glossary's): one chip for «یه کاری» = "something",
    not «یه» + «کاری» = "a work". Tries 4, 3 then 2 words before falling back to word-by-word. */
 let IDI={};
+/* chips.json: per-phrase chips made by Claude in context (lab/evals/chips), so compound verbs read as one
+   («حرف زدم» = "I talked") and homographs get this phrase's meaning («در» = "in", not "door"). Used only
+   while the chips still spell the phrase's words; edited or new phrases fall back to idioms + glossary. */
+let CH={};
+const SPLIT=/[\s.,،!?؟«»"…:؛()\/]+/;
 function wmapHtml(p){
-  if(!GL)return '';
-  const ts=clean(p.fa).split(/[\s.,،!?؟«»"…:؛()\/]+/).filter(Boolean);
+  const ts=clean(p.fa).split(SPLIT).filter(Boolean);
   if(ts.length<2)return '';
-  const chips=[];
+  const own=CH[p.id];
+  let chips=null;
+  if(own&&own.flatMap(([t])=>clean(t).split(SPLIT).filter(Boolean)).map(gkey).join(' ')===ts.map(gkey).join(' '))
+    chips=own.map(([t,g])=>[t,g,t.trim().includes(' ')]);
+  if(!chips&&!GL)return '';
+  if(!chips){chips=[];
   for(let i=0;i<ts.length;){
     let hit=null;
     for(let n=Math.min(4,ts.length-i);n>=2&&!hit;n--){const w=ts.slice(i,i+n).join(' '),g=IDI[gkey(w)];if(g)hit=[w,g,n]}
     if(hit){chips.push([hit[0],hit[1],true]);i+=hit[2]}else{chips.push([ts[i],gloss(ts[i]),false]);i++}
+  }
   }
   return `<div class="wmap" aria-label="Word by word">${chips.map(([t,g,idiom])=>`<button class="wm${idiom?' idiom':''}" data-word="${esc(t)}"><span class="fa" lang="fa">${esc(t)}</span><small>${esc(g||'·')}</small></button>`).join('')}</div>`;
 }
@@ -760,6 +770,7 @@ async function boot(){
   wkP.then(()=>{if(fileDocs.length)refresh(false)});
   getJSON('glossary.json').then(g=>{if(g&&typeof g==='object'){GL=g;if(view==='web')renderWeb(webId)}});
   getJSON('idioms.json').then(g=>{if(g&&typeof g==='object'){IDI=g;renderStudy()}});
+  getJSON('chips.json').then(g=>{if(g&&typeof g==='object'){CH=g;renderStudy()}});
 }
 boot();
 }
