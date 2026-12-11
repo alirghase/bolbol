@@ -33,6 +33,9 @@ function dayNum(at: number): number {
   return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / DAY);
 }
 
+/** Core-set phrases have ids starting c- (Persian 1000 core.json, 754 phrases). */
+export const isCore = (id: string): boolean => id.startsWith('c-');
+
 /** Counts for the Me tab's phrase dashboard, from Persian 1000's saved progress. */
 export function deckStats(ids: string[], progress: Record<string, P1000Card>, now = Date.now()): DeckStats {
   const today = dayNum(now);
