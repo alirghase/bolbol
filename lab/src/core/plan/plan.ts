@@ -67,8 +67,7 @@ export const INTENSIVE: Block[] = [
 
 /** Weekly fixtures on the intensive track. */
 export const WEEKLY: { what: string; how: string; link?: Link }[] = [
-  { what: 'Tutor, 60 min (Saturday)', how: 'One online lesson with an Iranian teacher, Persian only. Bring the week\'s Debrief errors and do the week\'s B1–B2 speaking task with them.',
-    link: { label: 'Find a Persian tutor on italki', href: 'https://www.italki.com/en/teachers/persian' } },
+  { what: 'Long friend chat, 45 min (Wednesday and Saturday)', how: 'Your friend is your tutor: the whole chat in Persian, on the week\'s theme. Record it (with her OK) or note your key sentences, then run it through Debrief so Claude gives the corrections a tutor would.' },
   { what: 'Sunday review, 30 min', how: 'Record a 3-minute monologue on the week\'s theme, compare with last Sunday\'s, and pick next week\'s top 5 errors.' },
 ];
 
