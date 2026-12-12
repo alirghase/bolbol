@@ -6,12 +6,14 @@
  *      nothing to press (each round must offer a real action or a one-tap key setup);
  *   2. does a whole Daily Three with NO keys at all: speak (fake microphone), stop, type what you
  *      said when the browser heard nothing, and get your words a minute;
- *   3. does a whole Daily Three with only a Claude key (no transcription key), with Claude mocked,
- *      through to the 3 fixes and saving.
+ *   3. with only a Claude key (the learner's setup; Claude mocked from each request's schema), does a
+ *      whole Daily Three to the 3 fixes, a typed Sara turn, a typed Debrief retell, a Daftar entry
+ *      and a Listening dialogue, as an iPhone.
  * Run after `pnpm build`:  pnpm e2e:fresh
  * Uses the Playwright that ships with the environment, or NODE_PATH in CI (no project dependency, D-36).
  */
-const { chromium } = require('playwright');
+const { chromium, devices } = require('playwright');
+const { fake } = require('./fake-claude.cjs');
 const { cpSync, mkdirSync } = require('node:fs');
 const { resolve } = require('node:path');
 const { spawn } = require('node:child_process');
@@ -23,28 +25,33 @@ mkdirSync(resolve(LAB, 'dist/phrases'), { recursive: true });
 for (const f of ['index.html', 'base.json', 'core.json', 'glossary.json', 'weeks', 'sw.js', 'manifest.json'])
   try { cpSync(resolve(LAB, '..', f), resolve(LAB, 'dist/phrases', f), { recursive: true }); } catch { /* optional file */ }
 
-const OUT = {
-  fixes: [1, 2, 3].map((n) => ({ what: `fix ${n}`, why: 'because', examples: [{ said: 'من رفتم بازار', better: 'رفتم بازار' }] })),
-  errors: [{ type: 'verb.ending', wrong: 'رفتیم', right: 'رفتم', context: 'رفتم بازار', explanation: 'x', severity: 2, selfCorrected: false }],
-  rewrite: 'دیروز رفتم بازار، یه کم میوه خریدم.',
-  cards: [{ fa: 'یه کم میوه خریدم', en: 'I bought a bit of fruit', tr: 'ye kam mive kharidam', kind: 'phrase', words: ['میوه'], why: 'pause' }],
-  praise: 'Good.',
-};
 
 const failures = [];
 const fail = (where, what) => failures.push(`${where}: ${what}`);
 
 async function newPage(browser) {
-  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block', permissions: ['microphone'] });
+  const ctx = await browser.newContext({ ...devices['iPhone 13'], serviceWorkers: 'block', permissions: ['microphone'] });
   const page = await ctx.newPage();
   await page.clock.install({ time: new Date('2026-12-16T09:00:00Z') });
   page.errs = [];
   page.on('pageerror', (e) => page.errs.push(`pageerror: ${e.message}`));
   // Every network call to a paid API with no key would be a bug; with a key, Claude is mocked.
-  await page.route(/api\.anthropic\.com/, (r) => r.fulfill({
-    status: 200, contentType: 'application/json',
-    body: JSON.stringify({ id: 'm', type: 'message', role: 'assistant', model: 'claude-opus-5-5', content: [{ type: 'text', text: JSON.stringify(OUT) }], stop_reason: 'end_turn', stop_sequence: null, usage: { input_tokens: 100, output_tokens: 100, cache_read_input_tokens: 0, cache_creation_input_tokens: 0 } }),
-  }));
+  await page.route(/api\.anthropic\.com/, (r) => {
+    const body = JSON.parse(r.request().postData() || '{}');
+    if (body.stream) {
+      const ev = (e, d) => `event: ${e}\ndata: ${JSON.stringify(d)}\n\n`;
+      return r.fulfill({ status: 200, contentType: 'text/event-stream', body:
+        ev('message_start', { type: 'message_start', message: { id: 'm', type: 'message', role: 'assistant', model: body.model, content: [], stop_reason: null, stop_sequence: null, usage: { input_tokens: 10, output_tokens: 1 } } })
+        + ev('content_block_start', { type: 'content_block_start', index: 0, content_block: { type: 'text', text: '' } })
+        + ev('content_block_delta', { type: 'content_block_delta', index: 0, delta: { type: 'text_delta', text: 'سلام! خوبی؟ امروز چی‌کار کردی؟' } })
+        + ev('content_block_stop', { type: 'content_block_stop', index: 0 })
+        + ev('message_delta', { type: 'message_delta', delta: { stop_reason: 'end_turn', stop_sequence: null }, usage: { output_tokens: 10 } })
+        + ev('message_stop', { type: 'message_stop' }) });
+    }
+    const fmt = body.output_config?.format;
+    const text = fmt ? JSON.stringify(fake(fmt.schema, fmt.schema.$defs || fmt.schema.definitions || {})) : 'ok';
+    return r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ id: 'm', type: 'message', role: 'assistant', model: body.model, content: [{ type: 'text', text }], stop_reason: 'end_turn', stop_sequence: null, usage: { input_tokens: 100, output_tokens: 100, cache_read_input_tokens: 0, cache_creation_input_tokens: 0 } }) });
+  });
   await page.route(/api\.openai\.com|cognitive\.microsoft\.com|stt\.speech\.microsoft\.com/, (r) => r.fulfill({ status: 401, body: 'no key' }));
   return page;
 }
@@ -144,15 +151,46 @@ async function dailyThree(page, where) {
     const p3 = await newPage(browser);
     await seedClaudeKey(p3);
     const body = await dailyThree(p3, 'Daily Three, Claude key only');
-    if (!/fix 1/.test(body)) fail('Daily Three, Claude key only', `never showed the 3 fixes: ${body.slice(0, 400).replace(/\n+/g, ' | ')}`);
+    if (!/Your 3 fixes/.test(body)) fail('Daily Three, Claude key only', `never showed the 3 fixes: ${body.slice(0, 400).replace(/\n+/g, ' | ')}`);
     for (const e of p3.errs) fail('Daily Three, Claude key only', e);
     await p3.screenshot({ path: resolve(LAB, 'dist/e2e-daily-three.png'), fullPage: true });
+
+    const round = async (where, fn, expect) => {
+      p3.errs = [];
+      try { await fn(); } catch (e) { fail(where, `couldn't finish: ${String(e.message).split('\n')[0]}`); return; }
+      await p3.waitForTimeout(2500);
+      for (const t of await redBoxes(p3)) fail(where, `error box: ${t}`);
+      const text = await p3.locator('body').innerText();
+      if (!expect.test(text)) fail(where, `didn't reach the result: ${text.slice(0, 300).replace(/\n+/g, ' | ')}`);
+      for (const e of p3.errs) fail(where, e);
+    };
+    await round('Mission (Sara), typed', async () => {
+      await p3.goto(BASE + '#/tool/sara'); await p3.waitForTimeout(900);
+      await p3.getByRole('button', { name: /Start talking/ }).click(); await p3.waitForTimeout(2000);
+      const box = p3.locator('textarea, input[type=text]').first();
+      await box.fill('سلام، خوبم مرسی'); await p3.keyboard.press('Enter');
+    }, /سلام، خوبم مرسی[\s\S]*سلام! خوبی/);
+    await round('Talk (Debrief retell), typed', async () => {
+      await p3.goto(BASE + '#/tool/debrief'); await p3.waitForTimeout(900);
+      await p3.getByRole('tab', { name: 'After a call' }).click();
+      await p3.locator('textarea').first().fill('امروز با دوستم حرف زدیم درباره‌ی کار. I wanted to say I was tired.');
+      await p3.getByRole('button', { name: /Debrief this/ }).click();
+    }, /Errors per 100 words/);
+    await round('Write (Daftar)', async () => {
+      await p3.goto(BASE + '#/tool/daftar'); await p3.waitForTimeout(900);
+      await p3.locator('textarea').first().fill('امروز رفتم سر کار. خیلی خسته بودم. شب با دوستم شام خوردیم.');
+      await p3.getByRole('button', { name: /Check my Persian/ }).click();
+    }, /Corrected/);
+    await round('Listen (Graded Listening)', async () => {
+      await p3.goto(BASE + '#/tool/listening'); await p3.waitForTimeout(900);
+      await p3.getByRole('button', { name: /^Write it/ }).click();
+    }, /(Persian voice|Listen with)[\s\S]*Did you get it\?/);
     await p3.context().close();
   } finally {
     await browser.close();
     try { process.kill(-server.pid); } catch { server.kill(); } // the whole group, so no preview is left behind
   }
-  console.log(`fresh phone: ${rounds} Today rounds + 2 full Daily Threes, ${failures.length} failing`);
+  console.log(`fresh phone: ${rounds} Today rounds opened with no keys; 2 full Daily Threes; Sara, Debrief, Daftar and Listening done with a Claude key only; ${failures.length} failing`);
   for (const f of failures) console.log(`  ✗ ${f}`);
   process.exit(failures.length ? 1 : 0);
 })();
