@@ -4,7 +4,7 @@ import { londonDate } from '../../core/db';
 import { db, recordMetric, type SessionRow } from '../../core/db';
 import { converse, ClaudeError } from '../../core/claude/client';
 import { availableTranscribers, startRecording, type Recording, type Transcriber } from '../../core/speech';
-import { canRecognise, listen, type Listening } from '../../core/speech/browser-stt';
+import { canRecognise, listen, RecogniseError, type Listening } from '../../core/speech/browser-stt';
 import { settings, updateSettings } from '../../ui/state';
 import { go } from '../../ui/router';
 import { FaText } from '../../ui/FaText';
@@ -58,13 +58,19 @@ function useCap(): CapStatus | undefined {
   return cap;
 }
 
+/**
+ * Set when the browser's recogniser can't work here (no Persian, mic blocked, no service), so Sara
+ * stops trying it every turn and you type instead, for the rest of this visit.
+ */
+let browserCantHear = false;
+
 /** How Sara hears you: your speech service if one is set up, else the browser, else typing. */
 function hearing(): { kind: 'service'; t: Transcriber } | { kind: 'browser' } | { kind: 'none' } {
   const s = settings.value;
   const list = availableTranscribers(s);
   const t = list.find((x) => x.id === s.transcriber) ?? list[0];
   if (t) return { kind: 'service', t };
-  if (canRecognise()) return { kind: 'browser' };
+  if (canRecognise() && !browserCantHear) return { kind: 'browser' };
   return { kind: 'none' };
 }
 
@@ -405,7 +411,13 @@ function Chat({ id }: { id: string }) {
         clearInterval(tick);
         setMic('idle');
         setCaption('');
-        setErr({ msg: e instanceof Error ? e.message : String(e) });
+        if (e instanceof RecogniseError && e.kind !== 'other') {
+          // It won't work on this device right now: stop asking every turn, and just type.
+          browserCantHear = true;
+          setErr({ msg: `${e.kind === 'denied' ? 'The microphone is blocked' : e.kind === 'network' ? "Your browser's listening isn't reachable" : "This browser can't hear Persian"}, so type your replies for now. Sara works just the same.` });
+        } else {
+          setErr({ msg: e instanceof Error ? e.message : String(e) });
+        }
       }
       return;
     }

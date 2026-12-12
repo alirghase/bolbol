@@ -201,6 +201,15 @@ function Render({ s, onChange }: { s: SessionRow; onChange: (s: SessionRow) => v
   };
   useEffect(() => { if (hasAzure && !st.error && !started.current) { started.current = true; run(); } }, []);
   const [reading, setReading] = useState(false);
+  // Voices load late on Safari and Chrome, so count them again when the list changes.
+  const [voices, setVoices] = useState(() => deviceVoices().length);
+  useEffect(() => {
+    if (typeof speechSynthesis === 'undefined') return;
+    const on = () => setVoices(deviceVoices().length);
+    speechSynthesis.addEventListener('voiceschanged', on);
+    on();
+    return () => speechSynthesis.removeEventListener('voiceschanged', on);
+  }, []);
   const readAloud = async () => {
     setReading(true);
     for (const t of st.turns) await speakDevice(t.fa, { rate: st.rate, voiceIndex: t.s });
@@ -217,8 +226,15 @@ function Render({ s, onChange }: { s: SessionRow; onChange: (s: SessionRow) => v
   }
   return (
     <>
-      <div class="banner">Add an Azure Speech key in <a href="#/settings">Settings</a> to hear this with two natural Persian voices.</div>
-      {deviceVoices().length > 0 && <button class="btn ghost" disabled={reading} onClick={readAloud}>{reading ? 'Reading…' : "Listen with this device's voice"}</button>}
+      {voices > 0
+        ? <button class="btn" disabled={reading} onClick={readAloud}>{reading ? 'Reading…' : "Listen with this phone's voice"}</button>
+        : (
+          <div class="card stack" style={{ background: 'var(--soft)', boxShadow: 'none' }}>
+            <div style={{ fontWeight: 700 }}>No Persian voice on this phone</div>
+            <div class="small">Read the dialogue aloud yourself, both parts, then answer the questions. For today's real listening, play 10 minutes of <a href="https://www.youtube.com/results?search_query=persian+learning+majid" target="_blank" rel="noopener">Majid's Persian Learning</a> or <a href="https://podcasts.apple.com/gb/podcast/id409050115" target="_blank" rel="noopener">Chai and Conversation</a> first.</div>
+          </div>
+        )}
+      <div class="small muted">For two natural Tehrani voices here, <a href="#/settings/azureSpeech">add Azure Speech</a> (free tier).</div>
     </>
   );
 }
