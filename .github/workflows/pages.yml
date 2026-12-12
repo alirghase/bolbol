@@ -36,6 +36,11 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm test
       - run: pnpm build
+      - name: Fresh phone, no keys (every Today round, Daily Three end to end)
+        run: |
+          mkdir -p /tmp/pw && npm i --prefix /tmp/pw --no-save --no-package-lock playwright@1.63.0
+          npx --prefix /tmp/pw playwright install --with-deps chromium
+          NODE_PATH=/tmp/pw/node_modules pnpm e2e:fresh
       - name: Assemble site
         working-directory: .
         run: |

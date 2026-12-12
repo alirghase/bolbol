@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import { db, londonDate, type SessionRow } from '../../core/db';
 import { estimateUsd } from '../../core/claude/models';
 import { availableTranscribers, startRecording, type Recording } from '../../core/speech';
+import { canRecognise, captionAll, type Captioning } from '../../core/speech/browser-stt';
 import { settings } from '../../ui/state';
 import { go } from '../../ui/router';
 import { FaText } from '../../ui/FaText';
@@ -9,7 +10,7 @@ import { CardReview } from '../../ui/CardReview';
 import { Mixed } from '../../ui/Mixed';
 import {
   FREE_MAX_SEC, MODES, analyseStep, createMirror, deleteMirror, errorsPerMin, history, lastSelfTestTopic, mirrorSessions, nextRound,
-  saveRound, saveStep, topicFor, transcribeStep, wpmOf, type MirrorState, type Mode,
+  saveRound, saveStep, saveTypedText, topicFor, transcribeStep, wpmOf, type MirrorState, type Mode,
 } from './logic';
 import { PASS_MARKS, passes, phaseOn } from './passmarks';
 
@@ -17,6 +18,8 @@ const ACCENT = 'var(--accent, var(--lapis))';
 const BREAK_SEC = 30;
 
 export function Mirror({ sub }: { sub?: string }) {
+  // #/tool/mirror/free opens a mode directly (Today's Daily Three is free talk); anything else is a session id.
+  if (sub && sub in MODES) return <Home initial={sub as Mode} />;
   return sub ? <SessionView id={sub} /> : <Home />;
 }
 
@@ -45,9 +48,9 @@ function chime() {
   }
 }
 
-function Home() {
+function Home({ initial = '432' }: { initial?: Mode }) {
   const today = londonDate();
-  const [mode, setMode] = useState<Mode>('432');
+  const [mode, setMode] = useState<Mode>(initial);
   const [n, setN] = useState(0);
   const [lastTest, setLastTest] = useState<string | undefined>();
   const [past, setPast] = useState<SessionRow[]>([]);
@@ -85,7 +88,14 @@ function Home() {
           <div class="muted">{topic.en}</div>
           {mode !== 'self-test' && <button class="btn ghost" style={{ padding: '4px 10px', marginBlockStart: 8 }} onClick={() => setN(n + 1)}>Another topic</button>}
         </div>
-        {!hasStt && <div class="error-box">Recording works now, but measuring needs a transcriber: <a href="#/settings/azureSpeech">add your Azure Speech key</a> (about 10 minutes, free tier).</div>}
+        {!hasStt && (
+          <div class="banner">
+            {canRecognise()
+              ? 'No key needed: your browser listens while you speak (less accurate), and you can fix the words after.'
+              : "No key needed: you speak, then type or paste roughly what you said, and Bolbol measures it."}{' '}
+            For accurate scores, <a href="#/settings/openai">add an OpenAI key</a> (about 2p for a Daily Three).
+          </div>
+        )}
         {hasStt && !hasTimes && <div class="banner">Words per minute works with OpenAI, but pauses need word timings: <a href="#/settings/azureSpeech">add your Azure Speech key</a>.</div>}
         <button class="btn" disabled={busy} onClick={start}>Start {MODES[mode].rounds.length > 1 ? 'round 1' : 'speaking'}</button>
         <p class="small muted" style={{ margin: 0 }}>
@@ -163,8 +173,12 @@ function Rounds({ s, onChange }: { s: SessionRow; onChange: (s: SessionRow) => v
   const [breakLeft, setBreakLeft] = useState(i > 0 ? BREAK_SEC : 0);
   const [err, setErr] = useState('');
   const [level, setLevel] = useState(0);
+  const cap = useRef<Captioning | null>(null);
+  const [heard, setHeard] = useState('');
+  // With no transcriber, the browser's own recogniser captions the round live so it can still be measured.
+  const useCaptions = availableTranscribers(settings.value).length === 0 && canRecognise();
   useWakeLock(recording);
-  useEffect(() => () => rec.current?.cancel(), []);
+  useEffect(() => () => { rec.current?.cancel(); void cap.current?.stop(); }, []);
   useEffect(() => setBreakLeft(i > 0 ? BREAK_SEC : 0), [i]);
   useEffect(() => {
     if (breakLeft <= 0 || recording) return;
@@ -179,8 +193,12 @@ function Rounds({ s, onChange }: { s: SessionRow; onChange: (s: SessionRow) => v
     setRecording(false);
     if (!r) return;
     if (auto) chime();
-    const blob = await r.stop();
-    onChange(await saveRound(s, i, blob, (Date.now() - t0.current) / 1000));
+    const durationSec = (Date.now() - t0.current) / 1000;
+    const c = cap.current;
+    cap.current = null;
+    const [blob, live] = await Promise.all([r.stop(), c ? c.stop() : Promise.resolve('')]);
+    setHeard('');
+    onChange(await saveRound(s, i, blob, durationSec, live || undefined));
   };
   useEffect(() => {
     if (!recording) return;
@@ -197,6 +215,7 @@ function Rounds({ s, onChange }: { s: SessionRow; onChange: (s: SessionRow) => v
     setErr('');
     try {
       rec.current = await startRecording();
+      if (useCaptions) cap.current = captionAll(setHeard);
       t0.current = Date.now();
       setElapsed(0);
       setBreakLeft(0);
@@ -233,6 +252,7 @@ function Rounds({ s, onChange }: { s: SessionRow; onChange: (s: SessionRow) => v
             <div class="small muted">Same story, less time. If a word won't come, say it another way and keep going.</div>
           </div>
         )}
+        {recording && useCaptions && <FaText as="p" class="small muted" style={{ minBlockSize: '1.5em' }}>{heard || '…'}</FaText>}
         {err && <div class="error-box">{err}</div>}
         {recording
           ? <button class="btn danger" onClick={() => stop()}>{round.limitSec ? 'Stop early' : 'Done'}</button>
@@ -247,24 +267,51 @@ function Rounds({ s, onChange }: { s: SessionRow; onChange: (s: SessionRow) => v
 function Processing({ s, onChange }: { s: SessionRow; onChange: (s: SessionRow) => void }) {
   const st = s.analysis as MirrorState;
   const [busy, setBusy] = useState(false);
+  const [typed, setTyped] = useState<string[]>(() => st.rounds.map((r) => r.live ?? ''));
+  const analyse = async (cur: SessionRow) => {
+    const a = cur.analysis as MirrorState;
+    if (a.stage === 'transcribed' && !a.error && settings.value.keys.anthropic) cur = await analyseStep(cur, settings.value);
+    return cur;
+  };
   const run = async () => {
     setBusy(true);
     let cur = s;
     if ((cur.analysis as MirrorState).stage === 'recorded') cur = await transcribeStep(cur, settings.value);
-    if ((cur.analysis as MirrorState).stage === 'transcribed' && !(cur.analysis as MirrorState).error && settings.value.keys.anthropic) cur = await analyseStep(cur, settings.value);
+    cur = await analyse(cur);
+    onChange(cur);
+    setBusy(false);
+  };
+  const measure = async () => {
+    setBusy(true);
+    const cur = await analyse(await saveTypedText(s, typed, settings.value));
     onChange(cur);
     setBusy(false);
   };
   const started = useRef(false);
   useEffect(() => {
-    if (!started.current && !st.error) { started.current = true; run(); }
+    if (!started.current && !st.error && !st.needsText) { started.current = true; run(); }
   }, []);
   const needClaude = st.stage === 'transcribed' && !settings.value.keys.anthropic;
+  const asking = st.stage === 'recorded' && st.needsText && !busy;
+  const missing = st.rounds.map((r, i) => (r.text === undefined ? i : -1)).filter((i) => i >= 0);
 
   return (
     <>
       <section class="card stack">
-        <h2 style={{ margin: 0 }}>{busy ? (st.stage === 'recorded' ? 'Listening back…' : 'Finding your 3 fixes…') : st.error ? 'Something went wrong' : needClaude ? 'Measured' : 'Ready'}</h2>
+        <h2 style={{ margin: 0 }}>{busy ? (st.stage === 'recorded' ? 'Listening back…' : 'Finding your 3 fixes…') : asking ? 'What did you say?' : st.error ? 'Something went wrong' : needClaude ? 'Measured' : 'Ready'}</h2>
+        {asking && (
+          <>
+            <p style={{ margin: 0 }}>Type or paste roughly what you said, mistakes and all, so Bolbol can measure it. Your recording is saved.</p>
+            {missing.map((i) => (
+              <label class="stack" style={{ gap: 4 }}>
+                {st.rounds.length > 1 && <span class="small muted" style={{ fontWeight: 700 }}>Round {i + 1}</span>}
+                <textarea dir="rtl" lang="fa" rows={4} value={typed[i] ?? ''} onInput={(e) => { const v = [...typed]; v[i] = (e.target as HTMLTextAreaElement).value; setTyped(v); }} />
+              </label>
+            ))}
+            <button class="btn" disabled={missing.some((i) => !typed[i]?.trim())} onClick={measure}>Measure it</button>
+          </>
+        )}
+        {st.note && !busy && <div class="banner">{st.note} <a href="#/settings/openai">Open key settings</a></div>}
         {st.error && !busy && (
           <>
             <div class="error-box">{st.error}</div>
@@ -273,7 +320,7 @@ function Processing({ s, onChange }: { s: SessionRow; onChange: (s: SessionRow) 
         )}
         {needClaude && !busy && (
           <>
-            <p style={{ margin: 0 }}>Your speed and pauses are below. The 3 fixes need your Anthropic key.</p>
+            <p style={{ margin: 0 }}>Your speed is below. The 3 fixes need your Claude key.</p>
             <a class="btn" href="#/settings/anthropic">Add your Claude key</a>
           </>
         )}
@@ -313,7 +360,13 @@ function RoundTiles({ st }: { st: MirrorState }) {
           </div>
         );
       })}
-      {st.rounds.some((r) => r.rough !== undefined) && <div class="small muted">This transcriber gave no word times, so pauses weren't measured. Azure Speech or the bridge measure them.</div>}
+      {st.rounds.some((r) => r.rough !== undefined) && (
+        <div class="small muted">
+          {st.rounds.some((r) => r.heardBy === 'browser' || r.heardBy === 'typed')
+            ? 'Speed is rough (from what your browser heard or you typed) and pauses weren\'t measured. An OpenAI key measures speed properly; Azure Speech also measures pauses.'
+            : 'This transcriber gave no word times, so pauses weren\'t measured. Azure Speech or the bridge measure them.'}
+        </div>
+      )}
     </section>
   );
 }

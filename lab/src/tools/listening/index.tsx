@@ -127,7 +127,7 @@ function Home() {
         {!hasClaude ? (
           <div class="banner">Writing dialogues needs your Anthropic key. <a href="#/settings">Add it in Settings</a></div>
         ) : !hasAzure ? (
-          <div class="banner">Without an Azure Speech key you can read and answer, but not hear the two voices. <a href="#/settings">Add it in Settings</a></div>
+          <div class="banner">No Azure Speech key: your phone's own Persian voice reads the dialogue (more robotic), or you read it. For two natural Tehrani voices, <a href="#/settings/azureSpeech">add Azure Speech</a> (free tier).</div>
         ) : null}
         <button class="btn" disabled={busy || !hasClaude} onClick={make}>
           {busy ? 'Writing your dialogue…' : `Write it (about $${(estimateUsd('generate', 4000, 600 + seconds * 6)).toFixed(2)})`}
