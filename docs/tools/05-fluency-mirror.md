@@ -98,4 +98,5 @@ z.object({
 - The benchmark "chart" is a list of recent benchmarks and self-tests with the current phase's pass mark; a uPlot line chart comes with the Error Dashboard.
 - Self-test: the 3-minute monologue only. The listening, role-play and reading parts come with Clip Miner and the readers.
 - Without a transcriber that gives word times (OpenAI), only a rough words-a-minute is shown; Azure and the bridge give pauses.
+- No dead ends (12 Dec 2026, D-41): with no transcription key, the browser's own recogniser captions each round live (`captionAll` in `core/speech/browser-stt.ts`) and that text is measured (rough wpm, no pauses). If the browser heard nothing, or the transcriber fails, the learner types what they said and it is measured the same way; a gentle note says how to get accurate scores. Today's Daily Three opens `#/tool/mirror/free`.
 - Screen lock: a wake lock keeps the screen on where the browser allows it; iPhone shows a warning.

@@ -85,3 +85,49 @@ export function listen(onInterim?: (text: string) => void): Listening {
     done,
   };
 }
+
+export interface Captioning {
+  /** Stop and resolve with everything heard (empty if nothing or unsupported). */
+  stop(): Promise<string>;
+  cancel(): void;
+}
+
+/**
+ * Caption a long monologue with the browser's recogniser: it ends by itself after a pause, so this
+ * restarts it until stop() and keeps every part. Never throws: on an error it stops listening and
+ * keeps what it has, so a recording still works when captions don't (a fallback when no key is set).
+ */
+export function captionAll(onText?: (text: string) => void, start: (onInterim?: (t: string) => void) => Listening = listen): Captioning {
+  if (!canRecognise() && start === listen) return { stop: async () => '', cancel() {} };
+  let parts: string[] = [];
+  let current: Listening | null = null;
+  let stopped = false;
+  let finished: () => void = () => {};
+  const allDone = new Promise<void>((r) => { finished = r; });
+  const text = () => normalise(parts.join(' ').replace(/\s+/g, ' ').trim());
+  let emptyRuns = 0;
+  const next = () => {
+    if (stopped) { finished(); return; }
+    const began = Date.now();
+    const l = start((t) => onText?.(normalise(`${text()} ${t}`.trim())));
+    current = l;
+    l.done.then((t) => {
+      if (t) parts = [...parts, t];
+      // A recogniser that ends at once with nothing, again and again, isn't going to work: stop.
+      emptyRuns = !t && Date.now() - began < 1000 ? emptyRuns + 1 : 0;
+      if (emptyRuns >= 5) stopped = true;
+      onText?.(text());
+      next();
+    }, () => { stopped = true; finished(); });
+  };
+  next();
+  return {
+    stop: async () => {
+      stopped = true;
+      current?.stop();
+      await Promise.race([allDone, new Promise((r) => setTimeout(r, 1500))]);
+      return text();
+    },
+    cancel: () => { stopped = true; current?.cancel(); finished(); },
+  };
+}

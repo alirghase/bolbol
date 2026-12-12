@@ -39,6 +39,10 @@ export interface Round {
   fluency?: Fluency;
   /** No word timestamps: only a rough wpm from the recording length. */
   rough?: number;
+  /** What the browser's own recogniser heard live (the fallback when no transcriber works). */
+  live?: string;
+  /** Who produced `text`: a transcriber, the browser live, or the learner typing it. */
+  heardBy?: 'transcriber' | 'browser' | 'typed';
 }
 
 export interface MirrorState {
@@ -50,6 +54,10 @@ export interface MirrorState {
   result?: MirrorOut;
   costUsd: number;
   error?: string;
+  /** Some rounds have no text yet: ask the learner to type what they said (never a dead end). */
+  needsText?: boolean;
+  /** Why the app fell back (no key, or the transcriber failed), shown as a gentle note. */
+  note?: string;
 }
 
 const state = (s: SessionRow) => s.analysis as MirrorState;
@@ -92,10 +100,10 @@ export function nextRound(st: MirrorState): number {
 }
 
 /** Keep one round's audio on this device (privacy rule 1) and move on. */
-export async function saveRound(s: SessionRow, i: number, blob: Blob, durationSec: number): Promise<SessionRow> {
+export async function saveRound(s: SessionRow, i: number, blob: Blob, durationSec: number, live?: string): Promise<SessionRow> {
   const st = state(s);
   await db.audio.put({ sessionId: audioKey(s.id, i), blob, mime: blob.type, at: Date.now(), marks: [] });
-  const rounds = st.rounds.map((r, j) => (j === i ? { ...r, durationSec, overTime: r.limitSec !== null && durationSec > r.limitSec + 2 } : r));
+  const rounds = st.rounds.map((r, j) => (j === i ? { ...r, durationSec, overTime: r.limitSec !== null && durationSec > r.limitSec + 2, ...(live ? { live } : {}) } : r));
   const done = rounds.every((r) => r.durationSec !== undefined);
   const total = rounds.reduce((n, r) => n + (r.durationSec ?? 0), 0);
   return put({ ...s, durationSec: total }, { ...st, rounds, stage: done ? 'recorded' : 'recording' }, done ? 'captured' : s.status);
@@ -106,32 +114,62 @@ function wordsOf(t: { segments: { words?: TimedWord[] }[] }): TimedWord[] {
   return t.segments.flatMap((x) => x.words ?? []).map((w) => ({ ...w, w: normalise(w.w) }));
 }
 
-/** Transcribe each round with a provider that gives word times when there is one, then measure. */
+export const NO_KEY_NOTE = 'No transcription key yet, so this is measured from what your browser heard or what you typed, which is rougher. An OpenAI key gives accurate scores.';
+
+/** A round's text from plain words (browser captions or typing): redacted, with a rough wpm. */
+function plainRound(r: Round, raw: string, heardBy: 'browser' | 'typed', settings: Settings, redactions: MirrorState['redactions']): Round {
+  const red = redact(normalise(raw), settings.redactNames, settings.friendName);
+  for (const x of red.redactions) if (!redactions.some((y) => y.placeholder === x.placeholder)) redactions.push(x);
+  return { ...r, text: red.text, heardBy, rough: roughWpm(red.text, r.durationSec ?? 0) };
+}
+
+/**
+ * Transcribe each round with a provider that gives word times when there is one, then measure.
+ * Never a dead end: with no key, or when the transcriber fails, a round falls back to what the
+ * browser heard live; a round with nothing heard asks the learner to type it (needsText).
+ */
 export async function transcribeStep(s: SessionRow, settings: Settings): Promise<SessionRow> {
   const st = state(s);
   const providers = availableTranscribers(settings);
   const p = providers.find((x) => x.id === settings.transcriber && x.caps.words) ?? providers.find((x) => x.caps.words) ?? providers[0];
-  if (!p) return put(s, { ...st, error: 'Add an OpenAI or Azure Speech key in Settings, or set up the bridge, to transcribe.' });
   const rounds = [...st.rounds];
   const redactions = [...st.redactions];
+  let note = p ? undefined : NO_KEY_NOTE;
   for (let i = 0; i < rounds.length; i++) {
     const r = rounds[i]!;
     if (r.text !== undefined) continue;
-    const audio = await db.audio.get(audioKey(s.id, i));
-    if (!audio) return put(s, { ...st, rounds, error: `Round ${i + 1}'s recording is no longer on this device.` });
-    try {
-      const t = await p.transcribe(audio.blob, { speakers: 1, hint: st.topic.fa });
-      const red = redact(normalise(t.text), settings.redactNames, settings.friendName);
-      for (const x of red.redactions) if (!redactions.some((y) => y.placeholder === x.placeholder)) redactions.push(x);
-      const words = wordsOf(t);
-      rounds[i] = words.length
-        ? { ...r, text: red.text, words, fluency: fluency(words) }
-        : { ...r, text: red.text, rough: roughWpm(red.text, r.durationSec ?? t.durationSec ?? 0) };
-    } catch (e) {
-      return put(s, { ...st, rounds, redactions, error: e instanceof TranscribeError || e instanceof Error ? e.message : String(e) });
+    if (p) {
+      const audio = await db.audio.get(audioKey(s.id, i));
+      if (audio) {
+        try {
+          const t = await p.transcribe(audio.blob, { speakers: 1, hint: st.topic.fa });
+          const red = redact(normalise(t.text), settings.redactNames, settings.friendName);
+          for (const x of red.redactions) if (!redactions.some((y) => y.placeholder === x.placeholder)) redactions.push(x);
+          const words = wordsOf(t);
+          rounds[i] = words.length
+            ? { ...r, text: red.text, words, fluency: fluency(words), heardBy: 'transcriber' }
+            : { ...r, text: red.text, rough: roughWpm(red.text, r.durationSec ?? t.durationSec ?? 0), heardBy: 'transcriber' };
+          continue;
+        } catch (e) {
+          const why = e instanceof TranscribeError || e instanceof Error ? e.message : String(e);
+          note = `The transcriber didn't work this time (${why}). ${r.live ? "Bolbol used your browser's own listening instead." : ''} Check your key in Settings.`.replace(/\s+/g, ' ');
+        }
+      }
     }
+    if (r.live?.trim()) rounds[i] = plainRound(r, r.live, 'browser', settings, redactions);
   }
-  return put(s, { ...st, rounds, redactions, stage: 'transcribed', error: undefined } as MirrorState, 'transcribed');
+  const missing = rounds.some((r) => r.text === undefined);
+  if (missing) return put(s, { ...st, rounds, redactions, needsText: true, note, error: undefined });
+  return put(s, { ...st, rounds, redactions, stage: 'transcribed', needsText: false, note, error: undefined } as MirrorState, 'transcribed');
+}
+
+/** The learner typed (or pasted) what they said for the rounds with no text; then it's measured as usual. */
+export async function saveTypedText(s: SessionRow, typed: string[], settings: Settings): Promise<SessionRow> {
+  const st = state(s);
+  const redactions = [...st.redactions];
+  const rounds = st.rounds.map((r, i) => (r.text === undefined && typed[i]?.trim() ? plainRound(r, typed[i]!, 'typed', settings, redactions) : r));
+  if (rounds.some((r) => r.text === undefined)) return put(s, { ...st, rounds, redactions, needsText: true });
+  return put(s, { ...st, rounds, redactions, stage: 'transcribed', needsText: false, error: undefined } as MirrorState, 'transcribed');
 }
 
 /** wpm for a round: measured when there are word times, rough otherwise. */

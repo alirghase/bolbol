@@ -24,8 +24,11 @@ for (const f of ['index.html', 'base.json', 'core.json', 'glossary.json', 'weeks
   try { cpSync(resolve(LAB, '..', f), resolve(LAB, 'dist/phrases', f), { recursive: true }); } catch { /* optional file */ }
 
 (async () => {
-  const server = spawn('npx', ['vite', 'preview', '--port', String(PORT), '--strictPort'], { cwd: LAB, stdio: 'ignore' });
-  await new Promise((r) => setTimeout(r, 2500));
+  const server = spawn('npx', ['vite', 'preview', '--port', String(PORT), '--strictPort', '--bypass-lock'], { cwd: LAB, stdio: 'ignore', detached: true });
+  for (let i = 0; i < 80; i++) {
+    try { if ((await fetch(BASE)).ok) break; } catch { /* not up yet */ }
+    await new Promise((r) => setTimeout(r, 250));
+  }
   const browser = await chromium.launch();
   const failures = [];
   let checked = 0;
@@ -53,7 +56,7 @@ for (const f of ['index.html', 'base.json', 'core.json', 'glossary.json', 'weeks
     }
   } finally {
     await browser.close();
-    server.kill();
+    try { process.kill(-server.pid); } catch { server.kill(); }
   }
   console.log(`e2e smoke: ${checked} screens checked (${routes.length} routes × light/dark), ${failures.length} failing`);
   for (const f of failures) console.log(`  ✗ ${f}`);

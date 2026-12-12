@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { db, metricSeries, type SessionRow, type TranscriptRow } from '../../core/db';
-import { audioDuration } from '../../core/speech';
+import { audioDuration, availableTranscribers } from '../../core/speech';
+import { canRecognise, captionAll, type Captioning } from '../../core/speech/browser-stt';
 import { restore } from '../../core/privacy/redact';
 import { errorFamily } from '../../core/fa';
 import { settings, updateSettings } from '../../ui/state';
@@ -139,6 +140,25 @@ function ChatInput() {
 function RetellInput() {
   const [text, setText] = useState('');
   const [busy, setBusy] = useState(false);
+  // No transcription key: never record something that can't be heard. Type it, or let the browser listen into the box.
+  const canTranscribe = availableTranscribers(settings.value).length > 0;
+  const cap = useRef<Captioning | null>(null);
+  const [dictating, setDictating] = useState(false);
+  const before = useRef('');
+  useEffect(() => () => cap.current?.cancel(), []);
+  const dictate = async () => {
+    if (cap.current) {
+      const c = cap.current;
+      cap.current = null;
+      setDictating(false);
+      const heard = await c.stop();
+      if (heard) setText(`${before.current} ${heard}`.trim());
+      return;
+    }
+    before.current = text;
+    cap.current = captionAll((t) => setText(`${before.current} ${t}`.trim()));
+    setDictating(true);
+  };
   const fromAudio = async (audio: Blob) => {
     setBusy(true);
     const s = await createSession(audio, { consent: false, marks: [], durationSec: await audioDuration(audio), kind: 'retell' });
@@ -149,19 +169,37 @@ function RetellInput() {
     const s = await createTextSession(settings.value, { kind: 'retell', text });
     go(`/tool/debrief/${s.id}`);
   };
+  const typing = (
+    <div class="stack" style={{ marginBlockStart: 8 }}>
+      <textarea dir="auto" placeholder="امروز با … حرف زدیم درباره‌ی … I wanted to say …" value={text} onInput={(e) => setText(e.currentTarget.value)} />
+      {!canTranscribe && canRecognise() && (
+        <button class={`btn ${dictating ? 'danger' : 'ghost'}`} onClick={dictate}>{dictating ? 'Stop listening' : 'Speak it (your browser listens)'}</button>
+      )}
+      <button class="btn" disabled={busy || dictating || text.trim().length < 10} onClick={fromText}>Debrief this</button>
+    </div>
+  );
   return (
     <>
       <p class="small" style={{ margin: 0 }}>
         Right after the call, tell it back in Persian in a minute or two: what you talked about, and what you wanted to say but couldn't. Use English for the gaps, e.g. <i>I wanted to say "I've been meaning to call you"</i>. You get the Persian for each gap, and fixes, as cards. Only your own voice is recorded, and it stays on this phone.
       </p>
-      <Recorder onAudio={fromAudio} uploadLabel="Upload a voice note" />
-      <details>
-        <summary class="small">Or type it</summary>
-        <div class="stack" style={{ marginBlockStart: 8 }}>
-          <textarea dir="auto" placeholder="امروز با … حرف زدیم درباره‌ی … I wanted to say …" value={text} onInput={(e) => setText(e.currentTarget.value)} />
-          <button class="btn" disabled={busy || text.trim().length < 10} onClick={fromText}>Debrief this</button>
-        </div>
-      </details>
+      {canTranscribe ? (
+        <>
+          <Recorder onAudio={fromAudio} uploadLabel="Upload a voice note" />
+          <details>
+            <summary class="small">Or type it</summary>
+            {typing}
+          </details>
+        </>
+      ) : (
+        <>
+          <div class="banner">
+            {canRecognise() ? 'Speak it and your browser writes it down, or type it.' : 'Type it, mistakes and all.'}{' '}
+            To record a voice note instead, <a href="#/settings/openai">add an OpenAI key</a>.
+          </div>
+          {typing}
+        </>
+      )}
       {busy && <div class="banner">Saving…</div>}
     </>
   );
@@ -245,6 +283,7 @@ function SessionView({ id }: { id: string }) {
             <>
               <div class="error-box">{st.error}</div>
               <button class="btn" disabled={running} onClick={() => advance(s)}>Try again</button>
+              {st.stage === 'captured' && <a class="btn ghost" href="#/tool/debrief">Type it instead</a>}
             </>
           )}
         </section>

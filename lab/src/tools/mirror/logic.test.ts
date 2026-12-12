@@ -2,7 +2,7 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { db, DEFAULT_SETTINGS, habitDay, metricSeries, type Settings } from '../../core/db';
 import {
-  analyseStep, analysisInput, audioKey, createMirror, deleteMirror, errorsPerMin, nextRound, saveRound, saveStep, topicFor, transcribeStep,
+  analyseStep, analysisInput, audioKey, createMirror, deleteMirror, errorsPerMin, nextRound, saveRound, saveStep, saveTypedText, topicFor, transcribeStep, NO_KEY_NOTE,
   type MirrorState,
 } from './logic';
 import { SELF_TEST } from './topics';
@@ -92,6 +92,43 @@ describe('Fluency Mirror', () => {
     expect(r.fluency!.maxPauseSec).toBeCloseTo(2.5);
     expect(r.fluency!.filled).toBe(1);
     expect(r.fluency!.longPauses[0]!.after).toContain('میوه');
+  });
+
+  it('with no transcription key, uses what the browser heard live, never an error', async () => {
+    const none: Settings = { ...settings, keys: { anthropic: 'sk-ant-test' } };
+    let s = await createMirror('benchmark', topicFor('benchmark', '2026-12-07'));
+    s = await saveRound(s, 0, blob(), 60, 'دیروز با سارا رفتم بازار');
+    s = await transcribeStep(s, none);
+    expect(st(s).error).toBeUndefined();
+    expect(st(s).stage).toBe('transcribed');
+    expect(st(s).note).toBe(NO_KEY_NOTE);
+    expect(st(s).rounds[0]!.heardBy).toBe('browser');
+    expect(st(s).rounds[0]!.text).not.toContain('سارا');
+    expect(st(s).rounds[0]!.rough).toBeGreaterThan(3);
+  });
+
+  it('with no key and nothing heard, asks the learner to type it, then measures', async () => {
+    const none: Settings = { ...settings, keys: {} };
+    let s = await createMirror('432', topicFor('432', '2026-12-07'));
+    for (const i of [0, 1, 2]) s = await saveRound(s, i, blob(), 60, i === 1 ? 'یه چیزی گفتم' : undefined);
+    s = await transcribeStep(s, none);
+    expect(st(s).error).toBeUndefined();
+    expect(st(s).needsText).toBe(true);
+    expect(st(s).stage).toBe('recorded');
+    s = await saveTypedText(s, ['رفتم بازار', '', 'میوه خریدم'], none);
+    expect(st(s).stage).toBe('transcribed');
+    expect(st(s).rounds.map((r) => r.heardBy)).toEqual(['typed', 'browser', 'typed']);
+    expect(st(s).rounds[0]!.rough).toBeCloseTo(2);
+  });
+
+  it('when the transcriber fails, falls back to the live caption with a gentle note', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => new Response('bad key', { status: 401 })));
+    let s = await createMirror('benchmark', topicFor('benchmark', '2026-12-07'));
+    s = await saveRound(s, 0, blob(), 60, 'رفتم بازار');
+    s = await transcribeStep(s, settings);
+    expect(st(s).error).toBeUndefined();
+    expect(st(s).stage).toBe('transcribed');
+    expect(st(s).note).toMatch(/didn't work/);
   });
 
   it('sends rounds, metrics and long pauses (no word times) to one Opus call and caps the fixes', async () => {

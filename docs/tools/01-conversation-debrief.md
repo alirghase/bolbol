@@ -135,6 +135,10 @@ Transcription provider (speech.md), Anthropic. Cost ≈ $0.10–0.15 per 25-minu
 8. Self-corrected errors are shown separately and excluded from `errorsPer100`.
 9. Metrics `speech.errorsPer100`, `speech.englishPerMin`, `speech.talkShare`, `speech.wpm` are written for every completed session and charted on the Debrief home screen.
 
+## Deviations (12 Dec 2026)
+
+- Retell with no transcription key: no recorder (a recording nobody can transcribe is a dead end). The learner types it, or taps "Speak it" and the browser's recogniser writes into the box. A failed transcription offers "Type it instead".
+
 ## Later
 
 - Voice enrolment to auto-identify the learner on the bridge.
