@@ -157,11 +157,17 @@ def run():
 
     def warm():
         print("  Loading the Persian model (the first time downloads about 0.8 GB)...", flush=True)
-        try:
-            model()
-        except Exception as e:  # offline on first run, disk full...
-            print(f"  Couldn't load the model yet: {e}\n  Bolbol will use the browser or OpenAI until it loads; it retries on the first recording.\n", flush=True)
-            return
+        # A dropped download resumes where it stopped, so retry a few times before giving up.
+        for attempt in range(1, 4):
+            try:
+                model()
+                break
+            except Exception as e:  # offline on first run, a dropped connection, disk full...
+                if attempt == 3:
+                    print(f"  Couldn't load the model yet: {e}\n  Bolbol will use the browser or OpenAI until it loads; it retries on the first recording.\n", flush=True)
+                    return
+                print(f"  Download interrupted ({e}); trying again ({attempt + 1} of 3)...", flush=True)
+                time.sleep(5 * attempt)
         print("  Ready. Leave this window open; Bolbol on this Mac will use it by itself.\n", flush=True)
 
     threading.Thread(target=warm, daemon=True).start()
