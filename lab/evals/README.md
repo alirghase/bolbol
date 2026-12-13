@@ -8,6 +8,7 @@ ANTHROPIC_API_KEY=sk-ant-… pnpm eval register   # Register Switcher polish, ab
 ANTHROPIC_API_KEY=sk-ant-… pnpm eval reader     # Graded Reader generation, about US$1–2
 ANTHROPIC_API_KEY=sk-ant-… pnpm eval sara       # Sara turns + analysis in week 1, about US$0.50
 ANTHROPIC_API_KEY=sk-ant-… pnpm eval debrief    # Debrief analysis on planted errors, about US$0.30
+ANTHROPIC_API_KEY=sk-ant-… pnpm eval mirror     # Daily Three story ladder feedback + retell, about US$0.50
 ```
 
 In a Claude Code cloud session, save the key as `BOLBOL_ANTHROPIC_API_KEY` in the environment's variables: the session keeps `ANTHROPIC_API_KEY` for itself and doesn't pass it to the shell.

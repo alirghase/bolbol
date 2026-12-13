@@ -111,4 +111,4 @@ The learner could build a sentence but free talk fell apart ("I'm just going and
 - **Measured on the phone, no key:** words and linking words per step (`core/fa/connectors.ts`, `countConnectors`). With no transcription key the browser listens, or the learner types each step, as before.
 - **Score:** only the free telling's `speech.*` metrics are saved (ladder steps are too short to be a fair pace sample and would set off pace milestones). Daily Three's score = that telling's wpm, errors a minute and English words.
 - **Cost:** two Opus analyses a day (~$0.09 each at 9k in / 2.5k out), about $5 a month, inside the plan's "Daily Three double-analysed" line.
-- **Not yet:** an `evals/mirror` run for `STORY_SYSTEM` (needs the learner's OK to spend credit).
+- **Eval:** `evals/mirror/story.eval.ts` (4 synthetic ladders with planted problems + 1 retell). First run 13 Dec: 5/5, US$0.47; see `evals/mirror/RESULTS.md`.
