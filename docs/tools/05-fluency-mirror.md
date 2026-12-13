@@ -100,3 +100,15 @@ z.object({
 - Without a transcriber that gives word times (OpenAI), only a rough words-a-minute is shown; Azure and the bridge give pauses.
 - No dead ends (12 Dec 2026, D-41): with no transcription key, the browser's own recogniser captions each round live (`captionAll` in `core/speech/browser-stt.ts`) and that text is measured (rough wpm, no pauses). If the browser heard nothing, or the transcriber fails, the learner types what they said and it is measured the same way; a gentle note says how to get accurate scores. Today's Daily Three opens `#/tool/mirror/free`.
 - Screen lock: a wake lock keeps the screen on where the browser allows it; iPhone shows a warning.
+
+## Story ladder: the Daily Three (13 Dec 2026)
+
+The learner could build a sentence but free talk fell apart ("I'm just going and I don't know what I'm saying"). Today's Daily Three now opens `#/tool/mirror/story`:
+
+- **Ladder (mode `story`):** one story in 4 steps on one screen each: 1 sentence (up to 20 s), 3 sentences (45 s), 6 sentences (90 s), then the free telling (up to 3 min). No auto-break between steps: each step is new work. Every step shows the 4-part frame (when and where → what happened → the problem or feeling → how it ended) with the linking words for each part.
+- **Feedback:** one Opus call (`STORY_SYSTEM` = the Mirror prompt plus story coaching) returns the same `MirrorOut`: the rewrite is the final telling told the Tehrani way in four parts with simple linking words, and 2–3 fixes, at least one about holding the story together. Results show the natural version first.
+- **Retell (mode `retell`):** after saving, "Tell it again now" starts one 3-minute telling of the same story with last time's fixes on screen and the natural version behind a fold. A second Opus call compares it with the first telling (`<first_telling>`), and the results show words, linking words and wpm against the first telling.
+- **Measured on the phone, no key:** words and linking words per step (`core/fa/connectors.ts`, `countConnectors`). With no transcription key the browser listens, or the learner types each step, as before.
+- **Score:** only the free telling's `speech.*` metrics are saved (ladder steps are too short to be a fair pace sample and would set off pace milestones). Daily Three's score = that telling's wpm, errors a minute and English words.
+- **Cost:** two Opus analyses a day (~$0.09 each at 9k in / 2.5k out), about $5 a month, inside the plan's "Daily Three double-analysed" line.
+- **Not yet:** an `evals/mirror` run for `STORY_SYSTEM` (needs the learner's OK to spend credit).

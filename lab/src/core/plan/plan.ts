@@ -59,7 +59,7 @@ export interface Block { mins: number; what: string; how: string; /** Counts as 
  * dayFor() matches (Daily Three, Mission, Memorise, Listen, Talk, Write).
  */
 export const INTENSIVE: Block[] = [
-  { mins: 8, what: 'Daily Three', how: 'Fluency Mirror, free talk: 3 minutes on this week\'s mission topic, read your top 3 fixes, then tell it again. Your score: words a minute, errors a minute, English words.', speak: true },
+  { mins: 8, what: 'Daily Three', how: 'Story ladder: one story in 1 sentence, then 3, then 6, then told freely for 3 minutes along 4 parts with linking words. Read how a Tehrani would tell it and your 2–3 fixes, then tell it again. Your score: words a minute, errors a minute, linking words.', speak: true },
   { mins: 29, what: 'Mission', how: 'Sara role-play: rehearse this week\'s mission (help allowed, 12 min), say each of Sara\'s fixes 3 times (5 min), then the hard run: a sibling scene with a surprise, no English (12 min).', speak: true },
   { mins: 23, what: 'Memorise', how: 'Verb Coach on your #1 error (8 min), then the Phrase deck: due cards plus 10 new core phrases, out loud (15 min).' },
   { mins: 20, what: 'Listen', how: 'This week\'s dialogue: no text first, answer the detail questions, then shadow 4 lines.' },

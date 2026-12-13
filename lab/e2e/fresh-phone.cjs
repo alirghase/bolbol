@@ -4,10 +4,11 @@
  * Bolbol must never dead-end. From a clean install it:
  *   1. opens every round on Today and fails on a page error, a red error box, or a screen with
  *      nothing to press (each round must offer a real action or a one-tap key setup);
- *   2. does a whole Daily Three with NO keys at all: speak (fake microphone), stop, type what you
- *      said when the browser heard nothing, and get your words a minute;
+ *   2. does a whole Daily Three (the story ladder: 4 spoken steps) with NO keys at all: speak (fake
+ *      microphone), stop, type what you said when the browser heard nothing, and get your words a minute;
  *   3. with only a Claude key (the learner's setup; Claude mocked from each request's schema), does a
- *      whole Daily Three to the 3 fixes, a typed Sara turn, a typed Debrief retell, a Daftar entry
+ *      whole Daily Three to the Tehrani version and fixes, saves, retells it and sees the comparison,
+ *      then a typed Sara turn, a typed Debrief retell, a Daftar entry
  *      and a Listening dialogue, as an iPhone.
  * Run after `pnpm build`:  pnpm e2e:fresh
  * Uses the Playwright that ships with the environment, or NODE_PATH in CI (no project dependency, D-36).
@@ -80,32 +81,56 @@ async function seedClaudeKey(page) {
   await page.waitForTimeout(800);
 }
 
-/** Speak for 3 s, stop, then get past "what did you say?" if the browser heard nothing. Returns the final screen text. */
+/** A milestone celebration can cover the screen after saving (fast typed "speech" sets one off): close it. */
+async function closeCelebration(page) {
+  const b = page.getByRole('button', { name: 'Lovely' });
+  if (await b.isVisible().catch(() => false)) { await b.click(); await page.waitForTimeout(400); }
+}
+
+/** Speak each step for 2 s and stop; returns false (after logging) if recording never started. */
+async function speakSteps(page, where, n) {
+  for (let i = 0; i < n; i++) {
+    await closeCelebration(page);
+    await page.getByRole('button', { name: i === 0 ? /^Start$/ : new RegExp(`^Start step ${i + 1}$`) }).click();
+    await page.waitForTimeout(2000);
+    for (const t of await redBoxes(page)) fail(where, `while recording step ${i + 1}: ${t}`);
+    const stopBtn = page.getByRole('button', { name: /^Done$|Stop early/ });
+    if (!(await stopBtn.isVisible().catch(() => false))) {
+      fail(where, `recording never started at step ${i + 1}: ${(await page.locator('main, body').first().innerText()).slice(0, 300).replace(/\n+/g, ' | ')}`);
+      return false;
+    }
+    await stopBtn.click();
+    await page.waitForTimeout(900);
+  }
+  await page.waitForTimeout(1600);
+  return true;
+}
+
+/** Type what you said in every step the browser didn't hear, then measure. */
+async function typeIfAsked(page) {
+  if (!(await page.getByText('What did you say?').isVisible())) return;
+  const said = ['دیروز گم شدم', 'اول رفتم ایستگاه. بعدش قطار نیومد', 'ولی یه نفر کمکم کرد چون مهربون بود', 'دیروز اول رفتم ایستگاه، بعدش قطار نیومد، ولی یه خانمی کمکم کرد. آخرش رسیدم خونه'];
+  const boxes = page.locator('textarea');
+  for (let i = 0; i < await boxes.count(); i++) await boxes.nth(i).fill(said[i] ?? said[3]);
+  await page.getByRole('button', { name: 'Measure it' }).click();
+  await page.waitForTimeout(2500);
+}
+
+/** The Daily Three story ladder from Today: 4 steps, typed if the browser heard nothing. Returns the final screen text. */
 async function dailyThree(page, where) {
   await page.goto(BASE + '#/');
   await page.waitForTimeout(900);
-  const href = await page.locator('a[href="#/tool/mirror/free"]').first().getAttribute('href').catch(() => null);
-  if (href !== '#/tool/mirror/free') fail(where, 'Today has no Daily Three link that opens free talk');
-  await page.goto(BASE + '#/tool/mirror/free');
+  const href = await page.locator('a[href="#/tool/mirror/story"]').first().getAttribute('href').catch(() => null);
+  if (href !== '#/tool/mirror/story') fail(where, 'Today has no Daily Three link that opens the story ladder');
+  await page.goto(BASE + '#/tool/mirror/story');
   await page.waitForTimeout(700);
   for (const t of await redBoxes(page)) fail(where, `start screen shows an error: ${t}`);
-  await page.getByRole('button', { name: /^Start/ }).click(); // makes the session
+  if (!/EVERY STORY HAS 4 PARTS/i.test(await page.locator('body').innerText())) fail(where, 'start screen has no 4-part story frame');
+  await page.getByRole('button', { name: 'Start the ladder' }).click(); // makes the session
   await page.waitForTimeout(800);
-  await page.getByRole('button', { name: /^Start$/ }).click(); // the round itself
-  await page.waitForTimeout(3000);
-  for (const t of await redBoxes(page)) fail(where, `while recording: ${t}`);
-  const stopBtn = page.getByRole('button', { name: /^Done$|Stop early/ });
-  if (!(await stopBtn.isVisible().catch(() => false))) {
-    fail(where, `recording never started: ${(await page.locator('main, body').first().innerText()).slice(0, 300).replace(/\n+/g, ' | ')}`);
-    return '';
-  }
-  await stopBtn.click();
-  await page.waitForTimeout(2500);
-  if (await page.getByText('What did you say?').isVisible()) {
-    await page.locator('textarea').first().fill('دیروز رفتم بازار و یه کم میوه خریدم');
-    await page.getByRole('button', { name: 'Measure it' }).click();
-    await page.waitForTimeout(2500);
-  }
+  if (!/STEP 1 OF 4[\s\S]*One sentence/i.test(await page.locator('body').innerText())) fail(where, 'step 1 does not ask for one sentence');
+  if (!(await speakSteps(page, where, 4))) return '';
+  await typeIfAsked(page);
   for (const t of await redBoxes(page)) fail(where, `after speaking: ${t}`);
   const body = await page.locator('body').innerText();
   if (/Something went wrong/.test(body)) fail(where, 'shows "Something went wrong"');
@@ -152,9 +177,28 @@ async function dailyThree(page, where) {
     const p3 = await newPage(browser);
     await seedClaudeKey(p3);
     const body = await dailyThree(p3, 'Daily Three, Claude key only');
-    if (!/Your 3 fixes/.test(body)) fail('Daily Three, Claude key only', `never showed the 3 fixes: ${body.slice(0, 400).replace(/\n+/g, ' | ')}`);
+    if (!/How a Tehrani would tell it[\s\S]*Your 3 fixes/.test(body)) fail('Daily Three, Claude key only', `never showed the Tehrani version and fixes: ${body.slice(0, 400).replace(/\n+/g, ' | ')}`);
     for (const e of p3.errs) fail('Daily Three, Claude key only', e);
     await p3.screenshot({ path: resolve(LAB, 'dist/e2e-daily-three.png'), fullPage: true });
+    // Save the cards, then the retell: one 3-minute telling with last time's fixes to hand, and a comparison.
+    try {
+      await p3.getByRole('button', { name: /and finish|Finish without cards/ }).click();
+      await p3.waitForTimeout(1200);
+      await closeCelebration(p3);
+      await p3.getByRole('button', { name: 'Tell it again now' }).click();
+      await p3.waitForTimeout(1000);
+      if (!/YOUR FIXES FROM LAST TIME/i.test(await p3.locator('body').innerText())) fail('Daily Three retell', 'retell screen does not show last time\'s fixes');
+      if (await speakSteps(p3, 'Daily Three retell', 1)) {
+        await typeIfAsked(p3);
+        const rb = await p3.locator('body').innerText();
+        for (const t of await redBoxes(p3)) fail('Daily Three retell', `error box: ${t}`);
+        if (!/YOUR RETELL[\s\S]*First telling:/i.test(rb)) fail('Daily Three retell', `no comparison with the first telling: ${rb.slice(0, 300).replace(/\n+/g, ' | ')}`);
+        await p3.screenshot({ path: resolve(LAB, 'dist/e2e-daily-three-retell.png'), fullPage: true });
+        await p3.getByRole('button', { name: /and finish|Finish without cards/ }).click();
+        await p3.waitForTimeout(1200);
+        await closeCelebration(p3);
+      }
+    } catch (e) { fail('Daily Three retell', `couldn't finish: ${String(e.message).split('\n')[0]}`); }
 
     const round = async (where, fn, expect) => {
       p3.errs = [];
@@ -224,7 +268,7 @@ async function dailyThree(page, where) {
     await browser.close();
     try { process.kill(-server.pid); } catch { server.kill(); } // the whole group, so no preview is left behind
   }
-  console.log(`fresh phone: ${rounds} Today rounds opened with no keys; 2 full Daily Threes; Sara, Debrief, Daftar and Listening done with a Claude key only; Phrase deck opened online and on a weak signal; ${failures.length} failing`);
+  console.log(`fresh phone: ${rounds} Today rounds opened with no keys; 2 full Daily Three story ladders and a retell; Sara, Debrief, Daftar and Listening done with a Claude key only; Phrase deck opened online and on a weak signal; ${failures.length} failing`);
   for (const f of failures) console.log(`  ✗ ${f}`);
   process.exit(failures.length ? 1 : 0);
 })();

@@ -2,10 +2,10 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { db, DEFAULT_SETTINGS, habitDay, metricSeries, type Settings } from '../../core/db';
 import {
-  analyseStep, analysisInput, audioKey, createMirror, deleteMirror, errorsPerMin, nextRound, saveRound, saveStep, saveTypedText, topicFor, transcribeStep, NO_KEY_NOTE,
+  analyseStep, analysisInput, audioKey, createMirror, createRetell, storyStats, deleteMirror, errorsPerMin, nextRound, saveRound, saveStep, saveTypedText, topicFor, transcribeStep, NO_KEY_NOTE,
   type MirrorState,
 } from './logic';
-import { SELF_TEST } from './topics';
+import { SELF_TEST, STORIES } from './topics';
 import { PASS_MARKS, passes, phaseOn } from './passmarks';
 import type { MirrorOut } from './schema';
 
@@ -174,5 +174,36 @@ describe('Fluency Mirror', () => {
     expect(passes(p1, { wpm: 90, maxPauseSec: 6 })).toBe(false);
     expect(passes(PASS_MARKS[1]!, { wpm: 65, errorsPerMin: 3, maxPauseSec: 9 })).toBe(true);
     expect(passes(PASS_MARKS[1]!, { wpm: 65, errorsPerMin: 4, maxPauseSec: 0 })).toBe(false);
+  });
+
+  it('story ladder: 4 steps (1, 3, 6 sentences, then 3 minutes), story topics, story prompt, then a retell with the fixes', async () => {
+    const none: Settings = { ...settings, keys: { anthropic: 'sk-ant-test' } };
+    const topic = topicFor('story', '2026-12-13');
+    expect(STORIES).toContainEqual(topic);
+    expect(topicFor('story', '2026-12-13')).toEqual(topic);
+    let s = await createMirror('story', topic);
+    expect(st(s).rounds.map((r) => r.limitSec)).toEqual([20, 45, 90, 180]);
+    const said = ['دیروز گم شدم.', 'اول رفتم ایستگاه. بعدش قطار نیومد.', 'ولی یه نفر کمکم کرد چون خیلی مهربون بود.', 'دیروز اول رفتم ایستگاه، بعدش قطار نیومد، ولی یه خانمی کمکم کرد. آخرش رسیدم خونه.'];
+    for (const i of [0, 1, 2, 3]) s = await saveRound(s, i, blob(), [10, 30, 60, 150][i]!, said[i]);
+    s = await transcribeStep(s, none);
+    expect(st(s).stage).toBe('transcribed');
+    expect(storyStats(st(s).rounds[3]!)).toEqual({ words: 15, links: 4 });
+    s = await analyseStep(s, none);
+    expect(st(s).stage).toBe('analysed');
+    const sent = JSON.parse(bodies.at(-1)!);
+    expect(JSON.stringify(sent.system)).toContain('This session is a story');
+    expect(sent.messages[0].content).toContain('<ladder>');
+
+    s = await saveStep(s, []);
+    expect((await metricSeries('speech.wpm')).map((m) => m.tags?.round)).toEqual(['4']);
+    const r = await createRetell(s);
+    expect(st(r).mode).toBe('retell');
+    expect(st(r).topic).toEqual(topic);
+    expect(st(r).rounds.map((x) => x.limitSec)).toEqual([180]);
+    expect(st(r).retell).toMatchObject({ of: s.id, links: 4, words: 15, rewrite: OUT.rewrite, fixes: ['fix 1', 'fix 2', 'fix 3'] });
+    const input = analysisInput(st(r), [], []);
+    expect(input).toContain('<first_telling>');
+    expect(input).toContain('fix 2');
+    expect(input).not.toContain('<ladder>');
   });
 });

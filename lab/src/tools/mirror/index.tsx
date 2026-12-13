@@ -9,7 +9,7 @@ import { FaText } from '../../ui/FaText';
 import { CardReview } from '../../ui/CardReview';
 import { Mixed } from '../../ui/Mixed';
 import {
-  FREE_MAX_SEC, MODES, analyseStep, createMirror, deleteMirror, errorsPerMin, history, lastSelfTestTopic, mirrorSessions, nextRound,
+  BEATS, FREE_MAX_SEC, MODES, analyseStep, createMirror, createRetell, deleteMirror, storyStats, errorsPerMin, history, lastSelfTestTopic, mirrorSessions, nextRound,
   saveRound, saveStep, saveTypedText, topicFor, transcribeStep, wpmOf, type MirrorState, type Mode,
 } from './logic';
 import { PASS_MARKS, passes, phaseOn } from './passmarks';
@@ -19,13 +19,29 @@ const BREAK_SEC = 30;
 
 export function Mirror({ sub }: { sub?: string }) {
   // #/tool/mirror/free opens a mode directly (Today's Daily Three is free talk); anything else is a session id.
-  if (sub && sub in MODES) return <Home initial={sub as Mode} />;
+  if (sub && sub in MODES && sub !== 'retell') return <Home initial={sub as Mode} />;
   return sub ? <SessionView id={sub} /> : <Home />;
 }
 
 function mmss(sec: number): string {
   const s = Math.max(0, Math.round(sec));
   return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+}
+
+const isStory = (m: Mode) => m === 'story' || m === 'retell';
+
+/** The 4-part story frame with the linking words for each part. */
+function BeatFrame({ compact = false }: { compact?: boolean }) {
+  return (
+    <ol class="stack" style={{ gap: compact ? 4 : 8, margin: 0, paddingInlineStart: 22, textAlign: 'start' }}>
+      {BEATS.map((b) => (
+        <li>
+          <span style={{ fontWeight: 650 }}>{b.en}</span>
+          <FaText as="div" class={compact ? 'small muted' : 'muted'}>{b.links}</FaText>
+        </li>
+      ))}
+    </ol>
+  );
 }
 
 /** A short two-note chime at the end of a round (no audio file needed). */
@@ -77,8 +93,8 @@ function Home({ initial = '432' }: { initial?: Mode }) {
     <>
       <section class="card stack">
         <div class="seg" role="tablist" aria-label="Mode">
-          {(['432', 'free', 'benchmark', 'self-test'] as Mode[]).map((m) => (
-            <button role="tab" aria-selected={mode === m} onClick={() => { setMode(m); setN(0); }}>{m === 'self-test' ? 'Test' : MODES[m].name}</button>
+          {(['story', '432', 'free', 'benchmark', 'self-test'] as Mode[]).map((m) => (
+            <button role="tab" aria-selected={mode === m} onClick={() => { setMode(m); setN(0); }}><span style={{ whiteSpace: 'nowrap' }}>{m === 'self-test' ? 'Test' : m === 'story' ? 'Story' : m === 'free' ? 'Free' : MODES[m].name}</span></button>
           ))}
         </div>
         <p class="muted" style={{ margin: 0 }}>{MODES[mode].blurb}</p>
@@ -88,6 +104,12 @@ function Home({ initial = '432' }: { initial?: Mode }) {
           <div class="muted">{topic.en}</div>
           {mode !== 'self-test' && <button class="btn ghost" style={{ padding: '4px 10px', marginBlockStart: 8 }} onClick={() => setN(n + 1)}>Another topic</button>}
         </div>
+        {mode === 'story' && (
+          <div class="stack" style={{ gap: 6 }}>
+            <div class="small muted" style={{ fontWeight: 700 }}>EVERY STORY HAS 4 PARTS</div>
+            <BeatFrame />
+          </div>
+        )}
         {!hasStt && (
           <div class="banner">
             {canRecognise()
@@ -98,7 +120,7 @@ function Home({ initial = '432' }: { initial?: Mode }) {
         )}
         {stt[0]?.id === 'bridge' && <div class="small muted">Listening with the free Persian Whisper on this Mac. Audio stays here.</div>}
         {hasStt && !hasTimes && stt[0]?.id !== 'bridge' && <div class="banner">Words per minute works with OpenAI, but pauses need word timings: <a href="#/settings/azureSpeech">add your Azure Speech key</a>.</div>}
-        <button class="btn" disabled={busy} onClick={start}>Start {MODES[mode].rounds.length > 1 ? 'round 1' : 'speaking'}</button>
+        <button class="btn" disabled={busy} onClick={start}>{mode === 'story' ? 'Start the ladder' : `Start ${MODES[mode].rounds.length > 1 ? 'round 1' : 'speaking'}`}</button>
         <p class="small muted" style={{ margin: 0 }}>
           Recordings stay on this phone. Speed and pauses are measured here; the transcript goes to Claude for your 3 fixes, about ${estimateUsd('correct', 9000, 2500).toFixed(2)} a session.
         </p>
@@ -171,7 +193,9 @@ function Rounds({ s, onChange }: { s: SessionRow; onChange: (s: SessionRow) => v
   const t0 = useRef(0);
   const [elapsed, setElapsed] = useState(0);
   const [recording, setRecording] = useState(false);
-  const [breakLeft, setBreakLeft] = useState(i > 0 ? BREAK_SEC : 0);
+  // The story ladder moves on when you're ready (each step is new work, not the same story faster).
+  const breakSec = isStory(st.mode) ? 0 : BREAK_SEC;
+  const [breakLeft, setBreakLeft] = useState(i > 0 ? breakSec : 0);
   const [err, setErr] = useState('');
   const [level, setLevel] = useState(0);
   const cap = useRef<Captioning | null>(null);
@@ -180,7 +204,11 @@ function Rounds({ s, onChange }: { s: SessionRow; onChange: (s: SessionRow) => v
   const useCaptions = availableTranscribers(settings.value).length === 0 && canRecognise();
   useWakeLock(recording);
   useEffect(() => () => { rec.current?.cancel(); void cap.current?.stop(); }, []);
-  useEffect(() => setBreakLeft(i > 0 ? BREAK_SEC : 0), [i]);
+  useEffect(() => {
+    setBreakLeft(i > 0 ? breakSec : 0);
+    // A new step: bring its instruction into view (the last step left the page scrolled to its Done button).
+    if (i > 0) window.scrollTo({ top: 0 });
+  }, [i]);
   useEffect(() => {
     if (breakLeft <= 0 || recording) return;
     // When the break runs out, the next round starts by itself (the 4-3-2 rhythm).
@@ -226,6 +254,8 @@ function Rounds({ s, onChange }: { s: SessionRow; onChange: (s: SessionRow) => v
     }
   };
   const left = limit - elapsed;
+  const cue = MODES[st.mode].cues?.[i];
+  const story = isStory(st.mode);
   const ios = /iPhone|iPad/.test(navigator.userAgent);
 
   return (
@@ -239,9 +269,10 @@ function Rounds({ s, onChange }: { s: SessionRow; onChange: (s: SessionRow) => v
       )}
       <section class="card stack" style={{ textAlign: 'center' }}>
         <div class="small muted" style={{ fontWeight: 700 }}>
-          {st.rounds.length > 1 ? `ROUND ${i + 1} OF ${st.rounds.length} · ${mmss(round.limitSec!)}` : MODES[st.mode].name.toUpperCase()}
+          {story && st.rounds.length > 1 ? `STEP ${i + 1} OF ${st.rounds.length} · UP TO ${mmss(round.limitSec!)}` : st.rounds.length > 1 ? `ROUND ${i + 1} OF ${st.rounds.length} · ${mmss(round.limitSec!)}` : MODES[st.mode].name.toUpperCase()}
         </div>
-        <FaText as="p" class="big-fa">{st.topic.fa}</FaText>
+        {cue && <div style={{ fontWeight: 700, fontSize: '1.1rem' }}><Mixed text={cue} /></div>}
+        {story ? <FaText as="p" style={{ fontSize: '1.2rem', margin: 0 }}>{st.topic.fa}</FaText> : <FaText as="p" class="big-fa">{st.topic.fa}</FaText>}
         <div class="muted">{st.topic.en}</div>
         <div style={{ fontSize: '3.2rem', fontWeight: 800, fontVariantNumeric: 'tabular-nums', color: recording && left < 15 && round.limitSec ? 'var(--danger, var(--pomegranate))' : undefined }}>
           {round.limitSec ? mmss(recording ? left : limit) : mmss(elapsed)}
@@ -256,10 +287,28 @@ function Rounds({ s, onChange }: { s: SessionRow; onChange: (s: SessionRow) => v
         {recording && useCaptions && <FaText as="p" class="small muted" style={{ minBlockSize: '1.5em' }}>{heard || '…'}</FaText>}
         {err && <div class="error-box">{err}</div>}
         {recording
-          ? <button class="btn danger" onClick={() => stop()}>{round.limitSec ? 'Stop early' : 'Done'}</button>
-          : <button class="btn" onClick={start}>{breakLeft > 0 ? 'Start now' : i > 0 ? `Start round ${i + 1}` : 'Start'}</button>}
+          ? <button class="btn danger" onClick={() => stop()}>{round.limitSec && !story ? 'Stop early' : 'Done'}</button>
+          : <button class="btn" onClick={start}>{breakLeft > 0 ? 'Start now' : i > 0 ? `Start ${story ? 'step' : 'round'} ${i + 1}` : 'Start'}</button>}
         {ios && !recording && <div class="small muted">Keep the screen on: on iPhone, recording stops if the phone locks.</div>}
       </section>
+      {story && (
+        <section class="card stack" style={{ gap: 8 }}>
+          {st.retell && st.retell.fixes.length > 0 && (
+            <>
+              <div class="small muted" style={{ fontWeight: 700 }}>YOUR FIXES FROM LAST TIME</div>
+              <ol class="stack" style={{ gap: 4, margin: 0, paddingInlineStart: 22 }}>{st.retell.fixes.map((f) => <li><Mixed text={f} /></li>)}</ol>
+            </>
+          )}
+          <div class="small muted" style={{ fontWeight: 700 }}>THE 4 PARTS</div>
+          <BeatFrame compact />
+          {st.retell?.rewrite && !recording && (
+            <details>
+              <summary class="small">Read the natural version once more</summary>
+              <FaText as="p">{st.retell.rewrite}</FaText>
+            </details>
+          )}
+        </section>
+      )}
       {i === 0 && !recording && <button class="btn ghost" onClick={async () => { await deleteMirror(s); go('/tool/mirror'); }}>Cancel</button>}
     </>
   );
@@ -299,13 +348,13 @@ function Processing({ s, onChange }: { s: SessionRow; onChange: (s: SessionRow) 
   return (
     <>
       <section class="card stack">
-        <h2 style={{ margin: 0 }}>{busy ? (st.stage === 'recorded' ? 'Listening back…' : 'Finding your 3 fixes…') : asking ? 'What did you say?' : st.error ? 'Something went wrong' : needClaude ? 'Measured' : 'Ready'}</h2>
+        <h2 style={{ margin: 0 }}>{busy ? (st.stage === 'recorded' ? 'Listening back…' : (isStory(st.mode) ? 'Telling it the Tehrani way…' : 'Finding your 3 fixes…')) : asking ? 'What did you say?' : st.error ? 'Something went wrong' : needClaude ? 'Measured' : 'Ready'}</h2>
         {asking && (
           <>
             <p style={{ margin: 0 }}>Type or paste roughly what you said, mistakes and all, so Bolbol can measure it. Your recording is saved.</p>
             {missing.map((i) => (
               <label class="stack" style={{ gap: 4 }}>
-                {st.rounds.length > 1 && <span class="small muted" style={{ fontWeight: 700 }}>Round {i + 1}</span>}
+                {st.rounds.length > 1 && <span class="small muted" style={{ fontWeight: 700 }}>{isStory(st.mode) ? 'Step' : 'Round'} {i + 1}</span>}
                 <textarea dir="rtl" lang="fa" rows={4} value={typed[i] ?? ''} onInput={(e) => { const v = [...typed]; v[i] = (e.target as HTMLTextAreaElement).value; setTyped(v); }} />
               </label>
             ))}
@@ -339,13 +388,17 @@ function RoundTiles({ st }: { st: MirrorState }) {
     { label: 'Words between pauses', get: (i) => st.rounds[i]!.fluency?.mlr, fmt: (v) => v.toFixed(1), higher: true },
     { label: 'Longest pause', get: (i) => st.rounds[i]!.fluency?.maxPauseSec, fmt: (v) => `${v.toFixed(1)} s`, higher: false },
     { label: 'English words', get: (i) => st.rounds[i]!.fluency?.english, fmt: (v) => v.toFixed(0), higher: false },
+    ...(isStory(st.mode) ? [
+      { label: 'Words', get: (i: number) => storyStats(st.rounds[i]!).words, fmt: (v: number) => v.toFixed(0), higher: true },
+      { label: 'Linking words', get: (i: number) => storyStats(st.rounds[i]!).links, fmt: (v: number) => v.toFixed(0), higher: true },
+    ] : []),
   ];
   const n = st.rounds.length;
   return (
     <section class="card stack" style={{ gap: 8 }}>
       <div class="row small muted">
         <span class="grow" />
-        {st.rounds.map((r, i) => <span style={{ minInlineSize: 56, textAlign: 'end' }}>{n > 1 ? `R${i + 1}` : 'You'}{r.overTime ? '*' : ''}</span>)}
+        {st.rounds.map((r, i) => <span style={{ minInlineSize: 56, textAlign: 'end' }}>{n > 1 ? `${isStory(st.mode) ? 'S' : 'R'}${i + 1}` : 'You'}{r.overTime ? '*' : ''}</span>)}
       </div>
       {rows.filter((row) => row.get(0) !== undefined).map((row) => {
         const a = row.get(0)!;
@@ -386,6 +439,7 @@ function Results({ s, onChange }: { s: SessionRow; onChange: (s: SessionRow) => 
     onChange(await saveStep(s, accepted, settings.value));
   };
   const names = (t: string) => st.redactions.reduce((x, y) => x.split(y.placeholder).join(y.original), t);
+  if (isStory(st.mode)) return <StoryResults s={s} st={st} names={names} epm={epm} save={save} saving={saving} />;
 
   return (
     <>
@@ -432,6 +486,83 @@ function Results({ s, onChange }: { s: SessionRow; onChange: (s: SessionRow) => 
           <button class="btn ghost" onClick={async () => { await deleteMirror(s); go('/tool/mirror'); }}>Delete this session and its recordings</button>
         </>
       )}
+    </>
+  );
+}
+
+/** Results of a story ladder or its retell: the natural version first, then 2–3 fixes, then retell. */
+function StoryResults({ s, st, names, epm, save, saving }: {
+  s: SessionRow; st: MirrorState; names: (t: string) => string; epm: number; saving: boolean;
+  save: (accepted: Parameters<typeof saveStep>[1]) => void;
+}) {
+  const r = st.result!;
+  const last = st.rounds.at(-1)!;
+  const now = storyStats(last);
+  const before = st.retell;
+  const [starting, setStarting] = useState(false);
+  const retell = async () => {
+    setStarting(true);
+    const next = await createRetell(s);
+    go(`/tool/mirror/${next.id}`);
+  };
+  const delta = (a: number, b: number) => (b > a ? ` (up from ${a})` : b < a ? ` (was ${a})` : '');
+
+  return (
+    <>
+      <section class="card stack">
+        <div class="small muted" style={{ fontWeight: 700 }}>{before ? 'YOUR RETELL' : 'YOUR STORY'} · {st.topic.en}</div>
+        <h2 style={{ margin: 0 }}>{now.words} words, {now.links} linking word{now.links === 1 ? '' : 's'}</h2>
+        {before && (
+          <div class="small muted">
+            First telling: {before.words} words, {before.links} linking words, {Math.round(before.wpm)} wpm. Now {Math.round(wpmOf(last))} wpm{delta(before.links, now.links) ? `, linking words${delta(before.links, now.links)}` : ''}.
+          </div>
+        )}
+        <div class="muted"><Mixed text={r.praise} /></div>
+      </section>
+
+      <section class="card stack">
+        <h3 style={{ margin: 0 }}>How a Tehrani would tell it</h3>
+        <FaText as="p" style={{ lineHeight: 2 }}>{names(r.rewrite)}</FaText>
+        <div class="small muted">Read it out loud once. Then tell it again in your own words.</div>
+      </section>
+
+      <section class="card stack">
+        <h3 style={{ margin: 0 }}>Your {r.fixes.length} fixes</h3>
+        {r.fixes.map((f, i) => (
+          <div class="stack" style={{ gap: 4 }}>
+            <div style={{ fontWeight: 700 }}>{i + 1}. <Mixed text={f.what} /></div>
+            <div class="small muted"><Mixed text={f.why} /></div>
+            {f.examples.map((e) => (
+              <div class="small">
+                <FaText as="div"><del style={{ color: 'var(--danger, var(--pomegranate))' }}>{names(e.said)}</del></FaText>
+                <FaText as="div">{names(e.better)}</FaText>
+              </div>
+            ))}
+          </div>
+        ))}
+        <div class="small muted">{r.errors.length} error{r.errors.length === 1 ? '' : 's'} noted, {epm.toFixed(1)} a minute. They go to your error list.</div>
+      </section>
+
+      <RoundTiles st={st} />
+
+      {st.stage === 'analysed' ? (
+        <section class="card stack">
+          <h3 style={{ margin: 0 }}>New cards</h3>
+          <CardReview drafts={r.cards} onSave={save} saving={saving} />
+          {!before && <div class="small muted">Next: tell the story once more.</div>}
+        </section>
+      ) : before ? (
+        <>
+          <a class="btn" href="#/">Back to Today</a>
+          <button class="btn ghost" disabled={starting} onClick={retell}>Tell it once more</button>
+        </>
+      ) : (
+        <>
+          <button class="btn" disabled={starting} onClick={retell}>Tell it again now</button>
+          <a class="btn ghost" href="#/">Skip the retell today</a>
+        </>
+      )}
+      {st.stage === 'done' && <button class="btn ghost" onClick={async () => { await deleteMirror(s); go('/tool/mirror/story'); }}>Delete this telling and its recordings</button>}
     </>
   );
 }

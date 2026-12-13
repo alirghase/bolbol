@@ -11,8 +11,8 @@ import { WeekCard } from './Plan';
 
 function hrefOf(b: DayBlock): string {
   const t = toolBySlug(b.tool);
-  // The Daily Three is a free talk, so open the Mirror straight in that mode.
-  if (b.tool === 'mirror' && b.what.startsWith('Daily Three')) return '#/tool/mirror/free';
+  // The Daily Three is the story ladder (1 → 3 → 6 sentences → 3 minutes, then a retell).
+  if (b.tool === 'mirror' && b.what.startsWith('Daily Three')) return '#/tool/mirror/story';
   return t?.href ?? `#/tool/${b.tool}`;
 }
 
