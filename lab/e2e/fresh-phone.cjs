@@ -22,7 +22,8 @@ const LAB = resolve(__dirname, '..');
 const PORT = 4323;
 const BASE = `http://localhost:${PORT}/`;
 mkdirSync(resolve(LAB, 'dist/phrases'), { recursive: true });
-for (const f of ['index.html', 'base.json', 'core.json', 'glossary.json', 'weeks', 'sw.js', 'manifest.json'])
+// The phrase deck's files, as the deploy copies them to phrases/ (pages.yml).
+for (const f of ['index.html', 'base.json', 'core.json', 'glossary.json', 'idioms.json', 'chips.json', 'icon.png', 'weeks', 'vendor', 'sw.js', 'manifest.json'])
   try { cpSync(resolve(LAB, '..', f), resolve(LAB, 'dist/phrases', f), { recursive: true }); } catch { /* optional file */ }
 
 
@@ -186,11 +187,44 @@ async function dailyThree(page, where) {
       await p3.getByRole('button', { name: /^Write it/ }).click();
     }, /(Persian voice|Listen with)[\s\S]*Did you get it\?/);
     await p3.context().close();
+
+    // 4. Phrase deck: tap it on Study and a card shows, with phrases already synced from another
+    //    device. Then on a weak signal (every request hangs), it must still open from its cache.
+    const ctx4 = await browser.newContext({ ...devices['iPhone 13'] }); // service workers on, like the real app
+    await ctx4.addInitScript(() => {
+      if (localStorage.getItem('p1000-progress')) return;
+      const due = Date.now() - 36e5, last = due - 2 * 864e5, day = Math.floor(last / 864e5);
+      const card = (s) => [1, day, 0, { d: 5, g: 4, l: 0, r: 3, s, t: 2, ls: 0, sd: 2, due, last }];
+      localStorage.setItem('p1000-progress', JSON.stringify({ cards: { 'c-0002': card(2.3), 'c-0003': card(2.4) }, days: { [new Date(last).toISOString().slice(0, 10)]: 12 }, intro: { [day]: 2 } }));
+    });
+    const p4 = await ctx4.newPage();
+    p4.errs = [];
+    p4.on('pageerror', (e) => p4.errs.push(`pageerror: ${e.message}`));
+    const openDeck = async (where, ms) => {
+      await p4.goto(BASE + '#/study');
+      await p4.waitForTimeout(1000);
+      const t0 = Date.now();
+      try {
+        await p4.locator('a[href="phrases/"]').first().click({ noWaitAfter: true });
+        await p4.getByText('Show answer').waitFor({ timeout: ms });
+      } catch {
+        fail(where, `no card after ${ms / 1000} s: ${(await p4.locator('body').innerText().catch(() => '')).slice(0, 200).replace(/\n+/g, ' | ')}`);
+        return;
+      }
+      if (!/to review/.test(await p4.locator('body').innerText())) fail(where, 'deck shows no review count');
+      console.log(`  ${where}: card after ${((Date.now() - t0) / 1000).toFixed(1)} s`);
+    };
+    await openDeck('Phrase deck', 15000);
+    await p4.waitForTimeout(2000); // let its service worker finish caching
+    await ctx4.route('**/*', async (r) => { await new Promise((x) => setTimeout(x, 30000)); r.continue().catch(() => {}); });
+    await openDeck('Phrase deck, weak signal', 12000);
+    for (const e of p4.errs) fail('Phrase deck', e);
+    await ctx4.close();
   } finally {
     await browser.close();
     try { process.kill(-server.pid); } catch { server.kill(); } // the whole group, so no preview is left behind
   }
-  console.log(`fresh phone: ${rounds} Today rounds opened with no keys; 2 full Daily Threes; Sara, Debrief, Daftar and Listening done with a Claude key only; ${failures.length} failing`);
+  console.log(`fresh phone: ${rounds} Today rounds opened with no keys; 2 full Daily Threes; Sara, Debrief, Daftar and Listening done with a Claude key only; Phrase deck opened online and on a weak signal; ${failures.length} failing`);
   for (const f of failures) console.log(`  ✗ ${f}`);
   process.exit(failures.length ? 1 : 0);
 })();
