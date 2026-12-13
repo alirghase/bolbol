@@ -20,6 +20,7 @@ The tutor-tournament plan ([doc](https://claude.ai/artifact/V3C6YX57PXJnRgrdRL3R
 
 - [x] B1 `learnerContext()`: the learner's own recent errors steer Sara, Debrief, Daftar and Mirror (PR 36). Today's day blocks follow the missions plan (Daily Three, Mission, Memorise, Listen, Talk, Write).
 - [ ] B2 Daily Three in Mirror, Week 0 calibration, pass marks as a line from the learner's baseline, one test calendar on the 9th (by Sun 20 Dec)
+- [x] Daily Three story ladder (13 Dec): 1 → 3 → 6 sentences → 3-minute telling on a 4-part frame with linking words, the Tehrani version and 2–3 fixes, then a retell compared with the first telling (tools/05, "Story ladder").
 - [ ] B3 Missions in Sara: Family Map (relations only), hidden-twist hard run, +1/+3/+8-week reruns, split after two fails (by Sun 3 Jan)
 - [ ] B4 Start on Today: rounds in order of value, each still its own game, earned 60 → 90 → 120 ramp (by Sun 17 Jan)
 

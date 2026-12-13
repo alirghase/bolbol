@@ -10,17 +10,40 @@ import { cardForError, cardFromDraft, dedupeDrafts, existingKeys } from '../../c
 import { knownPhrases } from '../../core/srs/known';
 import { detectAndRecord } from '../../core/srs/useit';
 import { MirrorOut } from './schema';
-import { MIRROR_SYSTEM } from './prompts';
-import { DAILY, SELF_TEST, drawTopic, type Topic } from './topics';
+import { MIRROR_SYSTEM, STORY_SYSTEM } from './prompts';
+import { DAILY, SELF_TEST, STORIES, drawTopic, type Topic } from './topics';
+import { countConnectors } from '../../core/fa';
 
 /**
  * Fluency Mirror (docs/tools/05-fluency-mirror.md): speak on a topic against the clock, see
  * your speed and pauses (measured on the phone), get the 3 biggest fixes from Claude.
  */
 
-export type Mode = '432' | 'free' | 'benchmark' | 'self-test';
+export type Mode = 'story' | 'retell' | '432' | 'free' | 'benchmark' | 'self-test';
 
-export const MODES: Record<Mode, { name: string; rounds: (number | null)[]; blurb: string }> = {
+/**
+ * The story ladder (Daily Three, 13 Dec 2026): one story told in 1, then 3, then 6 sentences, then
+ * freely for up to 3 minutes, along a 4-part frame with linking words. Claude returns a natural
+ * Tehrani version and 2–3 fixes; then the learner retells it once (mode 'retell').
+ */
+export const LADDER_CUES = [
+  'One sentence: the whole story in a single line.',
+  'Three sentences: how it started, what went wrong, how it ended. Link them with بعدش and ولی.',
+  'Six sentences: add a detail to each part. Say why with چون.',
+  'Now tell it freely, up to 3 minutes. Walk through the 4 parts and keep going. If a word won\'t come, say it another way.',
+];
+
+/** The 4-part frame shown on every step, with the linking words that join the parts. */
+export const BEATS: { en: string; links: string }[] = [
+  { en: 'When and where', links: 'یه روز، دیروز، اول' },
+  { en: 'What happened', links: 'بعد، بعدش، وقتی' },
+  { en: 'The problem or how you felt', links: 'ولی، چون، یهو' },
+  { en: 'How it ended', links: 'آخرش، برای همین' },
+];
+
+export const MODES: Record<Mode, { name: string; rounds: (number | null)[]; blurb: string; cues?: string[] }> = {
+  story: { name: 'Story ladder', rounds: [20, 45, 90, 180], cues: LADDER_CUES, blurb: 'Build one story up: 1 sentence, then 3, then 6, then tell it freely for 3 minutes. Then Claude shows you how a Tehrani would tell it, and you tell it once more.' },
+  retell: { name: 'Retell', rounds: [180], cues: ['Tell the same story again, up to 3 minutes. Use your fixes below. Don\'t read the natural version: tell it your way, better.'], blurb: 'Tell the story again after the fixes.' },
   '432': { name: '4-3-2', rounds: [240, 180, 120], blurb: 'Tell the same story 3 times: 4, 3, then 2 minutes. You get faster each round.' },
   free: { name: 'Free talk', rounds: [null], blurb: 'Talk about anything for 1 to 5 minutes.' },
   benchmark: { name: 'Benchmark', rounds: [120], blurb: '2 minutes on a fresh topic. Do it on Saturdays to see your progress.' },
@@ -58,6 +81,8 @@ export interface MirrorState {
   needsText?: boolean;
   /** Why the app fell back (no key, or the transcriber failed), shown as a gentle note. */
   note?: string;
+  /** A retell: the first telling it follows, to compare and to remind the learner of the fixes. */
+  retell?: { of: string; text: string; rewrite: string; fixes: string[]; wpm: number; words: number; links: number };
 }
 
 const state = (s: SessionRow) => s.analysis as MirrorState;
@@ -78,6 +103,7 @@ export async function mirrorSessions(): Promise<SessionRow[]> {
 /** Today's topic for a mode. "Another" passes n > 0. Self-test: fixed per date, never the last test's topic. */
 export function topicFor(mode: Mode, date: string, n = 0, lastSelfTest?: string): Topic {
   if (mode === 'self-test') return drawTopic(SELF_TEST, `self-test:${date}`, lastSelfTest);
+  if (mode === 'story' || mode === 'retell') return drawTopic(STORIES, `story:${date}:${n}`);
   return drawTopic(DAILY, `${mode}:${date}:${n}`);
 }
 
@@ -92,6 +118,24 @@ export async function createMirror(mode: Mode, topic: Topic): Promise<SessionRow
   const row: SessionRow = { id: ulid(now), tool: 'mirror', startedAt: now, status: 'captured', mode, topic: topic.en, analysis: st, updatedAt: now };
   await db.sessions.put(row);
   return row;
+}
+
+/** Words and linking words in a round's text (measured on the phone, no key needed). */
+export function storyStats(r: Round): { words: number; links: number } {
+  const text = r.text ?? '';
+  return { words: text.split(/\s+/).filter(Boolean).length, links: countConnectors(text).total };
+}
+
+/** Start the retell of an analysed story: same topic, one 3-minute round, the fixes to hand. */
+export async function createRetell(s: SessionRow): Promise<SessionRow> {
+  const st = state(s);
+  const last = st.rounds.at(-1)!;
+  const row = await createMirror('retell', st.topic);
+  const rst: MirrorState = {
+    ...(row.analysis as MirrorState),
+    retell: { of: s.id, text: last.text ?? '', rewrite: st.result?.rewrite ?? '', fixes: (st.result?.fixes ?? []).map((f) => f.what), wpm: wpmOf(last), ...storyStats(last) },
+  };
+  return put(row, rst);
 }
 
 /** The next round to record, or -1 when all are in. */
@@ -194,6 +238,8 @@ export function analysisInput(st: MirrorState, known: string[], focus: string[])
     `<known_phrases>\n${known.join('\n')}\n</known_phrases>`,
     `<metrics>\n${metrics}\n</metrics>`,
     `<long_pauses>\n${pauses.join('\n') || 'none'}\n</long_pauses>`,
+    ...(st.mode === 'story' ? ['<ladder>Round 1 = one sentence, round 2 = three sentences, round 3 = six sentences, round 4 = the free telling (the one to rewrite).</ladder>'] : []),
+    ...(st.retell ? [`<first_telling>\n${st.retell.text}\n</first_telling>`, `<fixes_given_last_time>\n${st.retell.fixes.join('\n')}\n</fixes_given_last_time>`] : []),
     `<rounds>\n${rounds}\n</rounds>`,
   ].join('\n\n');
 }
@@ -205,7 +251,7 @@ export async function analyseStep(s: SessionRow, settings: Settings): Promise<Se
   if (!all.trim()) return put(s, { ...st, error: 'Nothing was heard in the recording. Try again closer to the microphone.' });
   const known = await knownPhrases(all, 150);
   try {
-    const r = await parse({ route: 'correct', tool: 'mirror', settings, system: MIRROR_SYSTEM, schema: MirrorOut, input: analysisInput(st, known, (await learnerFocus(settings, londonDate()))) });
+    const r = await parse({ route: 'correct', tool: 'mirror', settings, system: st.mode === 'story' || st.mode === 'retell' ? STORY_SYSTEM : MIRROR_SYSTEM, schema: MirrorOut, input: analysisInput(st, known, (await learnerFocus(settings, londonDate()))) });
     const result: MirrorOut = {
       ...r.data,
       fixes: r.data.fixes.slice(0, 3),
@@ -242,6 +288,8 @@ export async function saveStep(s: SessionRow, accepted: CardDraft[], settings?: 
     await db.cards.bulkPut(cards);
     await db.errors.bulkPut(errors);
     for (const [i, r] of st.rounds.entries()) {
+      // Ladder steps of one to six sentences are too short to be a fair pace sample: only the free telling counts.
+      if (st.mode === 'story' && i < st.rounds.length - 1) continue;
       const opts = { tool: 'mirror' as const, sessionId: s.id, at: now + i, tags: { mode: st.mode, round: String(i + 1) } };
       await recordMetric('speech.wpm', wpmOf(r), opts);
       const f = r.fluency;

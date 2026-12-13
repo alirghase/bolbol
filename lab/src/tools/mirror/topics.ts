@@ -32,6 +32,26 @@ export const DAILY: Topic[] = [
   { en: 'Something new you learned this month', fa: 'این ماه چه چیز تازه‌ای یاد گرفتی؟' },
 ];
 
+/** Story ladder (Daily Three): things that happened, so there is a start, a problem and an ending. */
+export const STORIES: Topic[] = [
+  { en: 'A time you got lost', fa: 'یه بار که گم شدی رو تعریف کن.' },
+  { en: 'The last time you were late for something', fa: 'آخرین باری که دیر رسیدی کجا بود؟ چی شد؟' },
+  { en: 'A meal with your family that you remember', fa: 'یه مهمونی یا شام خانوادگی که یادته رو تعریف کن.' },
+  { en: 'A trip where something went wrong', fa: 'یه سفری که توش یه چیزی خراب شد رو تعریف کن.' },
+  { en: 'Yesterday: one thing that happened', fa: 'دیروز چی شد؟ یه اتفاق رو تعریف کن.' },
+  { en: 'The day you met a good friend', fa: 'روزی که با یه دوست خوب آشنا شدی چی شد؟' },
+  { en: 'A time you lost something important', fa: 'یه بار که یه چیز مهم رو گم کردی چی شد؟' },
+  { en: 'Your first day at a new job or school', fa: 'روز اول یه کار یا مدرسه‌ی جدید چطوری بود؟' },
+  { en: 'A time you cooked and it went wrong', fa: 'یه بار که آشپزی کردی و خراب شد رو تعریف کن.' },
+  { en: 'A Nowruz, Yalda or birthday you remember', fa: 'یه نوروز، یلدا یا تولد که یادته رو تعریف کن.' },
+  { en: 'A time you were really scared', fa: 'یه بار که خیلی ترسیدی رو تعریف کن.' },
+  { en: 'A phone call that surprised you', fa: 'یه تلفنی که غافلگیرت کرد رو تعریف کن.' },
+  { en: 'A time you helped someone', fa: 'یه بار که به یه نفر کمک کردی رو تعریف کن.' },
+  { en: 'A childhood story your family still tells', fa: 'یه خاطره از بچگیت که خانواده‌ت هنوز تعریفش می‌کنن.' },
+  { en: 'A day the weather ruined your plans', fa: 'یه روزی که هوا برنامه‌ت رو خراب کرد رو تعریف کن.' },
+  { en: 'A time you had to speak Persian and got stuck', fa: 'یه بار که باید فارسی حرف می‌زدی و گیر کردی چی شد؟' },
+];
+
 /** The monthly self-test's fixed list of 20 (the plan): a 3-minute monologue on one, drawn by date. */
 export const SELF_TEST: Topic[] = [
   { en: 'Introduce yourself and your life in the UK', fa: 'خودت و زندگیت تو انگلیس رو معرفی کن.' },
