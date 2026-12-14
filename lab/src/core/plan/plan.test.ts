@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { normalise } from '../fa';
-import { INTENSIVE, LIGHT, MISSIONS, PLACEMENT, WEEKS, speakShare, total, weekFor } from './plan';
-import { SCENARIOS } from '../../tools/sara/prompts';
+import { MISSIONS } from './mission-cards';
+import { INTENSIVE, LIGHT, PLACEMENT, WEEKS, speakShare, total, weekFor } from './plan';
 
 describe('personal plan', () => {
   it('has 26 consecutive Monday weeks ending in the re-sit week', () => {
@@ -48,8 +48,7 @@ describe('personal plan', () => {
     expect(INTENSIVE[0]!.what).toBe('Daily Three');
   });
 
-  it('points every early mission at two real Sara scenarios', () => {
-    const ids = SCENARIOS.map((s) => s.id);
-    for (const m of Object.values(MISSIONS)) for (const id of m.sara) expect(ids).toContain(id);
+  it('has a family mission card with five goals for every plan week', () => {
+    for (const w of WEEKS) expect(MISSIONS.find((m) => m.week === w.n)?.goals).toHaveLength(5);
   });
 });

@@ -470,3 +470,10 @@ a.card.hero:hover { transform: translateY(-2px); }
 .levels th { text-align: start; font-size: 0.75rem; font-weight: 600; color: var(--ink-3); padding-block: 4px; }
 .levels td { padding-block: 8px; border-block-start: 1px solid var(--line, var(--surface-2)); }
 .levels td.good { color: var(--success); }
+
+/* Family missions (build 3) */
+.mission-goals { margin: 0; padding-inline-start: 20px; display: grid; gap: 4px; }
+.mission-review label input { margin-block-start: 3px; flex: none; }
+.fix-row { padding-block: 10px; border-block-start: 1px solid var(--line); }
+.fam-row { padding-block: 12px; border-block-start: 1px solid var(--line); }
+.fam-row select, .fam-row input { font-size: 16px; }

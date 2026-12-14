@@ -100,3 +100,7 @@ Brought forward from Phase 4 (decisions.md, D-30). What differs from the spec ab
 | 5 | Done: recap on «تموم» or *Finish*, then errors and cards through `CardReview` |
 | 6 | Eval not run yet (costs money; ask first) |
 | 7 | Done: typed turns made offline wait and send on reconnect |
+
+## Family missions (build 3, D-43)
+
+Sara's home opens with this week's mission card: five goals, the week's grammar, **Rehearse** (help allowed), **Hard run** (sibling scene, Persian only, a hidden surprise around turn 4–6) and, when one is due, **Rerun**. Routes: `#/tool/sara/mission/rehearse|hard|rerun` (reuses today's unfinished run), `#/tool/sara/fix` (Fix ×3: say your latest fixes three times; no key needed). The review adds goal ticks (Claude's guess, the learner decides) and the structure count; a hard run banks with 4/5 goals, the structure right at baseline + 15 points on 3+ uses, and English at most half the baseline. Two failed hard runs split the mission (goals 1–3, then 3–5). The Family Map (Settings) makes each relative's scenes theirs.

@@ -17,9 +17,11 @@ import { SARA_SYSTEM, STORY_PROMPT, openingTurn } from './prompts';
 import {
   SCENARIOS, analyse, buildContext, buildMessages, bubbleText, capStatus, computeMetrics, createSara, deleteSara, display, englishWords,
   isStop, parseTargets, speakable, bestTarget, prepareMine, missedWords, saraSessions, saveState, saveStep, spokenText, stateOf, summarise,
-  takeSentences, type CapStatus, type Mode, type SaraState, type Turn,
+  takeSentences, missionPlan, startMission, fixesToSay, type CapStatus, type MissionPlan, type Mode, type SaraState, type Turn,
 } from './logic';
 import { SpeechQueue, unlockAudio, voiceKind, type VoiceKind } from './voice';
+import { goalsFor, RELATIONS, type Relation, type RunKind } from '../../core/plan/missions';
+import { weekFor } from '../../core/plan/plan';
 import './sara.css';
 
 /** One <audio> element for the whole tool, unlocked on the first tap (iPhone autoplay rules). */
@@ -34,17 +36,101 @@ const MODE_LABEL: Record<Mode, { name: string; line: string }> = {
   roleplay: { name: 'Role-play', line: 'Act out a real situation, with a goal to reach.' },
   story: { name: 'Story', line: STORY_PROMPT },
   blocked: { name: 'Persian only', line: 'Any English and Sara stops you with «فارسی بگو!» and two ways to say it.' },
+  mission: { name: 'Mission', line: "This week's family mission." },
 };
+/** The modes you pick on Sara's home; missions start from their own card. */
+const PICKABLE: Mode[] = ['chat', 'roleplay', 'story', 'blocked'];
 
 /** Silence that ends a spoken turn, and the quiet that counts as "stuck" (spec: 1.2 s and 6 s). */
 const END_SILENCE_MS = 1200;
 const STUCK_MS = 6000;
 
 export function Sara({ sub }: { sub?: string }) {
+  // Fix ×3 needs no key: it reads the fixes already saved on this device.
+  if (sub === 'fix') return <FixThree />;
+  const run = sub?.startsWith('mission/') ? sub.slice(8) as RunKind : undefined;
   return (
     <KeyGate need={['anthropic']} why="Sara is Claude, chatting with you in Tehrani Persian.">
-      {sub ? <Chat id={sub} /> : <Home />}
+      {run && ['rehearse', 'hard', 'rerun'].includes(run) ? <MissionStart run={run} /> : sub ? <Chat id={sub} /> : <Home />}
     </KeyGate>
+  );
+}
+
+/** Opens (or carries on) today's mission run and swaps itself for the chat, so Back skips it. */
+function MissionStart({ run }: { run: RunKind }) {
+  const [msg, setMsg] = useState<string>();
+  useEffect(() => {
+    unlock();
+    startMission(run, settings.value).then((s) => {
+      if (s) location.replace(`#/tool/sara/${s.id}`);
+      else setMsg('The plan has finished, so there is no mission this week. Pick a role-play instead.');
+    }, (e: unknown) => setMsg(e instanceof Error ? e.message : String(e)));
+  }, [run]);
+  if (!msg) return <p class="muted">Setting up the scene…</p>;
+  return <section class="card stack"><p style={{ margin: 0 }}>{msg}</p><a class="btn" href="#/tool/sara">Open Sara</a></section>;
+}
+
+const RUN_LABEL: Record<RunKind, string> = { rehearse: 'Rehearsal', hard: 'Hard run', rerun: 'Rerun' };
+
+/** This week's family mission: the goals, where it stands, and the three runs. */
+function MissionCardView() {
+  const [p, setP] = useState<MissionPlan | null>();
+  useEffect(() => { missionPlan().then((x) => setP(x ?? null)); }, []);
+  if (!p) return null;
+  const { card, status } = p;
+  const goals = goalsFor(card, status.part);
+  const fam = settings.value.family ?? [];
+  const who = (r: Relation) => (fam.some((f) => f.relation === r) ? RELATIONS[r].en.split(' (')[0] : null);
+  return (
+    <section class="card stack mission-card" aria-label="This week's mission">
+      <div>
+        <div class="overline">Mission · week {card.week}{status.banked ? ' · banked' : status.part ? ` · split, part ${status.part} of 2` : ''}</div>
+        <div class="headline">{card.title}</div>
+        <div class="small muted"><Mixed text={`Grammar: ${card.target}`} /></div>
+      </div>
+      <ol class="mission-goals small">{goals.map((g) => <li key={g}><Mixed text={g} /></li>)}</ol>
+      <div class="small muted">
+        Rehearse: <b>{card.rehearse.title}</b>{who(card.rehearse.relation) ? ` (your ${who(card.rehearse.relation)})` : ''}. Hard run: <b>{card.hard.title}</b>{who(card.hard.relation) ? ` (your ${who(card.hard.relation)})` : ''}, Persian only, with a surprise.
+        {status.best && <> Best hard run: {status.best.met} of {status.best.of} goals.</>}
+      </div>
+      <div class="row" style={{ gap: 8 }}>
+        <a class="btn sm" href="#/tool/sara/mission/rehearse">Rehearse</a>
+        <a class="btn sm ghost" href="#/tool/sara/mission/hard">Hard run</a>
+        {p.rerun && <a class="btn sm ghost" href="#/tool/sara/mission/rerun" title={p.rerun.why}>Rerun: {p.rerun.card.title}</a>}
+      </div>
+      {!fam.length && <p class="small faint" style={{ margin: 0 }}>Make the relatives yours: <a href="#/settings/family">add your Family Map</a> (relations only, no names).</p>}
+    </section>
+  );
+}
+
+/** Fix ×3: say each of your latest fixes out loud three times. No key, no network. */
+function FixThree() {
+  const [fixes, setFixes] = useState<{ wrong: string; right: string; why: string }[] | null>(null);
+  const [said, setSaid] = useState<number[]>([]);
+  useEffect(() => { fixesToSay(3).then((f) => { setFixes(f); setSaid(f.map(() => 0)); }); }, []);
+  if (!fixes) return <p class="muted">Loading…</p>;
+  const week = weekFor(londonDate())?.week;
+  const list = fixes.length ? fixes : week ? [{ wrong: '', right: week.drill.spoken, why: `Nothing to fix yet, so say this week's pattern: ${week.drill.what}` }] : [];
+  const all = list.length > 0 && list.every((_, i) => (said[i] ?? 0) >= 3);
+  const tap = (i: number) => setSaid((x) => { const n = [...x]; n[i] = Math.min(3, (n[i] ?? 0) + 1); return n; });
+  return (
+    <section class="card stack">
+      <h2>Fix ×3</h2>
+      <p class="small muted" style={{ margin: 0 }}>Say each right version out loud three times, tapping once each time. Saying it is what moves it from knowing to speaking.</p>
+      {list.map((f, i) => (
+        <div key={i} class="fix-row stack" style={{ gap: 6 }}>
+          {f.wrong && <FaText as="div" class="small"><del class="sara-wrong">{f.wrong}</del></FaText>}
+          <FaText as="div" class="sara-say-fa">{f.right}</FaText>
+          {f.why && <div class="small muted"><Mixed text={f.why} /></div>}
+          <button class="btn sm ghost" onClick={() => tap(i)} disabled={(said[i] ?? 0) >= 3} aria-label={`Said it: ${said[i] ?? 0} of 3`}>
+            {(said[i] ?? 0) >= 3 ? <><Icon name="check" size={16} /> Said 3 times</> : `I said it (${said[i] ?? 0}/3)`}
+          </button>
+        </div>
+      ))}
+      {!list.length && <p style={{ margin: 0 }}>No fixes yet. Do a rehearsal with Sara first, then come back.</p>}
+      {all && <p class="banner" style={{ margin: 0 }}>Done. On to the hard run.</p>}
+      <a class={`btn${all ? '' : ' ghost'}`} href="#/tool/sara/mission/hard">Hard run next</a>
+    </section>
   );
 }
 
@@ -104,11 +190,12 @@ function Home() {
 
   return (
     <>
+      <MissionCardView />
       <section class="card stack sara-intro">
         <FaText as="div" class="sara-hello">سلام! چطوری؟ بیا یه کم گپ بزنیم.</FaText>
         <p class="small muted" style={{ margin: 0 }}>Sara is a friend from Tehran. Talk back and forth; when you don't know how to say something, she gives you the Persian and has you say it.</p>
         <div class="seg" role="tablist" aria-label="Mode">
-          {(Object.keys(MODE_LABEL) as Mode[]).map((m) => (
+          {PICKABLE.map((m) => (
             <button key={m} role="tab" aria-selected={mode === m} onClick={() => setMode(m)}>{MODE_LABEL[m].name}</button>
           ))}
         </div>
@@ -180,6 +267,7 @@ function Chat({ id }: { id: string }) {
   const [speaking, setSpeaking] = useState(false);
   const [saving, setSaving] = useState(false);
   const [phrases, setPhrases] = useState<string[]>([]);
+  const [ticks, setTicks] = useState<boolean[]>([]);
   const queue = useRef<SpeechQueue | undefined>(undefined);
   const stopMic = useRef<(() => void) | undefined>(undefined);
   const busy = useRef(false);
@@ -223,6 +311,8 @@ function Chat({ id }: { id: string }) {
   }, [id]);
 
   useEffect(() => { if (st && st.phase !== 'chat') { stopMic.current?.(); setMic('idle'); } }, [st?.phase]);
+  // Claude's goal ticks start the checklist; the learner has the last word.
+  useEffect(() => { if (st?.result?.goals) setTicks(st.result.goals.map((g) => g.met)); }, [st?.result]);
   useEffect(() => { endRef.current?.scrollIntoView({ block: 'end', behavior: 'smooth' }); }, [st?.turns.length, streaming, caption]);
 
   /** Ask Sara for her next turn, stream it into a bubble, and speak it sentence by sentence. */
@@ -498,7 +588,7 @@ function Chat({ id }: { id: string }) {
   return (
     <div class="sara-chat">
       <div class="row sara-bar">
-        <span class="pill" style={{ background: 'var(--accent-soft)', color: 'var(--accent)' }}>{MODE_LABEL[st.mode].name}{sc ? `: ${sc.title}` : ''}</span>
+        <span class="pill" style={{ background: 'var(--accent-soft)', color: 'var(--accent)' }}>{st.mission ? `${RUN_LABEL[st.mission.run]}: ${st.mission.title}` : `${MODE_LABEL[st.mode].name}${sc ? `: ${sc.title}` : ''}`}</span>
         <span class="small faint grow">{money(st.costUsd)} so far</span>
         {ear.kind !== 'none' && chatting && (
           <button class="btn ghost sm" aria-pressed={handsFree} title="Listen again after Sara speaks" onClick={() => setHandsFree(!handsFree)}>
@@ -508,6 +598,12 @@ function Chat({ id }: { id: string }) {
         <button class="btn ghost sm" aria-pressed={settings.value.showFinglish} onClick={() => updateSettings({ showFinglish: !settings.value.showFinglish })}>Finglish</button>
       </div>
       {sc && <p class="small muted sara-goal"><b>Your goal:</b> {sc.goal}</p>}
+      {st.mission && chatting && (
+        <details class="small muted sara-goal">
+          <summary><b>{st.mission.goal}</b> {st.mission.twist ? 'Persian only; expect a surprise.' : 'Help allowed.'} Your goals</summary>
+          <ol class="mission-goals">{st.mission.goals.map((g) => <li key={g}><Mixed text={g} /></li>)}</ol>
+        </details>
+      )}
 
       <div class="sara-thread" aria-live="polite">
         {turns.map((t, i) => {
@@ -586,15 +682,37 @@ function Chat({ id }: { id: string }) {
               ))}
             </div>
           )}
+          {st.mission && <MissionTicks st={st} ticks={ticks} setTicks={setTicks} />}
           <h3 style={{ margin: '8px 0 0' }}>Cards to add</h3>
           <CardReview drafts={st.result.cards} saving={saving} onSave={async (acc) => {
             setSaving(true);
-            await commit(await saveStep(id, ref.current!, acc, settings.value));
+            await commit(await saveStep(id, ref.current!, acc, settings.value, st.mission ? ticks : undefined));
             setSaving(false);
           }} />
         </section>
       )}
       {st.phase === 'done' && <Done st={st} />}
+    </div>
+  );
+}
+
+/** Mission review: tick the goals you reached (Claude's guess is filled in), the structure count and the surprise. */
+function MissionTicks({ st, ticks, setTicks }: { st: SaraState; ticks: boolean[]; setTicks: (t: boolean[]) => void }) {
+  const m = st.mission!;
+  const str = st.result?.structure;
+  const met = ticks.filter(Boolean).length;
+  return (
+    <div class="stack mission-review" style={{ gap: 8 }}>
+      <h3 style={{ margin: '8px 0 0' }}>Your goals: {met} of {m.goals.length}</h3>
+      <p class="small muted" style={{ margin: 0 }}>Claude ticked what it heard. Change any you disagree with: you were there.</p>
+      {m.goals.map((g, i) => (
+        <label key={g} class="row small" style={{ flexWrap: 'nowrap', alignItems: 'flex-start' }}>
+          <input type="checkbox" checked={!!ticks[i]} onChange={(e) => { const n = [...ticks]; n[i] = e.currentTarget.checked; setTicks(n); }} />
+          <span><Mixed text={g} />{st.result?.goals?.[i]?.evidence && <span class="faint"> · <Mixed text={st.result.goals[i]!.evidence} /></span>}</span>
+        </label>
+      ))}
+      {str && <p class="small" style={{ margin: 0 }}><b>{m.target}:</b> {str.right} right, {str.wrong} wrong or avoided.</p>}
+      {m.twist && <p class="small muted" style={{ margin: 0 }}><b>The surprise was:</b> {m.twist}</p>}
     </div>
   );
 }
@@ -651,6 +769,16 @@ function SaraBubble({ t, recap, canPlay, onPlay }: { t: Turn; recap: boolean; ca
   );
 }
 
+function MissionVerdict({ st }: { st: SaraState }) {
+  const r = st.missionResult!;
+  const c = r.check;
+  const met = r.goalsMet.filter(Boolean).length;
+  if (r.run === 'rehearse') return <p class="banner" style={{ margin: 0 }}>Rehearsal done: {met} of {r.goalsMet.length} goals. Next, say your fixes three times, then the hard run.</p>;
+  if (c?.banks) return <p class="banner" style={{ margin: 0 }}><b>Banked.</b> {met} of {r.goalsMet.length} goals, the grammar right, little English. It comes back in 1, 3 and 8 weeks with a new surprise.</p>;
+  const miss = [!c?.goals && 'more goals', !c?.structure && `the grammar right on 3+ uses (${r.right} of ${r.right + r.wrong})`, !c?.english && 'less English'].filter(Boolean);
+  return <p class="banner" style={{ margin: 0 }}>{met} of {r.goalsMet.length} goals. Not banked yet: it needs {miss.join(', ')}. Go again tomorrow; after two misses it splits into two smaller missions.</p>;
+}
+
 function Done({ st }: { st: SaraState }) {
   const m = computeMetrics(st);
   const remove = async () => {
@@ -669,7 +797,8 @@ function Done({ st }: { st: SaraState }) {
         <div class="stat"><span class="small muted">Reply time</span><b class="sara-num">{m.latencyP50 ? `${(m.latencyP50 / 1000).toFixed(1)}s` : m.textP50 ? `${(m.textP50 / 1000).toFixed(1)}s` : '–'}</b>
           <span class="small faint">{m.latencyP50 ? 'to her voice, median' : 'to her first words, median'}</span></div>
       </div>
-      <p class="small muted" style={{ margin: 0 }}>This chat cost {money(st.costUsd)}. Habit 5 is ticked for today.</p>
+      {st.missionResult && <MissionVerdict st={st} />}
+      <p class="small muted" style={{ margin: 0 }}>This chat cost {money(st.costUsd)}.</p>
       <div class="row">
         <a class="btn" href="#/tool/sara">Talk again</a>
         <button class="btn ghost sm" onClick={remove}>Delete this chat</button>

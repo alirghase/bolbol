@@ -8,7 +8,7 @@
  *      microphone), stop, type what you said when the browser heard nothing, and get your words a minute;
  *   3. with only a Claude key (the learner's setup; Claude mocked from each request's schema), does a
  *      whole Daily Three to the Tehrani version and fixes, saves, retells it and sees the comparison,
- *      then a typed Sara turn, a typed Debrief retell, a Daftar entry
+ *      then a typed Sara turn, the Family Map, a typed mission rehearsal with goal ticks, Fix ×3 and the hard run, a typed Debrief retell, a Daftar entry
  *      and a Listening dialogue, as an iPhone.
  * Run after `pnpm build`:  pnpm e2e:fresh
  * Uses the Playwright that ships with the environment, or NODE_PATH in CI (no project dependency, D-36).
@@ -215,6 +215,32 @@ async function dailyThree(page, where) {
       const box = p3.locator('textarea, input[type=text]').first();
       await box.fill('سلام، خوبم مرسی'); await p3.keyboard.press('Enter');
     }, /سلام، خوبم مرسی[\s\S]*سلام! خوبی/);
+    // Weekly family mission (build 3): add a relative to the Family Map, rehearse with Sara, tick the goals.
+    await round('Family Map', async () => {
+      await p3.goto(BASE + '#/settings/family'); await p3.waitForTimeout(900);
+      await p3.getByRole('button', { name: 'Add a relative' }).click();
+      await p3.getByLabel('City').first().fill('Ilam');
+      await p3.getByLabel('Fact 1').first().fill('retired teacher');
+      await p3.getByLabel('City').first().blur();
+    }, /Family Map[\s\S]*Remove/);
+    await round('Mission rehearsal (Sara), typed', async () => {
+      await p3.goto(BASE + '#/tool/sara'); await p3.waitForTimeout(1200);
+      if (!/MISSION · WEEK 1[\s\S]*Call your aunt[\s\S]*Hard run/i.test(await p3.locator('body').innerText())) throw new Error('no mission card on Sara');
+      await p3.getByRole('link', { name: 'Rehearse' }).click(); await p3.waitForTimeout(2500);
+      const box = p3.locator('textarea, input[type=text]').first();
+      await box.fill('سلام خاله، می‌خوام بیام تهران'); await p3.keyboard.press('Enter'); await p3.waitForTimeout(1500);
+      await p3.getByRole('button', { name: 'Finish' }).first().click(); await p3.waitForTimeout(4000);
+      if (!/Your goals: \d of 5/.test(await p3.locator('body').innerText())) throw new Error(`no goal ticks after the rehearsal: ${(await p3.locator('body').innerText()).slice(-400).replace(/\n+/g, ' | ')}`);
+      await p3.getByRole('button', { name: /and finish|Finish without cards/ }).click(); await p3.waitForTimeout(1500);
+      await closeCelebration(p3);
+    }, /Rehearsal done: \d of 5 goals/);
+    await round('Fix ×3', async () => {
+      await p3.goto(BASE + '#/tool/sara/fix'); await p3.waitForTimeout(900);
+      for (let i = 0; i < 9; i++) { const b = p3.getByRole('button', { name: /^I said it/ }).first(); if (await b.isVisible().catch(() => false)) await b.click(); }
+    }, /Fix ×3[\s\S]*Hard run next/);
+    await round('Mission hard run opens', async () => {
+      await p3.goto(BASE + '#/tool/sara/mission/hard'); await p3.waitForTimeout(2500);
+    }, /Hard run: Call Grandma[\s\S]*Persian only; expect a surprise/);
     await round('Talk (Debrief retell), typed', async () => {
       await p3.goto(BASE + '#/tool/debrief'); await p3.waitForTimeout(900);
       await p3.getByRole('tab', { name: 'After a call' }).click();
