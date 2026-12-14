@@ -8,6 +8,8 @@ import { Icon } from '../ui/Icon';
 import { RelistenCard } from '../ui/RelistenCard';
 import { SetupNudge } from './KeySetup';
 import { WeekCard } from './Plan';
+import { StartCard, habitHistory } from './Start';
+import { rampFor } from '../core/plan/start';
 
 function hrefOf(b: DayBlock): string {
   const t = toolBySlug(b.tool);
@@ -22,13 +24,16 @@ export function Today() {
   const [days, setDays] = useState<string[]>([]);
   // A short day switches to the light hour, for today only (26-week plan: the hour is the fallback).
   const shortKey = `bolbol.short.${date}`;
-  const [track, setTrack] = useState<Track>(() => (localStorage.getItem(shortKey) ? 'light' : 'intensive'));
+  // The block list follows the earned ramp (an hour or less = the light hour) unless you switch it today.
+  const saved = localStorage.getItem(shortKey);
+  const [track, setTrack] = useState<Track>(saved === 'full' ? 'intensive' : 'light');
   const switchTrack = () => {
     const t: Track = track === 'light' ? 'intensive' : 'light';
-    if (t === 'light') localStorage.setItem(shortKey, '1'); else localStorage.removeItem(shortKey);
+    localStorage.setItem(shortKey, t === 'light' ? '1' : 'full');
     setTrack(t);
   };
   const load = async () => {
+    if (!localStorage.getItem(shortKey)) setTrack(rampFor(date, await habitHistory()).mins > 60 ? 'intensive' : 'light');
     setDone((await habitDay(date)).done);
     setDays((await db.habits.toArray()).filter((d) => Object.keys(d.done).length).map((d) => d.date));
   };
@@ -43,7 +48,6 @@ export function Today() {
   const hour = dayFor(date, track);
   const count = hour.filter((b) => done[b.habit]).length;
   const s = streak(days, date);
-  const next = hour.find((b) => !done[b.habit]);
   const week = lastDates(date, 7);
   const daySet = new Set(days);
 
@@ -51,6 +55,7 @@ export function Today() {
     <>
       <div class="today-grid">
         <div class="col">
+        <StartCard />
         <h3 class="section-title">Today</h3>
         <section class="card stack" style={{ gap: 16 }}>
           <div class="today-head">
@@ -66,7 +71,7 @@ export function Today() {
               </div>
             </div>
           </div>
-          {next && <UpNext b={next} onDone={() => toggle(next.habit)} />}
+
         </section>
 
         <div class="row" style={{ justifyContent: 'space-between', alignItems: 'baseline' }}>
@@ -95,22 +100,6 @@ export function Today() {
         </div>
       </div>
     </>
-  );
-}
-
-/** The next block of the day, as one line with a small Start and Done . */
-function UpNext({ b, onDone }: { b: DayBlock; onDone: () => void }) {
-  return (
-    <div class="up-next">
-      <div class="grow">
-        <div class="overline">Up next · {b.mins} min</div>
-        <div class="name">{b.what}</div>
-      </div>
-      <div class="row" style={{ flexWrap: 'nowrap', gap: 8 }}>
-        <button class="btn ghost sm" onClick={onDone}>Done</button>
-        <a class="btn sm" href={hrefOf(b)}>Start</a>
-      </div>
-    </div>
   );
 }
 

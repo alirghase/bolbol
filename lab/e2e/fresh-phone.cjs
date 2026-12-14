@@ -83,8 +83,12 @@ async function seedClaudeKey(page) {
 
 /** A milestone celebration can cover the screen after saving (fast typed "speech" sets one off): close it. */
 async function closeCelebration(page) {
-  const b = page.getByRole('button', { name: 'Lovely' });
-  if (await b.isVisible().catch(() => false)) { await b.click(); await page.waitForTimeout(400); }
+  // Several milestones can queue up after one save: close them all.
+  for (let i = 0; i < 6; i++) {
+    const b = page.getByRole('button', { name: 'Lovely' });
+    if (!(await b.isVisible().catch(() => false))) return;
+    await b.click(); await page.waitForTimeout(400);
+  }
 }
 
 /** Speak each step for 2 s and stop; returns false (after logging) if recording never started. */
@@ -147,11 +151,15 @@ async function dailyThree(page, where) {
   }
   const browser = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream'] });
   let rounds = 0;
+  let startRounds = 0;
   try {
     // 1. Every round on Today, no keys.
     const page = await newPage(browser);
     await page.goto(BASE + '#/');
     await page.waitForTimeout(1200);
+    // Today lists the blocks of the earned day (a short one after missed days); open the full list to test them all.
+    const full = page.getByRole('button', { name: 'Back to the full day' });
+    if (await full.isVisible().catch(() => false)) { await full.click(); await page.waitForTimeout(500); }
     const links = [...new Set(await page.locator('a.open').evaluateAll((as) => as.map((a) => a.getAttribute('href'))))];
     if (links.length < 5) fail('Today', `only ${links.length} rounds found`);
     for (const h of links) {
@@ -182,6 +190,7 @@ async function dailyThree(page, where) {
     await p3.screenshot({ path: resolve(LAB, 'dist/e2e-daily-three.png'), fullPage: true });
     // Save the cards, then the retell: one 3-minute telling with last time's fixes to hand, and a comparison.
     try {
+      await closeCelebration(p3);
       await p3.getByRole('button', { name: /and finish|Finish without cards/ }).click();
       await p3.waitForTimeout(1200);
       await closeCelebration(p3);
@@ -190,18 +199,21 @@ async function dailyThree(page, where) {
       if (!/YOUR FIXES FROM LAST TIME/i.test(await p3.locator('body').innerText())) fail('Daily Three retell', 'retell screen does not show last time\'s fixes');
       if (await speakSteps(p3, 'Daily Three retell', 1)) {
         await typeIfAsked(p3);
+        await closeCelebration(p3);
         const rb = await p3.locator('body').innerText();
         for (const t of await redBoxes(p3)) fail('Daily Three retell', `error box: ${t}`);
         if (!/YOUR RETELL[\s\S]*First telling:/i.test(rb)) fail('Daily Three retell', `no comparison with the first telling: ${rb.slice(0, 300).replace(/\n+/g, ' | ')}`);
         await p3.screenshot({ path: resolve(LAB, 'dist/e2e-daily-three-retell.png'), fullPage: true });
+        await closeCelebration(p3);
         await p3.getByRole('button', { name: /and finish|Finish without cards/ }).click();
         await p3.waitForTimeout(1200);
         await closeCelebration(p3);
       }
-    } catch (e) { fail('Daily Three retell', `couldn't finish: ${String(e.message).split('\n')[0]}`); }
+    } catch (e) { await p3.screenshot({ path: '/tmp/shots/fail-retell.png' }); fail('Daily Three retell', `couldn't finish: ${String(e.message).split('\n')[0]}`); }
 
     const round = async (where, fn, expect) => {
       p3.errs = [];
+      await closeCelebration(p3);
       try { await fn(); } catch (e) { fail(where, `couldn't finish: ${String(e.message).split('\n')[0]}`); return; }
       await p3.waitForTimeout(2500);
       for (const t of await redBoxes(p3)) fail(where, `error box: ${t}`);
@@ -258,6 +270,65 @@ async function dailyThree(page, where) {
     }, /(Persian voice|Listen with)[\s\S]*Did you get it\?/);
     await p3.context().close();
 
+    // 5. Start (build 4): one button on Today runs the day's rounds in order, each a real tool, chained by the
+    //    Start bar ("Done, next"); then a Sunday session with this week's Majid episode linked on YouTube.
+    const p5 = await newPage(browser);
+    await p5.clock.setSystemTime(new Date('2026-12-14T09:00:00Z')); // day 1 of the plan: a 60-minute day (a missed day would make it 30)
+    await seedClaudeKey(p5);
+    try {
+      await p5.goto(BASE + '#/'); await p5.waitForTimeout(1200);
+      await closeCelebration(p5);
+      if (!/Today · 60 min · 0 of 6 rounds/i.test(await p5.locator('body').innerText())) fail('Start', `Today has no 60-minute Start card: ${(await p5.locator('main').innerText()).slice(0, 200).replace(/\n+/g, ' | ')}`);
+      await p5.locator('.start-card').getByRole('button', { name: /^Start$/ }).click();
+      await p5.waitForTimeout(1500);
+      const seen = [];
+      for (let i = 0; i < 8; i++) {
+        const url = p5.url();
+        if (/\/phrases\/?$/.test(new URL(url).pathname)) { // the deck is its own page: come back and tick it on Start
+          seen.push('deck');
+          if (!(await p5.getByText(/Show answer|to review|phrases/i).first().isVisible().catch(() => false))) fail('Start: deck', 'the phrase deck did not open');
+          await p5.goto(BASE + '#/start'); await p5.waitForTimeout(1200);
+          await p5.getByRole('button', { name: /^Phrase deck: not done/ }).click(); await p5.waitForTimeout(800);
+          continue;
+        }
+        await closeCelebration(p5);
+        const hash = new URL(url).hash;
+        if (hash.startsWith('#/start') || hash === '#/' || hash === '') { seen.push(hash || '(Today)'); break; }
+        seen.push(hash);
+        startRounds++;
+        for (const t of await redBoxes(p5)) fail(`Start: ${hash}`, `error box: ${t}`);
+        if (/Something went wrong|^Not found/m.test(await p5.locator('body').innerText())) fail(`Start: ${hash}`, 'error screen');
+        const bar = p5.locator('.start-bar');
+        if (!(await bar.isVisible().catch(() => false))) { fail(`Start: ${hash}`, 'no Start bar to chain to the next round'); break; }
+        const actions = await p5.locator('main button:visible:not([disabled]), main a.btn:visible').count();
+        if (!actions) fail(`Start: ${hash}`, 'nothing to press: a dead end');
+        await bar.getByRole('button', { name: 'Done, next' }).click({ noWaitAfter: true });
+        await p5.waitForTimeout(1800);
+      }
+      const want = ['#/tool/mirror/story', '#/tool/sara/', '#/tool/sara/fix', '#/tool/sara/', '#/tool/verb-ladder/coach', 'deck'];
+      want.forEach((w, i) => { if (!(seen[i] ?? '').startsWith(w)) fail('Start', `round ${i + 1} opened ${seen[i]}, expected ${w}`); });
+      await p5.goto(BASE + '#/'); await p5.waitForTimeout(1200);
+      if (!/All rounds done/.test(await p5.locator('body').innerText())) fail('Start', `Today does not show the day as done: ${(await p5.locator('.start-card').innerText().catch(() => '')).replace(/\n+/g, ' | ')}`);
+      await p5.screenshot({ path: resolve(LAB, 'dist/e2e-start-done.png'), fullPage: true });
+    } catch (e) { fail('Start', `couldn't finish: ${String(e.message).split('\n')[0]}`); }
+    for (const e of p5.errs) fail('Start', e);
+    await p5.context().close();
+
+    const p6 = await newPage(browser);
+    await p6.clock.setSystemTime(new Date('2026-12-20T09:00:00Z')); // Sunday of week 1
+    try {
+      await p6.goto(BASE + '#/start'); await p6.waitForTimeout(1200);
+      const body = await p6.locator('body').innerText();
+      if (!/Sunday session: 45 minutes[\s\S]*Majid's episode[\s\S]*Retell it[\s\S]*Next week's mission/.test(body)) fail('Sunday', `not the Sunday session: ${body.slice(0, 300).replace(/\n+/g, ' | ')}`);
+      await p6.goto(BASE + '#/start/majid'); await p6.waitForTimeout(800);
+      const href = await p6.getByRole('link', { name: /Watch on YouTube/ }).getAttribute('href');
+      if (!/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/.test(href ?? '')) fail('Sunday: Majid', `no link to the original episode: ${href}`);
+      await p6.goto(BASE + '#/start/mission'); await p6.waitForTimeout(800);
+      if (!/Next week's mission · week 2/i.test(await p6.locator('body').innerText())) fail('Sunday: next mission', 'no week 2 card');
+    } catch (e) { fail('Sunday', `couldn't finish: ${String(e.message).split('\n')[0]}`); }
+    for (const e of p6.errs) fail('Sunday', e);
+    await p6.context().close();
+
     // 4. Phrase deck: tap it on Study and a card shows, with phrases already synced from another
     //    device. Then on a weak signal (every request hangs), it must still open from its cache.
     const ctx4 = await browser.newContext({ ...devices['iPhone 13'] }); // service workers on, like the real app
@@ -294,7 +365,7 @@ async function dailyThree(page, where) {
     await browser.close();
     try { process.kill(-server.pid); } catch { server.kill(); } // the whole group, so no preview is left behind
   }
-  console.log(`fresh phone: ${rounds} Today rounds opened with no keys; 2 full Daily Three story ladders and a retell; Sara, Debrief, Daftar and Listening done with a Claude key only; Phrase deck opened online and on a weak signal; ${failures.length} failing`);
+  console.log(`fresh phone: ${rounds} Today rounds opened with no keys; 2 full Daily Three story ladders and a retell; Sara, Debrief, Daftar and Listening done with a Claude key only; Phrase deck opened online and on a weak signal; Start ran ${startRounds} rounds in order plus the deck, and the Sunday session; ${failures.length} failing`);
   for (const f of failures) console.log(`  ✗ ${f}`);
   process.exit(failures.length ? 1 : 0);
 })();

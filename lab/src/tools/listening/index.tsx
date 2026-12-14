@@ -1,3 +1,5 @@
+import { londonDate } from '../../core/db';
+import { episodeOn, watchUrl } from '../../core/plan/majid';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { db, type SessionRow } from '../../core/db';
 import { estimateUsd } from '../../core/claude/models';
@@ -231,7 +233,7 @@ function Render({ s, onChange }: { s: SessionRow; onChange: (s: SessionRow) => v
         : (
           <div class="card stack" style={{ background: 'var(--soft)', boxShadow: 'none' }}>
             <div style={{ fontWeight: 700 }}>No Persian voice on this phone</div>
-            <div class="small">Read the dialogue aloud yourself, both parts, then answer the questions. For today's real listening, play 10 minutes of <a href="https://www.youtube.com/results?search_query=persian+learning+majid" target="_blank" rel="noopener">Majid's Persian Learning</a> or <a href="https://podcasts.apple.com/gb/podcast/id409050115" target="_blank" rel="noopener">Chai and Conversation</a> first.</div>
+            <div class="small">Read the dialogue aloud yourself, both parts, then answer the questions. For today's real listening, play 10 minutes of this week's Majid lesson, <a href={watchUrl(episodeOn(londonDate())?.id ?? '0x1Xuqg4ASI')} target="_blank" rel="noopener">{episodeOn(londonDate())?.title ?? "Majid's Persian Learning"}</a>, or <a href="https://podcasts.apple.com/gb/podcast/id409050115" target="_blank" rel="noopener">Chai and Conversation</a> first.</div>
           </div>
         )}
       <div class="small muted">For two natural Tehrani voices here, <a href="#/settings/azureSpeech">add Azure Speech</a> (free tier).</div>

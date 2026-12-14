@@ -1,3 +1,4 @@
+import { db } from '../db';
 import { WEEKS, weekFor } from './plan';
 
 /**
@@ -199,3 +200,11 @@ export function twistFor(card: MissionCard, k: number): string {
 
 /** Sanity: one mission for every plan week. */
 export const MISSION_WEEKS_OK = WEEKS.every((w) => missionFor(w.n));
+
+/** Every finished mission run, read from the Sara sessions that hold them (newest first). */
+export async function savedMissionRuns(): Promise<MissionRun[]> {
+  const rows = (await db.sessions.where('tool').equals('sara').toArray()).sort((a, b) => b.startedAt - a.startedAt);
+  return rows.map((s) => (s.analysis as { missionResult?: MissionRun & { check?: unknown } } | undefined)?.missionResult)
+    .filter((r): r is MissionRun & { check?: unknown } => !!r)
+    .map(({ check: _check, ...r }) => r);
+}
