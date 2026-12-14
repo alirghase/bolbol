@@ -25,3 +25,8 @@ One section per run of `pnpm eval sara`, newest last.
 - **bazaar** opening: سلام خوش اومدین، بفرمایین! زعفرون تازه‌ی قائنات داریم، بوش رو ببینین. چی می‌خواین بخرین؟
 - **eid** opening: سلام عزیزم، عیدت مبارک! بیا تو، بیا بشین، چه عجب یادی از ما کردی. چایی می‌خوای بخوری یا اول یه شیرینی برات بیارم؟
 - **taxi** opening: سلام، خوش اومدین! بفرمایین، در رو محکم ببندین. خب، کجا می‌خواین برین؟
+
+## 2026-12-14 09:31 UTC · claude-opus-5-5
+
+- Passed **2/2** (100%) · cost US$0.280
+- Mission week 1: rehearsal + hard run, 4 learner turns each + analysis
