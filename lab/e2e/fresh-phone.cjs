@@ -91,11 +91,19 @@ async function closeCelebration(page) {
   }
 }
 
+/** Click, closing any milestone celebration that pops up over the button first (they arrive a moment after a save). */
+async function tap(page, loc) {
+  for (let i = 0; i < 4; i++) {
+    await closeCelebration(page);
+    try { await loc.click({ timeout: 5000 }); return; } catch (e) { if (i === 3) throw e; }
+  }
+}
+
 /** Speak each step for 2 s and stop; returns false (after logging) if recording never started. */
 async function speakSteps(page, where, n) {
   for (let i = 0; i < n; i++) {
     await closeCelebration(page);
-    await page.getByRole('button', { name: i === 0 ? /^Start$/ : new RegExp(`^Start step ${i + 1}$`) }).click();
+    await tap(page, page.getByRole('button', { name: i === 0 ? /^Start$/ : new RegExp(`^Start step ${i + 1}$`) }));
     await page.waitForTimeout(2000);
     for (const t of await redBoxes(page)) fail(where, `while recording step ${i + 1}: ${t}`);
     const stopBtn = page.getByRole('button', { name: /^Done$|Stop early/ });
@@ -103,7 +111,7 @@ async function speakSteps(page, where, n) {
       fail(where, `recording never started at step ${i + 1}: ${(await page.locator('main, body').first().innerText()).slice(0, 300).replace(/\n+/g, ' | ')}`);
       return false;
     }
-    await stopBtn.click();
+    await tap(page, stopBtn);
     await page.waitForTimeout(900);
   }
   await page.waitForTimeout(1600);
@@ -191,10 +199,10 @@ async function dailyThree(page, where) {
     // Save the cards, then the retell: one 3-minute telling with last time's fixes to hand, and a comparison.
     try {
       await closeCelebration(p3);
-      await p3.getByRole('button', { name: /and finish|Finish without cards/ }).click();
+      await tap(p3, p3.getByRole('button', { name: /and finish|Finish without cards/ }));
       await p3.waitForTimeout(1200);
       await closeCelebration(p3);
-      await p3.getByRole('button', { name: 'Tell it again now' }).click();
+      await tap(p3, p3.getByRole('button', { name: 'Tell it again now' }));
       await p3.waitForTimeout(1000);
       if (!/YOUR FIXES FROM LAST TIME/i.test(await p3.locator('body').innerText())) fail('Daily Three retell', 'retell screen does not show last time\'s fixes');
       if (await speakSteps(p3, 'Daily Three retell', 1)) {
@@ -205,11 +213,11 @@ async function dailyThree(page, where) {
         if (!/YOUR RETELL[\s\S]*First telling:/i.test(rb)) fail('Daily Three retell', `no comparison with the first telling: ${rb.slice(0, 300).replace(/\n+/g, ' | ')}`);
         await p3.screenshot({ path: resolve(LAB, 'dist/e2e-daily-three-retell.png'), fullPage: true });
         await closeCelebration(p3);
-        await p3.getByRole('button', { name: /and finish|Finish without cards/ }).click();
+        await tap(p3, p3.getByRole('button', { name: /and finish|Finish without cards/ }));
         await p3.waitForTimeout(1200);
         await closeCelebration(p3);
       }
-    } catch (e) { await p3.screenshot({ path: '/tmp/shots/fail-retell.png' }); fail('Daily Three retell', `couldn't finish: ${String(e.message).split('\n')[0]}`); }
+    } catch (e) { fail('Daily Three retell', `couldn't finish: ${String(e.message).split('\n')[0]}`); }
 
     // Scores against your own baseline (build 2): after one Daily Three, Me says how many days are left.
     await p3.goto(BASE + '#/me'); await p3.waitForTimeout(1200);
