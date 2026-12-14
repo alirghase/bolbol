@@ -7,8 +7,12 @@ import { toolSpendThisCycle } from '../../core/claude/budget';
 import { redact, restore, type Redaction } from '../../core/privacy/redact';
 import { cardForError, cardFromDraft, dedupeDrafts, existingKeys } from '../../core/srs/cards';
 import { detectAndRecord } from '../../core/srs/useit';
-import { ANALYSE_SYSTEM, MODE_RULES, SCENARIOS, SUMMARY_SYSTEM, type Mode, type Scenario } from './prompts';
-import { AnalysisOut, SummaryOut } from './schema';
+import {
+  bankCheck, goalsFor, missionBaseline, missionFor, missionOn, missionStatus, dueRerun, carriedOver, roleFor, twistFor,
+  type BankCheck, type MissionCard, type MissionRun, type RunKind,
+} from '../../core/plan/missions';
+import { ANALYSE_SYSTEM, MISSION_ANALYSE, MODE_RULES, SCENARIOS, SUMMARY_SYSTEM, hardRunRules, type Mode, type Scenario } from './prompts';
+import { AnalysisOut, MissionAnalysisOut, SummaryOut } from './schema';
 
 export { SCENARIOS, type Mode, type Scenario };
 
@@ -50,8 +54,26 @@ export interface SaraState {
   redactions: Redaction[];
   costUsd: number;
   phase: Phase;
-  result?: AnalysisOut;
+  result?: AnalysisOut & Partial<Pick<MissionAnalysisOut, 'goals' | 'structure'>>;
   model?: string;
+  /** A family mission run: the scene as it was when the run started (Family Map applied, names hidden). */
+  mission?: MissionInfo;
+  /** Set when a mission run is saved: the learner's checked goals and whether it banked. */
+  missionResult?: MissionRun & { check?: BankCheck };
+}
+
+export interface MissionInfo {
+  week: number;
+  run: RunKind;
+  title: string;
+  fa: string;
+  role: string;
+  goal: string;
+  goals: string[];
+  target: string;
+  /** Hard runs and reruns only; hidden from the learner until the review. */
+  twist?: string;
+  part?: 1 | 2;
 }
 
 // ---------- text helpers ----------
@@ -168,10 +190,18 @@ export function bestTarget(targets: Target[] | undefined, said: string): Turn['r
 // ---------- requests ----------
 
 /** The context block below the cache breakpoints: mode, scenario, today's phrases, focus, "so far". */
-export function buildContext(st: Pick<SaraState, 'mode' | 'scenarioId' | 'summary'>, phrases: string[], focus: string[]): string {
+export function buildContext(st: Pick<SaraState, 'mode' | 'scenarioId' | 'summary' | 'mission'>, phrases: string[], focus: string[]): string {
   const sc = SCENARIOS.find((s) => s.id === st.scenarioId);
   const parts = [MODE_RULES[st.mode]];
   if (st.mode === 'roleplay' && sc) parts.push(`<scenario>You are ${sc.role}. My goal: ${sc.goal}</scenario>`);
+  const m = st.mission;
+  if (st.mode === 'mission' && m) {
+    parts.push(`<scenario>You are ${m.role}. The situation: ${m.goal}</scenario>`);
+    parts.push(`<mission_goals>\n${m.goals.join('\n')}\n</mission_goals>`);
+    parts.push(`<target_structure>${m.target}: make me need it at least three times.</target_structure>`);
+    if (m.twist) parts.push(hardRunRules(m.twist));
+    else parts.push('This is the rehearsal: help is allowed. If I use English, give me the Persian with a بگو: line and wait for me to say it.');
+  }
   parts.push(`<phrases_of_the_day>${phrases.length ? phrases.join(' / ') : '(none today)'}</phrases_of_the_day>`);
   if (focus.length) parts.push(`<learner_context>This week I'm working on: ${focus.join(', ')}.</learner_context>`);
   if (st.summary) parts.push(`<so_far>${st.summary}</so_far>`);
@@ -289,16 +319,25 @@ export async function analyse(st: SaraState, settings: Settings): Promise<SaraSt
     .filter((t) => !t.pending && t.who !== 'app')
     .map((t) => `${t.who === 'sara' ? 'Sara' : `Learner (${t.via ?? 'typed'})`}: ${t.who === 'me' ? t.sent ?? t.text : t.text}`);
   const known = (await db.cards.where('source.tool').equals('sara').toArray()).slice(-60).map((c) => c.fa);
+  const m = st.mission;
   const r = await parse({
-    route: 'correct', tool: 'sara', system: ANALYSE_SYSTEM, schema: AnalysisOut, settings,
-    input: `<weekly_focus>${(await learnerFocus(settings, londonDate())).join('; ')}</weekly_focus>\n<known_phrases>${known.join(' / ')}</known_phrases>\n<chat>\n${lines.join('\n')}\n</chat>`,
+    route: 'correct', tool: 'sara', system: m ? `${ANALYSE_SYSTEM}\n\n${MISSION_ANALYSE}` : ANALYSE_SYSTEM, schema: m ? MissionAnalysisOut : AnalysisOut, settings,
+    input: `<weekly_focus>${(await learnerFocus(settings, londonDate())).join('; ')}</weekly_focus>\n<known_phrases>${known.join(' / ')}</known_phrases>\n`
+      + (m ? `<mission_goals>\n${m.goals.join('\n')}\n</mission_goals>\n<target_structure>${m.target}</target_structure>\n` : '')
+      + `<chat>\n${lines.join('\n')}\n</chat>`,
   });
   const keys = await existingKeys();
-  const result: AnalysisOut = {
-    ...r.data,
-    errors: r.data.errors.map((e) => ({ ...e, severity: clampSeverity(e.severity) })),
-    cards: dedupeDrafts(r.data.cards, keys, 8),
+  const data = r.data as SaraState['result'] & AnalysisOut;
+  const result: SaraState['result'] = {
+    ...data,
+    errors: data.errors.map((e) => ({ ...e, severity: clampSeverity(e.severity) })),
+    cards: dedupeDrafts(data.cards, keys, 8),
   };
+  if (m && result) {
+    // One tick per goal, whatever length came back; counts can't be negative.
+    result.goals = m.goals.map((_, i) => data.goals?.[i] ?? { met: false, evidence: '' });
+    result.structure = { right: Math.max(0, Math.round(data.structure?.right ?? 0)), wrong: Math.max(0, Math.round(data.structure?.wrong ?? 0)) };
+  }
   return { ...st, result, phase: 'review', costUsd: st.costUsd + r.costUsd };
 }
 
@@ -321,9 +360,10 @@ export function computeMetrics(st: SaraState): SaraMetrics {
 }
 
 /** Save accepted cards, the errors, the metrics and the habit tick. */
-export async function saveStep(sessionId: string, st: SaraState, accepted: CardDraft[], settings: Settings): Promise<SaraState> {
+export async function saveStep(sessionId: string, st: SaraState, accepted: CardDraft[], settings: Settings, goalsMet?: boolean[]): Promise<SaraState> {
   if (!st.result) return st;
   const now = Date.now();
+  const missionResult = st.mission ? await judgeRun(st, goalsMet ?? st.result.goals?.map((g) => g.met) ?? [], londonDate(now)) : undefined;
   const source = { tool: 'sara' as const, sessionId, at: now };
   const cards = accepted.map((d) => cardFromDraft(d, source, now));
   const errors: ErrorRow[] = st.result.errors.map((e) => ({
@@ -340,15 +380,110 @@ export async function saveStep(sessionId: string, st: SaraState, accepted: CardD
     await recordMetric('speech.englishPerMin', m.englishPerMin, { ...opts, tags: { source: 'sara' } });
     if (m.selfCorrectRate !== undefined) await recordMetric('sara.selfCorrectRate', m.selfCorrectRate, opts);
     if (m.latencyP50 !== undefined) await recordMetric('sara.latencyP50', m.latencyP50, opts);
+    if (missionResult) {
+      const tags = { week: String(missionResult.week), run: missionResult.run };
+      await recordMetric('mission.goals', missionResult.goalsMet.filter(Boolean).length / Math.max(1, missionResult.goalsMet.length), { ...opts, tags });
+      const uses = missionResult.right + missionResult.wrong;
+      if (uses) await recordMetric('mission.structure', missionResult.right / uses, { ...opts, tags });
+      if (missionResult.check?.banks) await recordMetric('mission.banked', 1, { ...opts, tags });
+    }
     await setHabit(10, true, londonDate(now)); // Sara is the plan's drill block; the friend chat is 5
     await db.sessions.update(sessionId, { status: 'done', wordCount: st.turns.filter((t) => t.who === 'me').reduce((n, t) => n + t.text.split(/\s+/).length, 0) });
   });
   const lines = st.turns.filter((t) => t.who === 'me').map((t) => t.text);
   await detectAndRecord(lines, { where: 'sara', sessionId, tool: 'sara', settings }).catch(() => undefined);
-  const next: SaraState = { ...st, phase: 'done' };
+  const next: SaraState = { ...st, phase: 'done', ...(missionResult ? { missionResult } : {}) };
   await saveState(sessionId, next);
   return next;
 }
+
+// ---------- family missions (build 3) ----------
+
+/** Every finished mission run on this device (and synced ones), from the Sara sessions. */
+export async function missionRuns(): Promise<MissionRun[]> {
+  return (await saraSessions()).map((s) => stateOf(s).missionResult).filter((r): r is NonNullable<SaraState['missionResult']> => !!r)
+    .map(({ check: _check, ...r }) => r);
+}
+
+/** The learner's checked goals plus Claude's structure count, judged against their own baseline. */
+async function judgeRun(st: SaraState, goalsMet: boolean[], date: string): Promise<NonNullable<SaraState['missionResult']>> {
+  const m = st.mission!;
+  const runs = await missionRuns();
+  const run: MissionRun = {
+    week: m.week, run: m.run, date, goalsMet: m.goals.map((_, i) => !!goalsMet[i]),
+    right: st.result?.structure?.right ?? 0, wrong: st.result?.structure?.wrong ?? 0, englishPerMin: computeMetrics(st).englishPerMin,
+    ...(m.part ? { part: m.part } : {}),
+  };
+  return { ...run, check: bankCheck(run, missionBaseline(runs)) };
+}
+
+/** What the mission card shows: this week's card, where it stands, and what to do next. */
+export interface MissionPlan {
+  card: MissionCard;
+  status: ReturnType<typeof missionStatus>;
+  baseline: ReturnType<typeof missionBaseline>;
+  /** A banked mission due for its rerun, or an unbanked earlier one, for the Talk round. */
+  rerun?: { card: MissionCard; why: string };
+}
+
+export async function missionPlan(date = londonDate()): Promise<MissionPlan | undefined> {
+  const card = missionOn(date);
+  if (!card) return undefined;
+  const runs = await missionRuns();
+  const baseline = missionBaseline(runs);
+  const due = dueRerun(date, runs, baseline);
+  const dueCard = due && missionFor(due.week);
+  const old = carriedOver(date, runs, baseline);
+  const rerun = dueCard ? { card: dueCard, why: `Banked ${due!.bankedOn}: rerun with a new twist` } : old ? { card: old, why: 'Not banked yet: one more go' } : undefined;
+  return { card, status: missionStatus(card.week, runs, baseline), baseline, ...(rerun ? { rerun } : {}) };
+}
+
+/**
+ * Start a mission run as a Sara session. A run started today and not finished is reused, so opening the
+ * same round twice (or coming Back) doesn't make a second chat.
+ */
+export async function startMission(run: RunKind, settings: Settings, date = londonDate()): Promise<SessionRow | undefined> {
+  const plan = await missionPlan(date);
+  if (!plan) return undefined;
+  const card = run === 'rerun' ? plan.rerun?.card ?? plan.card : plan.card;
+  const open = (await saraSessions()).find((s) => {
+    const m = stateOf(s).mission;
+    return m && m.week === card.week && m.run === run && s.status !== 'done' && londonDate(s.startedAt) === date;
+  });
+  if (open) return open;
+  const runs = await missionRuns();
+  const status = missionStatus(card.week, runs, missionBaseline(runs));
+  const scene = run === 'rehearse' ? card.rehearse : card.hard;
+  const part = run === 'hard' ? status.part : undefined;
+  const k = runs.filter((r) => r.week === card.week && r.run !== 'rehearse').length;
+  const hide = (t: string) => redact(t, settings.redactNames, settings.friendName).text;
+  const mission: MissionInfo = {
+    week: card.week, run, title: scene.title, fa: scene.fa, role: hide(roleFor(scene, settings.family ?? [])), goal: scene.goal,
+    goals: goalsFor(card, part), target: card.target,
+    ...(run === 'rehearse' ? {} : { twist: twistFor(card, k) }),
+    ...(part ? { part } : {}),
+  };
+  const now = Date.now();
+  const st: SaraState = { mode: 'mission', mission, turns: [], summarisedUpTo: 0, redactions: [], costUsd: 0, phase: 'chat' };
+  const row: SessionRow = { id: ulid(), tool: 'sara', startedAt: now, status: 'captured', mode: 'mission', topic: `mission-${card.week}-${run}`, analysis: st, updatedAt: now };
+  await db.sessions.add(row);
+  return row;
+}
+
+/** The fixes to say three times: the latest finished chat's errors, else the learner's top recent errors. */
+export async function fixesToSay(limit = 3): Promise<{ wrong: string; right: string; why: string }[]> {
+  const last = (await saraSessions()).find((s) => s.status === 'done' && stateOf(s).result?.errors.length);
+  const fromChat = last ? stateOf(last).result!.errors.filter((e) => !e.selfCorrected).sort((a, b) => b.severity - a.severity) : [];
+  const out = fromChat.map((e) => ({ wrong: e.wrong, right: e.right, why: e.explanation }));
+  if (out.length < limit) {
+    const since = Date.now() - 14 * 86_400_000;
+    const recent = (await db.errors.where('at').above(since).toArray()).filter((e) => !e.disputed && !e.retiredAt).sort((a, b) => b.severity - a.severity || b.at - a.at);
+    for (const e of recent) if (!out.some((x) => key(x.right) === key(e.right))) out.push({ wrong: e.wrong, right: e.right, why: e.explanation ?? '' });
+  }
+  return out.slice(0, limit);
+}
+
+
 
 /** Rough cost of a chat this long, for the Settings estimate: measured from apiLog once there is history. */
 export async function averageChatCost(): Promise<{ perChat: number; chats: number } | undefined> {

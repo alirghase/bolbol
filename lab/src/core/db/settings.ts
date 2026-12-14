@@ -1,6 +1,7 @@
 import type { ErrorType } from '../fa/taxonomy';
 import type { FamilyId } from '../milestones/defs';
 import type { NotifySettings } from '../notify/ntfy';
+import type { FamilyMember } from '../plan/mission-cards';
 
 export type Route = 'correct' | 'generate' | 'converse' | 'extract' | 'gloss' | 'coach';
 
@@ -35,6 +36,8 @@ export interface Settings {
   milestones?: { off: FamilyId[]; reached: Record<string, number>; seeded?: boolean };
   /** Phone notifications through ntfy (D-31). */
   notify?: NotifySettings;
+  /** Family Map (missions plan): relations only, never names. Each relative makes a mission scene theirs. */
+  family?: FamilyMember[];
 }
 
 export const DEFAULT_SETTINGS: Settings = {

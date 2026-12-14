@@ -7,6 +7,7 @@ import { spendThisCycle, toolSpendThisCycle, type Spend } from '../core/claude/b
 import { KeySetup } from './KeySetup';
 import { Icon } from '../ui/Icon';
 import { SyncCard } from './SyncCard';
+import { FamilyMap } from './FamilyMap';
 import { syncStatus } from '../core/sync';
 
 function Field({ label, hint, children }: { label: string; hint?: string; children: preact.ComponentChildren }) {
@@ -132,6 +133,8 @@ export function SettingsPage({ focus }: { focus?: string }) {
           <span>Send what I say straight away (faster). Turn off to check the words first.</span>
         </label>
       </section>
+
+      <FamilyMap />
 
       <section class="card stack">
         <h2>Speech</h2>

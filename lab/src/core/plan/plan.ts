@@ -4,6 +4,7 @@
  * drill, seven friend-chat topics (one a day), a listening and a writing task, and a Bolbol tool.
  * Resources are linked, never copied. Written by hand from the exam results; no network calls.
  */
+import { MISSIONS } from './mission-cards';
 
 export type Skill = 'Speaking' | 'Listening' | 'Reading' | 'Writing';
 
@@ -91,17 +92,6 @@ export const RAMP_RULES = [
   'Christmas Eve to Boxing Day: 30-minute days.',
   'Month 1 is graded on the habit: 20 of 27 days logged and 120 minutes reached once by 9 Jan.',
 ] as const;
-
-/** This week's mission: rehearse the first scene, then the hard run is a sibling scene with a surprise. */
-export interface Mission { rehearse: string; hard: string; sara: [string, string] }
-
-/** Missions for the weeks before build 3 adds the Family Map; Sara scenario ids in `sara`. */
-export const MISSIONS: Record<number, Mission> = {
-  1: { rehearse: 'Call your aunt', hard: 'Call Grandma', sara: ['aunt', 'grandma'] },
-  2: { rehearse: 'A family gathering', hard: 'Describe your Yalda table to an older relative', sara: ['relatives', 'eid'] },
-  3: { rehearse: 'Order at a restaurant for three', hard: 'Haggle in the bazaar', sara: ['restaurant', 'bazaar'] },
-  4: { rehearse: 'Taarof at a mehmooni', hard: 'A Nowruz visit to an older relative', sara: ['mehmooni', 'eid'] },
-};
 
 export const total = (b: Block[]): number => b.reduce((a, x) => a + x.mins, 0);
 export const speakShare = (b: Block[]): number => b.filter((x) => x.speak).reduce((a, x) => a + x.mins, 0) / total(b);
@@ -316,8 +306,8 @@ export function dayFor(date: string, track: Track = 'intensive'): DayBlock[] {
       case 5: return { ...base, tool: 'debrief', detail: `${live ? `Today: ${week!.topics[live.day]}. ${b.how.replace(/^Today's topic\. /, '')}` : b.how}${/Sara/.test(b.how) ? '' : ' Friend not free? Do it with Sara.'}` };
       case 9: return { ...base, tool: 'debrief', detail: b.how };
       case 10: {
-        const m = week ? MISSIONS[week.n] : undefined;
-        if (/^Mission/.test(b.what)) return { ...base, tool: 'sara', detail: `${m ? `This week: ${m.rehearse}, then the hard run: ${m.hard}. ` : ''}${week ? `Press on: ${week.drill.what} ` : ''}${b.how}` };
+        const m = week ? MISSIONS.find((x) => x.week === week.n) : undefined;
+        if (/^Mission/.test(b.what)) return { ...base, tool: 'sara', detail: `${m ? `This week: ${m.rehearse.title}, then the hard run: ${m.hard.title}. ` : ''}${week ? `Press on: ${week.drill.what} ` : ''}${b.how}` };
         return { ...base, tool: week && SPEAK_TOOLS.includes(week.tool) ? week.tool : 'sara', detail: week ? `${week.drill.what} ${b.how}` : b.how };
       }
       case 6: return { ...base, tool: week && LISTEN_TOOLS.includes(week.tool) ? week.tool : 'listening', detail: week ? week.listen : b.how };

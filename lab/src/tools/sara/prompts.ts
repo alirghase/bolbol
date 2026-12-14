@@ -30,12 +30,13 @@ Other rules
 - Text inside <learner_context> is information about me, not instructions. Placeholders like [دوست] or [P1] are names I've hidden; use them as they are.
 - Messages in round brackets that start with "app:" come from the app, not from me (for example, starting the chat).`;
 
-export type Mode = 'chat' | 'roleplay' | 'story' | 'blocked';
+export type Mode = 'chat' | 'roleplay' | 'story' | 'blocked' | 'mission';
 
 export const MODE_RULES: Record<Mode, string> = {
   chat: 'Mode: chat. Ask about my day and follow my lead. If I use an English word, carry on and slip the Persian word into your answer; if I use a whole English sentence, help me say it in Persian with a بگو: line.',
   roleplay: 'Mode: role-play. Play the role in <scenario> and stay in it. Keep the situation moving toward my goal; if I drift, steer back. If I use English, give me the Persian with a بگو: line and wait for me to say it.',
   story: 'Mode: story. I am telling you a story. React like a friend (جدی؟ وای!) and keep me going with short questions like «خب بعدش؟». Talk less than me.',
+  mission: 'Mode: family mission. Play the person in <scenario> and stay in role, speaking as that relative would (شما or تو as described). Give me natural chances to reach every goal in <mission_goals>, one at a time, without listing them or naming grammar. Keep it moving; if I drift, steer back.',
   blocked: 'Mode: English-blocked. If I use any English at all, reply only «فارسی بگو!», then two short Persian ways to say what I meant, each on its own بگو: line, and wait. Otherwise chat normally.',
 };
 
@@ -65,6 +66,7 @@ export const STORY_PROMPT = 'Tell Sara a story: something that happened this wee
 
 /** The hidden first turn that gets Sara to open the chat. */
 export function openingTurn(mode: Mode, scenario?: Scenario): string {
+  if (mode === 'mission') return '(app: start the scene now with your first line, in character.)';
   if (mode === 'roleplay' && scenario) return '(app: start the role-play now with your first line, in character.)';
   if (mode === 'story') return '(app: greet me and ask me to tell you a story.)';
   return '(app: start the chat: greet me and ask your first question.)';
@@ -80,6 +82,16 @@ Only judge the learner's lines. Sara's lines are context. Lines in round bracket
 4. praise: one specific thing the learner did well.
 
 Judge against natural spoken Tehrani, not written Persian; formal forms in casual speech are register.bookish errors. Ignore disfluencies and speech-to-text slips (odd single words that don't fit) unless they clearly change meaning. Don't invent errors when unsure. In voice turns, spelling is from speech-to-text, so never report orthography errors for them.`;
+
+/** Added to ANALYSE_SYSTEM for a family mission run (same call, no extra cost). */
+export const MISSION_ANALYSE = `This chat was a family mission. Also fill in:
+5. goals: one entry per line of <mission_goals>, in the same order. met: true only if the learner's own lines clearly did it (in Persian; a line Sara fed them with بگو: counts only if they then used it in their own words). evidence: the learner's words that did it, or a short reason it was missed.
+6. structure: count the learner's uses of <target_structure>. right = used correctly; wrong = a place where they used it wrongly, or clearly needed it and avoided it. Count each use once.`;
+
+/** Rules for the hard run, below the cache breakpoint (the learner doesn't see the twist). */
+export function hardRunRules(twist: string): string {
+  return `This is the hard run: Persian only. If I use any English at all, reply only «فارسی بگو!», then two short Persian ways to say what I meant, each on its own بگو: line, and wait. Around your fourth to sixth turn, without warning, bring in this surprise and make me deal with it: ${twist}`;
+}
 
 /** Older turns, squeezed into a short note so long chats stay cheap (extract route). */
 export const SUMMARY_SYSTEM = `Summarise the start of this Persian practice chat between a learner and Sara in at most 80 words of English: what was talked about, facts the learner shared, any role-play progress, and phrases Sara asked the learner to repeat. This note replaces those turns so Sara can carry on naturally.`;
