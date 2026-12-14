@@ -9,6 +9,7 @@ import { RelistenCard } from '../ui/RelistenCard';
 import { SetupNudge } from './KeySetup';
 import { WeekCard } from './Plan';
 import { StartCard, habitHistory } from './Start';
+import { ScoreCard } from '../ui/ScoreCard';
 import { rampFor } from '../core/plan/start';
 
 function hrefOf(b: DayBlock): string {
@@ -95,6 +96,7 @@ export function Today() {
         </div>
         <div class="col">
         <WeekCard />
+        <ScoreCard />
         <SetupNudge />
         <RelistenCard />
         </div>

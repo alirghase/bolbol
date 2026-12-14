@@ -168,6 +168,8 @@ describe('Fluency Mirror', () => {
   it('pass marks follow the plan by phase', () => {
     expect(phaseOn('2026-12-12')).toBe(1);
     expect(phaseOn('2027-02-13')).toBe(2);
+    expect(phaseOn('2027-01-10')).toBe(2);
+    expect(phaseOn('2027-03-10')).toBe(3);
     expect(phaseOn('2027-06-05')).toBe(4);
     const p1 = PASS_MARKS[0]!;
     expect(passes(p1, { wpm: 30, maxPauseSec: 4.9 })).toBe(true);

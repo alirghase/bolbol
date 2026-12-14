@@ -8,11 +8,11 @@ export const PASS_MARKS: PassMark[] = [
   { phase: 4, label: '100 words a minute, under 2 errors a minute', wpm: 100, errorsPerMin: 2 },
 ];
 
-/** The plan's phase for a date: 1 until 3 Jan 2027, 2 until 14 Feb, 3 until 10 Apr, then 4. */
+/** The plan's phase for a date, on the one test calendar (the 9th): 1 until 9 Jan 2027, 2 until 9 Mar, 3 until 9 May, then 4. */
 export function phaseOn(date: string): number {
-  if (date <= '2027-01-03') return 1;
-  if (date <= '2027-02-14') return 2;
-  if (date <= '2027-04-10') return 3;
+  if (date <= '2027-01-09') return 1;
+  if (date <= '2027-03-09') return 2;
+  if (date <= '2027-05-09') return 3;
   return 4;
 }
 
