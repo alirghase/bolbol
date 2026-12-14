@@ -97,7 +97,7 @@ export const total = (b: Block[]): number => b.reduce((a, x) => a + x.mins, 0);
 export const speakShare = (b: Block[]): number => b.filter((x) => x.speak).reduce((a, x) => a + x.mins, 0) / total(b);
 
 const R = {
-  majid: { label: "Majid's Persian Learning", href: 'https://www.youtube.com/results?search_query=persian+learning+majid' },
+  majid: { label: "Majid's Persian Learning", href: 'https://www.youtube.com/@PersianLearning' },
   chai: { label: 'Chai and Conversation', href: 'https://podcasts.apple.com/gb/podcast/id409050115' },
   podgap: { label: 'Learn Persian with Podgap', href: 'https://podcasts.apple.com/gb/podcast/id1463336328' },
   podpersian: { label: 'Pod Persian', href: 'https://podcasts.apple.com/gb/podcast/id1498974559' },

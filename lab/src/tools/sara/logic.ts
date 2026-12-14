@@ -8,7 +8,7 @@ import { redact, restore, type Redaction } from '../../core/privacy/redact';
 import { cardForError, cardFromDraft, dedupeDrafts, existingKeys } from '../../core/srs/cards';
 import { detectAndRecord } from '../../core/srs/useit';
 import {
-  bankCheck, goalsFor, missionBaseline, missionFor, missionOn, missionStatus, dueRerun, carriedOver, roleFor, twistFor,
+  bankCheck, savedMissionRuns, goalsFor, missionBaseline, missionFor, missionOn, missionStatus, dueRerun, carriedOver, roleFor, twistFor,
   type BankCheck, type MissionCard, type MissionRun, type RunKind,
 } from '../../core/plan/missions';
 import { ANALYSE_SYSTEM, MISSION_ANALYSE, MODE_RULES, SCENARIOS, SUMMARY_SYSTEM, hardRunRules, type Mode, type Scenario } from './prompts';
@@ -400,10 +400,7 @@ export async function saveStep(sessionId: string, st: SaraState, accepted: CardD
 // ---------- family missions (build 3) ----------
 
 /** Every finished mission run on this device (and synced ones), from the Sara sessions. */
-export async function missionRuns(): Promise<MissionRun[]> {
-  return (await saraSessions()).map((s) => stateOf(s).missionResult).filter((r): r is NonNullable<SaraState['missionResult']> => !!r)
-    .map(({ check: _check, ...r }) => r);
-}
+export const missionRuns = savedMissionRuns;
 
 /** The learner's checked goals plus Claude's structure count, judged against their own baseline. */
 async function judgeRun(st: SaraState, goalsMet: boolean[], date: string): Promise<NonNullable<SaraState['missionResult']>> {

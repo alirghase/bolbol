@@ -111,7 +111,7 @@ export interface Habit {
 }
 
 export const HABITS: Habit[] = [
-  { n: 1, name: 'Learn', min: 'One Majid lesson', tools: ['majid'], link: { href: 'https://www.youtube.com/results?search_query=persian+learning+majid', label: "Open Majid's channel" } },
+  { n: 1, name: 'Learn', min: 'One Majid lesson', tools: ['majid'], link: { href: 'https://www.youtube.com/@PersianLearning', label: "Open Majid's channel" } },
   { n: 2, name: 'Memorise', min: 'Due reviews + 5 minutes of verbs', tools: ['phrases', 'verb-ladder'] },
   { n: 3, name: 'Use', min: "1 of today's 3 phrases, for real", tools: ['use-it'] },
   { n: 4, name: 'Speak', min: 'A 4-3-2 monologue', tools: ['mirror'] },

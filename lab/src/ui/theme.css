@@ -477,3 +477,14 @@ a.card.hero:hover { transform: translateY(-2px); }
 .fix-row { padding-block: 10px; border-block-start: 1px solid var(--line); }
 .fam-row { padding-block: 12px; border-block-start: 1px solid var(--line); }
 .fam-row select, .fam-row input { font-size: 16px; }
+
+/* Start (build 4): one button for the day, and the bar that chains the rounds */
+.start-card { background: var(--accent-soft); box-shadow: none; }
+.start-btn { inline-size: 100%; gap: 8px; }
+.start-bar { position: fixed; inset-inline: 16px; inset-block-end: calc(84px + env(safe-area-inset-bottom)); z-index: 11;
+  max-inline-size: 380px; margin-inline: auto; display: flex; align-items: center; gap: 10px; padding: 10px 10px 10px 18px;
+  border-radius: 999px; background: var(--ink); color: var(--surface); box-shadow: var(--shadow-2); }
+.start-bar-text { display: grid; text-decoration: none; color: inherit; min-inline-size: 0; }
+.start-bar-text .overline { color: inherit; opacity: 0.7; }
+.start-bar-text .name { font-weight: 650; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.app:has(.start-bar) { padding-block-end: calc(var(--nav-h) + env(safe-area-inset-bottom) + 110px); }

@@ -47,3 +47,7 @@ Sentences mined per video (target 3–8) and the share of mined Majid cards that
 3. Duplicate check prevents saving a line already in the deck (`fa.key` match).
 4. 48-hour rewatch item appears in Today and records completion.
 5. Playlist URL import extracts video IDs without the YouTube Data API (learner pastes; IDs parsed from URLs), or uses the API only if the learner adds their own key.
+
+## Shipped first: the weekly pick (14 Dec 2026, D-44)
+
+Before the Companion itself, `lab/src/core/plan/majid.ts` names one lesson from Majid's channel per plan week, matched to the week's grammar and mission (with an optional second one). Start's Sunday session opens it on YouTube (`#/start/majid`) and follows it with a 2-minute retell in Fluency Mirror; the weekday Listen round offers it as a 10-minute warm-up. Links only; nothing is embedded or copied.

@@ -80,7 +80,7 @@ function MissionCardView() {
   const { card, status } = p;
   const goals = goalsFor(card, status.part);
   const fam = settings.value.family ?? [];
-  const who = (r: Relation) => (fam.some((f) => f.relation === r) ? RELATIONS[r].en.split(' (')[0] : null);
+  const who = (r: Relation) => (fam.some((f) => f.relation === r) ? RELATIONS[r].en.split(' (')[0] ?? null : null);
   return (
     <section class="card stack mission-card" aria-label="This week's mission">
       <div>
