@@ -1,3 +1,4 @@
+import { ARABIC_SCRIPT, LATIN } from '../../core/fa/chars';
 import { db, DEFAULT_SETTINGS, londonDate, recordMetric, setHabit, ulid, type ErrorRow, type SessionRow, type Settings } from '../../core/db';
 import { learnerFocus } from '../../core/plan/learner';
 import { normalise } from '../../core/fa';
@@ -293,7 +294,12 @@ export async function saveStep(s: SessionRow, accepted: CardDraft[], settings?: 
       const opts = { tool: 'mirror' as const, sessionId: s.id, at: now + i, tags: { mode: st.mode, round: String(i + 1) } };
       await recordMetric('speech.wpm', wpmOf(r), opts);
       const f = r.fluency;
-      if (!f) continue;
+      if (!f) {
+        // No word timings (browser or typed): English a minute from the text and the recording length, for the baseline.
+        const min = (r.durationSec ?? 0) / 60;
+        if (r.text && min > 0) await recordMetric('speech.englishPerMin', r.text.split(/\s+/).filter((w) => LATIN.test(w) && !ARABIC_SCRIPT.test(w)).length / min, { ...opts, tags: { ...opts.tags, rough: '1' } });
+        continue;
+      }
       await recordMetric('speech.pausesPerMin', f.pausesPerMin, opts);
       await recordMetric('speech.longPausesPerMin', f.longPausesPerMin, opts);
       await recordMetric('speech.maxPauseSec', f.maxPauseSec, opts);

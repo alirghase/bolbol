@@ -211,6 +211,10 @@ async function dailyThree(page, where) {
       }
     } catch (e) { await p3.screenshot({ path: '/tmp/shots/fail-retell.png' }); fail('Daily Three retell', `couldn't finish: ${String(e.message).split('\n')[0]}`); }
 
+    // Scores against your own baseline (build 2): after one Daily Three, Me says how many days are left.
+    await p3.goto(BASE + '#/me'); await p3.waitForTimeout(1200);
+    if (!/Daily Three scores[\s\S]*baseline comes after 6 more Daily Three days \(1 of 7 done\)/.test(await p3.locator('body').innerText())) fail('Scores', `Me does not count down to the baseline: ${(await p3.locator('main').innerText()).slice(0, 300).replace(/\n+/g, ' | ')}`);
+
     const round = async (where, fn, expect) => {
       p3.errs = [];
       await closeCelebration(p3);

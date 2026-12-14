@@ -9,6 +9,7 @@ import { SectionList } from './ToolList';
 import { Icon } from '../ui/Icon';
 import { PhraseStats } from './PhraseStats';
 import { FocusCard, LevelCard } from './Plan';
+import { ScoreCard } from '../ui/ScoreCard';
 
 /** Me: the few numbers that matter, the habit grid, and settings. */
 export function Progress() {
@@ -32,6 +33,7 @@ export function Progress() {
 
   return (
     <>
+      <ScoreCard />
       <LevelCard />
       <FocusCard />
 

@@ -488,3 +488,4 @@ a.card.hero:hover { transform: translateY(-2px); }
 .start-bar-text .overline { color: inherit; opacity: 0.7; }
 .start-bar-text .name { font-weight: 650; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .app:has(.start-bar) { padding-block-end: calc(var(--nav-h) + env(safe-area-inset-bottom) + 110px); }
+.score-row { padding-block: 8px; border-block-start: 1px solid var(--line); }

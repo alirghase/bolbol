@@ -54,7 +54,7 @@ export const FAMILIES: Family[] = [
     steps: steps('phrases', [
       [100, '100 phrases known', 'Your first hundred everyday phrases.'],
       [250, '250 phrases known', 'A quarter of the way to a thousand.'],
-      [600, '600 phrases known', "That is self-test 1's phrase mark, reached.", 'Self-test 1 (2 Jan)'],
+      [600, '600 phrases known', "That is self-test 1's phrase mark, reached.", 'Self-test 1 (9 Jan)'],
       [1000, '1,000 phrases known', 'A thousand phrases. The deck lives up to its name.'],
       [1500, '1,500 phrases known', 'Most of what people say day to day is in here now.'],
       [2000, '2,000 phrases known', 'Two thousand. Hardly anything everyday is new to you.'],
@@ -81,9 +81,9 @@ export const FAMILIES: Family[] = [
   {
     id: 'pace', name: 'Speaking pace', blurb: 'Words a minute in a Fluency Mirror round.',
     steps: steps('pace', [
-      [60, '60 words a minute', "Self-test 2's pace, reached in a monologue.", 'Self-test 2 (13 Feb)'],
-      [80, '80 words a minute', "Self-test 3's pace. Conversational speed.", 'Self-test 3 (10 Apr)'],
-      [100, '100 words a minute', "Self-test 4's pace. That's natural speech.", 'Self-test 4 (5 Jun)'],
+      [60, '60 words a minute', "Self-test 2's pace, reached in a monologue.", 'Self-test 2 (9 Mar)'],
+      [80, '80 words a minute', "Self-test 3's pace. Conversational speed.", 'Self-test 3 (9 May)'],
+      [100, '100 words a minute', "Self-test 4's pace. That's natural speech.", 'Re-sit (9 Jun)'],
     ]),
   },
   {
@@ -108,10 +108,10 @@ export const FAMILIES: Family[] = [
   {
     id: 'tests', name: 'Self-test pass marks', blurb: "The monologue part of each phase's self-test, passed in Fluency Mirror's self-test mode.",
     steps: steps('tests', [
-      [1, 'Self-test 1 monologue passed', 'Three minutes with no pause over 5 seconds.', 'Self-test 1 (2 Jan)'],
-      [2, 'Self-test 2 monologue passed', '60 words a minute with under 4 errors a minute.', 'Self-test 2 (13 Feb)'],
-      [3, 'Self-test 3 monologue passed', '80 words a minute on your topic.', 'Self-test 3 (10 Apr)'],
-      [4, 'Self-test 4 monologue passed', '100 words a minute with under 2 errors a minute.', 'Self-test 4 (5 Jun)'],
+      [1, 'Self-test 1 monologue passed', 'Three minutes with no pause over 5 seconds.', 'Self-test 1 (9 Jan)'],
+      [2, 'Self-test 2 monologue passed', '60 words a minute with under 4 errors a minute.', 'Self-test 2 (9 Mar)'],
+      [3, 'Self-test 3 monologue passed', '80 words a minute on your topic.', 'Self-test 3 (9 May)'],
+      [4, 'Self-test 4 monologue passed', '100 words a minute with under 2 errors a minute.', 'Re-sit (9 Jun)'],
     ]),
   },
 ];
