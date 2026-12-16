@@ -64,7 +64,7 @@ async def private_network(request, call_next):
 
 
 _model = None
-VERSION = "0.2.1"
+VERSION = "0.2.2"
 
 
 def model():
@@ -102,17 +102,23 @@ async def transcribe(audio: UploadFile = File(...), hint: str = Form(default="")
         path = f.name
     try:
         t0 = time.time()
-        segments, info = model().transcribe(
-            path, language="fa", word_timestamps=True, vad_filter=True, initial_prompt=hint or None
-        )
-        out = []
-        for s in segments:
-            out.append({
-                "start": s.start,
-                "end": s.end,
-                "text": s.text.strip(),
-                "words": [{"w": w.word.strip(), "start": w.start, "end": w.end, "p": w.probability} for w in (s.words or [])],
-            })
+        try:
+            segments, info = model().transcribe(
+                path, language="fa", word_timestamps=True, vad_filter=True, initial_prompt=hint or None
+            )
+            out = []
+            for s in segments:
+                out.append({
+                    "start": s.start,
+                    "end": s.end,
+                    "text": s.text.strip(),
+                    "words": [{"w": w.word.strip(), "start": w.start, "end": w.end, "p": w.probability} for w in (s.words or [])],
+                })
+        except Exception as e:
+            # An unhandled error becomes a bare 500 without CORS headers, which the browser reports
+            # only as "Failed to fetch". As an HTTPException it keeps them, so Bolbol shows the cause.
+            print(f"  Transcription failed: {type(e).__name__}: {e}", flush=True)
+            raise HTTPException(500, f"The bridge couldn't transcribe this: {type(e).__name__}: {e}") from e
         return {
             "provider": "bridge",
             "model": f"faster-whisper {MODEL.split('/')[-1]}",

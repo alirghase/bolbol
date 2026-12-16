@@ -55,3 +55,35 @@ def test_preflight_from_other_sites_still_refused():
         "Access-Control-Request-Private-Network": "true",
     })
     assert r.status_code == 400
+
+
+def test_audio_decoding_works_with_installed_av():
+    # PyAV 19 dropped an argument faster-whisper 1.2 passes, so every recording failed (Dec 2026).
+    import struct
+    import wave
+
+    from faster_whisper.audio import decode_audio
+
+    path = os.path.join(tempfile.mkdtemp(), "t.wav")
+    with wave.open(path, "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(16000)
+        w.writeframes(struct.pack("<1600h", *([1000, -1000] * 800)))
+    assert len(decode_audio(path)) == 1600
+
+
+def test_transcribe_errors_keep_cors_headers(monkeypatch):
+    class Broken:
+        def transcribe(self, *a, **k):
+            raise TypeError("boom")
+
+    monkeypatch.setattr(main, "model", lambda: Broken())
+    r = c.post(
+        "/transcribe",
+        files={"audio": ("a.webm", b"x", "audio/webm")},
+        headers={"Authorization": f"Bearer {main.TOKEN}", "Origin": "https://alirghase.github.io"},
+    )
+    assert r.status_code == 500
+    assert "boom" in r.json()["detail"]
+    assert r.headers["access-control-allow-origin"] == "https://alirghase.github.io"
