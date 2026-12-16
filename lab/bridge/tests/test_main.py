@@ -32,3 +32,26 @@ def test_transcribe_needs_the_code():
 
 def test_health():
     assert c.get("/health").json()["version"] == main.VERSION
+
+
+def test_preflight_from_bolbol_passes_private_network_check():
+    # Chrome and Brave send this preflight before POST /transcribe from github.io to localhost.
+    r = c.options("/transcribe", headers={
+        "Origin": "https://alirghase.github.io",
+        "Access-Control-Request-Method": "POST",
+        "Access-Control-Request-Headers": "authorization",
+        "Access-Control-Request-Private-Network": "true",
+    })
+    assert r.status_code == 200, r.text
+    assert r.headers["access-control-allow-private-network"] == "true"
+    assert r.headers["access-control-allow-origin"] == "https://alirghase.github.io"
+
+
+def test_preflight_from_other_sites_still_refused():
+    r = c.options("/transcribe", headers={
+        "Origin": "https://evil.example",
+        "Access-Control-Request-Method": "POST",
+        "Access-Control-Request-Headers": "authorization",
+        "Access-Control-Request-Private-Network": "true",
+    })
+    assert r.status_code == 400
