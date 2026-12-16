@@ -33,7 +33,7 @@ export function passMarks(t: { durationSec?: number; wpm?: number; errorsPerMin?
   return out;
 }
 
-const SPOKEN_TOOLS = new Set(['mirror', 'debrief', 'sara', 'shadow']);
+const SPOKEN_TOOLS = new Set(['mirror', 'debrief', 'sara', 'shadow', 'say-it']);
 
 /** Read every number the milestones need. All local: IndexedDB plus Persian 1000's localStorage. */
 export async function measureAll(now = Date.now()): Promise<Measures> {
