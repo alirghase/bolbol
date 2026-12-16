@@ -9,6 +9,7 @@ code only to Bolbol's own origin, which a browser can't fake. Audio never leaves
 Listens on 127.0.0.1 only and refuses other Host headers (no DNS rebinding).
 """
 
+import inspect
 import os
 import secrets
 import tempfile
@@ -37,12 +38,15 @@ TOKEN_FILE.write_text(TOKEN)
 print(f"\n  Bolbol bridge on http://127.0.0.1:{PORT}\n  Model: {MODEL}\n  Bolbol pairs by itself (pairing code, if ever needed: {TOKEN})\n", flush=True)
 
 app = FastAPI(title="Bolbol bridge")
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=ORIGINS,
-    allow_methods=["GET", "POST"],
-    allow_headers=["Authorization"],
-)
+# Chrome and Brave send "Access-Control-Request-Private-Network" in the preflight when a public
+# site (Bolbol on github.io) calls localhost. Newer Starlette answers that preflight itself and
+# refuses it with 400 unless allow_private_network is set, so GET /pair (no preflight) worked but
+# POST /transcribe (Authorization header, so a preflight) failed as "could not reach". Older
+# Starlette lacks the option; the middleware below adds the header for those.
+_cors = dict(allow_origins=ORIGINS, allow_methods=["GET", "POST"], allow_headers=["Authorization"])
+if "allow_private_network" in inspect.signature(CORSMiddleware.__init__).parameters:
+    _cors["allow_private_network"] = True
+app.add_middleware(CORSMiddleware, **_cors)
 
 
 
@@ -60,7 +64,7 @@ async def private_network(request, call_next):
 
 
 _model = None
-VERSION = "0.2.0"
+VERSION = "0.2.1"
 
 
 def model():
