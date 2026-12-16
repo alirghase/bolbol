@@ -37,6 +37,9 @@ export const TOOLS: ToolInfo[] = [
     blurb: 'Hear it, type it, see a character diff.', metric: 'Character error rate', spec: '10-dictation-trainer.md' },
 
   // Speak & write
+  { slug: 'exam', name: 'Monthly test', fa: 'آزمون ماهانه', icon: '📋', tab: 'progress', status: 'ready', phase: 'Plan',
+    blurb: 'The exam on the 9th, with Sara as examiner: six speaking tasks and one writing task on unseen prompts, each marked twice on the five criteria.',
+    metric: 'Speaking score (0–5)', spec: '20-monthly-test.md' },
   { slug: 'transcribe-test', name: 'Transcription test', icon: '🎙️', tab: 'progress', status: 'ready', phase: 'Phase 1',
     blurb: 'Try each speech-to-text service on your own recordings and pick the one that hears colloquial Persian best.' },
   { slug: 'prep', name: 'Session Prep', icon: '📝', tab: 'speak', habit: 5, status: 'planned', phase: 'Phase 2',

@@ -280,6 +280,25 @@ async function dailyThree(page, where) {
       await p3.goto(BASE + '#/tool/listening'); await p3.waitForTimeout(900);
       await p3.getByRole('button', { name: /^Write it/ }).click();
     }, /(Persian voice|Listen with)[\s\S]*Did you get it\?/);
+    // Monthly test with Sara as examiner (D-46): practise one writing and one speaking task, typed, double-marked.
+    await round('Monthly test (Sara), writing practice', async () => {
+      await p3.goto(BASE + '#/tool/exam'); await p3.waitForTimeout(900);
+      if (!/The exam, with Sara as examiner/.test(await p3.locator('body').innerText())) throw new Error('no monthly test home');
+      await p3.goto(BASE + '#/tool/exam/practice/w'); await p3.waitForTimeout(2500);
+      await p3.getByLabel('Your answer').fill('سلام دخترخاله‌ی عزیزم، بهار میام تهران. چی برات بیارم؟');
+      await p3.getByRole('button', { name: 'Done' }).click(); await p3.waitForTimeout(4000);
+    }, /Writing[\s\S]*\d(\.\d)? \/ 5[\s\S]*Marked 2 times/);
+    await round('Monthly test (Sara), speaking practice', async () => {
+      await p3.goto(BASE + '#/tool/exam/practice/s2'); await p3.waitForTimeout(2500);
+      await p3.getByRole('button', { name: /Start thinking time|Start/ }).first().click(); await p3.waitForTimeout(500);
+      const now = p3.getByRole('button', { name: 'Start answering now' });
+      if (await now.isVisible().catch(() => false)) await now.click();
+      await p3.waitForTimeout(1500);
+      const stop = p3.getByRole('button', { name: 'Stop' });
+      if (await stop.isVisible().catch(() => false)) { await stop.click(); await p3.waitForTimeout(2500); }
+      await p3.getByLabel('Your answer').fill('آشپزخونه‌مون کوچیکه ولی خیلی دوستش دارم.');
+      await p3.getByRole('button', { name: /^(Done|Next task|Finish and mark)$/ }).click(); await p3.waitForTimeout(4000);
+    }, /Describe a place[\s\S]*\/ 5[\s\S]*Marked 2 times/);
     await p3.context().close();
 
     // 5. Start (build 4): one button on Today runs the day's rounds in order, each a real tool, chained by the
