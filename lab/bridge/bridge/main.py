@@ -64,7 +64,7 @@ async def private_network(request, call_next):
 
 
 _model = None
-VERSION = "0.2.1"
+VERSION = "0.2.2"
 
 
 def model():
