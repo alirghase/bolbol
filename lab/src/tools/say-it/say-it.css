@@ -1,0 +1,25 @@
+/* Say It Fast (voice game). Reuses Sara's mic button and type row. */
+.sayit-hero { text-align: start; }
+.sayit-stats { gap: 6px; flex-wrap: wrap; }
+.sayit-top { align-items: center; gap: 8px; }
+.sayit-score { font-size: 1.125rem; font-weight: 700; font-variant-numeric: tabular-nums; background: var(--accent-soft); color: var(--accent); }
+.sayit-streak { background: var(--warning-soft); color: var(--warning); }
+.sayit-clock { font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.sayit-clock.low { color: var(--danger); }
+.sayit-bar { block-size: 6px; border-radius: 3px; background: var(--surface-2); overflow: hidden; }
+.sayit-bar i { display: block; block-size: 100%; background: var(--accent); transition: inline-size 100ms linear; }
+.sayit-card { min-block-size: 190px; justify-content: center; animation: sayit-in 180ms var(--ease, ease-out); }
+.sayit-en { font-size: 1.6rem; font-weight: 600; line-height: 1.25; margin: 0; }
+.sayit-live { margin: 0; }
+.sayit-ok { border-inline-start: 4px solid var(--success); background: var(--success-soft); }
+.sayit-warn { border-inline-start: 4px solid var(--warning); }
+.sayit-bad { border-inline-start: 4px solid var(--danger); }
+.sayit-forms .big-fa { font-size: 1.75rem; }
+.sayit-actions { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px; }
+.sayit-actions > :first-child { justify-self: start; }
+.sayit-actions > :last-child { justify-self: end; }
+.sayit-final { font-size: 3.5rem; font-weight: 800; margin: 0; font-variant-numeric: tabular-nums; }
+.sayit-miss { padding-block: 8px; border-block-start: 1px solid var(--hairline); }
+.sayit-past li { gap: 10px; padding-block: 6px; }
+@keyframes sayit-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .sayit-card { animation: none; } .sayit-bar i { transition: none; } }

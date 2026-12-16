@@ -23,6 +23,7 @@ const BUILT: Record<string, () => Promise<ToolComponent>> = {
   'clip-miner': () => import('../tools/clip-miner').then((m) => m.ClipMiner),
   listening: () => import('../tools/listening').then((m) => m.Listening),
   sara: () => import('../tools/sara').then((m) => m.Sara),
+  'say-it': () => import('../tools/say-it').then((m) => m.SayIt),
   exam: () => import('../tools/exam').then((m) => m.Exam),
 };
 

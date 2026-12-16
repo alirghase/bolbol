@@ -50,6 +50,8 @@ export const TOOLS: ToolInfo[] = [
     blurb: 'Bedtime journal: mechanical fixes, Claude corrections, spoken and formal rewrites, then rewrite from memory.', metric: 'Written errors per 100 words', spec: '03-daftar.md' },
   { slug: 'sara', name: 'Sara Voice', fa: 'سارا', icon: '💬', tab: 'speak', habit: 5, status: 'ready', phase: 'Phase 4',
     blurb: 'Talk back and forth with Sara, a Tehrani friend. Stuck? She gives you the Persian and has you say it. Voice or typed.', metric: 'Minutes spoken', spec: '11-sara-voice.md' },
+  { slug: 'say-it', name: 'Say It Fast', fa: 'سریع بگو', icon: '⚡', tab: 'speak', habit: 5, status: 'ready', phase: 'Game',
+    blurb: 'A 60-second voice game: see an English line, say it in spoken Tehrani out loud. Points, speed bonus and streaks; misses come back.', metric: 'Score per round', spec: '21-say-it-fast.md' },
   { slug: 'mirror', name: 'Fluency Mirror', icon: '🪞', tab: 'speak', habit: 4, status: 'ready', phase: 'Phase 1',
     blurb: 'Monologue and 4-3-2 recorder with words per minute, pauses and 3 fixes.', metric: 'Words per minute', spec: '05-fluency-mirror.md' },
   { slug: 'shadow', name: 'Shadow Coach', icon: '👥', tab: 'speak', habit: 4, status: 'planned', phase: 'Phase 4',
