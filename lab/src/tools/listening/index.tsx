@@ -14,6 +14,7 @@ import { go } from '../../ui/router';
 import { FaText } from '../../ui/FaText';
 import { Icon } from '../../ui/Icon';
 import { ListenReview } from '../../ui/ListenReview';
+import { WatchList } from '../../ui/WatchList';
 import { SegmentDrill, type Gloss } from '../../ui/SegmentDrill';
 import { useSegmentPlayer } from '../../ui/player';
 import {
@@ -136,6 +137,8 @@ function Home() {
         </button>
         <AzureUsage />
       </section>
+
+      <WatchList />
 
       {rendered > 0 && (
         <a class="card tool ready" href="#/tool/listening/pack">
