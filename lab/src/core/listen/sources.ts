@@ -4,6 +4,8 @@
  * used where a show has no single stable home, so a renamed feed doesn't break the list.
  */
 
+import { pickUrl, WATCH } from '../plan/watch';
+
 export type Step = 'bridge' | 'native' | 'screen';
 
 export interface ListenSource {
@@ -45,10 +47,8 @@ export const SOURCES: ListenSource[] = [
     why: "Asghar Farhadi's film: fast, natural, middle-class Tehrani arguments. Watch it where it's legally streamed." },
   { name: 'About Elly', fa: 'درباره الی', kind: 'film', step: 'screen', href: yt('درباره الی'),
     why: 'Friends on a weekend trip: overlapping, casual Tehrani talk.' },
-  { name: 'Pavarchin', fa: 'پاورچین', kind: 'series', step: 'screen', href: yt('سریال پاورچین'),
-    why: 'Classic Tehran sitcom from the early 2000s. Short scenes, everyday speech, lots of repetition.' },
-  { name: 'Paytakht', fa: 'پایتخت', kind: 'series', step: 'screen', href: yt('سریال پایتخت'),
-    why: 'Hugely popular family comedy. Some characters speak with a Mazandarani accent, so start with the Tehran scenes.' },
-  { name: 'Shahrzad', fa: 'شهرزاد', kind: 'series', step: 'screen', href: yt('سریال شهرزاد'),
-    why: 'Period drama set in 1950s Tehran. Slower and a little more literary: good for formal Persian from April.' },
+  // The hand-checked YouTube series and films (official channels, direct links) live in core/plan/watch.ts.
+  ...WATCH.filter((p) => p.kind === 'series' || p.kind === 'film').map((p): ListenSource => ({
+    name: p.title, fa: p.fa, kind: p.kind === 'film' ? 'film' : 'series', step: 'screen', href: pickUrl(p), why: p.why,
+  })),
 ];
