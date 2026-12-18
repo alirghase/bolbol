@@ -58,16 +58,17 @@ function CoachHome({ start, done, prefs, savePrefs }: { start: (f: Focus) => voi
         </section>
       )}
       <section class="card stack">
-        <FaText as="div" class="coach-hi">سلام! بریم فعل تمرین کنیم؟</FaText>
+        <FaText as="div" class="coach-hi">فردا باید زود ___ (رسیدن، ما)</FaText>
         <p class="small muted" style={{ margin: 0 }}>
-          One question at a time. Answer in Persian or Finglish, typed or said. When you miss one, you get the rule and the parts:
+          Verbs inside real sentences, one at a time: fill the gap, say the whole line in Persian, or fix a mistake. Typed or said, in Persian or Finglish. Miss one and you get the rule and the parts:
         </p>
         <FaText as="div" class="coach-eg">ب + رس + یم = برسیم</FaText>
-        <button class="btn" onClick={() => start({ kind: 'mixed' })}><Icon name="play" size={18} />Quick mixed drill</button>
+        <button class="btn" onClick={() => start({ kind: 'mixed' })}><Icon name="play" size={18} />Start</button>
       </section>
 
-      <section class="card stack">
-        <h3 style={{ margin: 0 }}>Or one verb</h3>
+      <details class="card stack">
+        <summary><b>Pick a verb or a pattern</b> <span class="small faint">optional</span></summary>
+        <h3 style={{ margin: 0 }}>One verb</h3>
         <div class="coach-grid">
           {CORE_VERBS.map((id) => {
             const v = verbById(id)!;
@@ -79,10 +80,7 @@ function CoachHome({ start, done, prefs, savePrefs }: { start: (f: Focus) => voi
             );
           })}
         </div>
-      </section>
-
-      <section class="card stack">
-        <h3 style={{ margin: 0 }}>Or one pattern</h3>
+        <h3 style={{ margin: 0 }}>One pattern</h3>
         <div class="coach-grid">
           {PATTERNS.map((p) => (
             <button key={p} class="coach-pick" onClick={() => start({ kind: 'pattern', pattern: p })}>
@@ -91,7 +89,7 @@ function CoachHome({ start, done, prefs, savePrefs }: { start: (f: Focus) => voi
             </button>
           ))}
         </div>
-      </section>
+      </details>
 
       <section class="stats">
         <MetricTile label="Answered this week" value={week?.answers || undefined} empty="Do a drill to start counting" />

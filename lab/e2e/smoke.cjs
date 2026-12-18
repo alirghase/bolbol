@@ -16,7 +16,7 @@ const BASE = `http://localhost:${PORT}/`;
 
 const registry = readFileSync(resolve(LAB, 'src/tools/registry.ts'), 'utf8');
 const ready = [...registry.matchAll(/slug: '([a-z0-9-]+)'[^\n]*status: 'ready'/g)].map((m) => m[1]).filter((s) => s !== 'phrases');
-const routes = ['#/', '#/practice', '#/me', '#/plan', '#/settings', '#/milestones', ...ready.map((s) => `#/tool/${s}`), 'phrases/'];
+const routes = ['#/', '#/practice', '#/stage', '#/me', '#/plan', '#/settings', '#/milestones', ...ready.map((s) => `#/tool/${s}`), 'phrases/'];
 
 // Serve Persian 1000's data beside the build, as the Pages deploy does.
 mkdirSync(resolve(LAB, 'dist/phrases'), { recursive: true });

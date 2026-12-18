@@ -51,7 +51,7 @@ export function Sara({ sub }: { sub?: string }) {
   const run = sub?.startsWith('mission/') ? sub.slice(8) as RunKind : undefined;
   return (
     <KeyGate need={['anthropic']} why="Sara is Claude, chatting with you in Tehrani Persian.">
-      {run && ['rehearse', 'hard', 'rerun'].includes(run) ? <MissionStart run={run} /> : sub ? <Chat id={sub} /> : <Home />}
+      {run && ['rehearse', 'hard', 'rerun'].includes(run) ? <MissionStart run={run} /> : sub === 'mission' ? <MissionCardView /> : sub ? <Chat id={sub} /> : <Home />}
     </KeyGate>
   );
 }
@@ -190,7 +190,6 @@ function Home() {
 
   return (
     <>
-      <MissionCardView />
       <section class="card stack sara-intro">
         <FaText as="div" class="sara-hello">سلام! چطوری؟ بیا یه کم گپ بزنیم.</FaText>
         <p class="small muted" style={{ margin: 0 }}>Sara is a friend from Tehran. Talk back and forth; when you don't know how to say something, she gives you the Persian and has you say it.</p>
@@ -221,11 +220,11 @@ function Home() {
       <section class="card stack">
         <h2>How Sara sounds and hears you</h2>
         <div class="small sara-how">
-          <div><b>Her voice:</b> {voice === 'azure' ? "Dilara, Azure's Persian voice." : voice === 'device' ? "your device's Persian voice." : 'text only on this device.'}
-            {voice !== 'azure' && <> For a natural Tehrani voice, <a href="#/settings/azureSpeech">add Azure Speech</a> (free for about 5 hours a month).</>}</div>
+          <div><b>Her voice:</b> {voice === 'azure' ? "Dilara, Azure's Persian voice." : voice === 'bridge' ? 'Dilara, free through the bridge on your Mac.' : voice === 'device' ? "your device's Persian voice." : 'text only on this device.'}
+            {voice === 'none' || voice === 'device' ? <> To hear her, run the bridge on your Mac (Settings, Speech) and open Bolbol on the Mac.</> : null}</div>
           <div><b>Hearing you:</b> {ear.kind === 'service' ? `${ear.t.label}.` : ear.kind === 'browser' ? "your browser's speech recognition (free)." : "this browser can't listen, so you'll type."}
             {ear.kind !== 'service' && <> Typing always works too.</>}</div>
-          <div><b>Cost:</b> a 15-minute chat is roughly $0.15–0.30 of your API credit, including the review at the end. Typing costs the same as talking; only the voice is extra, and that's on Azure's free tier.</div>
+          <div><b>Cost:</b> a 15-minute chat is roughly $0.15–0.30 of your API credit, including the review at the end. Typing costs the same as talking; the voice and hearing through the bridge are free.</div>
         </div>
       </section>
 

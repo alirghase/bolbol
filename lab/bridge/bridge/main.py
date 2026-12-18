@@ -64,7 +64,7 @@ async def private_network(request, call_next):
 
 
 _model = None
-VERSION = "0.2.2"
+VERSION = "0.3.0"
 
 
 def model():
@@ -83,7 +83,7 @@ def paired(authorization: str = Header(default="")):
 
 @app.get("/health")
 def health():
-    return {"model": MODEL, "version": VERSION, "ready": _model is not None}
+    return {"model": MODEL, "version": VERSION, "ready": _model is not None, "speak": True}
 
 
 @app.get("/pair")
@@ -91,7 +91,7 @@ def pair(origin: str = Header(default="")):
     """Bolbol pairs by itself. Browsers always send Origin and pages can't change it, so only Bolbol gets the code."""
     if origin not in ORIGINS:
         raise HTTPException(403, "Only Bolbol can pair")
-    return {"token": TOKEN, "model": MODEL, "version": VERSION}
+    return {"token": TOKEN, "model": MODEL, "version": VERSION, "speak": True}
 
 
 @app.post("/transcribe", dependencies=[Depends(paired)])
@@ -129,6 +129,39 @@ async def transcribe(audio: UploadFile = File(...), hint: str = Form(default="")
         }
     finally:
         os.unlink(path)
+
+
+# Sara's voice, free: Microsoft's Persian neural voices through edge-tts (the read-aloud voices in
+# Edge), so Bolbol speaks without an Azure key. Text goes to Microsoft; audio comes back as MP3.
+VOICES = {"fa-IR-DilaraNeural", "fa-IR-FaridNeural"}
+
+
+@app.post("/speak", dependencies=[Depends(paired)])
+async def speak(text: str = Form(...), voice: str = Form(default="fa-IR-DilaraNeural"), rate: str = Form(default="+0%")):
+    """One sentence of Persian as MP3."""
+    import re
+
+    import edge_tts
+    from fastapi.responses import Response
+
+    text = text.strip()[:1000]
+    if not text:
+        raise HTTPException(400, "Nothing to say")
+    if voice not in VOICES:
+        raise HTTPException(400, f"Unknown voice: {voice}")
+    if not re.fullmatch(r"[+-]\d{1,2}%", rate):
+        rate = "+0%"
+    audio = bytearray()
+    try:
+        async for chunk in edge_tts.Communicate(text, voice, rate=rate).stream():
+            if chunk["type"] == "audio":
+                audio += chunk["data"]
+    except Exception as e:  # offline, Microsoft refused, a changed protocol
+        print(f"  Speaking failed: {type(e).__name__}: {e}", flush=True)
+        raise HTTPException(502, f"The bridge couldn't get the voice: {type(e).__name__}: {e}") from e
+    if not audio:
+        raise HTTPException(502, "The voice service sent no audio")
+    return Response(bytes(audio), media_type="audio/mpeg")
 
 
 MAX_FETCH = 500 * 1024 * 1024

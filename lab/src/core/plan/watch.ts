@@ -83,5 +83,5 @@ export const WATCH_ROUTINE: string[] = [
   'Three times a week: one episode with Persian subtitles on (auto captions if that is all there is). Don\u2019t pause much the first time.',
   'The next day: rewatch one 2\u20133 minute scene you liked, first with no subtitles, then with them. Add 3 lines to your deck.',
   'Shadow one minute of that scene: play it at 0.75\u00d7 and speak along three times, then once at normal speed.',
-  'Majid: this week\u2019s lesson from Today, then tell it back to Sara for 2 minutes.',
+  'Then tell the scene back to Sara for 2 minutes.',
 ];

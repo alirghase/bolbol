@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'preact/hooks';
 import { db, habitDay, londonDate, type HabitNo } from '../core/db';
-import { episodeOn, watchUrl, MAJID_CHANNEL } from '../core/plan/majid';
 import { goalsFor, missionOn, nextMission, savedMissionRuns, RELATIONS } from '../core/plan/missions';
 import { rampFor, totalMins, LEVELS, type Level, type Ramp, type Round, type RoundId } from '../core/plan/start';
 import { activate, begin, current, finish, rounds, run, setLevel, skip, today, undo, type RunState } from '../ui/startRun';
@@ -63,9 +62,8 @@ export function StartCard() {
   );
 }
 
-/** #/start: the day's rounds, the level, and the two inline rounds (Majid, next mission). */
+/** #/start: the day's rounds, the level, and the inline next-mission round. */
 export function StartPage({ sub }: { sub?: string }) {
-  if (sub === 'majid') return <MajidRound />;
   if (sub === 'mission') return <NextMissionRound />;
   return <Rounds />;
 }
@@ -75,7 +73,6 @@ function Rounds() {
   if (!ramp || !r) return <p class="muted">Loading…</p>;
   const rs = rounds(r);
   const c = current(r, auto);
-  const ep = episodeOn(r.date);
   return (
     <>
       <section class="card stack">
@@ -105,7 +102,6 @@ function Rounds() {
               <div class="grow">
                 <div class="name">{x.name} <span class="small faint">{x.mins} min{skipped ? ' · skipped' : ''}</span></div>
                 <div class="small muted"><Mixed text={x.how} /></div>
-                {x.id === 'listen' && ep && <div class="small muted">Warm-up, optional: 10 minutes of Majid, <a href={watchUrl(ep.id)} target="_blank" rel="noopener">{ep.title}</a>.</div>}
                 {x.id === 'talk' && <div class="small"><a href="#/tool/sara/mission/rerun">No friend today? Rerun an old mission with Sara</a></div>}
               </div>
               <a class="open" href={x.href} onClick={() => activate(r)} aria-label={`Open ${x.name}`}><Icon name="chevron" size={20} /></a>
@@ -115,30 +111,6 @@ function Rounds() {
       </section>
       {c && <button class="btn ghost sm" onClick={() => skip(r, c.id, auto)}>Skip {c.name} today</button>}
     </>
-  );
-}
-
-/** Sunday: this week's Majid episode, on YouTube (never embedded or copied). */
-function MajidRound() {
-  const ep = episodeOn(londonDate());
-  return (
-    <section class="card stack">
-      <div class="overline">Majid · week {ep?.week ?? '–'}</div>
-      {ep ? (
-        <>
-          <div class="headline">{ep.title}</div>
-          <p class="small muted" style={{ margin: 0 }}><Mixed text={ep.why} /></p>
-          <ol class="small" style={{ margin: 0, paddingInlineStart: 20 }}>
-            <li>Watch it once at normal speed with no subtitles.</li>
-            <li>Pause after each example and say it before he does.</li>
-            <li>Then the next round: tell it back in Persian for 2 minutes.</li>
-          </ol>
-          <a class="btn" href={watchUrl(ep.id)} target="_blank" rel="noopener"><Icon name="external" size={18} /> Watch on YouTube</a>
-          {ep.also && <a class="small" href={watchUrl(ep.also.id)} target="_blank" rel="noopener">Want more? {ep.also.title}</a>}
-        </>
-      ) : <a class="btn" href={MAJID_CHANNEL} target="_blank" rel="noopener">Open Majid's channel</a>}
-      <p class="small faint" style={{ margin: 0 }}>Opens Majid's own video on YouTube. Bolbol never copies it.</p>
-    </section>
   );
 }
 

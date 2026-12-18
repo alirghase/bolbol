@@ -97,7 +97,7 @@ function Home() {
 function PastRow({ s }: { s: SessionRow }) {
   const st = stateOf(s);
   const sp = speakingScore(st);
-  const label = st.kind === 'full' ? `Test · ${st.month}` : st.kind === 'drift' ? `Drift check · ${st.month}` : `Practice · ${taskDef(st.tasks[0]!).name}`;
+  const label = st.kind === 'stage' ? `Stage ${st.stageNo} test` : st.kind === 'full' ? `Test · ${st.month}` : st.kind === 'drift' ? `Drift check · ${st.month}` : `Practice · ${taskDef(st.tasks[0]!).name}`;
   const value = st.kind === 'drift'
     ? (st.drift !== undefined ? `moved ${st.drift}` : '')
     : st.kind === 'practice' ? (st.answers[st.tasks[0]!]?.final?.score ?? '').toString() : sp !== undefined ? `speaking ${sp}` : '';
@@ -310,7 +310,11 @@ function Results({ s, onChange }: { s: SessionRow; onChange: (s: SessionRow) => 
   return (
     <>
       <section class="card stack">
-        <div class="overline">{st.kind === 'full' ? `Monthly test · ${MONTHS[st.index] ?? st.month}` : st.kind === 'drift' ? 'Drift check' : 'Practice'}</div>
+        <div class="overline">{st.kind === 'stage' ? `Stage ${st.stageNo} test` : st.kind === 'full' ? `Monthly test · ${MONTHS[st.index] ?? st.month}` : st.kind === 'drift' ? 'Drift check' : 'Practice'}</div>
+        {st.kind === 'stage' && (
+          <h2 style={{ margin: 0 }}>{st.passed ? `Passed. Stage ${(st.stageNo ?? 0) + 1} is open.` : 'Not yet.'}{sp !== undefined ? ` Speaking ${sp} / 5` : ''}</h2>
+        )}
+        {st.kind === 'stage' && !st.passed && <p class="small" style={{ margin: 0 }}>The bar is speaking 3.5 and every task at 3 or more. Work on the top fixes below, then take it again with your tutor's go.</p>}
         {st.kind === 'drift'
           ? <h2 style={{ margin: 0 }}>{st.drift === undefined ? 'No change measured' : st.drift > DRIFT_LIMIT ? `Moved ${st.drift}: this month's comparison doesn't count` : `Moved ${st.drift}: the examiner is steady`}</h2>
           : sp !== undefined && st.kind === 'full' && <h2 style={{ margin: 0 }}>Speaking {sp} / 5</h2>}
@@ -318,7 +322,7 @@ function Results({ s, onChange }: { s: SessionRow; onChange: (s: SessionRow) => 
         <p class="small muted" style={{ margin: 0 }}>Marking cost ${st.costUsd.toFixed(2)}.</p>
       </section>
       {st.tasks.map((t) => st.answers[t] && <TaskResult key={t} st={st} a={st.answers[t]!} onDispute={async (v) => onChange(await setDisputed(s, t, v))} />)}
-      <a class="btn ghost" href="#/tool/exam">Back to the monthly test</a>
+      {st.kind === 'stage' ? <a class="btn ghost" href="#/stage">Back to your stages</a> : <a class="btn ghost" href="#/tool/exam">Back to the monthly test</a>}
     </>
   );
 }

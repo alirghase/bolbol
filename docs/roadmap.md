@@ -25,6 +25,14 @@ The tutor-tournament plan ([doc](https://claude.ai/artifact/V3C6YX57PXJnRgrdRL3R
 - [x] Monthly test with Sara as examiner: six speaking tasks + writing, unseen prompts per month, double marking, drift check (16 Dec, D-46, docs/tools/20-monthly-test.md). Anchor eval written, not yet run.
 - [x] B4 Start on Today: rounds in order of value, each still its own game, earned 60 → 90 → 120 ramp (shipped 14 Dec, D-44), plus the Sunday session and this week's Majid episode (`core/plan/majid.ts`).
 
+## Tutor plan builds (adopted 17 Dec 2026)
+
+The chat is the tutor (evening agenda, marking); the app is where the work happens.
+
+- [x] B3 Trim Today (18 Dec, D-47): three modes (Phrases, Verbs in sentences, Talk with Sara) and the current stage; everything else under More. Verb Coach asks sentences only. Stage tests for the six stages (`core/plan/stages.ts`, exam `kind: 'stage'`). The Claude key is pasted once and follows the learner to signed-in devices. Sara speaks free through the bridge (D-48). Deviation: the stage test has no 20-item quiz or listening clips yet (speaking + writing only).
+- [ ] B1 Tutor inbox: a synced agenda Claude writes, shown on Today; fixes become cards and error rows.
+- [ ] B2 Knowledge tree (`tree.json`) on Me, engine separate from the Persian pack.
+
 ---
 
 ## Phase 1 · Foundations (7 Dec – 3 Jan)

@@ -51,7 +51,7 @@ function Overview() {
       <h2>Switch on the AI</h2>
       <p class="small muted" style={{ margin: 0 }}>
         {done === 3 ? 'Everything is switched on.' : `${done} of 3 switched on. Paste each key once, below, and tap Test.`}{' '}
-        Keys stay in this browser and are only sent to their own company.
+        Keys are only sent to their own company. Your Claude key is copied to your other devices signed in to Sync; the others stay on this device.
       </p>
       <div>
         {rows.map(([icon, name, what, st]) => (
@@ -146,13 +146,17 @@ export function KeySetup({ focus }: { focus?: string }) {
           <li>Open <b>API keys</b>, tap <b>Create key</b>, name it <b>Bolbol</b>, and copy it. It starts with <code>sk-ant-</code> and is shown only once.</li>
           <li>Paste it below and tap <b>Test key</b>. The test costs well under a penny.</li>
         </>}
-        fields={
+        fields={<>
           <label class="field">
             Claude key
             <input type="password" autocomplete="off" spellcheck={false} value={s.keys.anthropic ?? ''} placeholder="sk-ant-…"
               onInput={(e) => setKey('anthropic', e.currentTarget.value)} />
           </label>
-        } />
+          <label class="row small" style={{ gap: 8, flexWrap: 'nowrap' }}>
+            <input type="checkbox" checked={s.shareClaudeKey !== false} onChange={(e) => updateSettings({ shareClaudeKey: e.currentTarget.checked })} />
+            <span>Copy this key to my other devices signed in to Sync</span>
+          </label>
+        </>} />
 
       <KeyCard k="azureSpeech" title="Azure Speech key" time="about 10 minutes" open={focus === 'azureSpeech' || (firstMissing === 'azureSpeech' && !s.keys.azureSpeech?.key)}
         unlocks="Measures your speed and pauses in Speaking mode, tells you and your friend apart in Debrief, and gives cards a natural Persian voice. The free tier covers 5 hours of speech a month."

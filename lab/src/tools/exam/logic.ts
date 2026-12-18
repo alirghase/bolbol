@@ -5,6 +5,7 @@ import { clampSeverity } from '../../core/claude/schemas';
 import { redact, type Redaction } from '../../core/privacy/redact';
 import { MARK_SYSTEM, SIBLING_SYSTEM, markInput } from './prompts';
 import { MarkOut, SiblingOut } from './schema';
+import { stageByN, stagePassed } from '../../core/plan/stages';
 import { TASKS, promptFor, promptIndex, taskDef, type TaskId, type TaskPrompt } from './tasks';
 
 export const CRITERIA = ['task', 'range', 'accuracy', 'coherence', 'register'] as const;
@@ -45,7 +46,7 @@ export interface Answer {
   error?: string;
 }
 
-export type ExamKind = 'full' | 'practice' | 'drift';
+export type ExamKind = 'full' | 'practice' | 'drift' | 'stage';
 
 export interface ExamState {
   kind: ExamKind;
@@ -61,6 +62,9 @@ export interface ExamState {
   /** Drift checks: the baseline session re-marked, and how far it moved. */
   driftOf?: string;
   drift?: number;
+  /** Stage tests: which stage, and whether it was passed. */
+  stageNo?: number;
+  passed?: boolean;
 }
 
 // ---------- pure helpers (tested) ----------
@@ -159,6 +163,25 @@ export async function createExam(kind: 'full' | 'practice', tasks: TaskId[], dat
   return row;
 }
 
+/** A stage test: that stage's own prompts, unseen, marked like the monthly test. */
+export async function createStageExam(n: number, date = new Date()): Promise<SessionRow> {
+  const stage = stageByN(n);
+  if (!stage) throw new Error(`There is no stage ${n}.`);
+  const tasks = Object.keys(stage.prompts) as TaskId[];
+  const answers: ExamState['answers'] = {};
+  for (const t of tasks) answers[t] = { task: t, prompt: stage.prompts[t]!, text: '', heardBy: 'typed' };
+  const st: ExamState = { kind: 'stage', stageNo: n, month: monthOf(date), index: promptIndex(date), tasks, answers, redactions: [], costUsd: 0, stage: 'answering' };
+  const row: SessionRow = { id: ulid(), tool: 'exam', startedAt: Date.now(), status: 'captured', analysis: st, mode: 'stage', updatedAt: Date.now() };
+  await db.sessions.put(row);
+  return row;
+}
+
+/** Stages passed, from the synced metrics (so every device and the tutor see the same). */
+export async function passedStages(): Promise<number[]> {
+  const rows = await db.metrics.where('[name+at]').between(['stage.passed', 0], ['stage.passed', Infinity]).toArray();
+  return [...new Set(rows.map((r) => r.value))].sort((a, b) => a - b);
+}
+
 /** The prompt an answer uses: a practice sibling if one was set, else this month's bank prompt. */
 export function promptOf(st: ExamState, task: TaskId): TaskPrompt {
   return st.answers[task]?.prompt ?? promptFor(task, monthDate(st.month));
@@ -250,6 +273,7 @@ async function finish(s: SessionRow): Promise<SessionRow> {
   const tags = { kind: st.kind, month: st.month };
   const now = Date.now();
   const errors: ErrorRow[] = [];
+  let passed: boolean | undefined;
   if (st.kind !== 'drift') {
     for (const t of st.tasks) {
       const a = st.answers[t];
@@ -264,8 +288,14 @@ async function finish(s: SessionRow): Promise<SessionRow> {
         });
       }
     }
-    const sp = st.kind === 'full' ? speakingScore(st) : undefined;
-    if (sp !== undefined) await recordMetric('exam.speaking', sp, { tool: 'exam', sessionId: s.id, tags });
+    const sp = st.kind === 'full' || st.kind === 'stage' ? speakingScore(st) : undefined;
+    if (sp !== undefined && st.kind === 'full') await recordMetric('exam.speaking', sp, { tool: 'exam', sessionId: s.id, tags });
+    if (st.kind === 'stage' && st.stageNo) {
+      const scores = st.tasks.map((t) => st.answers[t]?.final?.score).filter((x): x is number => x !== undefined);
+      passed = stagePassed(sp, scores) && !isVoid(st);
+      if (sp !== undefined) await recordMetric('stage.speaking', sp, { tool: 'exam', sessionId: s.id, tags: { stage: String(st.stageNo) } });
+      if (passed) await recordMetric('stage.passed', st.stageNo, { tool: 'exam', sessionId: s.id });
+    }
     if (errors.length) await db.errors.bulkPut(errors);
   }
   let drift: number | undefined;
@@ -278,7 +308,7 @@ async function finish(s: SessionRow): Promise<SessionRow> {
   const next: SessionRow = {
     ...s, status: 'done', wordCount: words, updatedAt: now,
     metrics: Object.fromEntries(st.tasks.flatMap((t) => (st.answers[t]?.final ? [[t, st.answers[t]!.final!.score]] : []))),
-    analysis: { ...st, stage: 'done', ...(drift !== undefined ? { drift } : {}) },
+    analysis: { ...st, stage: 'done', ...(drift !== undefined ? { drift } : {}), ...(passed !== undefined ? { passed } : {}) },
   };
   await db.sessions.put(next);
   return next;

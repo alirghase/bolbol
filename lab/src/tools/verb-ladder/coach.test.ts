@@ -78,16 +78,18 @@ describe('adapting difficulty (the learner’s rules)', () => {
     expect(d.text).toMatch(/hint/);
     expect(streaks([res('wrong'), res('wrong'), res('wrong')]).wrong).toBe(3);
   });
-  it('rotates through every exercise type, starting with a plain conjugation', () => {
-    expect(nextKind([])).toBe('conjugate');
+  it('rotates through every sentence exercise, never a verb on its own', () => {
+    expect(nextKind([])).toBe('fill');
     const done: Result[] = [];
     const seen = new Set<string>();
-    for (let i = 0; i < KINDS.length; i++) {
+    for (let i = 0; i < KINDS.length * 2; i++) {
       const k = nextKind(done);
       seen.add(k);
       done.push(res('correct', { kind: k }));
     }
-    expect(seen.size).toBe(KINDS.length);
+    expect(seen.has('conjugate')).toBe(false);
+    expect(seen.size).toBe(KINDS.length - 1);
+    expect(buildInput({ focus: { kind: 'mixed' }, results: [], earlier: [] })).toMatch(/Never ask for a verb on its own/);
   });
   it('asks for a summary every 10 questions', () => {
     const nine = Array.from({ length: 9 }, () => res('correct'));
@@ -117,7 +119,9 @@ describe('turns', () => {
   });
   it('starts instantly from the engine where it can', () => {
     const s = starter({ kind: 'verb', verb: 'residan' }, () => 0.1)!;
-    expect(s.kind).toBe('conjugate');
+    expect(s.kind).toBe('fill');
+    expect(s.fa).toContain('___');
+    expect(prepare(s).fa).toContain(faKey(s.answers[0]!.fa));
     expect(s.verb).toBe('residan');
     expect(s.answers[0]!.fa).toBeTruthy();
     expect(starter({ kind: 'pattern', pattern: 'compound' }, () => 0.4)!.verb).toMatch(/-(kardan|dadan)$/);

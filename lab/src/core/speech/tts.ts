@@ -77,6 +77,36 @@ export async function speakAzure(
   return { key: k, blob, cached: false };
 }
 
+/**
+ * The same Persian neural voices, free, through the bridge on the learner's Mac (lab/bridge POST
+ * /speak, edge-tts). Shares the cache with Azure, so a line rendered either way plays offline later.
+ */
+export async function speakBridge(
+  text: string, voice: Voice, bridge: { url?: string; token?: string }, opts: { signal?: AbortSignal } = {},
+): Promise<{ key: string; blob: Blob; cached: boolean }> {
+  const k = await ttsKey(voice, text);
+  const hit = await db.ttsCache.get(k);
+  if (hit) return { key: k, blob: hit.blob, cached: true };
+  if (!bridge.token) throw new TtsError('no-key', 'The bridge on your Mac is not paired yet.');
+  const form = new FormData();
+  form.append('text', text);
+  form.append('voice', voice);
+  let res: Response;
+  try {
+    res = await fetch(`${(bridge.url || 'http://localhost:8765').replace(/\/$/, '')}/speak`, {
+      method: 'POST', headers: { Authorization: `Bearer ${bridge.token}` }, body: form, signal: opts.signal,
+    });
+  } catch (e) {
+    if (e instanceof DOMException && e.name === 'AbortError') throw e;
+    throw new TtsError('network', "Couldn't reach the bridge on your Mac. Is it still running?");
+  }
+  if (res.status === 404) throw new TtsError('other', 'This bridge is too old to speak. Restart it to update.');
+  if (!res.ok) throw new TtsError('other', `The bridge said ${res.status}: ${(await res.text().catch(() => '')).slice(0, 160)}`);
+  const blob = new Blob([await res.arrayBuffer()], { type: 'audio/mpeg' });
+  await db.ttsCache.put({ key: k, blob, voice, chars: 0, at: Date.now() });
+  return { key: k, blob, cached: false };
+}
+
 /** Azure characters rendered this calendar month (the free tier's period). */
 export async function azureCharsThisMonth(now = new Date()): Promise<number> {
   const start = new Date(now.getFullYear(), now.getMonth(), 1).getTime();

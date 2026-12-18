@@ -1,4 +1,3 @@
-import { londonDate } from '../core/db';
 import { dayFor, WEEKS, weekFor } from '../core/plan/plan';
 import { SECTIONS, TOOLS, type Section, type ToolInfo } from '../tools/registry';
 import { FaText } from '../ui/FaText';
@@ -36,42 +35,37 @@ export function planTools(date: string): { now: Set<string>; nextWeek: Map<strin
   return { now, nextWeek };
 }
 
-/** Practice: what the plan uses now, grouped; the other built tools and what's coming are folded away. */
+/**
+ * More: every built tool, out of the way of the three modes on Today (B3, 18 Dec). Nothing here is
+ * needed day to day; the tutor in the chat names one when it helps.
+ */
 export function Practice() {
-  const { now, nextWeek } = planTools(londonDate());
   const ready = TOOLS.filter((t) => t.status === 'ready' && t.tab !== 'progress');
-  const inPlan = ready.filter((t) => now.has(t.slug));
-  const more = ready.filter((t) => !now.has(t.slug));
-  const later = TOOLS.filter((t) => t.status !== 'ready');
+  const later = TOOLS.filter((t) => t.status !== 'ready' && !t.hidden);
   return (
     <>
+      <p class="small muted" style={{ margin: 0 }}>Everything else Bolbol can do. You don't need any of it day to day: Today's three modes are the course, and your tutor will point you here when a tool helps.</p>
       {SECTIONS.filter((s) => s.id !== 'progress').map((s) => {
-        const ts = inPlan.filter((t) => t.tab === s.id);
+        const ts = ready.filter((t) => t.tab === s.id);
         if (!ts.length) return null;
         return (
-          <section class="stack" key={s.id} style={{ gap: 8 }}>
-            <h3 class="section-title">{s.title}</h3>
-            <div class="card list">{ts.map((t) => <ToolCard key={t.slug} t={t} inList />)}</div>
-          </section>
+          <details class="card" key={s.id}>
+            <summary><b>{s.title}</b> <span class="small faint">{ts.length} tools</span></summary>
+            <div class="list" style={{ marginBlockStart: 8 }}>{ts.map((t) => <ToolCard key={t.slug} t={t} compact inList />)}</div>
+          </details>
         );
       })}
-      {more.length > 0 && <>
-        <h3 class="section-title">More tools <span class="faint">for later weeks</span></h3>
-        <details class="card">
-          <summary><b>{more.length} more tools</b> <span class="small faint">not in today's plan</span></summary>
-          <div class="list" style={{ marginBlockStart: 8 }}>
-            {more.map((t) => (
-              <div key={t.slug} class="row" style={{ flexWrap: 'nowrap' }}>
-                <div class="grow"><ToolCard t={t} compact inList /></div>
-                {nextWeek.has(t.slug) && <span class="pill small">Week {nextWeek.get(t.slug)}</span>}
-              </div>
-            ))}
-          </div>
-        </details>
-      </>}
-      <h3 class="section-title">Coming next</h3>
       <details class="card">
-        <summary><b>{later.length} more tools</b> <span class="small faint">built one at a time</span></summary>
+        <summary><b>The old day plan</b> <span class="small faint">rounds, missions, Daily Three</span></summary>
+        <div class="stack small" style={{ marginBlockStart: 10, gap: 8 }}>
+          <a href="#/start">Today's rounds (Start)</a>
+          <a href="#/plan">The 26-week plan</a>
+          <a href="#/tool/mirror/story">Daily Three story ladder</a>
+          <a href="#/tool/sara/mission">Family missions with Sara</a>
+        </div>
+      </details>
+      <details class="card">
+        <summary><b>Coming later</b> <span class="small faint">{later.length} tools, built one at a time</span></summary>
         <div class="stack" style={{ marginBlockStart: 14, gap: 4 }}>
           {later.map((t) => (
             <a key={t.slug} class="row small" href={`#/tool/${t.slug}`} style={{ flexWrap: 'nowrap', color: 'inherit', textDecoration: 'none', minBlockSize: 40 }}>

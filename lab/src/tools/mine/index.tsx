@@ -89,7 +89,7 @@ function Home() {
         </div>
         <textarea dir="rtl" lang="fa" class="fa" style={{ minBlockSize: 160 }} placeholder="متن فارسی رو اینجا بذار…" value={text}
           onInput={(e) => { setText(e.currentTarget.value); localStorage.setItem(DRAFT, e.currentTarget.value); }} />
-        <input type="text" placeholder="Where it's from (optional), e.g. Majid, lesson 12" value={title} onInput={(e) => setTitle(e.currentTarget.value)} />
+        <input type="text" placeholder="Where it's from (optional), e.g. a series, episode 3" value={title} onInput={(e) => setTitle(e.currentTarget.value)} />
         <input type="text" inputMode="url" placeholder="Link to the original (optional)" value={url} onInput={(e) => setUrl(e.currentTarget.value)} />
         {problem && <div class="error-box">{problem}</div>}
         <button class="btn" disabled={busy || !text.trim()} onClick={find}>{busy ? 'Looking…' : 'Find sentences'}</button>

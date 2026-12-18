@@ -2,7 +2,7 @@ import { beforeEach, describe, expect, it } from 'vitest';
 import { db, rawDb } from '../db/schema';
 import { saveSettings, loadSettings, setHabit } from '../db/repos';
 import type { CardRow, TranscriptRow } from '../db/types';
-import { syncOnce, toRemote, type P1000State, type P1000Store } from './engine';
+import { KEY_TBL, syncOnce, toRemote, type P1000State, type P1000Store } from './engine';
 import type { OutgoingRecord, Remote, RemoteRecord } from './remote';
 
 /** The server's rules in memory: keep an incoming record if its mt is at least the stored one. */
@@ -66,15 +66,43 @@ describe('change tracking', () => {
 });
 
 describe('sync', () => {
-  it('uploads existing local data the first time, with its own timestamps, and never the keys', async () => {
+  it('uploads existing local data the first time, with its own timestamps, and keeps keys out of settings', async () => {
     await rawDb.cards.put(card('a', 'سلام', 111));
-    await saveSettings({ keys: { anthropic: 'sk-ant-secret' }, friendName: 'Sara' });
+    await saveSettings({ keys: { anthropic: 'sk-ant-secret', openai: 'sk-openai' }, friendName: 'Sara' });
     const server = new FakeServer();
     const r = await syncOnce(server, new MemP1000());
     expect(r.pushed).toBeGreaterThanOrEqual(2);
     expect(server.get('cards', 'a')?.mt).toBe(111);
-    expect(JSON.stringify([...server.rows.values()])).not.toContain('sk-ant-secret');
+    expect(JSON.stringify(server.get('settings', 'settings'))).not.toContain('sk-');
+    // Only the Claude key travels, in its own record.
+    const others = [...server.rows.values()].filter((x) => x.tbl !== KEY_TBL);
+    expect(JSON.stringify(others)).not.toContain('sk-');
+    expect(JSON.stringify([...server.rows.values()])).not.toContain('sk-openai');
     expect(await rawDb.outbox.count()).toBe(0);
+  });
+
+  it('copies the Claude key to a device that has none, and the newest key wins', async () => {
+    const server = new FakeServer();
+    await saveSettings({ keys: { anthropic: 'sk-ant-phone' } });
+    await syncOnce(server, new MemP1000());
+    await newDevice();
+    await saveSettings({ keys: {}, transcriber: 'bridge' });
+    await syncOnce(server, new MemP1000());
+    expect((await loadSettings()).keys.anthropic).toBe('sk-ant-phone');
+    expect((await loadSettings()).transcriber).toBe('bridge');
+    // A second sync doesn't push it back.
+    expect((await syncOnce(server, new MemP1000())).pushed).toBe(0);
+    // A new key on this device goes up and wins.
+    await saveSettings({ keys: { anthropic: 'sk-ant-new' } });
+    await syncOnce(server, new MemP1000());
+    expect((server.get(KEY_TBL, 'anthropic')?.data as { key: string }).key).toBe('sk-ant-new');
+  });
+
+  it('keeps the Claude key on the device when sharing is switched off', async () => {
+    const server = new FakeServer();
+    await saveSettings({ keys: { anthropic: 'sk-ant-private' }, shareClaudeKey: false });
+    await syncOnce(server, new MemP1000());
+    expect(JSON.stringify([...server.rows.values()])).not.toContain('sk-ant-private');
   });
 
   it('merges two devices: newer change per record wins, nothing is lost', async () => {
