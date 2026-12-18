@@ -1,7 +1,8 @@
 /**
- * The six stages of the tutor plan (17 Dec 2026) to the 9 Jun 2027 re-sit. Each stage ends with a
- * stage test: unseen prompts on the stage's own topics, marked by Sara as examiner (tools/exam).
- * Pass it and the next stage opens. The tutor in the chat says when you're ready; the test is here.
+ * The six stages of the tutor plan (17 Dec 2026) to the 9 Jun 2027 re-sit. The official stage test
+ * is the tutor's sealed paper in the project chat (speaking, listening, quiz, writing). The prompts
+ * here are a practice run, marked by Sara as examiner (tools/exam). The plan moves on by date: a
+ * missed test doesn't hold you back, its weak parts go into the weekly checks (tutor plan, Tests).
  */
 
 export type StageTask = 's1' | 's2' | 's3' | 's4' | 's5' | 's6' | 'w';
@@ -86,10 +87,19 @@ export function stageByN(n: number): Stage | undefined {
   return STAGES.find((s) => s.n === n);
 }
 
-/** The stage you're on: the first one not passed yet (all passed = the last one). */
-export function currentStage(passed: number[]): Stage {
+/** The stage the calendar is in: the first whose test day is today or later (after the re-sit, the last). */
+export function stageForDate(date: string): Stage {
+  return STAGES.find((s) => s.testDate >= date) ?? STAGES[STAGES.length - 1]!;
+}
+
+/**
+ * The stage you're on: the calendar's stage, or the one after the highest passed if you're ahead.
+ * Without a date, only passes count.
+ */
+export function currentStage(passed: number[], date?: string): Stage {
   const top = Math.max(0, ...passed);
-  return stageByN(Math.min(top + 1, STAGES.length))!;
+  const byPass = Math.min(top + 1, STAGES.length);
+  return stageByN(Math.max(byPass, date ? stageForDate(date).n : 1))!;
 }
 
 /** Pass if the speaking average reaches the bar and no task is below the floor. */

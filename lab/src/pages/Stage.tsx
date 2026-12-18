@@ -8,7 +8,7 @@ import { Icon } from '../ui/Icon';
 
 const day = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
 
-/** #/stage: the six stages, where you are, and the stage test that opens the next one. */
+/** #/stage: the six stages, where you are by the calendar, and a practice run of the stage test. */
 export function StagePage() {
   const [passed, setPassed] = useState<number[] | null>(null);
   const [tries, setTries] = useState<SessionRow[]>([]);
@@ -17,9 +17,9 @@ export function StagePage() {
     passedStages().then(setPassed);
     examSessions().then((rows) => setTries(rows.filter((r) => stateOf(r).kind === 'stage')));
   }, []);
-  if (!passed) return <p class="muted">Loading…</p>;
-  const cur = currentStage(passed);
   const date = londonDate();
+  if (!passed) return <p class="muted">Loading…</p>;
+  const cur = currentStage(passed, date);
   const open = tries.find((r) => stateOf(r).stageNo === cur.n && stateOf(r).stage !== 'done');
   const start = async () => {
     setBusy(true);
@@ -34,10 +34,10 @@ export function StagePage() {
         <h2 style={{ margin: 0 }}>{cur.name} <FaText class="muted">{cur.fa}</FaText></h2>
         <ul class="small" style={{ margin: 0, paddingInlineStart: 20 }}>{cur.topics.map((t) => <li key={t}>{t}</li>)}</ul>
         <p class="small muted" style={{ margin: 0 }}>
-          Your tutor in the chat tells you when you're ready. The test is {Object.keys(cur.prompts).length} tasks on prompts you haven't seen, about 15 minutes, talked or typed in Persian.
-          Sara marks each answer twice. Pass: speaking {PASS_SPEAKING} out of 5 or more, and no task below {FLOOR}. Then stage {Math.min(cur.n + 1, 6)} opens.
+          The real stage test is your tutor's sealed paper in the project chat on {day(cur.testDate)}: speaking, listening, a quiz and writing. This is a practice run on different prompts: {Object.keys(cur.prompts).length} tasks, about 15 minutes.
+          Say your answers out loud: typed answers don't count as speaking. Sara marks each answer twice; a practice pass is speaking {PASS_SPEAKING} or more and no task below {FLOOR}. The next stage starts on its date either way.
         </p>
-        <button class="btn" disabled={busy || passed.includes(cur.n)} onClick={start}><Icon name="exam" size={20} /> {open ? 'Carry on the stage test' : `Take the stage ${cur.n} test`}</button>
+        <button class="btn" disabled={busy || passed.includes(cur.n)} onClick={start}><Icon name="exam" size={20} /> {open ? 'Carry on the practice test' : `Practise the stage ${cur.n} test`}</button>
       </section>
 
       <section class="card list" aria-label="All stages">

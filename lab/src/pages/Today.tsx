@@ -16,7 +16,7 @@ export function Today() {
   const [stage, setStage] = useState<Stage>();
   const [days, setDays] = useState<string[]>([]);
   useEffect(() => {
-    passedStages().then((p) => setStage(currentStage(p)));
+    passedStages().then((p) => setStage(currentStage(p, date)));
     db.habits.toArray().then((rows) => setDays(rows.filter((d) => Object.keys(d.done).length).map((d) => d.date)));
   }, [date]);
   const s = streak(days, date);
