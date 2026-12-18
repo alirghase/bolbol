@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { STAGES, currentStage, daysUntil, stagePassed } from './stages';
+import { STAGES, currentStage, daysUntil, stageForDate, stagePassed } from './stages';
 import { normalise } from '../fa';
 
 describe('stages', () => {
@@ -19,6 +19,16 @@ describe('stages', () => {
     expect(currentStage([1]).n).toBe(2);
     expect(currentStage([1, 2, 3]).n).toBe(4);
     expect(currentStage([1, 2, 3, 4, 5, 6]).n).toBe(6);
+  });
+  it('moves on by date, so a missed test never holds the plan back', () => {
+    expect(stageForDate('2026-12-18').n).toBe(1);
+    expect(stageForDate('2027-01-16').n).toBe(1);
+    expect(stageForDate('2027-01-17').n).toBe(2);
+    expect(stageForDate('2027-03-10').n).toBe(4);
+    expect(stageForDate('2027-07-01').n).toBe(6);
+    expect(currentStage([], '2027-01-17').n).toBe(2);
+    expect(currentStage([1, 2], '2027-01-20').n).toBe(3);
+    expect(currentStage([], '2026-12-18').n).toBe(1);
   });
   it('passes at speaking 3.5 with no task below 3', () => {
     expect(stagePassed(3.5, [3.5, 3.5, 3])).toBe(true);

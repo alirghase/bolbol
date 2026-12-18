@@ -69,7 +69,7 @@ export const TOOLS: ToolInfo[] = [
   { slug: 'coverage', name: 'Coverage Meter', icon: '📏', tab: 'listen', habit: 6, status: 'planned', phase: 'Phase 2',
     blurb: 'How much of a transcript you already know; finds audio in the 95–98% band.', metric: 'Time in band', spec: '08-coverage-meter.md' },
   { slug: 'listening', name: 'Graded Listening', icon: '🎧', tab: 'listen', habit: 6, status: 'ready', phase: 'Phase 5',
-    blurb: 'Two Tehranis talk at your level in natural Azure voices: listen with no text, answer 3 questions, then drill it.', metric: 'Comprehension', spec: '15-graded-listening.md' },
+    blurb: 'Two Tehranis talk at your level in natural Persian voices: listen with no text, answer 3 questions, then drill it.', metric: 'Comprehension', spec: '15-graded-listening.md' },
   { slug: 'reader', name: 'Graded Reader', fa: 'داستان', icon: '📖', tab: 'listen', habit: 8, status: 'ready', phase: 'Phase 3',
     blurb: 'Short stories where 95% of the words are ones you know, in Tehrani and in written Persian, paragraph by paragraph.', metric: 'Lookups per 100 words', spec: '09-graded-reader.md' },
   { slug: 'popup-reader', name: 'Popup Reader', fa: 'خواندن با کمک', icon: '🔎', tab: 'listen', habit: 8, status: 'ready', phase: 'Phase 5',
