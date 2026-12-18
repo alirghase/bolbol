@@ -43,7 +43,7 @@ export interface Result {
 export const isRight = (v: Feedback['verdict']) => v !== 'wrong';
 
 export function focusLabel(f: Focus): string {
-  if (f.kind === 'mixed') return 'Quick mixed drill';
+  if (f.kind === 'mixed') return 'Mixed sentences';
   if (f.kind === 'verb') return `Verb ${verbById(f.verb)?.inf ?? f.verb}`;
   return PATTERN_INFO[f.pattern].label;
 }
@@ -97,12 +97,14 @@ export function cellFor(q: Pick<Question, 'verb' | 'form' | 'person'>): string |
 export function prepare(q: Question, now = performance.now()): Asked {
   const cell = cellFor(q);
   const answers = [...q.answers];
-  if (cell && q.kind === 'conjugate') {
+  if (cell && (q.kind === 'conjugate' || q.kind === 'fill')) {
     const c = parseCellId(cell)!;
     const conj = conjugate(c.verb, c.form, c.person);
     const engine = [conj.spoken, conj.formal, ...conj.variants];
     const known = new Set(engine.map(faKey));
-    if (!answers.some((a) => known.has(faKey(a.fa)))) {
+    // A gap's answer is just the verb, so the engine's forms are accepted; only a bare conjugation
+    // also puts the engine's spoken form first when Claude's answers miss it.
+    if (q.kind === 'conjugate' && !answers.some((a) => known.has(faKey(a.fa)))) {
       answers.unshift({ fa: conj.spoken, tr: answers[0]?.tr ?? '', en: answers[0]?.en ?? englishCue(c.verb, c.form, c.person) });
     }
     for (const f of engine) if (!answers.some((a) => faKey(a.fa) === faKey(f))) answers.push({ fa: f, tr: '', en: '' });
@@ -153,14 +155,20 @@ export function directive(results: Result[]): { level: Level; text: string } {
   return { level: 'same', text: 'SAME LEVEL: keep the difficulty, vary the verb or person.' };
 }
 
-/** Rotate exercise types: the kind used longest ago (or never) comes next; the first is always a plain conjugation. */
+/**
+ * Verbs are only ever practised inside whole sentences (learner, 18 Dec: "verbs by themselves aren't
+ * useful"), so a bare conjugation is never asked; every other kind is a sentence.
+ */
+export const SENTENCE_KINDS = KINDS.filter((k) => k !== 'conjugate');
+
+/** Rotate exercise types: the kind used longest ago (or never) comes next; the first is a sentence with a gap. */
 export function nextKind(results: Result[]): Kind {
-  if (!results.length) return 'conjugate';
+  if (!results.length) return 'fill';
   const lastUse = new Map<Kind, number>();
   results.forEach((r, i) => lastUse.set(r.q.kind, i));
-  let best: Kind = KINDS[0];
+  let best: Kind = SENTENCE_KINDS[0]!;
   let bestAt = Infinity;
-  for (const k of KINDS) {
+  for (const k of SENTENCE_KINDS) {
     const at = lastUse.get(k) ?? -1;
     if (at < bestAt) { best = k; bestAt = at; }
   }
@@ -232,6 +240,7 @@ export function buildInput(o: { focus: Focus; results: Result[]; earlier: string
     `answered so far: ${n} (${results.filter((r) => isRight(r.verdict)).length} right); the next question is number ${n + 1}`,
     `<directive>${d.text}</directive>`,
     `next kind: ${nextKind(results)}`,
+    'style: every question is one short, everyday spoken sentence (4–10 words) about the learner\'s own life: family, work, the gym, food, the weekend. Never ask for a verb on its own; even a hint or an example is a whole sentence.',
     `summary due: ${summaryDue ? `yes, after ${n} questions` : 'no'}`,
     weak.length ? `weak spots: ${weak.join(' | ')}` : 'weak spots: none yet',
     '</session>',
@@ -268,6 +277,19 @@ const PATTERN_FORMS: Partial<Record<Pattern, Form[]>> = {
 };
 const STARTER_FORMS: Form[] = ['past', 'present', 'subjunctive', 'negPast', 'negPresent'];
 
+/** Sentence frames for the instant first question, so even it is a whole sentence. */
+const FRAMES: Partial<Record<Form, { fa: string; tr: string; en: string }>> = {
+  past: { fa: 'دیروز', tr: 'diruz', en: 'yesterday' },
+  negPast: { fa: 'دیروز', tr: 'diruz', en: 'yesterday' },
+  present: { fa: 'هر روز', tr: 'har ruz', en: 'every day' },
+  negPresent: { fa: 'این روزا', tr: 'in ruzaa', en: 'these days' },
+  subjunctive: { fa: 'فردا باید', tr: 'fardaa baayad', en: 'tomorrow' },
+};
+const WHO: Record<string, { fa: string; tr: string }> = {
+  '1s': { fa: 'من', tr: 'man' }, '2s': { fa: 'تو', tr: 'to' }, '3s': { fa: 'اون', tr: 'oon' },
+  '1p': { fa: 'ما', tr: 'maa' }, '2p': { fa: 'شما', tr: 'shomaa' }, '3p': { fa: 'اونا', tr: 'oonaa' },
+};
+
 /**
  * The first question comes from the engine, so a session starts the moment you tap; Claude
  * writes every question after it. Undefined for patterns the engine can't ask (triggers, clitics…).
@@ -295,8 +317,12 @@ export function starter(focus: Focus, rnd = Math.random): Question | undefined {
     if (focus.kind !== 'pattern') pattern = form === 'past' ? 'past' : form === 'present' ? 'present' : form === 'subjunctive' ? 'subjunctive' : 'negative';
     if (verb.compound && focus.kind !== 'pattern') pattern = 'compound';
     const cue = englishCue(verb, form, person);
+    const frame = FRAMES[form];
+    const who = WHO[person];
+    if (!frame || !who) continue;
     return {
-      kind: 'conjugate', ask: `Give “${cue.charAt(0).toLowerCase()}${cue.slice(1)}” with «${verb.inf}».`, fa: '', faTr: '', hint: '',
+      kind: 'fill', ask: `Fill the verb «${verb.inf}»: “${cue.replace(/ \((usually|yesterday)\)$/, '')} ${frame.en}”.`,
+      fa: `${who.fa} ${frame.fa} ___`, faTr: `${who.tr} ${frame.tr} ___`, hint: '',
       answers: [{ fa: c.spoken, tr: '', en: cue }], verb: verb.id, form, person, pattern,
     };
   }

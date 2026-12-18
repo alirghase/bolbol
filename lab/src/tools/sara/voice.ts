@@ -1,11 +1,16 @@
 import type { Settings } from '../../core/db';
-import { deviceVoices, speakAzure, speakDevice, VOICES, type Voice } from '../../core/speech/tts';
+import { deviceVoices, speakAzure, speakBridge, speakDevice, VOICES, type Voice } from '../../core/speech/tts';
+import { bridgeCanSpeak } from '../../core/speech/bridge';
 
-export type VoiceKind = 'azure' | 'device' | 'none';
+export type VoiceKind = 'azure' | 'bridge' | 'device' | 'none';
 
-/** Which voice Sara can use on this device: Azure's Dilara if set up, else a Persian device voice, else text only. */
+/**
+ * Which voice Sara can use on this device: Azure's Dilara if set up, else the same voice free through
+ * the bridge on the Mac, else a Persian device voice, else text only.
+ */
 export function voiceKind(s: Settings): VoiceKind {
   if (s.keys.azureSpeech?.key) return 'azure';
+  if (bridgeCanSpeak(s)) return 'bridge';
   return deviceVoices().length ? 'device' : 'none';
 }
 
@@ -38,7 +43,9 @@ export class SpeechQueue {
       });
       return;
     }
-    const render = speakAzure(sentence, saraVoice(this.settings), this.settings.keys.azureSpeech, { tool: 'sara', signal: this.ctrl.signal });
+    const render = this.kind === 'bridge'
+      ? speakBridge(sentence, saraVoice(this.settings), { url: this.settings.bridgeUrl, token: this.settings.bridgeToken }, { signal: this.ctrl.signal })
+      : speakAzure(sentence, saraVoice(this.settings), this.settings.keys.azureSpeech, { tool: 'sara', signal: this.ctrl.signal });
     render.catch(() => undefined); // handled in the chain
     this.chain = this.chain.then(async () => {
       if (this.stopped) return;

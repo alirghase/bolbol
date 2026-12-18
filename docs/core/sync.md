@@ -10,7 +10,7 @@ three minutes while open. It works offline; changes wait in a queue and go up wh
 
 | Synced | Not synced (stays on the device) |
 |---|---|
-| cards, reviews, lexicon, errors, sessions (Debrief, Daftar, Sara… text and analysis), transcripts, metrics, usage, content, apiLog (so the budget counts both devices), habits, glosses, settings | audio and TTS blobs (privacy rule 1), API keys and key checks, transcriber choice, bridge URL and token, the real names behind redactions |
+| cards, reviews, lexicon, errors, sessions (Debrief, Daftar, Sara… text and analysis), transcripts, metrics, usage, content, apiLog (so the budget counts both devices), habits, glosses, settings | audio and TTS blobs (privacy rule 1), API keys other than Claude's (the Claude key syncs as its own record, D-47; off per device) and key checks, transcriber choice, bridge URL and token, the real names behind redactions |
 | Persian 1000 phrase screen progress (`localStorage['p1000-progress']`): each phrase's FSRS state, reviews per day, new phrases per day | the phrase screen's own settings |
 
 ## How it works

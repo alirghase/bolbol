@@ -87,3 +87,32 @@ def test_transcribe_errors_keep_cors_headers(monkeypatch):
     assert r.status_code == 500
     assert "boom" in r.json()["detail"]
     assert r.headers["access-control-allow-origin"] == "https://alirghase.github.io"
+
+
+def test_speak_needs_the_code():
+    assert c.post("/speak", data={"text": "سلام"}).status_code == 401
+
+
+def test_speak_returns_mp3(monkeypatch):
+    import edge_tts
+
+    seen = {}
+
+    class Fake:
+        def __init__(self, text, voice, rate="+0%"):
+            seen.update(text=text, voice=voice, rate=rate)
+
+        async def stream(self):
+            yield {"type": "WordBoundary"}
+            yield {"type": "audio", "data": b"ID3abc"}
+
+    monkeypatch.setattr(edge_tts, "Communicate", Fake)
+    auth = {"Authorization": f"Bearer {main.TOKEN}"}
+    r = c.post("/speak", data={"text": " سلام، خوبی؟ ", "rate": "-10%"}, headers=auth)
+    assert r.status_code == 200, r.text
+    assert r.headers["content-type"] == "audio/mpeg"
+    assert r.content == b"ID3abc"
+    assert seen == {"text": "سلام، خوبی؟", "voice": "fa-IR-DilaraNeural", "rate": "-10%"}
+    assert c.post("/speak", data={"text": "x", "voice": "en-US-Guy"}, headers=auth).status_code == 400
+    assert c.post("/speak", data={"text": "x", "rate": "fast; rm"}, headers=auth).status_code == 200
+    assert seen["rate"] == "+0%"

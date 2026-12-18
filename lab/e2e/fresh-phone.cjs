@@ -130,10 +130,10 @@ async function typeIfAsked(page) {
 
 /** The Daily Three story ladder from Today: 4 steps, typed if the browser heard nothing. Returns the final screen text. */
 async function dailyThree(page, where) {
-  await page.goto(BASE + '#/');
+  await page.goto(BASE + '#/more');
   await page.waitForTimeout(900);
   const href = await page.locator('a[href="#/tool/mirror/story"]').first().getAttribute('href').catch(() => null);
-  if (href !== '#/tool/mirror/story') fail(where, 'Today has no Daily Three link that opens the story ladder');
+  if (href !== '#/tool/mirror/story') fail(where, 'More has no Daily Three link that opens the story ladder');
   await page.goto(BASE + '#/tool/mirror/story');
   await page.waitForTimeout(700);
   for (const t of await redBoxes(page)) fail(where, `start screen shows an error: ${t}`);
@@ -165,11 +165,9 @@ async function dailyThree(page, where) {
     const page = await newPage(browser);
     await page.goto(BASE + '#/');
     await page.waitForTimeout(1200);
-    // Today lists the blocks of the earned day (a short one after missed days); open the full list to test them all.
-    const full = page.getByRole('button', { name: 'Back to the full day' });
-    if (await full.isVisible().catch(() => false)) { await full.click(); await page.waitForTimeout(500); }
-    const links = [...new Set(await page.locator('a.open').evaluateAll((as) => as.map((a) => a.getAttribute('href'))))];
-    if (links.length < 5) fail('Today', `only ${links.length} rounds found`);
+    // Today is three modes and the stage card (B3); every one must open with no keys.
+    const links = [...new Set(await page.locator('main a.today-mode, main a.stage-card').evaluateAll((as) => as.map((a) => a.getAttribute('href'))))].filter((h) => h !== 'phrases/');
+    if (links.length < 3) fail('Today', `only ${links.length} modes found`);
     for (const h of links) {
       page.errs = [];
       await page.goto(BASE + (h.startsWith('#') ? h : h));
@@ -248,7 +246,7 @@ async function dailyThree(page, where) {
       await p3.getByLabel('City').first().blur();
     }, /Family Map[\s\S]*Remove/);
     await round('Mission rehearsal (Sara), typed', async () => {
-      await p3.goto(BASE + '#/tool/sara'); await p3.waitForTimeout(1200);
+      await p3.goto(BASE + '#/tool/sara/mission'); await p3.waitForTimeout(1200);
       if (!/MISSION · WEEK 1[\s\S]*Call your aunt[\s\S]*Hard run/i.test(await p3.locator('body').innerText())) throw new Error('no mission card on Sara');
       await p3.getByRole('link', { name: 'Rehearse' }).click(); await p3.waitForTimeout(2500);
       const box = p3.locator('textarea, input[type=text]').first();
@@ -299,6 +297,20 @@ async function dailyThree(page, where) {
       await p3.getByLabel('Your answer').fill('آشپزخونه‌مون کوچیکه ولی خیلی دوستش دارم.');
       await p3.getByRole('button', { name: /^(Done|Next task|Finish and mark)$/ }).click(); await p3.waitForTimeout(4000);
     }, /Describe a place[\s\S]*\/ 5[\s\S]*Marked 2 times/);
+    // Verbs in sentences (B3): the first question is a whole sentence with a gap, never a verb alone.
+    await round('Verbs in sentences', async () => {
+      await p3.goto(BASE + '#/tool/verb-ladder/coach'); await p3.waitForTimeout(900);
+      await p3.getByRole('button', { name: /^Start$/ }).click(); await p3.waitForTimeout(1500);
+      const q = await p3.locator('main').innerText();
+      if (!/___/.test(q)) throw new Error(`first question has no sentence with a gap: ${q.slice(0, 200).replace(/\n+/g, ' | ')}`);
+      await p3.getByLabel('Your answer').fill('رسیدیم');
+      await p3.getByRole('button', { name: 'Check' }).click(); await p3.waitForTimeout(2500);
+    }, /Right|Almost|Not quite|Wrong/);
+    // Stage test (B3): the stage page opens stage 1's own test, with its own prompts.
+    await round('Stage test', async () => {
+      await p3.goto(BASE + '#/stage'); await p3.waitForTimeout(900);
+      await p3.getByRole('button', { name: /Take the stage 1 test/ }).click(); await p3.waitForTimeout(1500);
+    }, /خودتو معرفی کن|Interview/);
     await p3.context().close();
 
     // 5. Start (build 4): one button on Today runs the day's rounds in order, each a real tool, chained by the
@@ -307,10 +319,11 @@ async function dailyThree(page, where) {
     await p5.clock.setSystemTime(new Date('2026-12-14T09:00:00Z')); // day 1 of the plan: a 60-minute day (a missed day would make it 30)
     await seedClaudeKey(p5);
     try {
-      await p5.goto(BASE + '#/'); await p5.waitForTimeout(1200);
+      // Start moved off Today to More (B3); the rounds page runs it the same way.
+      await p5.goto(BASE + '#/start'); await p5.waitForTimeout(1200);
       await closeCelebration(p5);
-      if (!/Today · 60 min · 0 of 6 rounds/i.test(await p5.locator('body').innerText())) fail('Start', `Today has no 60-minute Start card: ${(await p5.locator('main').innerText()).slice(0, 200).replace(/\n+/g, ' | ')}`);
-      await p5.locator('.start-card').getByRole('button', { name: /^Start$/ }).click();
+      if (!/Today · 60 minutes/i.test(await p5.locator('body').innerText())) fail('Start', `no 60-minute day on the rounds page: ${(await p5.locator('main').innerText()).slice(0, 200).replace(/\n+/g, ' | ')}`);
+      await p5.locator('main').getByRole('button', { name: /^Start$/ }).click();
       await p5.waitForTimeout(1500);
       const seen = [];
       for (let i = 0; i < 8; i++) {
@@ -338,8 +351,8 @@ async function dailyThree(page, where) {
       }
       const want = ['#/tool/mirror/story', '#/tool/sara/', '#/tool/sara/fix', '#/tool/sara/', '#/tool/verb-ladder/coach', 'deck'];
       want.forEach((w, i) => { if (!(seen[i] ?? '').startsWith(w)) fail('Start', `round ${i + 1} opened ${seen[i]}, expected ${w}`); });
-      await p5.goto(BASE + '#/'); await p5.waitForTimeout(1200);
-      if (!/All rounds done/.test(await p5.locator('body').innerText())) fail('Start', `Today does not show the day as done: ${(await p5.locator('.start-card').innerText().catch(() => '')).replace(/\n+/g, ' | ')}`);
+      await p5.goto(BASE + '#/start'); await p5.waitForTimeout(1200);
+      if (!/All rounds done/.test(await p5.locator('body').innerText())) fail('Start', `the rounds page does not show the day as done: ${(await p5.locator('main').innerText().catch(() => '')).slice(0, 200).replace(/\n+/g, ' | ')}`);
       await p5.screenshot({ path: resolve(LAB, 'dist/e2e-start-done.png'), fullPage: true });
     } catch (e) { fail('Start', `couldn't finish: ${String(e.message).split('\n')[0]}`); }
     for (const e of p5.errs) fail('Start', e);
@@ -350,10 +363,8 @@ async function dailyThree(page, where) {
     try {
       await p6.goto(BASE + '#/start'); await p6.waitForTimeout(1200);
       const body = await p6.locator('body').innerText();
-      if (!/Sunday session: 45 minutes[\s\S]*Majid's episode[\s\S]*Retell it[\s\S]*Next week's mission/.test(body)) fail('Sunday', `not the Sunday session: ${body.slice(0, 300).replace(/\n+/g, ' | ')}`);
-      await p6.goto(BASE + '#/start/majid'); await p6.waitForTimeout(800);
-      const href = await p6.getByRole('link', { name: /Watch on YouTube/ }).getAttribute('href');
-      if (!/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/.test(href ?? '')) fail('Sunday: Majid', `no link to the original episode: ${href}`);
+      if (!/Sunday session: 45 minutes[\s\S]*Talk with Sara[\s\S]*Retell it[\s\S]*Next week's mission/.test(body)) fail('Sunday', `not the Sunday session: ${body.slice(0, 300).replace(/\n+/g, ' | ')}`);
+      if (/Majid/.test(body)) fail('Sunday', 'still mentions Majid');
       await p6.goto(BASE + '#/start/mission'); await p6.waitForTimeout(800);
       if (!/Next week's mission · week 2/i.test(await p6.locator('body').innerText())) fail('Sunday: next mission', 'no week 2 card');
     } catch (e) { fail('Sunday', `couldn't finish: ${String(e.message).split('\n')[0]}`); }
@@ -373,7 +384,7 @@ async function dailyThree(page, where) {
     p4.errs = [];
     p4.on('pageerror', (e) => p4.errs.push(`pageerror: ${e.message}`));
     const openDeck = async (where, ms) => {
-      await p4.goto(BASE + '#/study');
+      await p4.goto(BASE + '#/');
       await p4.waitForTimeout(1000);
       const t0 = Date.now();
       try {
@@ -396,7 +407,7 @@ async function dailyThree(page, where) {
     await browser.close();
     try { process.kill(-server.pid); } catch { server.kill(); } // the whole group, so no preview is left behind
   }
-  console.log(`fresh phone: ${rounds} Today rounds opened with no keys; 2 full Daily Three story ladders and a retell; Sara, Debrief, Daftar and Listening done with a Claude key only; Phrase deck opened online and on a weak signal; Start ran ${startRounds} rounds in order plus the deck, and the Sunday session; ${failures.length} failing`);
+  console.log(`fresh phone: ${rounds} Today rounds opened with no keys; 2 full Daily Three story ladders and a retell; Sara, Debrief, Daftar and Listening done with a Claude key only; Phrase deck opened online and on a weak signal; Start ran ${startRounds} rounds in order plus the deck, and the Sunday session (no Majid); ${failures.length} failing`);
   for (const f of failures) console.log(`  ✗ ${f}`);
   process.exit(failures.length ? 1 : 0);
 })();

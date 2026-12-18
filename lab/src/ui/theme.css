@@ -489,3 +489,8 @@ a.card.hero:hover { transform: translateY(-2px); }
 .start-bar-text .name { font-weight: 650; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .app:has(.start-bar) { padding-block-end: calc(var(--nav-h) + env(safe-area-inset-bottom) + 110px); }
 .score-row { padding-block: 8px; border-block-start: 1px solid var(--line); }
+
+/* Today's three modes (B3): big, calm rows, one tap each. */
+.list > .today-mode { padding-block: 20px; }
+.today-mode .name { font-size: 1.15rem; font-weight: 650; }
+.today-mode .icon { inline-size: 48px; block-size: 48px; border-radius: 16px; }

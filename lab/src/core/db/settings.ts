@@ -13,6 +13,8 @@ export interface KeyCheck { ok: boolean; at: number; message: string }
 export interface Settings {
   keys: { anthropic?: string; openai?: string; azureSpeech?: { key: string; region: string } };
   keyChecks?: Partial<Record<KeyName, KeyCheck>>;
+  /** Copy the Claude key to the learner's other signed-in devices through sync (D-47). On unless switched off. */
+  shareClaudeKey?: boolean;
   transcriber: 'bridge' | 'openai' | 'azure';
   bridgeUrl: string;
   /** Pairing code the bridge prints when it starts; required so other sites can't use it. */

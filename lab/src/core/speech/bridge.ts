@@ -7,11 +7,17 @@ import type { Settings } from '../db/settings';
  * origin. While it answers, it is the first transcriber; when it stops, Bolbol falls back to
  * OpenAI, Azure or the browser without a word.
  */
-export interface BridgeState { online: boolean; model?: string; checkedAt?: number }
+/** `speak`: the bridge can voice Persian too (0.3.0+, POST /speak). */
+export interface BridgeState { online: boolean; model?: string; speak?: boolean; checkedAt?: number }
 export const bridge = signal<BridgeState>({ online: false });
 
 export function bridgeOnline(): boolean {
   return bridge.value.online;
+}
+
+/** The bridge is up, paired and new enough to speak. */
+export function bridgeCanSpeak(s: Pick<Settings, 'bridgeToken'>): boolean {
+  return bridge.value.online && !!bridge.value.speak && !!s.bridgeToken;
 }
 
 /** Phones and tablets can't run the bridge, so they never probe localhost. */
@@ -30,9 +36,9 @@ export async function probeBridge(s: Settings, save: Save, fetcher: typeof fetch
   try {
     const res = await get('/pair');
     if (res.ok) {
-      const p = (await res.json()) as { token?: unknown; model?: unknown };
+      const p = (await res.json()) as { token?: unknown; model?: unknown; speak?: unknown };
       if (typeof p.token === 'string' && p.token) {
-        next = { online: true, model: typeof p.model === 'string' ? p.model : undefined, checkedAt: next.checkedAt };
+        next = { online: true, model: typeof p.model === 'string' ? p.model : undefined, speak: p.speak === true, checkedAt: next.checkedAt };
         // First pairing on this device: use it from now on. Device-only settings, so the phone keeps its own.
         if (s.bridgeToken !== p.token) await save({ bridgeToken: p.token, ...(s.bridgeToken ? {} : { transcriber: 'bridge' as const }) });
       }

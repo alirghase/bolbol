@@ -18,6 +18,8 @@ export interface ToolInfo {
   tab: Section;
   habit?: number;
   status: Status;
+  /** Kept in the code but never listed (the learner asked, 18 Dec: the tutor is the teacher). */
+  hidden?: boolean;
   phase: string;
   blurb: string;
   metric?: string;
@@ -31,8 +33,8 @@ export const TOOLS: ToolInfo[] = [
   // Study
   { slug: 'phrases', name: 'Phrase deck', fa: 'جمله‌ها', icon: '🃏', tab: 'study', habit: 2, status: 'ready', phase: 'Live',
     blurb: 'Say each phrase out loud, then grade yourself. Over 2,000 everyday phrases, plus 100 new every Sunday.', href: 'phrases/' },
-  { slug: 'verb-ladder', name: 'Verb Ladder', fa: 'نردبان فعل', icon: '🪜', tab: 'study', habit: 2, status: 'ready', phase: 'Phase 1',
-    blurb: 'Fast spoken conjugation drills in Tehrani forms, until the right ending comes out in under a second. Plus a Coach: one question at a time, with the rule when you miss.', metric: 'Median answer time', spec: '02-verb-ladder.md' },
+  { slug: 'verb-ladder', name: 'Verbs in sentences', fa: 'فعل تو جمله', icon: '🪜', tab: 'study', habit: 2, status: 'ready', phase: 'Phase 1',
+    blurb: 'The Coach: verbs inside real sentences, one at a time, with the rule when you miss. Also the old fast conjugation ladder.', metric: 'Median answer time', spec: '02-verb-ladder.md' },
   { slug: 'dictation', name: 'Dictation Trainer', icon: '⌨️', tab: 'study', habit: 7, status: 'planned', phase: 'Phase 3',
     blurb: 'Hear it, type it, see a character diff.', metric: 'Character error rate', spec: '10-dictation-trainer.md' },
 
@@ -48,7 +50,7 @@ export const TOOLS: ToolInfo[] = [
     blurb: 'Paste a chat with your friend, or tell a call back afterwards: your fixes, the Persian for your English gaps, and cards.', metric: 'Errors per 100 words', spec: '01-conversation-debrief.md' },
   { slug: 'daftar', name: 'Daftar', fa: 'دفتر', icon: '📓', tab: 'speak', habit: 7, status: 'ready', phase: 'Phase 1',
     blurb: 'Bedtime journal: mechanical fixes, Claude corrections, spoken and formal rewrites, then rewrite from memory.', metric: 'Written errors per 100 words', spec: '03-daftar.md' },
-  { slug: 'sara', name: 'Sara Voice', fa: 'سارا', icon: '💬', tab: 'speak', habit: 5, status: 'ready', phase: 'Phase 4',
+  { slug: 'sara', name: 'Talk with Sara', fa: 'سارا', icon: '💬', tab: 'speak', habit: 5, status: 'ready', phase: 'Phase 4',
     blurb: 'Talk back and forth with Sara, a Tehrani friend. Stuck? She gives you the Persian and has you say it. Voice or typed.', metric: 'Minutes spoken', spec: '11-sara-voice.md' },
   { slug: 'say-it', name: 'Say It Fast', fa: 'سریع بگو', icon: '⚡', tab: 'speak', habit: 5, status: 'ready', phase: 'Game',
     blurb: 'A 60-second voice game: see an English line, say it in spoken Tehrani out loud. Points, speed bonus and streaks; misses come back.', metric: 'Score per round', spec: '21-say-it-fast.md' },
@@ -60,7 +62,7 @@ export const TOOLS: ToolInfo[] = [
   // Listen & read
   { slug: 'mine', name: 'Sentence mining', icon: '⛏️', tab: 'listen', habit: 8, status: 'ready', phase: 'Phase 1',
     blurb: 'Paste Persian you came across; keep the sentences with one new word and review them as cloze cards.', metric: 'Sentences mined, words known', spec: '19-sentence-mining.md' },
-  { slug: 'majid', name: 'Majid Companion', icon: '📺', tab: 'listen', habit: 1, status: 'planned', phase: 'Phase 5',
+  { slug: 'majid', name: 'Majid Companion', icon: '📺', tab: 'listen', habit: 1, status: 'planned', hidden: true, phase: 'Phase 5',
     blurb: 'Watch a lesson and mine a line at a timestamp.', metric: 'Sentences mined per video', spec: '16-majid-companion.md' },
   { slug: 'clip-miner', name: 'Clip Miner', icon: '⛏️', tab: 'listen', habit: 6, status: 'ready', phase: 'Phase 2',
     blurb: 'Any Persian audio you have (a podcast, a voice note, a scene): pick 90 seconds, type what you hear, see what you missed.', metric: 'Listening word error rate', spec: '07-clip-miner.md' },
@@ -84,9 +86,19 @@ export const TOOLS: ToolInfo[] = [
     blurb: 'Errors by type over time and the Sunday review.', metric: 'Errors per 100 words', spec: '13-error-dashboard.md' },
 ];
 
+/**
+ * The three modes on Today (B3, 18 Dec 2026): chunks, verbs inside sentences, and talking. The tutor
+ * in the chat does the planning and marking; everything else waits under More.
+ */
+export const MODES: { id: string; name: string; fa: string; icon: string; href: string; line: string }[] = [
+  { id: 'phrases', name: 'Phrases', fa: 'جمله‌ها', icon: 'phrases', href: 'phrases/', line: 'Everyday Persian in whole chunks. Say each one out loud, then grade yourself.' },
+  { id: 'verbs', name: 'Verbs in sentences', fa: 'فعل تو جمله', icon: 'verb-ladder', href: '#/tool/verb-ladder/coach', line: 'One real sentence at a time: fill the verb, say the whole line, get the rule when you miss.' },
+  { id: 'sara', name: 'Talk with Sara', fa: 'سارا', icon: 'sara', href: '#/tool/sara', line: 'A friend from Tehran. You talk, she talks back, in Persian. Stuck? She gives you the words.' },
+];
+
 export const TABS: { id: Tab; label: string; icon: string; title: string; fa: string }[] = [
   { id: 'today', label: 'Today', icon: '☀️', title: 'Today', fa: 'امروز' },
-  { id: 'practice', label: 'Practice', icon: '🎯', title: 'Practice', fa: 'تمرین' },
+  { id: 'practice', label: 'More', icon: '🎯', title: 'More', fa: 'بیشتر' },
   { id: 'me', label: 'Me', icon: '📈', title: 'Progress', fa: 'پیشرفت' },
 ];
 
@@ -98,7 +110,8 @@ export const SECTIONS: { id: Section; title: string; fa: string }[] = [
 ];
 
 /** The tab a tool's page belongs to (for the bottom bar). */
-export const tabOf = (t: ToolInfo | undefined): Tab => (t?.tab === 'progress' ? 'me' : 'practice');
+export const tabOf = (t: ToolInfo | undefined): Tab =>
+  t?.slug === 'sara' || t?.slug === 'verb-ladder' ? 'today' : t?.tab === 'progress' ? 'me' : 'practice';
 
 export function toolBySlug(slug: string): ToolInfo | undefined {
   return TOOLS.find((t) => t.slug === slug);
@@ -116,7 +129,7 @@ export interface Habit {
 }
 
 export const HABITS: Habit[] = [
-  { n: 1, name: 'Learn', min: 'One Majid lesson', tools: ['majid'], link: { href: 'https://www.youtube.com/@PersianLearning', label: "Open Majid's channel" } },
+  { n: 1, name: 'Learn', min: "Tonight's agenda from your tutor", tools: [] },
   { n: 2, name: 'Memorise', min: 'Due reviews + 5 minutes of verbs', tools: ['phrases', 'verb-ladder'] },
   { n: 3, name: 'Use', min: "1 of today's 3 phrases, for real", tools: ['use-it'] },
   { n: 4, name: 'Speak', min: 'A 4-3-2 monologue', tools: ['mirror'] },

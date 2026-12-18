@@ -27,7 +27,7 @@ const DEXIE_TABLES = new Set<string>(SYNC_TABLES);
 // ---------- per-table shaping ----------
 
 /** Settings that belong to this device: never uploaded, kept when settings arrive from another one. */
-const DEVICE_ONLY = ['keys', 'keyChecks', 'transcriber', 'bridgeUrl', 'bridgeToken'] as const;
+const DEVICE_ONLY = ['keys', 'keyChecks', 'shareClaudeKey', 'transcriber', 'bridgeUrl', 'bridgeToken'] as const;
 
 type Row = Record<string, unknown>;
 
@@ -121,6 +121,47 @@ export async function lastSyncAt(): Promise<number | undefined> {
 }
 export const pendingCount = () => rawDb.outbox.count();
 
+// ---------- the Claude key (D-47) ----------
+
+/**
+ * The Claude key is the one key that follows the learner between devices: paste it once and every
+ * signed-in device gets it. It travels as its own record (never inside settings, so the coach views
+ * never see it), readable only by the account (RLS). The newest key wins. Switch it off per device
+ * with `shareClaudeKey: false`. Other keys and the bridge pairing stay on their device.
+ */
+export const KEY_TBL = 'devicekey';
+const KEY_ID = 'anthropic';
+interface SentKey { key: string; at: number }
+
+async function localSettings(): Promise<Settings | undefined> {
+  return ((await rawDb.table('settings').get('settings')) as { value?: Settings } | undefined)?.value;
+}
+
+async function pushClaudeKey(remote: Remote): Promise<number> {
+  const s = await localSettings();
+  const key = s?.keys?.anthropic;
+  if (!key || s?.shareClaudeKey === false) return 0;
+  const sent = await getMeta<SentKey | undefined>('claudeKey', undefined);
+  if (sent?.key === key) return 0;
+  const at = Date.now();
+  await remote.push([{ tbl: KEY_TBL, id: KEY_ID, mt: at, deleted: false, data: { key } }]);
+  await setMeta('claudeKey', { key, at } satisfies SentKey);
+  return 1;
+}
+
+async function applyClaudeKey(r: RemoteRecord): Promise<number> {
+  const key = (r.data as { key?: unknown } | null)?.key;
+  if (r.deleted || typeof key !== 'string' || !key) return 0;
+  const sent = await getMeta<SentKey | undefined>('claudeKey', undefined);
+  if (sent && sent.at >= r.mt) return 0;
+  await setMeta('claudeKey', { key, at: r.mt } satisfies SentKey);
+  const s = await localSettings();
+  if (s?.shareClaudeKey === false || s?.keys?.anthropic === key) return 0;
+  const value = { ...(s ?? {}), keys: { ...(s?.keys ?? {}), anthropic: key }, keyChecks: { ...(s?.keyChecks ?? {}), anthropic: undefined } };
+  await rawDb.table('settings').put({ key: 'settings', value });
+  return 1;
+}
+
 // ---------- steps ----------
 
 /** First sync on this device: queue every existing row with its own timestamp, so nothing is lost. */
@@ -198,6 +239,7 @@ async function push(remote: Remote, store: P1000Store): Promise<number> {
 /** Applies pulled records; returns how many changed something on this device. */
 async function apply(recs: RemoteRecord[], store: P1000Store): Promise<number> {
   let changed = 0;
+  for (const r of recs) if (r.tbl === KEY_TBL && r.id === KEY_ID) changed += await applyClaudeKey(r);
   const dexie = recs.filter((r) => DEXIE_TABLES.has(r.tbl));
   const phrases = recs.filter((r) => isP1000(r.tbl));
 
@@ -268,7 +310,7 @@ export interface SyncResult { pushed: number; pulled: number; changed: number }
 export async function syncOnce(remote: Remote, store: P1000Store = localP1000): Promise<SyncResult> {
   await offerLocalData();
   await scanP1000(store);
-  const pushed = await push(remote, store);
+  const pushed = (await push(remote, store)) + (await pushClaudeKey(remote));
   const { pulled, changed } = await pull(remote, store);
   await setMeta('lastSync', Date.now());
   return { pushed, pulled, changed };

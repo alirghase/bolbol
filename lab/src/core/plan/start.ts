@@ -39,11 +39,11 @@ export const ROUNDS: Round[] = [
   { id: 'talk', name: 'Talk', mins: 30, from: 120, habit: 5, href: '#/tool/debrief', how: 'Call your friend, then a 3-minute retell in Debrief. No friend: rerun an old mission with Sara.' },
 ];
 
-/** Sunday, 45 minutes: an unseen Daily Three, Majid at normal speed plus a retell, next week's mission. */
+/** Sunday, 45 minutes: an unseen Daily Three, a free chat with Sara, a retell of the week, next week's mission. */
 export const SUNDAY: Round[] = [
   { id: 'daily3', name: 'Daily Three', mins: 8, from: 10, habit: 4, href: '#/tool/mirror/story', how: 'On a topic you have not seen.' },
-  { id: 'majid', name: "Majid's episode", mins: 25, from: 30, habit: 6, href: '#/start/majid', how: 'This week\'s lesson at normal speed, no subtitles.' },
-  { id: 'retell', name: 'Retell it', mins: 7, from: 30, href: '#/tool/mirror/free', how: 'Tell the episode back for 2 minutes, in Persian.' },
+  { id: 'talk', name: 'Talk with Sara', mins: 25, from: 30, habit: 5, href: '#/tool/sara', how: 'A free chat about your week, Persian only.' },
+  { id: 'retell', name: 'Retell it', mins: 7, from: 30, href: '#/tool/mirror/free', how: 'Tell your week back for 2 minutes, in Persian.' },
   { id: 'next-mission', name: "Next week's mission", mins: 5, from: 30, href: '#/start/mission', how: 'Read the card and add the relative to your Family Map.' },
 ];
 

@@ -70,7 +70,7 @@ export const INTENSIVE: Block[] = [
 
 /** Weekly and monthly fixtures. */
 export const WEEKLY: { what: string; how: string; link?: Link }[] = [
-  { what: 'Sunday, 45 min', how: 'A Daily Three on a topic you haven\'t seen, one Majid episode at normal speed with no subtitles plus a 2-minute spoken retell, and next week\'s mission card.' },
+  { what: 'Sunday, 45 min', how: 'A Daily Three on a topic you haven\'t seen, one watch-list episode at normal speed with no subtitles plus a 2-minute spoken retell, and next week\'s mission card.' },
   { what: 'The 9th of each month, 60 min', how: 'Daily Three on an unseen topic, an unseen "boss" mission, one B2 listening with detail questions, a Daftar task, and Then vs Now: your 12 Dec recording next to today\'s. Fail one: a 7-day repair week and a retest on the 16th.' },
   { what: 'Friend days', how: 'Once a week she can play the hard run from a role card (a Live star). Calls are never recorded; retell them in Debrief. Nothing waits for a human.' },
 ];
@@ -97,7 +97,6 @@ export const total = (b: Block[]): number => b.reduce((a, x) => a + x.mins, 0);
 export const speakShare = (b: Block[]): number => b.filter((x) => x.speak).reduce((a, x) => a + x.mins, 0) / total(b);
 
 const R = {
-  majid: { label: "Majid's Persian Learning", href: 'https://www.youtube.com/@PersianLearning' },
   chai: { label: 'Chai and Conversation', href: 'https://podcasts.apple.com/gb/podcast/id409050115' },
   podgap: { label: 'Learn Persian with Podgap', href: 'https://podcasts.apple.com/gb/podcast/id1463336328' },
   podpersian: { label: 'Pod Persian', href: 'https://podcasts.apple.com/gb/podcast/id1498974559' },
@@ -113,7 +112,7 @@ export const WEEKS: PlanWeek[] = [
     drill: { what: 'After want / can / must, the next verb is subjunctive (ب-), never می-.', spoken: 'می‌خوام برم خونه. باید بهش زنگ بزنم.', formal: 'می‌خواهم به خانه بروم. باید به او زنگ بزنم.', tr: 'mikham beram khoone. bayad behesh zang bezanam.' },
     topics: ['What you want to do this weekend', 'Something you can\'t do yet but want to', 'Chores you have to do this week', 'Where you\'d like to travel', 'What you have to buy for Yalda', 'A skill you want to learn', 'Plans for next week'],
     listen: 'Graded Listening: one A2 dialogue a day; note every ب- verb you hear.', write: 'Five sentences: three things you want to do, two you have to do.',
-    tool: 'verb-ladder', resource: R.majid },
+    tool: 'verb-ladder' },
   { n: 2, start: '2026-12-21', phase: 1, title: 'Ezafe order: noun first, then describer, then owner',
     drill: { what: 'Noun + ـِ + adjective + ـِ + owner. «بهترین دوستم» is fine; «دوستِ خوبم» not «خوب دوستم».', spoken: 'دوستِ صمیمیِ من. ماهیِ سالمونِ کبابی.', formal: 'دوستِ صمیمیِ من. ماهیِ سالمونِ کبابی.', tr: 'doost-e samimi-ye man. mahi-ye salmoon-e kababi.' },
     topics: ['Yalda night: who, what food, what you did (21 Dec)', 'Describe your best friend', 'Your favourite Persian dish, in detail', 'Your flat: rooms and things in them', 'Your family members and their jobs', 'Taarof at Yalda: offer, refuse, دستتون درد نکنه', 'Your city: places you like'],
@@ -152,8 +151,8 @@ export const WEEKS: PlanWeek[] = [
   { n: 9, start: '2027-02-08', phase: 2, title: 'Compound verbs: کردن vs شدن',
     drill: { what: 'کردن = you do it to something; شدن = it happens. بیدار شدم (I woke) vs بیدارش کردم (I woke him).', spoken: 'ساعت هفت بیدار شدم و بچه رو بیدار کردم.', formal: 'ساعت هفت بیدار شدم و بچه را بیدار کردم.', tr: 'saat-e haft bidar shodam o bachche ro bidar kardam.' },
     topics: ['Your morning: from waking up to work', 'Something that broke and how you fixed it', 'When you got angry or tired this week', 'Things that changed in your life', 'Getting ready for an event', 'A time you got sick', 'Mini-test reflections'],
-    listen: 'Majid: one lesson at 1x speed, no subtitles.', write: 'Your morning routine with five شدن/کردن pairs.',
-    tool: 'verb-ladder', resource: R.majid, event: 'Mini-test 2, Tue 9 Feb.' },
+    listen: 'One episode from your watch list at 1x speed, no subtitles.', write: 'Your morning routine with five شدن/کردن pairs.',
+    tool: 'verb-ladder', event: 'Mini-test 2, Tue 9 Feb.' },
   { n: 10, start: '2027-02-15', phase: 2, title: 'Linkers for a one-minute opinion',
     drill: { what: 'Chain reasons: با اینکه… ولی، چون، برای اینکه، در عوض، به خاطر همین.', spoken: 'با اینکه خسته بودم، رفتم باشگاه، چون حالم بهتر میشه.', formal: 'با اینکه خسته بودم، به باشگاه رفتم، زیرا حالم بهتر می‌شود.', tr: 'ba inke khaste boodam, raftam bashgah, chon halam behtar mishe.' },
     topics: ['London or Tehran: which is better to live in?', 'Is social media good for friendships?', 'Should children learn their parents\' language?', 'Working from home: for and against', 'Best season of the year and why', 'Cats or dogs', 'Is AI going to take jobs?'],
@@ -177,7 +176,7 @@ export const WEEKS: PlanWeek[] = [
   { n: 14, start: '2027-03-15', phase: 3, title: 'Nowruz: greetings, wishes and a phone call',
     drill: { what: 'Wishes use the subjunctive: ایشالا + subjunctive; set greetings.', spoken: 'عیدتون مبارک! ایشالا سال خوبی داشته باشین.', formal: 'نوروزتان خجسته باد! امیدوارم سال خوبی داشته باشید.', tr: 'eydetoon mobarak! ishalla sal-e khoobi dashte bashin.' },
     topics: ['Nowruz eve (sal tahvil, Sat 20 Mar night)', 'Call an older relative to wish happy Nowruz', 'Food at Nowruz: سبزی‌پلو با ماهی', 'Sizdah Bedar picnic plans', 'Nowruz when your parents were children', 'Gifts and عیدی', 'Your wishes for 1406'],
-    listen: 'Majid: a Nowruz lesson; Ganjoor: a Hafez ghazal with audio.', write: 'A Nowruz card for your family, 60 words, polite.',
+    listen: 'Ganjoor: a Hafez ghazal with audio.', write: 'A Nowruz card for your family, 60 words, polite.',
     tool: 'debrief', resource: R.ganjoor, event: 'Goal: phone call with an older relative.' },
   { n: 15, start: '2027-03-22', phase: 3, title: 'Subjunctive conjunctions',
     drill: { what: 'قبل از اینکه، بدون اینکه، مگه اینکه، تا، برای اینکه + subjunctive.', spoken: 'بدون اینکه بهم بگه رفت. تا نیای، شروع نمی‌کنیم.', formal: 'بی‌آنکه به من بگوید رفت. تا نیایی، شروع نمی‌کنیم.', tr: 'bedoon-e inke behem beghe raft. ta nayay, shoroo nemikonim.' },
@@ -222,8 +221,8 @@ export const WEEKS: PlanWeek[] = [
   { n: 23, start: '2027-05-17', phase: 4, title: 'The 3-minute family story',
     drill: { what: 'Tell your family story (Ilam, moving to the UK) in 3 minutes: past tenses, linkers, ezafe.', spoken: 'بابام اهل ایلامه. وقتی جوون بود، اومد انگلیس.', formal: 'پدرم اهل ایلام است. در جوانی به انگلستان آمد.', tr: 'babam ahl-e ilame. vaghti javoon bood, oomad engelis.' },
     topics: ['Your grandparents\' lives', 'How your parents came to the UK', 'Ilam: what you know about it', 'A family tradition', 'Tell the 3-minute story, record it', 'Your friend\'s family story', 'What you want your children to know'],
-    listen: 'Graded Listening C1 report; Majid at 1x, no subtitles.', write: 'Write the family story, 200 words, spoken register.',
-    tool: 'mirror', resource: R.majid, event: 'Goal: 3-minute family story.' },
+    listen: 'Graded Listening C1 report; a watch-list episode at 1x, no subtitles.', write: 'Write the family story, 200 words, spoken register.',
+    tool: 'mirror', event: 'Goal: 3-minute family story.' },
   { n: 24, start: '2027-05-24', phase: 4, title: 'Explaining your work (B2 speaking)',
     drill: { what: 'Explain AI and your job to an older relative, simply, and answer their worry.', spoken: 'کارم اینه که به کامپیوترها یاد بدم با آدما حرف بزنن.', formal: 'کار من آموزش دادن به رایانه‌ها برای گفت‌وگو با انسان‌هاست.', tr: 'karam ine ke be computer-ha yad bedam ba adama harf bezanan.' },
     topics: ['Explain your job to your friend\'s parents', 'Will AI take jobs? Answer the worry', 'A project you\'re proud of', 'How Bolbol works', 'Tech in Iran', 'Your 5-year plan', 'A 30-minute conversation, all in Persian'],
