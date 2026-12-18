@@ -306,10 +306,10 @@ async function dailyThree(page, where) {
       await p3.getByLabel('Your answer').fill('رسیدیم');
       await p3.getByRole('button', { name: 'Check' }).click(); await p3.waitForTimeout(2500);
     }, /Right|Almost|Not quite|Wrong/);
-    // Stage test (B3): the stage page opens stage 1's own test, with its own prompts.
+    // Stage test (B3, practice since D-49): the stage page opens a practice run of stage 1, with its own prompts.
     await round('Stage test', async () => {
       await p3.goto(BASE + '#/stage'); await p3.waitForTimeout(900);
-      await p3.getByRole('button', { name: /Take the stage 1 test/ }).click(); await p3.waitForTimeout(1500);
+      await p3.getByRole('button', { name: /Practise the stage 1 test/ }).click(); await p3.waitForTimeout(1500);
     }, /خودتو معرفی کن|Interview/);
     await p3.context().close();
 
