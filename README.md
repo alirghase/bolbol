@@ -1,6 +1,6 @@
 # Bolbol · بلبل
 
-Bolbol (*nightingale*) is one learner's Persian "everything app", built brick by brick toward fluent spoken Tehrani Persian by June 2027. It has two parts:
+Bolbol (*nightingale*) is a mobile-first app for learning spoken Tehrani Persian through phrase practice and spaced repetition. The project has two parts:
 
 - **The phrase deck** (once called Persian 1000), which is Bolbol's Phrases screen: **https://alirghase.github.io/bolbol/phrases/**
 - **The Bolbol portal**, where the 18 tools from [`docs/tools/`](docs/tools/) are added one at a time (Conversation Debrief, Verb Ladder, Daftar, Use-It Tracker first). Install it from **https://alirghase.github.io/bolbol/**; it is the only app here.
