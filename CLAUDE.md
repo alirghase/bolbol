@@ -13,7 +13,7 @@ This repository holds two apps that together make **Bolbol (بلبل)**, one lea
 
 The repository was called `persian-1000` until December 2026 (decisions.md, D-02). Everything below about `src/`, `public/`, `scripts/` and `pnpm` means inside `lab/`.
 
-Bolbol is a Persian-only learning PWA for one learner (a heritage speaker in the UK) that will later be shared with other learners. Every tool captures the learner's Persian, has Claude check it, and turns the result into cards and error-log rows. The product specs are in `docs/`; the tool specs are in `docs/tools/`. **The specs are the source of truth.** If code and spec disagree, raise it; don't silently pick one.
+Bolbol is a Persian-only learning PWA for learners of spoken Persian that will later be shared with other learners. Every tool captures the learner's Persian, has Claude check it, and turns the result into cards and error-log rows. The product specs are in `docs/`; the tool specs are in `docs/tools/`. **The specs are the source of truth.** If code and spec disagree, raise it; don't silently pick one.
 
 - Persian only. Never add a language abstraction (`langs/`, `i18n` for target language, `Language` interfaces). Persian logic lives in `src/core/fa/` and is imported directly. UI chrome is English.
 - Single user, local-first. All data lives in the browser (IndexedDB + OPFS) and works offline. The one backend is the learner's own Supabase project for sync between devices (`docs/core/sync.md`, D-38): it holds a copy of the records, never audio or keys. Other network calls are to Claude, the speech providers, and static data files.
